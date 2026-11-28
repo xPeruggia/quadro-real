@@ -1,7 +1,7 @@
 {
- "inicio": "2026-11-28T17:27:39.648Z",
- "fim": "2026-11-28T17:36:40.205Z",
- "segundos": 541,
+ "inicio": "2026-11-28T20:45:39.642Z",
+ "fim": "2026-11-28T20:53:16.433Z",
+ "segundos": 457,
  "partes": [
   "series",
   "orcamento",
@@ -12,9 +12,9 @@
   "tributos",
   "seguranca"
  ],
- "chamadas": 194,
- "falhas": 4,
- "repeticoes": 2,
+ "chamadas": 264,
+ "falhas": 3,
+ "repeticoes": 0,
  "status": {
   "confere": 6,
   "fonte-unica": 6
@@ -23,10 +23,6 @@
   {
    "parte": "tributos",
    "mensagem": "Arrecadação da Receita: fetch failed. Mantidos os dados anteriores."
-  },
-  {
-   "parte": "tributos",
-   "mensagem": "Propostas na Câmara: fetch failed. Mantida a lista anterior."
   },
   {
    "parte": "seguranca",
@@ -43,150 +39,161 @@
    "chamadas": 8,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 5082
+   "ms": 6812
   },
   {
    "host": "api.bcb.gov.br",
-   "chamadas": 34,
+   "chamadas": 33,
    "falhas": 0,
-   "repeticoes": 1,
-   "ms": 15801
+   "repeticoes": 0,
+   "ms": 11351
   },
   {
    "host": "olinda.bcb.gov.br",
    "chamadas": 11,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 6307
+   "ms": 6940
   },
   {
    "host": "apidatalake.tesouro.gov.br",
    "chamadas": 32,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 24148
+   "ms": 40788
   },
   {
    "host": "dadosabertos.camara.leg.br",
-   "chamadas": 77,
-   "falhas": 5,
-   "repeticoes": 1,
-   "ms": 109252
+   "chamadas": 148,
+   "falhas": 0,
+   "repeticoes": 0,
+   "ms": 74350
   },
   {
    "host": "servicodados.ibge.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 205
+   "ms": 415
   },
   {
    "host": "www.bcb.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 900
+   "ms": 962
   },
   {
    "host": "g1.globo.com",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1436
+   "ms": 2911
   },
   {
    "host": "feeds.folha.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 939
+   "ms": 1195
   },
   {
    "host": "www.estadao.com.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 489
+   "ms": 393
   },
   {
    "host": "www.cnnbrasil.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 276
+   "ms": 413
   },
   {
    "host": "feeds.bbci.co.uk",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 307
+   "ms": 227
   },
   {
    "host": "feeds.elpais.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 102
+   "ms": 208
   },
   {
    "host": "agenciabrasil.ebc.com.br",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 620
+   "ms": 584
   },
   {
    "host": "www.poder360.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 161
+   "ms": 202
   },
   {
    "host": "rss.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 292
+   "ms": 745
   },
   {
    "host": "www.gazetadopovo.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 170
+   "ms": 310
   },
   {
    "host": "www.cartacapital.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 143
+   "ms": 213
   },
   {
    "host": "veja.abril.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1589
+   "ms": 1635
   },
   {
    "host": "www.metropoles.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 354
+   "ms": 569
   },
   {
    "host": "www.gov.br",
    "chamadas": 13,
    "falhas": 13,
    "repeticoes": 0,
-   "ms": 133767
+   "ms": 134211
   }
  ],
  "historico": [
+  {
+   "inicio": "2026-11-28T20:45:39.642Z",
+   "segundos": 457,
+   "chamadas": 264,
+   "falhas": 3,
+   "status": {
+    "confere": 6,
+    "fonte-unica": 6
+   },
+   "avisos": 3
+  },
   {
    "inicio": "2026-11-28T17:27:39.648Z",
    "segundos": 541,
@@ -835,17 +842,6 @@
     "fonte-unica": 6
    },
    "avisos": 1
-  },
-  {
-   "inicio": "2026-11-08T18:13:45.736Z",
-   "segundos": 661,
-   "chamadas": 260,
-   "falhas": 2,
-   "status": {
-    "confere": 6,
-    "fonte-unica": 6
-   },
-   "avisos": 2
   }
  ]
 }
