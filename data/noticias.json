@@ -1,19 +1,19 @@
 {
- "geradoEm": "2026-11-30T22:16:29.783Z",
+ "geradoEm": "2026-12-01T03:35:24.328Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-11-30T22:16:29.783Z",
+   "ultimoSucesso": "2026-12-01T03:35:24.328Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-11-30T22:16:29.783Z",
+   "ultimoSucesso": "2026-12-01T03:35:24.328Z",
    "url": null
   }
  ],
@@ -90,7 +90,7 @@
    "fonteNome": "Agência de Notícias do IBGE",
    "id": "ibge-48808",
    "tipo": "Notícia institucional",
-   "titulo": "Última semana de inscrições para a maior conferência latino-americana sobre dados e geociências em Natal (RN)",
+   "titulo": "Última semana de inscrições para a maior conferência latino-americana sobre dados e geociências",
    "resumo": "Faltam poucos dias para garantir participação presencial na Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), promovida pelo IBGE. As inscrições gratuitas foram prorrogadas até 6 de dezembro para o evento, que...",
    "publicadoEm": "2026-11-30T01:59:11-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48808-ultima-semana-de-inscricoes-para-a-maior-conferencia-latino-americana-sobre-dados-e-geociencias-em-natal-rn.html",
