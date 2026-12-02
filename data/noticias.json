@@ -1,23 +1,39 @@
 {
- "geradoEm": "2026-12-02T06:44:52.981Z",
+ "geradoEm": "2026-12-02T11:35:45.131Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-02T06:44:52.981Z",
+   "ultimoSucesso": "2026-12-02T11:35:45.131Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-02T06:44:52.981Z",
+   "ultimoSucesso": "2026-12-02T11:35:45.131Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21340",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC divulga Ata da 67ª reunião do Comef",
+   "resumo": "",
+   "publicadoEm": "2026-12-02T11:02:36Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21340/nota",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
@@ -769,22 +785,6 @@
    "publicadoEm": "2026-11-12T11:25:25Z",
    "link": "https://www.bcb.gov.br/detalhenoticia/21317/nota",
    "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21316",
-   "tipo": "Nota à imprensa",
-   "titulo": "​BC divulga IC-Br de outubro",
-   "resumo": "",
-   "publicadoEm": "2026-11-11T17:30:47Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21316/nota",
-   "categoria": "dados",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,
