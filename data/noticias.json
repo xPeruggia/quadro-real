@@ -1,23 +1,74 @@
 {
- "geradoEm": "2026-12-03T11:10:52.645Z",
+ "geradoEm": "2026-12-03T15:38:02.089Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-03T11:10:52.645Z",
+   "ultimoSucesso": "2026-12-03T15:38:02.089Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-03T11:10:52.645Z",
+   "ultimoSucesso": "2026-12-03T15:38:02.089Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48839",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE lança classificação do Grau de Urbanização (DEGURBA) para comparação internacional urbana e rural",
+   "resumo": "Produto busca contribuir para uma compreensão mais abrangente das diferentes formas de ocupação do território. - Foto: Diogo Moreira/ Governo de São Paulo O Instituto Brasileiro de Geografia e Estatística (IBGE) lançou, nesta quinta-feira (03), o produto...",
+   "publicadoEm": "2026-12-03T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48839-degurba.html",
+   "editorias": "geociencias",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48864",
+   "tipo": "Notícia institucional",
+   "titulo": "Indústria nacional tem variação negativa de -0,2% em outubro e acumula 0,1% em 2026",
+   "resumo": "Setor de metalurgia teve maior impacto negativo na margem - Foto: Gilson Abreu/AEN A produção industrial teve variação negativa de 0,2% na comparação com setembro, permanecendo com o comportamento negativo desde maio deste ano. Os dados são da Pesquisa...",
+   "publicadoEm": "2026-12-03T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48864-industria-nacional-tem-variacao-negativa-de-0-2-em-outubro-e-acumula-0-1-em-2026.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48863",
+   "tipo": "Divulgação de dado oficial",
+   "titulo": "Produção industrial varia -0,2% em outubro",
+   "resumo": "Em outubro de 2026, a produção industrial nacional teve variação negativa de -0,2% frente a setembro, permanecendo com o comportamento predominantemente negativo desde maio de 2026, período em que acumulou perda de 4,5%. Em relação a outubro de 2025, o...",
+   "publicadoEm": "2026-12-03T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
@@ -629,57 +680,6 @@
    "resumo": "As inscrições para a conferência podem ser feitas pela loja do IBGE. Um dos principais destaques da edição será o Espaço Temático de Gênero, que reunirá representantes do poder público, da academia e da sociedade civil para discutir temas relacionados às...",
    "publicadoEm": "2026-11-25T04:00:00-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48747-ibge-apresenta-espaco-tematico-de-genero-e-divulga-balanco-final-da-confest-confege-em-natal.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48722",
-   "tipo": "Notícia institucional",
-   "titulo": "Novas cestas do IPCA e do INPC serão apresentadas pelo IBGE em 30 de novembro na Fiesp",
-   "resumo": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgará, às 10 horas do dia 30 de novembro, na Federação das Indústrias do Estado de São Paulo (Fiesp), as novas cestas de produtos e serviços do Índice Nacional de Preços ao Consumidor Amplo...",
-   "publicadoEm": "2026-11-24T03:33:18-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48722-novas-cestas-do-ipca-e-do-inpc-serao-apresentadas-pelo-ibge-em-30-de-novembro-na-fiesp.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48721",
-   "tipo": "Notícia institucional",
-   "titulo": "IBGE faz coletiva em Caicó (RN) para divulgar conferência internacional no estado",
-   "resumo": "Caicó (RN) sediará, no próximo dia 26 de novembro, às 10h, uma coletiva pública para apresentar a Conferência Nacional dos Produtores e Usuários de Informações Estatísticas, Geográficas, Geoespaciais e Ambientais (CONFEST/CONFEGE 2026), que será...",
-   "publicadoEm": "2026-11-24T03:23:35-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48721-ibge-faz-coletiva-em-caico-rn-para-divulgar-conferencia-internacional-no-estado-2.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48711",
-   "tipo": "Notícia institucional",
-   "titulo": "Singed Lab Desastres é apresentado a ministérios e órgãos de governo em reunião no Palácio do Planalto",
-   "resumo": "O Singed Lab Desastres, solução voltada à integração e ao uso de dados do IBGE em situações de desastres, foi apresentado nesta quarta-feira (18), no Palácio do Planalto, durante reunião do Sistema de Assessoramento para Assuntos Federativos (SASF). A...",
-   "publicadoEm": "2026-11-23T02:48:14-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48711-singed-lab-desastres-e-apresentado-a-ministerios-e-orgaos-de-governo-em-reuniao-no-palacio-do-planalto.html",
    "editorias": "ibge",
    "categoria": "institucional",
    "verificacoes": {
