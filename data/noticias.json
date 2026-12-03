@@ -1,23 +1,55 @@
 {
- "geradoEm": "2026-12-03T15:38:02.089Z",
+ "geradoEm": "2026-12-03T21:15:56.868Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-03T15:38:02.089Z",
+   "ultimoSucesso": "2026-12-03T21:15:56.868Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-03T15:38:02.089Z",
+   "ultimoSucesso": "2026-12-03T21:15:56.868Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21342",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC aprova aperfeiçoamentos nas regras do Sistema de Pagamentos Brasileiro",
+   "resumo": "",
+   "publicadoEm": "2026-12-03T21:04:32Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21342/nota",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21341",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC publica Pesquisa de Estabilidade Financeira (PEF)",
+   "resumo": "",
+   "publicadoEm": "2026-12-03T18:56:28Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21341/nota",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
@@ -63,6 +95,40 @@
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html",
    "editorias": "economicas",
    "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48891",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE estreia podcast \"Segundo o IBGE\" e lança série sobre pessoas com deficiência",
+   "resumo": "Podcast tem como proposta aproximar a sociedade das informações produzidas pelo Instituto. - Arte: Licia Rubinstein O IBGE estreia nesta quinta-feira (3), Dia Internacional da Pessoa com Deficiência, o \"Segundo o IBGE\", podcast oficial da instituição. O...",
+   "publicadoEm": "2026-12-03T02:43:52-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48891-ibge-estreia-podcast-segundo-o-ibge-e-lanca-serie-sobre-pessoas-com-deficiencia.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48874",
+   "tipo": "Notícia institucional",
+   "titulo": "Confest/Confege 2026 terá Cuidadoteca Infantil gratuita para ampliar participação de responsáveis por crianças",
+   "resumo": "Participar de uma conferência pode ser um desafio para quem tem crianças pequenas sob sua responsabilidade. A necessidade de conciliar horários escolares, disponibilidade de rede de apoio e compromissos profissionais frequentemente impede a presença de...",
+   "publicadoEm": "2026-12-03T01:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48874-confest-confege-2026-tera-cuidadoteca-infantil-gratuita-para-ampliar-participacao-de-responsaveis-por-criancas.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,
@@ -623,40 +689,6 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48719",
-   "tipo": "Notícia institucional",
-   "titulo": "Coleta seletiva avança e atinge 48,1% dos municípios, mas lixões persistem pelo país",
-   "resumo": "Segundo dados da Pesquisa Nacional de Saneamento Básico, 2.675 municípios possuem serviço de coleta seletiva - Foto: Marcos Oliveira/Agência Senado A coleta seletiva apresentou uma expansão significativa ao longo dos últimos 16 anos no país, alcançando,...",
-   "publicadoEm": "2026-11-25T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48719-coleta-seletiva-avanca-e-atinge-48-1-dos-municipios-mas-lixoes-persistem-pelo-pais.html",
-   "editorias": "sociais",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48720",
-   "tipo": "Notícia institucional",
-   "titulo": "PNSB: 97,4% dos municípios registram serviço de drenagem e manejo de águas pluviais",
-   "resumo": "Dispositivos de macrodrenagens estão presentes em 76,3% dos municípios que possuem algum serviço de drenagem e manejo de águas pluviais - Foto: Prefeitura de Tupã / Divulgação O serviço de drenagem e manejo de águas pluviais foi registrado em 97,4% dos...",
-   "publicadoEm": "2026-11-25T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48720-pnsb-97-4-dos-municipios-registram-servico-de-drenagem-e-manejo-de-aguas-pluviais.html",
-   "editorias": "sociais",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
    "id": "ibge-48758",
    "tipo": "Notícia institucional",
    "titulo": "Presidente do IBGE recebe Medalha Zeferino Vaz da Unicamp e dá ao reitor medalha pelos 90 anos do IBGE",
@@ -778,38 +810,6 @@
    "publicadoEm": "2026-11-16T12:01:20Z",
    "link": "https://www.bcb.gov.br/detalhenoticia/21319/nota",
    "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21318",
-   "tipo": "Nota à imprensa",
-   "titulo": "Banco Central decreta Liquidação Extrajudicial da Cooperativa Administradora de Consórcios Roma",
-   "resumo": "",
-   "publicadoEm": "2026-11-12T11:30:13Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21318/nota",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21317",
-   "tipo": "Nota à imprensa",
-   "titulo": "Banco Central decreta liquidação extrajudicial de Cooperativa de Crédito Rural do Agreste Alagoano – Cooperagre",
-   "resumo": "",
-   "publicadoEm": "2026-11-12T11:25:25Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21317/nota",
-   "categoria": "institucional",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,
