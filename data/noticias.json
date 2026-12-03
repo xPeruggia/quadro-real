@@ -1,19 +1,19 @@
 {
- "geradoEm": "2026-12-02T17:07:55.878Z",
+ "geradoEm": "2026-12-03T11:10:52.645Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-02T17:07:55.878Z",
+   "ultimoSucesso": "2026-12-03T11:10:52.645Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-02T17:07:55.878Z",
+   "ultimoSucesso": "2026-12-03T11:10:52.645Z",
    "url": null
   }
  ],
@@ -91,6 +91,23 @@
      ],
      "nota": "O número citado não foi encontrado na série oficial (PIB do 3º trimestre de 2026). Pode se referir a outro recorte; recomendamos ler a fonte."
     }
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48866",
+   "tipo": "Notícia institucional",
+   "titulo": "Live tira dúvidas sobre Competição Internacional de Pôsteres Estatísticos, inscrições seguem até 31/12",
+   "resumo": "Bianca Walsh e Marcos Balster explicaram como funciona a competição. - Foto: Marcos Filipe Sousa Estudantes e professores da Educação Básica e do Ensino Superior têm até 31 de dezembro de 2026 para se inscrever na etapa brasileira da Competição...",
+   "publicadoEm": "2026-12-02T04:12:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48866-live-tira-duvidas-sobre-competicao-internacional-de-posteres-estatisticos-inscricoes-seguem-ate-31-12.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
    }
   },
   {
@@ -663,23 +680,6 @@
    "resumo": "O Singed Lab Desastres, solução voltada à integração e ao uso de dados do IBGE em situações de desastres, foi apresentado nesta quarta-feira (18), no Palácio do Planalto, durante reunião do Sistema de Assessoramento para Assuntos Federativos (SASF). A...",
    "publicadoEm": "2026-11-23T02:48:14-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48711-singed-lab-desastres-e-apresentado-a-ministerios-e-orgaos-de-governo-em-reuniao-no-palacio-do-planalto.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48710",
-   "tipo": "Notícia institucional",
-   "titulo": "A 15 dias do evento, IBGE prorroga inscrições da conferência em Natal, de 08 a 10/12",
-   "resumo": "Com 40% das atividades esgotadas, a conferência internacional do IBGE está a duas semanas de seu início, com um reforço na divulgação para o público do Rio Grande do Norte. Com mais de mil especialistas confirmados, do Brasil e do exterior, a organização...",
-   "publicadoEm": "2026-11-23T02:34:08-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48710-a-15-dias-do-evento-ibge-prorroga-inscricoes-da-conferencia-em-natal-de-08-a-10-12.html",
    "editorias": "ibge",
    "categoria": "institucional",
    "verificacoes": {
