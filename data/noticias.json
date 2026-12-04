@@ -1,23 +1,106 @@
 {
- "geradoEm": "2026-12-04T10:52:07.820Z",
+ "geradoEm": "2026-12-04T17:50:12.980Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-04T10:52:07.820Z",
+   "ultimoSucesso": "2026-12-04T17:50:12.980Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-04T10:52:07.820Z",
+   "ultimoSucesso": "2026-12-04T17:50:12.980Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21343",
+   "tipo": "Nota à imprensa",
+   "titulo": "Banco Central decreta liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
+   "resumo": "",
+   "publicadoEm": "2026-12-04T11:27:24Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21343/nota",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21344",
+   "tipo": "Nota à imprensa",
+   "titulo": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
+   "resumo": "",
+   "publicadoEm": "2026-12-04T11:17:38Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21344/nota",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48858",
+   "tipo": "Notícia institucional",
+   "titulo": "Taxa de jovens que não estudam nem trabalham é a menor desde 2012; desigualdade de gênero persiste",
+   "resumo": "Uma em cada quatro mulheres jovens (25,0%) estava fora da escola e do mercado de trabalho, quase o dobro dos homens (13,5%) - Foto: Pexels O número de jovens brasileiros que não estudam e não estão ocupados atingiu, em 2025, o menor patamar desde o...",
+   "publicadoEm": "2026-12-04T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48858-taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012-desigualdade-de-genero-persiste.html",
+   "editorias": "sociais",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48859",
+   "tipo": "Notícia institucional",
+   "titulo": "Quase 4 em cada 10 trabalhadores com ensino superior exercem ocupações que não exigem essa formação",
+   "resumo": "A sobreeducação ocorre quando uma pessoa possui ensino superior completo, mas trabalha em ocupações para as quais esse nível de escolaridade não costuma ser requerido - Foto: Pexels A expansão da escolaridade da população brasileira nas últimas décadas...",
+   "publicadoEm": "2026-12-04T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48859-quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao.html",
+   "editorias": "sociais",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48865",
+   "tipo": "Notícia institucional",
+   "titulo": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8%",
+   "resumo": "Na hipótese de não existirem benefícios de programas sociais, a taxa de extrema pobreza teria sido de 11% e de pobreza seria de 30,1% em 2025. - Foto: Pexels De acordo com a atualização das linhas de pobreza e extrema pobreza definidas pelo Banco...",
+   "publicadoEm": "2026-12-04T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8.html",
+   "editorias": "sociais",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
@@ -687,40 +770,6 @@
    }
   },
   {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48758",
-   "tipo": "Notícia institucional",
-   "titulo": "Presidente do IBGE recebe Medalha Zeferino Vaz da Unicamp e dá ao reitor medalha pelos 90 anos do IBGE",
-   "resumo": "Homenagem ao IBGE reforça a importância da cooperação entre universidades e órgãos públicos de pesquisa e produção de informações. Fotos: Ascom/Unicamp O presidente do Instituto Brasileiro de Geografia e Estatística (IBGE), Marcio Pochmann, recebeu,...",
-   "publicadoEm": "2026-11-25T06:20:03-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48758-presidente-do-ibge-recebe-medalha-zeferino-vaz-da-unicamp-e-da-ao-reitor-medalha-pelos-90-anos-do-ibge.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48747",
-   "tipo": "Notícia institucional",
-   "titulo": "Potiguar: conferência do IBGE em Natal reunirá palestrantes dos cinco continentes",
-   "resumo": "As inscrições para a conferência podem ser feitas pela loja do IBGE. Um dos principais destaques da edição será o Espaço Temático de Gênero, que reunirá representantes do poder público, da academia e da sociedade civil para discutir temas relacionados às...",
-   "publicadoEm": "2026-11-25T04:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48747-ibge-apresenta-espaco-tematico-de-genero-e-divulga-balanco-final-da-confest-confege-em-natal.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
    "id": "bcb-21326",
@@ -767,64 +816,7 @@
     "semConteudoPolitico": true,
     "numero": null
    }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21322",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC divulga estudo sobre os canais de transmissão da política monetária por meio do crédito",
-   "resumo": "",
-   "publicadoEm": "2026-11-18T12:30:49Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21322/nota",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21321",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC anuncia leilões de swap cambial tradicional para fins de rolagem dos contratos vincendos em 4 de janeiro de 2027",
-   "resumo": "",
-   "publicadoEm": "2026-11-17T21:30:21Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21321/nota",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21319",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC divulga o IBC-Br de setembro de 2026",
-   "resumo": "",
-   "publicadoEm": "2026-11-16T12:01:20Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21319/nota",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
   }
  ],
- "excluidos": [
-  {
-   "id": "ibge-48748",
-   "fonte": "IBGE",
-   "titulo": "Inscrições para PSS de recenseador do IBGE são prorrogadas até o dia 30 de novembro",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48748-inscricoes-para-pss-de-recenseador-do-ibge-sao-prorrogadas-ate-o-dia-30-de-novembro.html",
-   "publicadoEm": "2026-11-25T05:00:00-03:00",
-   "termo": "candidatos"
-  }
- ]
+ "excluidos": []
 }
