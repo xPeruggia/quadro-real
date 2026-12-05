@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-05T17:51:39.418Z",
+ "geradoEm": "2026-12-05T21:09:16.540Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -8,7 +8,7 @@
    "nome": "g1",
    "idioma": "pt",
    "ok": true,
-   "materias": 143
+   "materias": 141
   },
   {
    "id": "folha",
@@ -22,7 +22,7 @@
    "nome": "Estadão",
    "idioma": "pt",
    "ok": true,
-   "materias": 58
+   "materias": 56
   },
   {
    "id": "cnn",
@@ -36,7 +36,7 @@
    "nome": "BBC News Brasil",
    "idioma": "pt",
    "ok": true,
-   "materias": 19
+   "materias": 18
   },
   {
    "id": "elpais",
@@ -50,7 +50,7 @@
    "nome": "Agência Brasil",
    "idioma": "pt",
    "ok": true,
-   "materias": 19
+   "materias": 20
   },
   {
    "id": "poder360",
@@ -64,14 +64,14 @@
    "nome": "UOL",
    "idioma": "pt",
    "ok": true,
-   "materias": 14
+   "materias": 15
   },
   {
    "id": "gazetadopovo",
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 205
+   "materias": 190
   },
   {
    "id": "cartacapital",
@@ -95,644 +95,27 @@
    "materias": 20
   }
  ],
- "totalMaterias": 687,
+ "totalMaterias": 667,
  "comparacoes": [
   {
-   "id": "https://www.gazetadopovo.com.br/republica/nas-redes-sociais-michelle-bolsonaro-indica-que-jair-tera-alta-neste-sabado-5/",
-   "veiculos": 6,
-   "primeiro": "2026-12-05T15:16:50.000Z",
-   "ultimo": "2026-12-05T17:33:00.000Z",
+   "id": "https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml",
+   "veiculos": 8,
+   "primeiro": "2026-12-05T19:23:16.000Z",
+   "ultimo": "2026-12-05T20:46:57.000Z",
    "comuns": [
-    "Michelle",
-    "Bolsonaro",
-    "sábado"
-   ],
-   "politica": "Bolsonaro",
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Nas redes sociais, Michelle Bolsonaro indica que Jair terá alta neste sábado (5)",
-     "tituloMarcado": [
-      [
-       "Nas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "redes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sociais,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Michelle",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "indica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Jair",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "terá",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "neste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sábado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "(5)",
-       false
-      ]
-     ],
-     "trecho": "Michelle Bolsonaro afirmou que pretende levar Jair Bolsonaro para casa neste sábado (5): “Meu amor está bem, graças a Deus!”",
-     "link": "https://www.gazetadopovo.com.br/republica/nas-redes-sociais-michelle-bolsonaro-indica-que-jair-tera-alta-neste-sabado-5/",
-     "publicadoEm": "2026-12-05T15:16:50.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Michelle anuncia que Bolsonaro deve receber alta neste sábado",
-     "tituloMarcado": [
-      [
-       "Michelle",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anuncia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deve",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "receber",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "neste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sábado",
-       false
-      ]
-     ],
-     "trecho": "Ex-primeira-dama publicou mensagem nas redes sociais dizendo que voltará ao DF Star à tarde para levar o marido para casa; ex-presidente está internado desde 20 de novembro",
-     "link": "https://www.cartacapital.com.br/politica/michelle-anuncia-que-bolsonaro-deve-receber-alta-neste-sabado/",
-     "publicadoEm": "2026-12-05T15:43:02.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "uol",
-     "titulo": "Michelle diz que Bolsonaro vai deixar hospital: 'Levar meu galego para casa'",
-     "tituloMarcado": [
-      [
-       "Michelle",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "hospital:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'Levar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "galego",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casa'",
-       false
-      ]
-     ],
-     "trecho": "A senadora eleita Michelle Bolsonaro (PL-DF) afirmou nas redes sociais, neste sábado, 5, que vai ao hospital nesta tarde buscar o ex-presidente Jair Bolsonaro e levá-lo para casa, após 15 dias de internação.",
-     "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/05/michelle-diz-que-bolsonaro-vai-deixar-hospital-levar-meu-galego-para-casa.htm",
-     "publicadoEm": "2026-12-05T15:59:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Michelle diz que Bolsonaro vai deixar hospital neste sábado: ‘Levar meu galego para casa’",
-     "tituloMarcado": [
-      [
-       "Michelle",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "hospital",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "neste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sábado:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "‘Levar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "galego",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casa’",
-       false
-      ]
-     ],
-     "trecho": "BRASÍLIA – A senadora eleita Michelle Bolsonaro (PL-DF) afirmou nas redes sociais, neste sábado, 5, que vai ao hospital nesta tarde buscar o ex-presidente Jair Bolsonaro e levá-lo para casa, após 15 dias de internação…",
-     "link": "https://www.estadao.com.br/politica/michelle-diz-que-bolsonaro-vai-deixar-hospital-neste-sabado-levar-meu-galego-para-casa/",
-     "publicadoEm": "2026-12-05T16:06:07.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Michelle diz que Bolsonaro está bem e terá alta após 15 dias internado",
-     "tituloMarcado": [
-      [
-       "Michelle",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "está",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "terá",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "15",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dias",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "internado",
-       true
-      ]
-     ],
-     "trecho": "Senadora eleita afirmou em suas redes sociais que o ex-presidente deve deixar o hospital ainda neste sábado, 5",
-     "link": "https://veja.abril.com.br/brasil/michelle-diz-que-bolsonaro-esta-bem-e-tera-alta-apos-15-dias-internado/",
-     "publicadoEm": "2026-12-05T16:48:28.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Bolsonaro deve deixar hospital neste sábado, diz Michelle",
-     "tituloMarcado": [
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deve",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "hospital",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "neste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sábado,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Michelle",
-       false
-      ]
-     ],
-     "trecho": "O ex-presidente Jair Bolsonaro (PL) deixará o hospital neste sábado (5), afirmou a ex-primeira-dama e senadora eleita Michelle Bolsonaro (PL-DF). Ele está internado no hospital DF Star, em Brasília, desde o dia 20 de…",
-     "link": "https://www1.folha.uol.com.br/poder/2026/12/bolsonaro-deve-deixar-hospital-neste-sabado-diz-michelle.shtml",
-     "publicadoEm": "2026-12-05T17:33:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-afasta-gestores-de-contratos-ligados-a-decoracao-de-natal.shtml",
-   "veiculos": 6,
-   "primeiro": "2026-12-05T10:28:00.000Z",
-   "ultimo": "2026-12-05T16:56:14.000Z",
-   "comuns": [
-    "afasta",
-    "decoração",
-    "Natal",
-    "contratos",
-    "SP"
+    "fuzilamento",
+    "EUA",
+    "executam",
+    "militar"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "folha",
-     "titulo": "Gestão Nunes afasta gestores de contratos ligados à decoração de Natal em SP",
+     "veiculo": "g1",
+     "titulo": "EUA executam por fuzilamento ex-major condenado por atentado a base militar",
      "tituloMarcado": [
       [
-       "Gestão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Nunes",
+       "EUA",
        false
       ],
       [
@@ -740,7 +123,7 @@
        ""
       ],
       [
-       "afasta",
+       "executam",
        false
       ],
       [
@@ -748,7 +131,7 @@
        ""
       ],
       [
-       "gestores",
+       "por",
        false
       ],
       [
@@ -756,7 +139,7 @@
        ""
       ],
       [
-       "de",
+       "fuzilamento",
        false
       ],
       [
@@ -764,7 +147,7 @@
        ""
       ],
       [
-       "contratos",
+       "ex-major",
        false
       ],
       [
@@ -772,316 +155,7 @@
        ""
       ],
       [
-       "ligados",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "decoração",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP",
-       false
-      ]
-     ],
-     "trecho": "A gestão Ricardo Nunes (MDB) afastou nesta sexta-feira (4) fiscais e gestores de contratos relacionados à decoração de Natal no centro histórico e na avenida Paulista.",
-     "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-afasta-gestores-de-contratos-ligados-a-decoracao-de-natal.shtml",
-     "publicadoEm": "2026-12-05T10:28:00.000Z",
-     "tipo": "coluna",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Ricardo Nunes afasta fiscais de contratos da decoração de Natal em São Paulo após investigação do MP",
-     "tituloMarcado": [
-      [
-       "Ricardo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Nunes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "afasta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contratos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "decoração",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "São",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Paulo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "investigação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "MP",
-       true
-      ]
-     ],
-     "trecho": "Servidores das secretarias de Turismo e Cultura serão substituídos por auditores da Controladoria-Geral do Município; contratos somam R$ 19,7 milhões",
-     "link": "https://www.cartacapital.com.br/cartaexpressa/ricardo-nunes-afasta-fiscais-de-contratos-da-decoracao-de-natal-em-sao-paulo-apos-investigacao-do-mp/",
-     "publicadoEm": "2026-12-05T12:51:07.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Nunes afasta gestores ligados à decoração de Natal em SP após inquérito",
-     "tituloMarcado": [
-      [
-       "Nunes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "afasta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gestores",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ligados",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "decoração",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "inquérito",
-       true
-      ]
-     ],
-     "trecho": "Profissionais eram ligados às secretarias de Turismo e Cultura e foram substituídos por auditores municipais de Controle Interno da CGM; MPSP investiga gastos",
-     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/nunes-afasta-gestores-ligados-a-decoracao-de-natal-em-sp-apos-inquerito/",
-     "publicadoEm": "2026-12-05T13:37:08.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Responsáveis por contratos de decoração de Natal em SP são afastados",
-     "tituloMarcado": [
-      [
-       "Responsáveis",
+       "condenado",
        true
       ],
       [
@@ -1097,7 +171,189 @@
        ""
       ],
       [
-       "contratos",
+       "atentado",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "base",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "militar",
+       false
+      ]
+     ],
+     "trecho": "Nidal Hasan Hora 1/ TV Globo O Exército dos Estados Unidos executou por fuzilamento neste sábado (5) o ex-major Nidal Hasan, condenado à morte por matar 13 pessoas em um atentado contra a base militar de Fort Hood, no…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/05/eua-executam-por-fuzilamento-ex-major-condenado-por-atentado-a-base-militar.ghtml",
+     "publicadoEm": "2026-12-05T19:23:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "EUA fuzilam ex-militar cuja execução governo Trump queria transmitir ao vivo",
+     "tituloMarcado": [
+      [
+       "EUA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fuzilam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ex-militar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cuja",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "execução",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trump",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "queria",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "transmitir",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vivo",
+       false
+      ]
+     ],
+     "trecho": "Os Estados Unidos executaram neste sábado (5), por pelotão de fuzilamento, o ex-militar Nidal Hasan, condenado à morte por um ataque na base do Exército de Fort Hood, no Texas, que matou 13 pessoas em 2009. A execução…",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/eua-fuzilam-ex-militar-cuja-execucao-governo-trump-queria-transmitir-ao-vivo.shtml",
+     "publicadoEm": "2026-12-05T19:25:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Exército dos EUA executa por fuzilamento autor de ataque à base militar",
+     "tituloMarcado": [
+      [
+       "Exército",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "executa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fuzilamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "autor",
        false
       ],
       [
@@ -1113,7 +369,244 @@
        ""
       ],
       [
-       "decoração",
+       "ataque",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "base",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "militar",
+       false
+      ]
+     ],
+     "trecho": "Nidal Hasan foi morto neste sábado (5) após ser condenado pela morte de 13 pessoas em massacre ocorrido em 2009, na base militar de Fort Hood, no estado do Texas",
+     "link": "https://www.cnnbrasil.com.br/internacional/exercito-dos-eua-confirma-execucao-de-autor-de-ataque-por-fuzilamento/",
+     "publicadoEm": "2026-12-05T19:28:21.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "EUA executa por fuzilamento ex-major Nidal Hasan, que matou 13 pessoas",
+     "tituloMarcado": [
+      [
+       "EUA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "executa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fuzilamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ex-major",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Nidal",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Hasan,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "matou",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "13",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pessoas",
+       true
+      ]
+     ],
+     "trecho": "A execução ocorreu na base de Fort Hood, no Texas, às 13h, no horário local. O lugar é o mesmo onde o ex-militar cometeu os crimes em 2009",
+     "link": "https://www.metropoles.com/mundo/eua-executa-por-fuzilamento-ex-major-nidal-hasan-que-matou-13-pessoas",
+     "publicadoEm": "2026-12-05T19:33:28.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "bbc",
+     "titulo": "Forças Armadas dos EUA executam ex-major por fuzilamento",
+     "tituloMarcado": [
+      [
+       "Forças",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Armadas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "executam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ex-major",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fuzilamento",
+       false
+      ]
+     ],
+     "trecho": "Execução de Nidal Hasan - que matou a tiros 13 soldados desarmados e feriu outros 32 em uma base americana no Texas em 2009 - foi objeto de uma batalha jurídica que se arrastou por anos.",
+     "link": "https://www.bbc.com/portuguese/articles/c61748x47nkeo?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-05T19:46:10.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "EUA executam por fuzilamento autor de massacre em base militar",
+     "tituloMarcado": [
+      [
+       "EUA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "executam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fuzilamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "autor",
        false
       ],
       [
@@ -1129,7 +622,7 @@
        ""
       ],
       [
-       "Natal",
+       "massacre",
        false
       ],
       [
@@ -1145,7 +638,7 @@
        ""
       ],
       [
-       "SP",
+       "base",
        false
       ],
       [
@@ -1153,30 +646,22 @@
        ""
       ],
       [
-       "são",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "afastados",
+       "militar",
        false
       ]
      ],
-     "trecho": "A Controladoria Geral do Município (CGM) de São Paulo determinou, nesta sexta-feira (4), o afastamento imediato dos fiscais e gestores de contratos das secretarias de Turismo e de Cultura responsáveis pela decoração…",
-     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/responsaveis-por-contratos-de-decoracao-de-natal-em-sp-sao-afastados",
-     "publicadoEm": "2026-12-05T14:30:00.000Z",
+     "trecho": "Mais de 17 anos após um dos ataques mais letais em uma instalação militar americana, Nidal Hasan foi executado neste sábado por um pelotão de fuzilamento",
+     "link": "https://www.cartacapital.com.br/mundo/eua-executam-por-fuzilamento-autor-de-massacre-em-base-militar/",
+     "publicadoEm": "2026-12-05T19:53:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "gazetadopovo",
-     "titulo": "Prefeitura de São Paulo afasta fiscais de contratos da decoração de Natal",
+     "titulo": "Como foi o primeiro fuzilamento militar nos Estados Unidos em oito décadas",
      "tituloMarcado": [
       [
-       "Prefeitura",
+       "Como",
        false
       ],
       [
@@ -1184,7 +669,7 @@
        ""
       ],
       [
-       "de",
+       "foi",
        false
       ],
       [
@@ -1192,7 +677,7 @@
        ""
       ],
       [
-       "São",
+       "o",
        false
       ],
       [
@@ -1200,7 +685,7 @@
        ""
       ],
       [
-       "Paulo",
+       "primeiro",
        false
       ],
       [
@@ -1208,7 +693,7 @@
        ""
       ],
       [
-       "afasta",
+       "fuzilamento",
        false
       ],
       [
@@ -1216,7 +701,7 @@
        ""
       ],
       [
-       "fiscais",
+       "militar",
        false
       ],
       [
@@ -1224,7 +709,7 @@
        ""
       ],
       [
-       "de",
+       "nos",
        false
       ],
       [
@@ -1232,7 +717,23 @@
        ""
       ],
       [
-       "contratos",
+       "Estados",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Unidos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
        false
       ],
       [
@@ -1240,46 +741,38 @@
        ""
       ],
       [
-       "da",
-       false
+       "oito",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "decoração",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
+       "décadas",
+       true
       ]
      ],
-     "trecho": "Prefeitura substitui fiscais e gestores dos contratos por auditores da Controladoria após questionamentos do Ministério Público.",
-     "link": "https://www.gazetadopovo.com.br/republica/prefeitura-de-sao-paulo-afasta-fiscais-de-contratos-da-decoracao-de-natal/",
-     "publicadoEm": "2026-12-05T15:21:21.000Z",
+     "trecho": "Saiba como foi a execução de Nidal Hasan, condenado pelo massacre de Fort Hood, no primeiro fuzilamento da Justiça Militar dos EUA desde 1945.",
+     "link": "https://www.gazetadopovo.com.br/mundo/eua-fuzilamento-militar-nidal-hasan-fort-hood/",
+     "publicadoEm": "2026-12-05T20:07:33.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "poder360",
-     "titulo": "Prefeitura de SP afasta fiscais de contratos da decoração de Natal",
+     "veiculo": "uol",
+     "titulo": "EUA: autor de massacre em base militar é fuzilado pelo Exército; primeira execução do tipo desde 1961",
      "tituloMarcado": [
       [
-       "Prefeitura",
+       "EUA:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "autor",
        false
       ],
       [
@@ -1295,7 +788,7 @@
        ""
       ],
       [
-       "SP",
+       "massacre",
        false
       ],
       [
@@ -1303,7 +796,7 @@
        ""
       ],
       [
-       "afasta",
+       "em",
        false
       ],
       [
@@ -1311,7 +804,7 @@
        ""
       ],
       [
-       "fiscais",
+       "base",
        false
       ],
       [
@@ -1319,7 +812,7 @@
        ""
       ],
       [
-       "de",
+       "militar",
        false
       ],
       [
@@ -1327,7 +820,7 @@
        ""
       ],
       [
-       "contratos",
+       "é",
        false
       ],
       [
@@ -1335,7 +828,7 @@
        ""
       ],
       [
-       "da",
+       "fuzilado",
        false
       ],
       [
@@ -1343,7 +836,7 @@
        ""
       ],
       [
-       "decoração",
+       "pelo",
        false
       ],
       [
@@ -1351,7 +844,7 @@
        ""
       ],
       [
-       "de",
+       "Exército;",
        false
       ],
       [
@@ -1359,39 +852,79 @@
        ""
       ],
       [
-       "Natal",
+       "primeira",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "execução",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tipo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desde",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "1961",
+       true
       ]
      ],
-     "trecho": "Os funcionários foram substituídos por auditores municipais de controle interno da própria CGM",
-     "link": "https://www.poder360.com.br/poder-brasil/prefeitura-de-sp-afasta-fiscais-de-contratos-da-decoracao-de-natal/",
-     "publicadoEm": "2026-12-05T16:56:14.000Z",
+     "trecho": "Um pelotão de fuzilamento do Exército dos Estados Unidos executou nesta sábado (5) Nidal Hasan, condenado por um ataque a tiros que deixou vítimas fatais na base de Fort Hood, no Texas, em 2009. Esta foi a primeira vez…",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/05/eua-autor-de-massacre-em-base-militar-e-fuzilado-pelo-exercito-primeira-execucao-do-tipo-desde-1961.htm",
+     "publicadoEm": "2026-12-05T20:46:57.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/capotamento-de-onibus-deixa-mortos-em-juiz-de-fora-mg/",
-   "veiculos": 5,
-   "primeiro": "2026-12-05T11:56:48.000Z",
-   "ultimo": "2026-12-05T17:43:18.000Z",
+   "id": "https://www.poder360.com.br/poder-justica/moraes-pede-vista-e-suspende-julgamento-sobre-escolas-civico-militares/",
+   "veiculos": 6,
+   "primeiro": "2026-12-05T16:47:50.000Z",
+   "ultimo": "2026-12-05T20:28:41.000Z",
    "comuns": [
-    "Capotamento",
-    "ônibus",
-    "quatro",
-    "feridos",
-    "Juiz",
-    "Fora"
+    "Moraes",
+    "julgamento",
+    "escolas",
+    "cívico-militares",
+    "pede",
+    "vista"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "cnn",
-     "titulo": "Capotamento de ônibus deixa quatro mortos e 23 feridos em Juiz de Fora (MG)",
+     "veiculo": "poder360",
+     "titulo": "Moraes pede vista e suspende julgamento sobre escolas cívico-militares",
      "tituloMarcado": [
       [
-       "Capotamento",
+       "Moraes",
        false
       ],
       [
@@ -1399,7 +932,7 @@
        ""
       ],
       [
-       "de",
+       "pede",
        false
       ],
       [
@@ -1407,31 +940,7 @@
        ""
       ],
       [
-       "ônibus",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quatro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mortos",
+       "vista",
        false
       ],
       [
@@ -1447,7 +956,7 @@
        ""
       ],
       [
-       "23",
+       "suspende",
        false
       ],
       [
@@ -1455,7 +964,110 @@
        ""
       ],
       [
-       "feridos",
+       "julgamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escolas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cívico-militares",
+       false
+      ]
+     ],
+     "trecho": "Relator do caso, Gilmar Mendes tinha votado pela constitucionalidade do programa paulista; Zanin divergiu antes da manifestação de Moraes",
+     "link": "https://www.poder360.com.br/poder-justica/moraes-pede-vista-e-suspende-julgamento-sobre-escolas-civico-militares/",
+     "publicadoEm": "2026-12-05T16:47:50.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Moraes pede vista e suspende julgamento sobre escola cívico-militar em SP",
+     "tituloMarcado": [
+      [
+       "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pede",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "suspende",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "julgamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escola",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cívico-militar",
        false
       ],
       [
@@ -1471,40 +1083,397 @@
        ""
       ],
       [
-       "Juiz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fora",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "(MG)",
+       "SP",
        false
       ]
      ],
-     "trecho": "Veículo seguia de Niterói, no Rio de Janeiro, para São João del-Rei, em Minas, quando saiu da pista, desceu uma ribanceira e capotou; acidente ocorreu na altura do quilômetro 791 da BR-040",
-     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/capotamento-de-onibus-deixa-mortos-em-juiz-de-fora-mg/",
-     "publicadoEm": "2026-12-05T11:56:48.000Z",
+     "trecho": "Placar no STF está empatado em 1 a 1; ações apresentadas por PSOL e PT questionam modelo implementado pelo governo Tarcísio de Freitas",
+     "link": "https://www.cnnbrasil.com.br/politica/moraes-pede-vista-e-suspende-julgamento-sobre-escola-civico-militar-em-sp/",
+     "publicadoEm": "2026-12-05T17:03:32.000Z",
      "tipo": "noticia",
      "numero": null
     },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Moraes pede vista em julgamento sobre escola cívico-militar",
+     "tituloMarcado": [
+      [
+       "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pede",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "julgamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escola",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cívico-militar",
+       false
+      ]
+     ],
+     "trecho": "O julgamento da Ação Direta de Inconstitucionalidade 7662, que questiona no Supremo Tribunal Federal (STF) a Lei 1.398/2024, de criação do Programa Escola-Cívico Militar no estado de São Paulo, foi suspenso após o…",
+     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
+     "publicadoEm": "2026-12-05T18:27:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Moraes suspende julgamento sobre escolas cívico-militares em SP",
+     "tituloMarcado": [
+      [
+       "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "suspende",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "julgamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escolas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cívico-militares",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SP",
+       false
+      ]
+     ],
+     "trecho": "Moraes pediu vista e suspendeu o julgamento no STF sobre a constitucionalidade do programa de escolas cívico-militares em São Paulo.",
+     "link": "https://www.gazetadopovo.com.br/republica/moraes-suspende-julgamento-sobre-escolas-civico-militares-em-sp/",
+     "publicadoEm": "2026-12-05T19:22:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Moraes pede vista e interrompe julgamento sobre escolas cívico-militares em SP",
+     "tituloMarcado": [
+      [
+       "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pede",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "interrompe",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "julgamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escolas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cívico-militares",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SP",
+       false
+      ]
+     ],
+     "trecho": "O ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes pediu vista e interrompeu neste sábado (5) o julgamento sobre a constitucionalidade das escolas cívico-militares na rede pública de São Paulo. A lei com a…",
+     "link": "https://www1.folha.uol.com.br/educacao/2026/12/moraes-pede-vista-e-interrompe-julgamento-sobre-escolas-civico-militares-em-sp.shtml",
+     "publicadoEm": "2026-12-05T19:24:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "uol",
+     "titulo": "Moraes pede vista e suspende julgamento sobre a instalação das escola cívico-militar em São Paulo",
+     "tituloMarcado": [
+      [
+       "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pede",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "suspende",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "julgamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "instalação",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "das",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escola",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cívico-militar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "São",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paulo",
+       true
+      ]
+     ],
+     "trecho": "ministro Alexandre de Moraes pediu vista e suspendeu o julgamento no STF (Supremo Tribunal Federal) sobre a instalação das escolas cívico-militares no estado de São Paulo. A decisão adia a apreciaçã...",
+     "link": "https://mais.uol.com.br/v/17431340",
+     "publicadoEm": "2026-12-05T20:28:41.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/brasil/quatro-pessoas-morrem-e-mais-23-ficam-feridas-apos-capotamento-de-onibus-em-juiz-de-fora-em-mg/",
+   "veiculos": 5,
+   "primeiro": "2026-12-05T13:56:58.000Z",
+   "ultimo": "2026-12-05T20:53:51.000Z",
+   "comuns": [
+    "ônibus",
+    "feridas",
+    "Quatro",
+    "capotamento",
+    "MG",
+    "BR-040"
+   ],
+   "politica": null,
+   "materias": [
     {
      "veiculo": "estadao",
      "titulo": "Quatro pessoas morrem e mais 23 ficam feridas após capotamento de ônibus em Juiz de Fora, em MG",
@@ -1575,7 +1544,7 @@
       ],
       [
        "após",
-       false
+       true
       ],
       [
        " ",
@@ -1792,11 +1761,11 @@
      "numero": null
     },
     {
-     "veiculo": "metropoles",
-     "titulo": "Ônibus capota na BR-040 e deixa quatro mortos e 23 feridos em MG",
+     "veiculo": "veja",
+     "titulo": "Acidente com ônibus na BR-040 deixa quatro mortos e 23 feridos em Minas Gerais",
      "tituloMarcado": [
       [
-       "Ônibus",
+       "Acidente",
        false
       ],
       [
@@ -1804,7 +1773,15 @@
        ""
       ],
       [
-       "capota",
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ônibus",
        false
       ],
       [
@@ -1821,14 +1798,6 @@
       ],
       [
        "BR-040",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
        false
       ],
       [
@@ -1892,30 +1861,30 @@
        ""
       ],
       [
-       "MG",
-       false
+       "Minas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Gerais",
+       true
       ]
      ],
-     "trecho": "Coletivo seguia de Niterói (RJ) para São João del-Rei (MG) quando desceu uma ribanceira. Vítimas foram arremessadas para fora do ônibus",
-     "link": "https://www.metropoles.com/minas-gerais/onibus-capota-na-br-040-e-deixa-quatro-mortos-e-23-feridos-em-mg",
-     "publicadoEm": "2026-12-05T17:23:33.000Z",
+     "trecho": "Veículo que fazia o trajeto entre Niterói (RJ) e São João del-Rei (MG) capotou em uma ribanceira na madrugada deste sábado, 5",
+     "link": "https://veja.abril.com.br/brasil/acidente-com-onibus-na-br-040-deixa-quatro-mortos-e-23-feridos-em-minas-gerais/",
+     "publicadoEm": "2026-12-05T18:35:43.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "g1",
-     "titulo": "Após acidente na BR-040, HPS fica com atendimento restrito em Juiz de Fora",
+     "titulo": "'Fiquei suspenso pelo cinto de segurança', diz passageiro que sobreviveu a capotamento de ônibus na BR-040",
      "tituloMarcado": [
       [
-       "Após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acidente",
+       "'Fiquei",
        true
       ],
       [
@@ -1923,23 +1892,7 @@
        ""
       ],
       [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "BR-040,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "HPS",
+       "suspenso",
        true
       ],
       [
@@ -1947,15 +1900,7 @@
        ""
       ],
       [
-       "fica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
+       "pelo",
        false
       ],
       [
@@ -1963,7 +1908,7 @@
        ""
       ],
       [
-       "atendimento",
+       "cinto",
        true
       ],
       [
@@ -1971,15 +1916,7 @@
        ""
       ],
       [
-       "restrito",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
+       "de",
        false
       ],
       [
@@ -1987,7 +1924,55 @@
        ""
       ],
       [
-       "Juiz",
+       "segurança',",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "passageiro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobreviveu",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "capotamento",
        false
       ],
       [
@@ -2003,13 +1988,638 @@
        ""
       ],
       [
-       "Fora",
+       "ônibus",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "BR-040",
        false
       ]
      ],
-     "trecho": "HPS de Juiz de Fora PJF/Divulgação O Hospital de Pronto Socorro (HPS) de Juiz de Fora está com atendimento restrito a casos de urgência neste sábado (5), após um grave acidente envolvendo um ônibus rodoviário na BR-040…",
-     "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/05/apos-acidente-na-br-040-hps-fica-com-atendimento-restrito-em-juiz-de-fora.ghtml",
-     "publicadoEm": "2026-12-05T17:43:18.000Z",
+     "trecho": "Acidente na BR-040 deixa 4 mortos e 23 feridos Um dos passageiros do ônibus que capotou na madrugada deste sábado (5), na BR-040, em Juiz de Fora, relatou os momentos de tensão que viveu durante o acidente. Ele contou…",
+     "link": "https://g1.globo.com/mg/zona-da-mata/noticia/2026/12/05/fiquei-suspenso-pelo-cinto-de-seguranca-diz-passageiro-que-sobreviveu-a-capotamento-de-onibus-na-br-040.ghtml",
+     "publicadoEm": "2026-12-05T18:38:37.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Acidente com ônibus na BR-040 em MG: 13 feridos recebem alta hospitalar",
+     "tituloMarcado": [
+      [
+       "Acidente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ônibus",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "BR-040",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "MG:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "13",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "feridos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "recebem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "hospitalar",
+       true
+      ]
+     ],
+     "trecho": "Dez vítimas ainda estão sob assistência médica, das quais uma permanece no CTI, sob vigilância neurológica. Acidente deixou quatro mortos",
+     "link": "https://www.metropoles.com/minas-gerais/acidente-com-onibus-na-br-040-em-mg-13-feridos-recebem-alta-hospitalar",
+     "publicadoEm": "2026-12-05T20:53:51.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.gazetadopovo.com.br/republica/nas-redes-sociais-michelle-bolsonaro-indica-que-jair-tera-alta-neste-sabado-5/",
+   "veiculos": 5,
+   "primeiro": "2026-12-05T15:16:50.000Z",
+   "ultimo": "2026-12-05T17:33:00.000Z",
+   "comuns": [
+    "Michelle",
+    "Bolsonaro",
+    "sábado",
+    "alta"
+   ],
+   "politica": "Bolsonaro",
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Nas redes sociais, Michelle Bolsonaro indica que Jair terá alta neste sábado (5)",
+     "tituloMarcado": [
+      [
+       "Nas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "redes",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sociais,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Michelle",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "indica",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Jair",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sábado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "(5)",
+       false
+      ]
+     ],
+     "trecho": "Michelle Bolsonaro afirmou que pretende levar Jair Bolsonaro para casa neste sábado (5): “Meu amor está bem, graças a Deus!”",
+     "link": "https://www.gazetadopovo.com.br/republica/nas-redes-sociais-michelle-bolsonaro-indica-que-jair-tera-alta-neste-sabado-5/",
+     "publicadoEm": "2026-12-05T15:16:50.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Michelle anuncia que Bolsonaro deve receber alta neste sábado",
+     "tituloMarcado": [
+      [
+       "Michelle",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deve",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "receber",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sábado",
+       false
+      ]
+     ],
+     "trecho": "Ex-primeira-dama publicou mensagem nas redes sociais dizendo que voltará ao DF Star à tarde para levar o marido para casa; ex-presidente está internado desde 20 de novembro",
+     "link": "https://www.cartacapital.com.br/politica/michelle-anuncia-que-bolsonaro-deve-receber-alta-neste-sabado/",
+     "publicadoEm": "2026-12-05T15:43:02.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Michelle diz que Bolsonaro vai deixar hospital neste sábado: ‘Levar meu galego para casa’",
+     "tituloMarcado": [
+      [
+       "Michelle",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "hospital",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sábado:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘Levar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "meu",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "galego",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "casa’",
+       true
+      ]
+     ],
+     "trecho": "BRASÍLIA – A senadora eleita Michelle Bolsonaro (PL-DF) afirmou nas redes sociais, neste sábado, 5, que vai ao hospital nesta tarde buscar o ex-presidente Jair Bolsonaro e levá-lo para casa, após 15 dias de internação…",
+     "link": "https://www.estadao.com.br/politica/michelle-diz-que-bolsonaro-vai-deixar-hospital-neste-sabado-levar-meu-galego-para-casa/",
+     "publicadoEm": "2026-12-05T16:06:07.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Michelle diz que Bolsonaro está bem e terá alta após 15 dias internado",
+     "tituloMarcado": [
+      [
+       "Michelle",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "está",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "15",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dias",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "internado",
+       true
+      ]
+     ],
+     "trecho": "Senadora eleita afirmou em suas redes sociais que o ex-presidente deve deixar o hospital ainda neste sábado, 5",
+     "link": "https://veja.abril.com.br/brasil/michelle-diz-que-bolsonaro-esta-bem-e-tera-alta-apos-15-dias-internado/",
+     "publicadoEm": "2026-12-05T16:48:28.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Bolsonaro deve deixar hospital neste sábado, diz Michelle",
+     "tituloMarcado": [
+      [
+       "Bolsonaro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deve",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "hospital",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sábado,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Michelle",
+       false
+      ]
+     ],
+     "trecho": "O ex-presidente Jair Bolsonaro (PL) deixará o hospital neste sábado (5), afirmou a ex-primeira-dama e senadora eleita Michelle Bolsonaro (PL-DF). Ele está internado no hospital DF Star, em Brasília, desde o dia 20 de…",
+     "link": "https://www1.folha.uol.com.br/poder/2026/12/bolsonaro-deve-deixar-hospital-neste-sabado-diz-michelle.shtml",
+     "publicadoEm": "2026-12-05T17:33:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -2019,11 +2629,9 @@
    "id": "https://www.cnnbrasil.com.br/internacional/entenda-como-sera-a-execucao-por-fuzilamento-do-autor-de-massacre-nos-eua/",
    "veiculos": 4,
    "primeiro": "2026-12-05T13:17:29.000Z",
-   "ultimo": "2026-12-05T17:49:39.000Z",
+   "ultimo": "2026-12-05T20:45:19.000Z",
    "comuns": [
-    "execução",
     "fuzilamento",
-    "massacre",
     "EUA"
    ],
    "politica": null,
@@ -2050,7 +2658,7 @@
       ],
       [
        "será",
-       false
+       true
       ],
       [
        " ",
@@ -2066,7 +2674,7 @@
       ],
       [
        "execução",
-       false
+       true
       ],
       [
        " ",
@@ -2209,7 +2817,7 @@
       ],
       [
        "base",
-       true
+       false
       ],
       [
        " ",
@@ -2217,7 +2825,7 @@
       ],
       [
        "militar",
-       true
+       false
       ]
      ],
      "trecho": "Mais de 17 anos após um dos ataques mais letais em uma instalação militar americana, condenado enfrentará pelotão de fuzilamento, a primeira execução do tipo desde a Segunda Guerra Mundial",
@@ -2227,127 +2835,8 @@
      "numero": null
     },
     {
-     "veiculo": "bbc",
-     "titulo": "'Não há como se preparar': os relatos de americanos que testemunharam execuções por fuzilamento",
-     "tituloMarcado": [
-      [
-       "'Não",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "há",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "preparar':",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "relatos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "americanos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "testemunharam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "execuções",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fuzilamento",
-       false
-      ]
-     ],
-     "trecho": "A execução por fuzilamento do autor do ataque em Fort Hood, marcada para sábado, será a primeira execução militar por fuzilamento desde 1945.",
-     "link": "https://www.bbc.com/portuguese/articles/cm702k99n1e4o?at_medium=RSS&at_campaign=rss",
-     "publicadoEm": "2026-12-05T17:33:31.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Ex-major será executado no mesmo local onde cometeu massacre nos EUA",
+     "veiculo": "g1",
+     "titulo": "Ex-major fuzilado nos EUA cometeu atentado contra base militar em 2009",
      "tituloMarcado": [
       [
        "Ex-major",
@@ -2358,63 +2847,7 @@
        ""
       ],
       [
-       "será",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "executado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mesmo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "local",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "onde",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cometeu",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "massacre",
+       "fuzilado",
        false
       ],
       [
@@ -2432,99 +2865,77 @@
       [
        "EUA",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cometeu",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atentado",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "base",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "militar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "2009",
+       true
       ]
      ],
-     "trecho": "O fuzilamento está marcado para ser feito na base de Fort Hood, no Texas, nos Estados Uniodos, local onde ele matou 13 pessoas",
-     "link": "https://www.metropoles.com/mundo/ex-major-sera-executado-no-mesmo-local-onde-cometeu-massacre-nos-eua",
-     "publicadoEm": "2026-12-05T17:49:39.000Z",
+     "trecho": "Nidal Hasan em foto não datada Hora 1/ TV Globo O Exército dos Estados Unidos executou por fuzilamento neste sábado (5) o ex-major Nidal Hasan. A informação foi confirmada por um porta-voz do Exército norte-americano. O…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/05/ex-major-fuzilado-nos-eua-atentado-base-militar-2009.ghtml",
+     "publicadoEm": "2026-12-05T19:35:53.000Z",
      "tipo": "noticia",
      "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/internacional/suprema-corte-dos-eua-rejeita-recurso-e-mantem-execucao-de-nidal-hasan/",
-   "veiculos": 4,
-   "primeiro": "2026-12-05T10:33:06.000Z",
-   "ultimo": "2026-12-05T17:46:32.000Z",
-   "comuns": [
-    "EUA",
-    "ex-major",
-    "fuzilado"
-   ],
-   "politica": null,
-   "materias": [
+    },
     {
-     "veiculo": "cnn",
-     "titulo": "Suprema Corte dos EUA rejeita recurso e mantém execução de Nidal Hasan",
+     "veiculo": "metropoles",
+     "titulo": "Fuzilamento de Nidal Hasan é o primeiro nos EUA desde a 2ª Guerra Mundial",
      "tituloMarcado": [
       [
-       "Suprema",
+       "Fuzilamento",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Corte",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rejeita",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recurso",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mantém",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "execução",
-       true
       ],
       [
        " ",
@@ -2540,77 +2951,6 @@
       ],
       [
        "Nidal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Hasan",
-       false
-      ]
-     ],
-     "trecho": "Atirador que matou 13 pessoas em base militar no Texas em 2009, será executado por fuzilamento após decisão da Justiça",
-     "link": "https://www.cnnbrasil.com.br/internacional/suprema-corte-dos-eua-rejeita-recurso-e-mantem-execucao-de-nidal-hasan/",
-     "publicadoEm": "2026-12-05T10:33:06.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "bbc",
-     "titulo": "Quem é Nidal Hasan, ex-major que deve ser o 1º militar fuzilado pelas Forças Armadas dos EUA desde 1945",
-     "tituloMarcado": [
-      [
-       "Quem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Nidal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Hasan,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ex-major",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deve",
        true
       ],
       [
@@ -2618,7 +2958,15 @@
        ""
       ],
       [
-       "ser",
+       "Hasan",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
        false
       ],
       [
@@ -2634,7 +2982,7 @@
        ""
       ],
       [
-       "1º",
+       "primeiro",
        true
       ],
       [
@@ -2642,47 +2990,7 @@
        ""
       ],
       [
-       "militar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fuzilado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Forças",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Armadas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
+       "nos",
        false
       ],
       [
@@ -2706,22 +3014,729 @@
        ""
       ],
       [
-       "1945",
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "2ª",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Guerra",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mundial",
        true
       ]
      ],
-     "trecho": "Nidal Malik Hasan matou 13 soldados desarmados e feriu outros 32 no ataque não relacionado a combate mais mortal já registrado contra uma base militar americana.",
-     "link": "https://www.bbc.com/portuguese/articles/ck8795e395jzo?at_medium=RSS&at_campaign=rss",
-     "publicadoEm": "2026-12-05T13:55:43.000Z",
+     "trecho": "Execução do ex-major do Exército americano Nidal Hasan ocorreu no mesmo local onde ele cometeu um massacre em novembro de 2009",
+     "link": "https://www.metropoles.com/mundo/fuzilamento-de-nidal-hasan-e-o-primeiro-nos-eua-desde-a-2a-guerra-mundial",
+     "publicadoEm": "2026-12-05T20:45:19.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/economia/camilo-santana-vai-relatar-pec-de-ajuste-fiscal-no-senado-jaques-wagner-vai-apresentar-texto/",
+   "veiculos": 4,
+   "primeiro": "2026-12-04T21:45:03.000Z",
+   "ultimo": "2026-12-05T20:28:49.000Z",
+   "comuns": [
+    "PEC",
+    "ajuste",
+    "fiscal",
+    "Camilo",
+    "Santana",
+    "relatar"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Camilo Santana vai relatar PEC de ajuste fiscal no Senado; Jaques Wagner vai apresentar texto",
+     "tituloMarcado": [
+      [
+       "Camilo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Santana",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relatar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PEC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ajuste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Senado;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Jaques",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Wagner",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "apresentar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "texto",
+       false
+      ]
+     ],
+     "trecho": "BRASÍLIA - O líder do PT no Senado, Camilo Santana (PT-CE), relatará a Proposta de Emenda à Constituição (PEC) do ajuste fiscal no Senado, apurou o Estadão/Broadcast. Já o ex-líder do governo Jaques Wagner (PT-BA)…",
+     "link": "https://www.estadao.com.br/economia/camilo-santana-vai-relatar-pec-de-ajuste-fiscal-no-senado-jaques-wagner-vai-apresentar-texto/",
+     "publicadoEm": "2026-12-04T21:45:03.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "metropoles",
-     "titulo": "Quem é o ex-major que matou 13 pessoas e será fuzilado neste sábado nos EUA",
+     "veiculo": "folha",
+     "titulo": "Camilo Santana vai relatar nova PEC do ajuste fiscal no Senado",
      "tituloMarcado": [
       [
-       "Quem",
+       "Camilo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Santana",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relatar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PEC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ajuste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Senado",
+       false
+      ]
+     ],
+     "trecho": "O senador Camilo Santana (PT -CE), escolhido pelo presidente Lula (PT) para assumir o Ministério da Casa Civil em 2027, segundo apurou UOL, será o relator da nova PEC (Proposta de Emenda à Constituição) do pacote fiscal…",
+     "link": "https://www1.folha.uol.com.br/mercado/2026/12/camilo-santana-vai-relatar-nova-pec-do-ajuste-fiscal-no-senado.shtml",
+     "publicadoEm": "2026-12-05T19:41:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Lula dá aval a PEC de ajuste fiscal; texto será apresentado na segunda (7)",
+     "tituloMarcado": [
+      [
+       "Lula",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aval",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PEC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ajuste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "texto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "será",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "apresentado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "segunda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "(7)",
+       false
+      ]
+     ],
+     "trecho": "Presidente bateu o martelo sobre novas medidas de ajuste, que o governo pretende aprovar até dia 17 de dezembro; governo quer reduzir ritmo de crescimento das despesas da União",
+     "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/lula-da-aval-a-pec-de-ajuste-fiscal-texto-sera-apresentado-na-segunda-7/",
+     "publicadoEm": "2026-12-05T19:45:21.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "uol",
+     "titulo": "Ajuste fiscal: Camilo Santana vai relatar nova PEC no Senado",
+     "tituloMarcado": [
+      [
+       "Ajuste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Camilo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Santana",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relatar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PEC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Senado",
+       false
+      ]
+     ],
+     "trecho": "senador Camilo Santana (PT-CE), escolhido pelo presidente Lula (PT) para assumir o Ministério da Casa Civil em 2027, segundo apurou UOL, será o relator da nova PEC (Proposta de Emenda à Constituição...",
+     "link": "https://mais.uol.com.br/v/17431341",
+     "publicadoEm": "2026-12-05T20:28:49.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/brasil/mp-acao-retirar-replica-estatua-da-liberdade-loja-havan-npr/",
+   "veiculos": 4,
+   "primeiro": "2026-12-04T20:51:01.000Z",
+   "ultimo": "2026-12-05T19:56:20.000Z",
+   "comuns": [
+    "Havan",
+    "ação",
+    "retirar",
+    "Estátua"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "MP entra com ação para retirar réplica da Estátua da Liberdade de loja da Havan",
+     "tituloMarcado": [
+      [
+       "MP",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entra",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "retirar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "réplica",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Estátua",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Liberdade",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "loja",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Havan",
+       false
+      ]
+     ],
+     "trecho": "O Ministério Público do Maranhão (MP-MA) entrou com uma ação civil pública para pedir a retirada da réplica da Estátua da Liberdade instalada em frente a uma loja da Havan em São Luís, capital do Estado. Segundo o…",
+     "link": "https://www.estadao.com.br/brasil/mp-acao-retirar-replica-estatua-da-liberdade-loja-havan-npr/",
+     "publicadoEm": "2026-12-04T20:51:01.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Luciano Hang ameaça fechar loja da Havan no Maranhão após disputa judicial: “Isso é pessoal”",
+     "tituloMarcado": [
+      [
+       "Luciano",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Hang",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ameaça",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fechar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "loja",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Havan",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Maranhão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "disputa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "judicial:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“Isso",
        false
       ],
       [
@@ -2737,7 +3752,22 @@
        ""
       ],
       [
-       "o",
+       "pessoal”",
+       true
+      ]
+     ],
+     "trecho": "Luciano Hang ameaça fechar a loja da Havan em São Luís caso a Justiça não mantenha os alvarás em meio à disputa pela Estátua da Liberdade.",
+     "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/luciano-hang-ameaca-fechar-loja-da-havan-no-maranhao-apos-disputa-judicial-isso-e-pessoal/",
+     "publicadoEm": "2026-12-05T13:43:51.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Prefeitura de São Luís pede à Justiça extinção de ação que pode levar à retirada da estátua da Havan",
+     "tituloMarcado": [
+      [
+       "Prefeitura",
        false
       ],
       [
@@ -2745,7 +3775,71 @@
        ""
       ],
       [
-       "ex-major",
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "São",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Luís",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pede",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Justiça",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "extinção",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ação",
        false
       ],
       [
@@ -2761,31 +3855,7 @@
        ""
       ],
       [
-       "matou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "13",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pessoas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
+       "pode",
        false
       ],
       [
@@ -2793,110 +3863,7 @@
        ""
       ],
       [
-       "será",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fuzilado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "neste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sábado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ]
-     ],
-     "trecho": "O fuzilamento está marcado para ser feito na base de Fort Hood, no Texas, nos Estados Unidos, às 13h, no horário local",
-     "link": "https://www.metropoles.com/mundo/quem-e-o-ex-major-que-matou-13-pessoas-e-sera-fuzilado-neste-sabado-nos-eua",
-     "publicadoEm": "2026-12-05T17:17:47.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Fuzilamento nos EUA: defesa de ex-major recorre à Suprema Corte horas antes da sentença",
-     "tituloMarcado": [
-      [
-       "Fuzilamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "defesa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ex-major",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recorre",
+       "levar",
        true
       ],
       [
@@ -2912,31 +3879,7 @@
        ""
       ],
       [
-       "Suprema",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Corte",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "horas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "antes",
+       "retirada",
        false
       ],
       [
@@ -2952,39 +3895,173 @@
        ""
       ],
       [
-       "sentença",
-       true
+       "estátua",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Havan",
+       false
       ]
      ],
-     "trecho": "Imagem de Hasan divulgada pelas autoridades em 2012 Bell County Sheriff's Office/Reuters O Exército dos Estados Unidos se preparava neste sábado (5) para executar o ex-major Nidal Hasan, no primeiro fuzilamento da…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/05/fuzilamento-nos-eua-defesa-de-ex-major-recorre-a-suprema-corte-horas-antes-da-sentenca.ghtml",
-     "publicadoEm": "2026-12-05T17:46:32.000Z",
+     "trecho": "Prefeitura de São Luís pede à Justiça extinção de ação que pode levar à retirada da estátua da Havan Reprodução/Redes Sociais A Prefeitura de São Luís solicitou à Justiça a extinção da ação civil pública ajuizada pelo…",
+     "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/05/prefeitura-de-sao-luis-pede-a-justica-extincao-de-acao-que-pode-levar-a-retirada-da-estatua-da-havan.ghtml",
+     "publicadoEm": "2026-12-05T18:48:32.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Prefeitura pede fim de ação que pode retirar estátua da Havan em São Luís",
+     "tituloMarcado": [
+      [
+       "Prefeitura",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pede",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fim",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "retirar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estátua",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Havan",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "São",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Luís",
+       false
+      ]
+     ],
+     "trecho": "Ação Civil Pública foi ajuizada pelo MPMA (Ministério Público do Maranhão), em abril deste ano, por irregularidades na instalação da réplica da Estátua da Liberdade; empresário Luciano Hang ameaça fechar loja da capital…",
+     "link": "https://www.cnnbrasil.com.br/nacional/nordeste/ma/prefeitura-pede-fim-de-acao-que-pode-retirar-estatua-da-havan-em-sao-luis/",
+     "publicadoEm": "2026-12-05T19:56:20.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://www1.folha.uol.com.br/mundo/2026/12/quem-e-mike-waltz-embaixador-na-onu-com-carreira-militar-escolhido-como-porta-voz-de-trump.shtml",
+   "id": "https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-afasta-gestores-de-contratos-ligados-a-decoracao-de-natal.shtml",
    "veiculos": 4,
-   "primeiro": "2026-12-05T07:05:00.000Z",
-   "ultimo": "2026-12-05T16:20:59.000Z",
+   "primeiro": "2026-12-05T10:28:00.000Z",
+   "ultimo": "2026-12-05T16:56:14.000Z",
    "comuns": [
-    "Mike",
-    "Waltz",
-    "porta-voz",
-    "embaixador",
-    "ONU",
-    "Trump"
+    "afasta",
+    "decoração",
+    "Natal",
+    "contratos",
+    "SP"
    ],
    "politica": null,
    "materias": [
     {
      "veiculo": "folha",
-     "titulo": "Quem é Mike Waltz, embaixador na ONU com carreira militar escolhido como porta-voz de Trump",
+     "titulo": "Gestão Nunes afasta gestores de contratos ligados à decoração de Natal em SP",
      "tituloMarcado": [
       [
-       "Quem",
+       "Gestão",
        true
       ],
       [
@@ -2992,7 +4069,7 @@
        ""
       ],
       [
-       "é",
+       "Nunes",
        false
       ],
       [
@@ -3000,7 +4077,7 @@
        ""
       ],
       [
-       "Mike",
+       "afasta",
        false
       ],
       [
@@ -3008,79 +4085,7 @@
        ""
       ],
       [
-       "Waltz,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "embaixador",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ONU",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "carreira",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "militar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escolhido",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "porta-voz",
+       "gestores",
        false
       ],
       [
@@ -3096,22 +4101,7 @@
        ""
       ],
       [
-       "Trump",
-       false
-      ]
-     ],
-     "trecho": "O presidente dos Estados Unidos, Donald Trump, anunciou na noite desta sexta-feira (4) que o embaixador americano na ONU, Mike Waltz, 52, será o novo secretário de Imprensa da Casa Branca. Ele assume o cargo em 1º de…",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/quem-e-mike-waltz-embaixador-na-onu-com-carreira-militar-escolhido-como-porta-voz-de-trump.shtml",
-     "publicadoEm": "2026-12-05T07:05:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Trump nomeia embaixador da ONU Mike Waltz como porta-voz da Casa Branca",
-     "tituloMarcado": [
-      [
-       "Trump",
+       "contratos",
        false
       ],
       [
@@ -3119,15 +4109,7 @@
        ""
       ],
       [
-       "nomeia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "embaixador",
+       "ligados",
        false
       ],
       [
@@ -3135,7 +4117,7 @@
        ""
       ],
       [
-       "da",
+       "à",
        false
       ],
       [
@@ -3143,87 +4125,8 @@
        ""
       ],
       [
-       "ONU",
+       "decoração",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mike",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Waltz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "porta-voz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Casa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Branca",
-       false
-      ]
-     ],
-     "trecho": "Ele assume o posto em 1º de janeiro, após deixar o cargo de assessor de Segurança Nacional e atuar como embaixador na ONU",
-     "link": "https://www.cartacapital.com.br/politica/trump-nomeia-embaixador-da-onu-mike-waltz-como-porta-voz-da-casa-branca/",
-     "publicadoEm": "2026-12-05T13:07:22.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Após meses de indefinição, Trump indica Mike Waltz como porta-voz da Casa Branca",
-     "tituloMarcado": [
-      [
-       "Após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meses",
-       true
       ],
       [
        " ",
@@ -3238,15 +4141,7 @@
        ""
       ],
       [
-       "indefinição,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Trump",
+       "Natal",
        false
       ],
       [
@@ -3254,15 +4149,7 @@
        ""
       ],
       [
-       "indica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mike",
+       "em",
        false
       ],
       [
@@ -3270,62 +4157,125 @@
        ""
       ],
       [
-       "Waltz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "porta-voz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Casa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Branca",
+       "SP",
        false
       ]
      ],
-     "trecho": "Ex-assessor de Segurança Nacional e embaixador na ONU preenche posto vago desde agosto",
-     "link": "https://veja.abril.com.br/mundo/apos-meses-de-indefinicao-trump-indica-mike-waltz-como-porta-voz-da-casa-branca/",
-     "publicadoEm": "2026-12-05T14:06:46.000Z",
+     "trecho": "A gestão Ricardo Nunes (MDB) afastou nesta sexta-feira (4) fiscais e gestores de contratos relacionados à decoração de Natal no centro histórico e na avenida Paulista.",
+     "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-afasta-gestores-de-contratos-ligados-a-decoracao-de-natal.shtml",
+     "publicadoEm": "2026-12-05T10:28:00.000Z",
+     "tipo": "coluna",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Nunes afasta gestores ligados à decoração de Natal em SP após inquérito",
+     "tituloMarcado": [
+      [
+       "Nunes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "afasta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "gestores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ligados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "decoração",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SP",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "inquérito",
+       true
+      ]
+     ],
+     "trecho": "Profissionais eram ligados às secretarias de Turismo e Cultura e foram substituídos por auditores municipais de Controle Interno da CGM; MPSP investiga gastos",
+     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/nunes-afasta-gestores-ligados-a-decoracao-de-natal-em-sp-apos-inquerito/",
+     "publicadoEm": "2026-12-05T13:37:08.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "uol",
-     "titulo": "Mike Waltz, embaixador dos EUA na ONU, será o novo porta-voz da Casa Branca",
+     "veiculo": "gazetadopovo",
+     "titulo": "Prefeitura de São Paulo afasta fiscais de contratos da decoração de Natal",
      "tituloMarcado": [
       [
-       "Mike",
+       "Prefeitura",
        false
       ],
       [
@@ -3333,7 +4283,7 @@
        ""
       ],
       [
-       "Waltz,",
+       "de",
        false
       ],
       [
@@ -3341,23 +4291,7 @@
        ""
       ],
       [
-       "embaixador",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
+       "São",
        true
       ],
       [
@@ -3365,23 +4299,7 @@
        ""
       ],
       [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ONU,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "será",
+       "Paulo",
        true
       ],
       [
@@ -3389,7 +4307,7 @@
        ""
       ],
       [
-       "o",
+       "afasta",
        false
       ],
       [
@@ -3397,15 +4315,23 @@
        ""
       ],
       [
-       "novo",
-       true
+       "fiscais",
+       false
       ],
       [
        " ",
        ""
       ],
       [
-       "porta-voz",
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contratos",
        false
       ],
       [
@@ -3421,7 +4347,7 @@
        ""
       ],
       [
-       "Casa",
+       "decoração",
        false
       ],
       [
@@ -3429,13 +4355,116 @@
        ""
       ],
       [
-       "Branca",
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
        false
       ]
      ],
-     "trecho": "O atual embaixador dos Estados Unidos na ONU, Mike Waltz, será o novo porta-voz da Casa Branca, anunciou o presidente americano, Donald Trump, enquanto seu governo se prepara para uma supervisão mais rigorosa por parte…",
-     "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/05/mike-waltz-embaixador-dos-eua-na-onu-sera-o-novo-porta-voz-da-casa-branca.htm",
-     "publicadoEm": "2026-12-05T16:20:59.000Z",
+     "trecho": "Prefeitura substitui fiscais e gestores dos contratos por auditores da Controladoria após questionamentos do Ministério Público.",
+     "link": "https://www.gazetadopovo.com.br/republica/prefeitura-de-sao-paulo-afasta-fiscais-de-contratos-da-decoracao-de-natal/",
+     "publicadoEm": "2026-12-05T15:21:21.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Prefeitura de SP afasta fiscais de contratos da decoração de Natal",
+     "tituloMarcado": [
+      [
+       "Prefeitura",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SP",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "afasta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contratos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "decoração",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ]
+     ],
+     "trecho": "Os funcionários foram substituídos por auditores municipais de controle interno da própria CGM",
+     "link": "https://www.poder360.com.br/poder-brasil/prefeitura-de-sp-afasta-fiscais-de-contratos-da-decoracao-de-natal/",
+     "publicadoEm": "2026-12-05T16:56:14.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -3975,659 +5004,25 @@
    ]
   },
   {
-   "id": "https://www.cnnbrasil.com.br/pop/celebridades/avioes-de-ze-felipe-e-virginia-se-chocam-em-hangar-em-goiania-entenda/",
+   "id": "https://www.bbc.com/portuguese/articles/c37029d7qkr2o?at_medium=RSS&at_campaign=rss",
    "veiculos": 3,
-   "primeiro": "2026-12-05T13:43:34.000Z",
-   "ultimo": "2026-12-05T17:26:11.000Z",
+   "primeiro": "2026-12-05T18:18:08.000Z",
+   "ultimo": "2026-12-05T20:45:00.000Z",
    "comuns": [
-    "Virginia",
-    "Goiânia",
-    "Zé",
-    "Felipe",
-    "hangar"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Aviões de Zé Felipe e Virginia se chocam em hangar em Goiânia; entenda",
-     "tituloMarcado": [
-      [
-       "Aviões",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Zé",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Felipe",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Virginia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chocam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "hangar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Goiânia;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entenda",
-       false
-      ]
-     ],
-     "trecho": "Cantor contou nas redes sociais que acidente envolveu mais aeronaves que estavam estacionadas no local; influenciadora disse que momento envolveu confusão",
-     "link": "https://www.cnnbrasil.com.br/pop/celebridades/avioes-de-ze-felipe-e-virginia-se-chocam-em-hangar-em-goiania-entenda/",
-     "publicadoEm": "2026-12-05T13:43:34.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Avião de Zé Felipe bate no de Virginia Fonseca em hangar de Goiânia",
-     "tituloMarcado": [
-      [
-       "Avião",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Zé",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Felipe",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bate",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Virginia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fonseca",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "hangar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Goiânia",
-       false
-      ]
-     ],
-     "trecho": "Zé Felipe, 28, disse que seu avião colidiu com o de Virginia Fonseca em um hangar de Goiânia. Segundo o cantor, a batida ocorreu durante uma movimentação das aeronaves para reorganização no espaço. Outros dois aviões…",
-     "link": "https://f5.folha.uol.com.br/celebridades/2026/12/aviao-de-ze-felipe-bate-no-de-virginia-fonseca-em-hangar-de-goiania.shtml",
-     "publicadoEm": "2026-12-05T14:17:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Piloto César Ramos visita Virginia em Goiânia em meio a affair",
-     "tituloMarcado": [
-      [
-       "Piloto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "César",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ramos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "visita",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Virginia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Goiânia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "affair",
-       true
-      ]
-     ],
-     "trecho": "Piloto da Stock Car estará em Goiânia (GO) para evento esportivo no mesmo fim de semana que Virginia recebe amigos em casa",
-     "link": "https://www.metropoles.com/colunas/lucas-pasin/piloto-cesar-ramos-visita-virginia-em-goiania-em-meio-a-affair",
-     "publicadoEm": "2026-12-05T17:26:11.000Z",
-     "tipo": "coluna",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/vida-e-cidadania/zanin-diverge-de-gilmar-e-vota-para-derrubar-escolas-civico-militares/",
-   "veiculos": 3,
-   "primeiro": "2026-12-04T17:03:54.000Z",
-   "ultimo": "2026-12-05T17:03:32.000Z",
-   "comuns": [
-    "escolas",
-    "cívico-militares",
-    "SP",
-    "Moraes",
-    "pede",
-    "vista"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Zanin diverge de Gilmar e vota para derrubar escolas cívico-militares em SP",
-     "tituloMarcado": [
-      [
-       "Zanin",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diverge",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gilmar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vota",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "derrubar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escolas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cívico-militares",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP",
-       false
-      ]
-     ],
-     "trecho": "Ministro considerou que doutrina militar e princípios constitucionais da educação são incompatíveis.",
-     "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/zanin-diverge-de-gilmar-e-vota-para-derrubar-escolas-civico-militares/",
-     "publicadoEm": "2026-12-04T17:03:54.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Moraes pede vista e suspende julgamento sobre escolas cívico-militares",
-     "tituloMarcado": [
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vista",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "suspende",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "julgamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escolas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cívico-militares",
-       false
-      ]
-     ],
-     "trecho": "Relator do caso, Gilmar Mendes tinha votado pela constitucionalidade do programa paulista; Zanin divergiu antes da manifestação de Moraes",
-     "link": "https://www.poder360.com.br/poder-justica/moraes-pede-vista-e-suspende-julgamento-sobre-escolas-civico-militares/",
-     "publicadoEm": "2026-12-05T16:47:50.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Moraes pede vista e suspende julgamento sobre escola cívico-militar em SP",
-     "tituloMarcado": [
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vista",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "suspende",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "julgamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escola",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cívico-militar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP",
-       false
-      ]
-     ],
-     "trecho": "Placar no STF está empatado em 1 a 1; ações apresentadas por PSOL e PT questionam modelo implementado pelo governo Tarcísio de Freitas",
-     "link": "https://www.cnnbrasil.com.br/politica/moraes-pede-vista-e-suspende-julgamento-sobre-escola-civico-militar-em-sp/",
-     "publicadoEm": "2026-12-05T17:03:32.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.bbc.com/portuguese/articles/cr20vzq5e55do?at_medium=RSS&at_campaign=rss",
-   "veiculos": 3,
-   "primeiro": "2026-12-03T19:34:41.000Z",
-   "ultimo": "2026-12-05T16:59:38.000Z",
-   "comuns": [
-    "Copa",
-    "Mundo",
-    "Brasil",
-    "feminina"
+    "experimento",
+    "tentou",
+    "criar",
+    "supercão",
+    "fracassou"
    ],
    "politica": null,
    "materias": [
     {
      "veiculo": "bbc",
-     "titulo": "Venda de ingressos da Copa do Mundo feminina no Brasil bate recorde, mas será que estão 'baratos demais'?",
+     "titulo": "O experimento que tentou criar um 'supercão' — e por que fracassou",
      "tituloMarcado": [
       [
-       "Venda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
+       "O",
        false
       ],
       [
@@ -4635,96 +5030,8 @@
        ""
       ],
       [
-       "ingressos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
+       "experimento",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Copa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mundo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "feminina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Brasil",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bate",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recorde,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "será",
-       true
       ],
       [
        " ",
@@ -4739,70 +5046,78 @@
        ""
       ],
       [
-       "estão",
-       true
+       "tentou",
+       false
       ],
       [
        " ",
        ""
       ],
       [
-       "'baratos",
-       true
+       "criar",
+       false
       ],
       [
        " ",
        ""
       ],
       [
-       "demais'?",
-       true
+       "um",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'supercão'",
+       false
+      ],
+      [
+       " — ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fracassou",
+       false
       ]
      ],
-     "trecho": "Com ingressos a cerca de R$ 70 por partida, preços da Copa do Mundo da Fifa de Futebol Feminino de 2027 vêm recebendo elogios, mas isso pode ter um revés.",
-     "link": "https://www.bbc.com/portuguese/articles/cr20vzq5e55do?at_medium=RSS&at_campaign=rss",
-     "publicadoEm": "2026-12-03T19:34:41.000Z",
+     "trecho": "Na década de 1940, no Estado americano do Maine, um grupo de cientistas construiu uma Escola de Cachorros — uma enorme instalação destinada a criar um \"supercão\". Mas os planos não saíram conforme o previsto.",
+     "link": "https://www.bbc.com/portuguese/articles/c37029d7qkr2o?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-05T18:18:08.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "cartacapital",
-     "titulo": "Arthur Elias admite falhas do Brasil contra o Japão e projeta preparação para a Copa do Mundo",
+     "veiculo": "g1",
+     "titulo": "O experimento que tentou criar um 'supercão' — e por que fracassou",
      "tituloMarcado": [
       [
-       "Arthur",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Elias",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "admite",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "falhas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
+       "O",
        false
       ],
       [
@@ -4810,7 +5125,7 @@
        ""
       ],
       [
-       "Brasil",
+       "experimento",
        false
       ],
       [
@@ -4818,7 +5133,205 @@
        ""
       ],
       [
-       "contra",
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tentou",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "criar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "um",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'supercão'",
+       false
+      ],
+      [
+       " — ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fracassou",
+       false
+      ]
+     ],
+     "trecho": "Imagem ilustrativa de um cachorro Pexels A humanidade parece ter obsessão pelos cães há milênios. Mas, no final dos anos 1940, um experimento gigantesco levou este apego a um nível inédito — e que nunca mais se repetiu…",
+     "link": "https://g1.globo.com/ciencia/noticia/2026/12/05/o-experimento-que-tentou-criar-um-supercao-e-por-que-fracassou.ghtml",
+     "publicadoEm": "2026-12-05T20:42:18.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "O experimento que tentou criar um 'supercão', e por que fracassou",
+     "tituloMarcado": [
+      [
+       "O",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "experimento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tentou",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "criar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "um",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'supercão',",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fracassou",
+       false
+      ]
+     ],
+     "trecho": "A humanidade parece ter obsessão pelos cães há milênios. Mas, no final dos anos 1940, um experimento gigantesco levou este apego a um nível inédito -e que nunca mais se repetiu nessa escala.",
+     "link": "https://www1.folha.uol.com.br/ciencia/2026/12/o-experimento-que-tentou-criar-um-supercao-e-por-que-fracassou.shtml",
+     "publicadoEm": "2026-12-05T20:45:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.gazetadopovo.com.br/rodrigo-constantino/sabor-oposicao-o-teatro-das-tesouras-quer-voltar/",
+   "veiculos": 3,
+   "primeiro": "2026-12-04T16:30:41.000Z",
+   "ultimo": "2026-12-05T20:30:36.000Z",
+   "comuns": [
+    "oposição",
+    "PT",
+    "Minas",
+    "governo",
+    "Cleitinho"
+   ],
+   "politica": "oposição",
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Sabor oposição: o teatro das tesouras quer voltar",
+     "tituloMarcado": [
+      [
+       "Sabor",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "oposição:",
        false
       ],
       [
@@ -4834,8 +5347,366 @@
        ""
       ],
       [
-       "Japão",
+       "teatro",
        true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "das",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tesouras",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quer",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "voltar",
+       true
+      ]
+     ],
+     "trecho": "A oposição \"de verdade\", para essa turma, seria alguém como Alckmin, hoje vice de Lula. Sabor oposição, sem oposição.",
+     "link": "https://www.gazetadopovo.com.br/rodrigo-constantino/sabor-oposicao-o-teatro-das-tesouras-quer-voltar/",
+     "publicadoEm": "2026-12-04T16:30:41.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "PT de Minas decide manter oposição ao governo Cleitinho",
+     "tituloMarcado": [
+      [
+       "PT",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Minas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "decide",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "manter",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "oposição",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Cleitinho",
+       false
+      ]
+     ],
+     "trecho": "Decisão foi tomada por unanimidade pelo Diretório Estadual do PT. Marília Campos tem auxiliado Cleitinho na interlocução com Lula",
+     "link": "https://www.metropoles.com/minas-gerais/pt-de-minas-decide-manter-oposicao-ao-governo-cleitinho",
+     "publicadoEm": "2026-12-05T19:21:44.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "PT de Minas anuncia oposição programática ao governo de Cleitinho",
+     "tituloMarcado": [
+      [
+       "PT",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Minas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "oposição",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "programática",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Cleitinho",
+       false
+      ]
+     ],
+     "trecho": "Diretório mineiro afirmou que manterá \"diálogo constante\" com o governador, tendo como objetivo os interesses da população",
+     "link": "https://www.cnnbrasil.com.br/politica/pt-de-minas-anuncia-oposicao-programatica-ao-governo-de-cleitinho/",
+     "publicadoEm": "2026-12-05T20:30:36.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.bbc.com/portuguese/articles/cw23jekdnmexo?at_medium=RSS&at_campaign=rss",
+   "veiculos": 3,
+   "primeiro": "2026-12-05T17:47:07.000Z",
+   "ultimo": "2026-12-05T20:30:00.000Z",
+   "comuns": [
+    "nova",
+    "onda",
+    "infecções",
+    "HIV",
+    "América",
+    "Latina"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "bbc",
+     "titulo": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
+     "tituloMarcado": [
+      [
+       "A",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "onda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "infecções",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "HIV",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "América",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Latina:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Pensamos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "uma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "epidemia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "passado",
+       false
       ],
       [
        " ",
@@ -4850,23 +5721,7 @@
        ""
       ],
       [
-       "projeta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "preparação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
+       "baixamos",
        false
       ],
       [
@@ -4882,38 +5737,134 @@
        ""
       ],
       [
-       "Copa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mundo",
+       "guarda'",
        false
       ]
      ],
-     "trecho": "A Seleção Brasileira feminina encerrou sua passagem pelo Japão com derrota por 4 a 3, na madrugada deste sábado (5). Apesar do resultado, o técnico Arthur Elias avaliou positivamente a atuação e destacou a importância…",
-     "link": "https://www.cartacapital.com.br/esporte/arthur-elias-admite-falhas-do-brasil-contra-o-japao-e-projeta-preparacao-para-a-copa-do-mundo/",
-     "publicadoEm": "2026-12-05T14:01:16.000Z",
+     "trecho": "Enquanto novas infecções cresceram 25% na América Latina entre 2010 e 2025, o Brasil registrou, pela primeira vez em 40 anos, queda simultânea de novas infecções, casos de aids e mortalidade. Dados nacionais, porém…",
+     "link": "https://www.bbc.com/portuguese/articles/cw23jekdnmexo?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-05T17:47:07.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "metropoles",
-     "titulo": "Copa do Brasil: PF testa esquema antidrones para Copa do Mundo Feminina",
+     "veiculo": "g1",
+     "titulo": "A nova onda de infecções por HIV na América Latina: 'Pensamos que é uma epidemia do passado e baixamos a guarda'",
      "tituloMarcado": [
       [
-       "Copa",
+       "A",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "onda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "infecções",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "HIV",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "América",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Latina:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Pensamos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "uma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "epidemia",
        false
       ],
       [
@@ -4929,7 +5880,7 @@
        ""
       ],
       [
-       "Brasil:",
+       "passado",
        false
       ],
       [
@@ -4937,7 +5888,142 @@
        ""
       ],
       [
-       "PF",
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "baixamos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "guarda'",
+       false
+      ]
+     ],
+     "trecho": "Relatório de agência da ONU alerta para risco de ressurgimento da epidemia de HIV no mundo \"Há 10 minutos, antes de começarmos a conversar, eu a vi, sempre a vejo, e ainda não acredito, ainda não processei tudo…",
+     "link": "https://g1.globo.com/saude/noticia/2026/12/05/a-nova-onda-de-infeccoes-por-hiv-na-america-latina-pensamos-que-e-uma-epidemia-do-passado-e-baixamos-a-guarda.ghtml",
+     "publicadoEm": "2026-12-05T18:09:29.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "A nova onda de infecções por HIV na América Latina: 'Pensamos que fosse uma epidemia do passado e baixamos a guarda'",
+     "tituloMarcado": [
+      [
+       "A",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "onda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "infecções",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "HIV",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "América",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Latina:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Pensamos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fosse",
        true
       ],
       [
@@ -4945,7 +6031,95 @@
        ""
       ],
       [
-       "testa",
+       "uma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "epidemia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "passado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "baixamos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "guarda'",
+       false
+      ]
+     ],
+     "trecho": "\"Há dez minutos, antes de começarmos a conversar, eu o vi, sempre o vejo, e ainda não acredito, ainda não processei tudo completamente. Às vezes eu me lembro. Estou tomando banho e digo: 'Tenho HIV'.\"",
+     "link": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/a-nova-onda-de-infeccoes-por-hiv-na-america-latina-pensamos-que-e-uma-epidemia-do-passado-e-baixamos-a-guarda.shtml",
+     "publicadoEm": "2026-12-05T20:30:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/brasil/corpo-e-encontrado-carbonizado-apos-incendio-em-smart-fit-de-bh-atingir-supermercado-assai-npr/",
+   "veiculos": 3,
+   "primeiro": "2026-12-04T16:13:42.000Z",
+   "ultimo": "2026-12-05T20:11:12.000Z",
+   "comuns": [
+    "incêndio",
+    "supermercado",
+    "BH",
+    "encontrado",
+    "após",
+    "Bombeiros"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Corpo é encontrado carbonizado após incêndio que atingiu supermercado Assaí e Smart Fit em BH",
+     "tituloMarcado": [
+      [
+       "Corpo",
        true
       ],
       [
@@ -4953,7 +6127,23 @@
        ""
       ],
       [
-       "esquema",
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "encontrado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "carbonizado",
        true
       ],
       [
@@ -4961,8 +6151,692 @@
        ""
       ],
       [
-       "antidrones",
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atingiu",
        true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "supermercado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Assaí",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Smart",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fit",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "BH",
+       false
+      ]
+     ],
+     "trecho": "RIO – O Corpo de Bombeiros Militar de Minas Gerais (CBMMG) localizou na manhã desta sexta-feira, 4, um corpo carbonizado entre os escombros do complexo comercial destruído por um incêndio de grandes proporções no bairro…",
+     "link": "https://www.estadao.com.br/brasil/corpo-e-encontrado-carbonizado-apos-incendio-em-smart-fit-de-bh-atingir-supermercado-assai-npr/",
+     "publicadoEm": "2026-12-04T16:13:42.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Bombeiros seguem atuando em rescaldo de incêndio em supermercado de BH",
+     "tituloMarcado": [
+      [
+       "Bombeiros",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "seguem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atuando",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rescaldo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "supermercado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "BH",
+       false
+      ]
+     ],
+     "trecho": "Trabalho continua neste sábado (5) no Assaí, no bairro Santa Efigênia; incêndio atingiu também uma academia e deixou uma pessoa morta",
+     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/mg/bombeiros-seguem-atuando-em-rescaldo-de-incendio-em-supermercado-de-bh/",
+     "publicadoEm": "2026-12-05T14:47:34.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "VEJA: Bombeiros encontram área intacta após incêndio em supermercado de BH",
+     "tituloMarcado": [
+      [
+       "VEJA:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bombeiros",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "encontram",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "área",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "intacta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "supermercado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "BH",
+       false
+      ]
+     ],
+     "trecho": "Bombeiros acessam área de supermercado em BH que não foi atingida por incêndio O Corpo de Bombeiros de Minas Gerais divulgou neste sábado (5) imagens inéditas de uma área preservada do Supermercado Assaí Atacadista no…",
+     "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/05/veja-bombeiros-encontram-area-de-supermercado-em-bh-que-nao-foi-atingida-por-incendio.ghtml",
+     "publicadoEm": "2026-12-05T20:11:12.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://veja.abril.com.br/brasil/governo-do-amazonas-nega-omissao-no-stf-e-aponta-para-por-poluicao-em-manaus/",
+   "veiculos": 3,
+   "primeiro": "2026-12-05T15:49:33.000Z",
+   "ultimo": "2026-12-05T19:55:00.000Z",
+   "comuns": [
+    "Amazonas",
+    "omissão",
+    "STF",
+    "nega",
+    "poluição",
+    "combate"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "veja",
+     "titulo": "Governo do Amazonas nega omissão no STF e aponta Pará por poluição em Manaus",
+     "tituloMarcado": [
+      [
+       "Governo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Amazonas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nega",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "omissão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aponta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Pará",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "poluição",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Manaus",
+       true
+      ]
+     ],
+     "trecho": "Defesa lista investimento em brigadistas e apoio aéreo, compara focos de calor com estado vizinho e menciona repasse de apenas R$ 21 milhões da União",
+     "link": "https://veja.abril.com.br/brasil/governo-do-amazonas-nega-omissao-no-stf-e-aponta-para-por-poluicao-em-manaus/",
+     "publicadoEm": "2026-12-05T15:49:33.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "No STF, Amazonas contesta omissão no combate a incêndios e culpa Pará",
+     "tituloMarcado": [
+      [
+       "No",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "STF,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Amazonas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contesta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "omissão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "combate",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "incêndios",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "culpa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Pará",
+       false
+      ]
+     ],
+     "trecho": "Em manifestação encaminhada ao Supremo, a PGE-AM argumentou que a persistência da fumaça não pode ser tomada como prova, de forma isolada, diante da ocorrência de incêndios fora do território estadual, em especial no…",
+     "link": "https://www.cnnbrasil.com.br/politica/no-stf-amazonas-contesta-omissao-no-combate-a-incendios-e-culpa-para/",
+     "publicadoEm": "2026-12-05T18:36:50.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Amazonas nega ao STF omissão em combate a poluição por queimadas",
+     "tituloMarcado": [
+      [
+       "Amazonas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nega",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "omissão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "combate",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "poluição",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "queimadas",
+       true
+      ]
+     ],
+     "trecho": "O Governo do Amazonas negou estar se omitindo no combate às queimadas e no atendimento à população afetada pela poluição do ar por elas provocadas.",
+     "link": "https://www1.folha.uol.com.br/ambiente/2026/12/amazonas-nega-ao-stf-omissao-em-combate-a-poluicao-por-queimadas.shtml",
+     "publicadoEm": "2026-12-05T19:55:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-05T08:42:44.000Z",
+   "ultimo": "2026-12-05T18:53:00.000Z",
+   "comuns": [
+    "Binance",
+    "anuncia",
+    "US",
+    "10",
+    "milhões",
+    "criptomoedas"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "Binance anuncia programa de US$ 10 milhões para proteger criptomoedas de ameaças da IA",
+     "tituloMarcado": [
+      [
+       "Binance",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "programa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "US$",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "10",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "milhões",
+       false
       ],
       [
        " ",
@@ -4977,7 +6851,7 @@
        ""
       ],
       [
-       "Copa",
+       "proteger",
        false
       ],
       [
@@ -4985,7 +6859,7 @@
        ""
       ],
       [
-       "do",
+       "criptomoedas",
        false
       ],
       [
@@ -4993,7 +6867,7 @@
        ""
       ],
       [
-       "Mundo",
+       "de",
        false
       ],
       [
@@ -5001,14 +6875,204 @@
        ""
       ],
       [
-       "Feminina",
+       "ameaças",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "IA",
+       true
+      ]
+     ],
+     "trecho": "Binance teve US$ 6,3 bilhões em ativos de criptomoedas roubados. REUTERS/Dado Ruvic/Ilustração A Binance anunciou neste sábado (5) um programa de US$ 10 milhões (R$ 50 milhões) para ajudar o setor de criptomoedas a se…",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml",
+     "publicadoEm": "2026-12-05T08:42:44.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Binance anuncia US$ 10 milhões para proteção contra ameaças à criptografia",
+     "tituloMarcado": [
+      [
+       "Binance",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "US$",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "10",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "milhões",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proteção",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ameaças",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "criptografia",
        false
       ]
      ],
-     "trecho": "O exercício será realizado neste domingo (6/12), durante a final entre Grêmio e Palmeiras, no Estádio Mané Garrincha, em Brasília",
-     "link": "https://www.metropoles.com/colunas/mirelle-pinheiro/copa-do-brasil-pf-testa-esquema-antidrones-para-copa-do-mundo-feminina",
-     "publicadoEm": "2026-12-05T16:59:38.000Z",
-     "tipo": "coluna",
+     "trecho": "Agência de Segurança Nacional dos EUA alertou que descobertas recentes feitas por empresas líderes em IA representavam uma “ameaça significativa” aos sistemas criptográficos",
+     "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/binance-anuncia-us-10-milhoes-para-preparar-setor-contra-ameacas-da-ia/",
+     "publicadoEm": "2026-12-05T17:48:04.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Binance anuncia US$ 10 milhões contra ameaças à criptografia",
+     "tituloMarcado": [
+      [
+       "Binance",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "US$",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "10",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "milhões",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ameaças",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "criptografia",
+       false
+      ]
+     ],
+     "trecho": "A Binance anunciou neste sábado (5) que lançou um programa de US$ 10 milhões (R$ 57 milhões) para ajudar o setor de criptomoedas a se preparar para possíveis ameaças à criptografia decorrentes dos avanços na…",
+     "link": "https://c-level.folha.uol.com.br/financas/2026/12/binance-anuncia-us-10-milhoes-contra-ameacas-a-criptografia.shtml",
+     "publicadoEm": "2026-12-05T18:53:00.000Z",
+     "tipo": "noticia",
      "numero": null
     }
    ]
@@ -5341,1221 +7405,6 @@
      "trecho": "Conib e Judias e Judeus pela Democracia questionam escolha; apresentação está marcada para 5 de janeiro de 2027",
      "link": "https://www.poder360.com.br/poder-governo/entidades-judaicas-criticam-show-de-roger-waters-na-posse-de-lula/",
      "publicadoEm": "2026-12-05T16:58:19.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/brasil/rio-de-janeiro-confirma-segunda-morte-por-mpox-em-2026-estado-soma-634-casos-da-doenca-npr/",
-   "veiculos": 3,
-   "primeiro": "2026-12-04T13:54:02.000Z",
-   "ultimo": "2026-12-05T16:54:02.000Z",
-   "comuns": [
-    "mpox",
-    "casos",
-    "Rio",
-    "2026",
-    "634"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Rio de Janeiro confirma segunda morte por mpox em 2026; Estado soma 634 casos da doença",
-     "tituloMarcado": [
-      [
-       "Rio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Janeiro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "confirma",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "segunda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "morte",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mpox",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2026;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Estado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "soma",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "634",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "doença",
-       true
-      ]
-     ],
-     "trecho": "A Secretaria de Estado de Saúde do Rio de Janeiro (SES-RJ) confirmou, em nota enviada ao Estadão nesta sexta-feira, 4, o segundo óbito por mpox no Estado em 2026. A vítima era um homem com idade entre 20 e 39 anos que…",
-     "link": "https://www.estadao.com.br/brasil/rio-de-janeiro-confirma-segunda-morte-por-mpox-em-2026-estado-soma-634-casos-da-doenca-npr/",
-     "publicadoEm": "2026-12-04T13:54:02.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Mpox chega a 634 casos no Rio, e variante mais recente já predomina em exames",
-     "tituloMarcado": [
-      [
-       "Mpox",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chega",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "634",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "variante",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "já",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "predomina",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "exames",
-       true
-      ]
-     ],
-     "trecho": "Estado registra duas mortes pela doença; Pesquisadores identificam avanço da linhagem Ib, que já responde por mais de 90% dos casos analisados",
-     "link": "https://veja.abril.com.br/saude/mpox-chega-a-634-casos-no-rio-e-variante-mais-recente-ja-predomina-em-exames/",
-     "publicadoEm": "2026-12-05T14:43:03.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026",
-     "tituloMarcado": [
-      [
-       "Mpox:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ritmo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contágio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "DF",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cai,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cinco",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "uma",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "semana;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "capital",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aplicou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "só",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "161",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vacinas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2026",
-       false
-      ]
-     ],
-     "trecho": "g1 responde às principais buscas do Google sobre a Mpox O Distrito Federal registrou queda no ritmo de contágio da Mpox durante a 47ª semana epidemiológica, contabilizada de 22 a 28 de novembro, segundo balanaço…",
-     "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/05/mpox-ritmo-de-contagio-no-df-cai-com-cinco-casos-em-uma-semana-capital-aplicou-so-161-vacinas-em-2026.ghtml",
-     "publicadoEm": "2026-12-05T16:54:02.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/brasil/mp-acao-retirar-replica-estatua-da-liberdade-loja-havan-npr/",
-   "veiculos": 3,
-   "primeiro": "2026-12-04T20:51:01.000Z",
-   "ultimo": "2026-12-05T16:08:48.000Z",
-   "comuns": [
-    "Havan",
-    "ação",
-    "Estátua",
-    "loja"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "MP entra com ação para retirar réplica da Estátua da Liberdade de loja da Havan",
-     "tituloMarcado": [
-      [
-       "MP",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entra",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "retirar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "réplica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Estátua",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Liberdade",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "loja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Havan",
-       false
-      ]
-     ],
-     "trecho": "O Ministério Público do Maranhão (MP-MA) entrou com uma ação civil pública para pedir a retirada da réplica da Estátua da Liberdade instalada em frente a uma loja da Havan em São Luís, capital do Estado. Segundo o…",
-     "link": "https://www.estadao.com.br/brasil/mp-acao-retirar-replica-estatua-da-liberdade-loja-havan-npr/",
-     "publicadoEm": "2026-12-04T20:51:01.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Luciano Hang ameaça fechar loja da Havan no Maranhão após disputa judicial: “Isso é pessoal”",
-     "tituloMarcado": [
-      [
-       "Luciano",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Hang",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ameaça",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fechar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "loja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Havan",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Maranhão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "disputa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "judicial:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“Isso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pessoal”",
-       true
-      ]
-     ],
-     "trecho": "Luciano Hang ameaça fechar a loja da Havan em São Luís caso a Justiça não mantenha os alvarás em meio à disputa pela Estátua da Liberdade.",
-     "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/luciano-hang-ameaca-fechar-loja-da-havan-no-maranhao-apos-disputa-judicial-isso-e-pessoal/",
-     "publicadoEm": "2026-12-05T13:43:51.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Prefeita de São Luís pede fim da ação de R$ 500 mil contra estátua da Havan",
-     "tituloMarcado": [
-      [
-       "Prefeita",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "São",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Luís",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "500",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mil",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estátua",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Havan",
-       false
-      ]
-     ],
-     "trecho": "Em nota divulgada neste sábado (5/12), a prefeitura de São Luís (MA) afirmou que a Havan possuí alvará vigente",
-     "link": "https://www.metropoles.com/colunas/grande-angular/prefeita-de-sao-luis-pede-fim-da-acao-de-r-500-mil-contra-estatua-da-havan",
-     "publicadoEm": "2026-12-05T16:08:48.000Z",
-     "tipo": "coluna",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/republica/lula-critica-pressao-mulher-negra-stf-nao-precisa-ter-pressa/",
-   "veiculos": 3,
-   "primeiro": "2026-12-04T20:32:33.000Z",
-   "ultimo": "2026-12-05T16:04:46.000Z",
-   "comuns": [
-    "Lula",
-    "negra",
-    "critica",
-    "pressão",
-    "mulher",
-    "STF"
-   ],
-   "politica": "Lula",
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Lula critica pressão por mulher negra no STF e diz que não precisa ter pressa",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "critica",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pressão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mulher",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "negra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "precisa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ter",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pressa",
-       false
-      ]
-     ],
-     "trecho": "Presidente afirma que terá quatro indicações ao Supremo no próximo mandato e reage a cobrança de movimentos sociais.",
-     "link": "https://www.gazetadopovo.com.br/republica/lula-critica-pressao-mulher-negra-stf-nao-precisa-ter-pressa/",
-     "publicadoEm": "2026-12-04T20:32:33.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Lula diz que apoiadores de ministra negra para o STF ‘não podem ter pressa’; movimento reage",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apoiadores",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ministra",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "negra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "‘não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "podem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ter",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pressa’;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "movimento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reage",
-       true
-      ]
-     ],
-     "trecho": "Presidente Luiz Inácio Lula da Silva (PT) disse a apoiadores da indicação de uma ministra negra no Supremo Tribunal Federal (STF) que eles não devem ter “pressa”. A declaração foi feita em agenda nesta sexta-feira, 4…",
-     "link": "https://www.estadao.com.br/politica/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa-nprp/",
-     "publicadoEm": "2026-12-05T01:07:27.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Movimento critica Lula por fala sobre mulher negra no Supremo",
-     "tituloMarcado": [
-      [
-       "Movimento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "critica",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fala",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mulher",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "negra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Supremo",
-       true
-      ]
-     ],
-     "trecho": "Em nota no Instagram, organização cobra urgência e apresenta juristas para a vaga deixada por Luís Roberto Barroso",
-     "link": "https://www.poder360.com.br/poder-governo/movimento-critica-lula-por-fala-sobre-mulher-negra-no-supremo/",
-     "publicadoEm": "2026-12-05T16:04:46.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -6954,728 +7803,6 @@
      "trecho": "Executivos do setor de criptomoedas estão defendendo a adoção mais rápida de sistemas avançados de criptografia para o bitcoin. A preocupação de que a inteligência artificial possa quebrar os mecanismos de segurança da…",
      "link": "https://www1.folha.uol.com.br/mercado/2026/12/bitcoin-despenca-abaixo-de-us-42-mil-em-meio-a-temor-de-que-ia-possa-comprometer-sua-seguranca.shtml",
      "publicadoEm": "2026-12-05T16:00:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/blogs/musculo/2026/12/quem-e-gorila-albino-fisiculturista-de-28-anos-que-esta-em-coma-induzido-apos-sofrer-avc.shtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-04T22:19:00.000Z",
-   "ultimo": "2026-12-05T15:21:09.000Z",
-   "comuns": [
-    "Gorila",
-    "Albino",
-    "fisiculturista",
-    "sofrer",
-    "AVC",
-    "Quem"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "Quem é Gorila Albino, fisiculturista de 28 anos que está em coma induzido após sofrer AVC",
-     "tituloMarcado": [
-      [
-       "Quem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gorila",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Albino,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fisiculturista",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "28",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "está",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "coma",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "induzido",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sofrer",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "AVC",
-       false
-      ]
-     ],
-     "trecho": "A família de Josué Fabiano Monteiro, conhecido como Gorila Albino, informou na manhã desta sexta-feira (4) que o fisiculturista sofreu um AVC (Acidente Vascular Cerebral) e atualmente se encontra em coma induzido.",
-     "link": "https://www1.folha.uol.com.br/blogs/musculo/2026/12/quem-e-gorila-albino-fisiculturista-de-28-anos-que-esta-em-coma-induzido-apos-sofrer-avc.shtml",
-     "publicadoEm": "2026-12-04T22:19:00.000Z",
-     "tipo": "coluna",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Fisiculturista Gorila Albino sofre AVC e é internado em coma induzido",
-     "tituloMarcado": [
-      [
-       "Fisiculturista",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gorila",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Albino",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sofre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "AVC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "internado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "coma",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "induzido",
-       false
-      ]
-     ],
-     "trecho": "Aos 28 anos, Josué Fabiano compete na categoria Wheelchair, voltada a atletas que competem em cadeira de rodas, e já conquistou o terceiro lugar no Mr. Olympia; família divulgou o estado de saúde do atleta nas redes…",
-     "link": "https://www.cnnbrasil.com.br/esportes/fisiculturismo/fisiculturista-gorila-albino-sofre-avc-e-e-internado-em-coma-induzido-em-sp/",
-     "publicadoEm": "2026-12-05T13:50:11.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Quem é Gorila Albino, fisiculturista cadeirante que sofreu um AVC aos 28 anos",
-     "tituloMarcado": [
-      [
-       "Quem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gorila",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Albino,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fisiculturista",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cadeirante",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sofreu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "um",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "AVC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "28",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ]
-     ],
-     "trecho": "Atleta conquistou o terceiro lugar no Mr. Olympia em 2023 e foi vice-campeão do Arnold Classic Ohio neste ano na categoria wheelchair",
-     "link": "https://veja.abril.com.br/esporte/quem-e-gorila-albino-fisiculturista-cadeirante-que-sofreu-um-avc-aos-28-anos/",
-     "publicadoEm": "2026-12-05T15:21:09.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-desautoriza-valdemar-e-rejeita-negociacao-do-pl-com-lula/",
-   "veiculos": 3,
-   "primeiro": "2026-12-04T03:14:02.000Z",
-   "ultimo": "2026-12-05T15:00:54.000Z",
-   "comuns": [
-    "Flávio",
-    "Valdemar",
-    "Bolsonaro",
-    "PL"
-   ],
-   "politica": "Lula",
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Flávio Bolsonaro desautoriza Valdemar e rejeita negociação do PL com Lula",
-     "tituloMarcado": [
-      [
-       "Flávio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desautoriza",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Valdemar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rejeita",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "negociação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PL",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       true
-      ]
-     ],
-     "trecho": "Flávio alerta Valdemar de que “não há meio-termo” e defende que parlamentares dispostos a negociar com o governo Lula deixem o PL.",
-     "link": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-desautoriza-valdemar-e-rejeita-negociacao-do-pl-com-lula/",
-     "publicadoEm": "2026-12-04T03:14:02.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Flávio Bolsonaro quer ditar os rumos do PL e bate de frente com pragmatismo de Valdemar",
-     "tituloMarcado": [
-      [
-       "Flávio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quer",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ditar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rumos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PL",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bate",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "frente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pragmatismo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Valdemar",
-       false
-      ]
-     ],
-     "trecho": "Senador reage à tentativa de aproximação do presidente da legenda com Lula e busca assumir o comando ideológico da sigla",
-     "link": "https://www.cartacapital.com.br/politica/flavio-bolsonaro-quer-ditar-os-rumos-do-pl-e-bate-de-frente-com-pragmatismo-de-valdemar/",
-     "publicadoEm": "2026-12-05T11:01:10.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Partido de Flávio faz as contas para impeachment em meio ao curto-circuito com Valdemar",
-     "tituloMarcado": [
-      [
-       "Partido",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Flávio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "faz",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "as",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "impeachment",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "curto-circuito",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Valdemar",
-       false
-      ]
-     ],
-     "trecho": "Legenda terá 121 deputados e 29 senadores a partir do ano que vem, mas articulações do dirigente expõem divisões internas na sigla",
-     "link": "https://veja.abril.com.br/politica/partido-de-flavio-faz-as-contas-para-impeachment-em-meio-ao-curto-circuito-com-valdemar/",
-     "publicadoEm": "2026-12-05T15:00:54.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -8742,773 +8869,6 @@
      "link": "https://www1.folha.uol.com.br/colunas/igor-patrick/2026/12/lula-ameaca-romper-regra-do-mercosul-para-fazer-acordo-com-a-china.shtml",
      "publicadoEm": "2026-12-05T02:00:00.000Z",
      "tipo": "coluna",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/mundo/por-que-warren-buffett-decidiu-doar-mais-de-99-de-sua-fortuna-em-vez-de-deixa-la-aos-filhos/",
-   "veiculos": 3,
-   "primeiro": "2026-12-03T20:19:12.000Z",
-   "ultimo": "2026-12-05T01:00:00.000Z",
-   "comuns": [
-    "Warren",
-    "Buffett",
-    "filhos"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Por que Warren Buffett decidiu doar mais de 99% de sua fortuna em vez de deixá-la aos filhos",
-     "tituloMarcado": [
-      [
-       "Por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Warren",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Buffett",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "decidiu",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "doar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "99%",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sua",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fortuna",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vez",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixá-la",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "filhos",
-       false
-      ]
-     ],
-     "trecho": "Warren Buffett deixou uma fortuna estimada em US$ 160 bilhões, mas estabeleceu regras para que quase todo o patrimônio seja doado.",
-     "link": "https://www.gazetadopovo.com.br/mundo/por-que-warren-buffett-decidiu-doar-mais-de-99-de-sua-fortuna-em-vez-de-deixa-la-aos-filhos/",
-     "publicadoEm": "2026-12-03T20:19:12.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Filho de Warren Buffett defende doação de 99,5% da herança para caridade: 'De quanto dinheiro uma pessoa precisa?",
-     "tituloMarcado": [
-      [
-       "Filho",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Warren",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Buffett",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "defende",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "doação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "99,5%",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "herança",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caridade:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'De",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quanto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dinheiro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "uma",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pessoa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "precisa?",
-       true
-      ]
-     ],
-     "trecho": "Peter Buffett, filho de Warren Buffet. Reprodução Dois dias após a morte do maior investidor de todos os tempos, Warren Buffett, seu filho, Peter Buffett, publicou um artigo de opinião no jornal americano The New York…",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/04/filho-de-warren-buffet-defende-doacao-de-995percent-da-heranca-para-caridade-de-quanto-dinheiro-uma-pessoa-precisa.ghtml",
-     "publicadoEm": "2026-12-04T03:00:01.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Afinal, por que gostávamos tanto de Warren Buffett?",
-     "tituloMarcado": [
-      [
-       "Afinal,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gostávamos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tanto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Warren",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Buffett?",
-       false
-      ]
-     ],
-     "trecho": "Embora saibamos que a morte seja inevitável, há pessoas que vemos como imortais, pelo que fizeram em vida e pelos exemplos que deixaram. Mas não é usual termos essa percepção de alguém que construiu uma extraordinária…",
-     "link": "https://www.estadao.com.br/economia/fabio-gallo/afinal-por-que-gostavamos-tanto-de-warren-buffett/",
-     "publicadoEm": "2026-12-05T01:00:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/mundo/em-meio-a-tensoes-com-lula-milei-assume-comando-do-mercosul-com-proposta-de-flexibilizacao-comercial/",
-   "veiculos": 3,
-   "primeiro": "2026-12-04T00:09:56.000Z",
-   "ultimo": "2026-12-04T23:21:00.000Z",
-   "comuns": [
-    "Lula",
-    "Milei",
-    "Mercosul",
-    "assume"
-   ],
-   "politica": "Lula",
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Em meio a tensões com Lula, Milei assume comando do Mercosul com proposta de flexibilização comercial",
-     "tituloMarcado": [
-      [
-       "Em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tensões",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Milei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "assume",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comando",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mercosul",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proposta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "flexibilização",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comercial",
-       true
-      ]
-     ],
-     "trecho": "Javier Milei assumirá a presidência temporária do Mercosul durante cúpula de chefes de Estado em Montevidéu, no Uruguai.",
-     "link": "https://www.gazetadopovo.com.br/mundo/em-meio-a-tensoes-com-lula-milei-assume-comando-do-mercosul-com-proposta-de-flexibilizacao-comercial/",
-     "publicadoEm": "2026-12-04T00:09:56.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Após fala de Lula, Milei assume presidência do Mercosul defendendo negociar acordos fora do bloco",
-     "tituloMarcado": [
-      [
-       "Após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fala",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Milei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "assume",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presidência",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mercosul",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "defendendo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "negociar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fora",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bloco",
-       true
-      ]
-     ],
-     "trecho": "Javier Milei fala em cúpula do Mercosul REUTERS A Argentina assumiu nesta sexta-feira (4) a presidência rotativa do Mercosul, até então exercida pelo Uruguai. Na cerimônia de transmissão do cargo, em Montevidéu, o…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/04/apos-fala-de-lula-milei-assume-presidencia-do-mercosul-defendendo-negociar-acordos-fora-do-bloco.ghtml",
-     "publicadoEm": "2026-12-04T19:11:53.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Lula se encontra com todos os líderes do Mercosul, menos com Milei",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "encontra",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "todos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "líderes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mercosul,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "menos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Milei",
-       false
-      ]
-     ],
-     "trecho": "Em viagem ao Uruguai para a 69ª Cúpula do Mercosul, o presidente Luiz Inácio Lula da Silva (PT) fez reuniões bilaterais com todos os presidentes dos países-membros do bloco nesta sexta-feira (4), com exceção do…",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/lula-se-encontra-com-todos-os-lideres-do-mercosul-menos-com-milei.shtml",
-     "publicadoEm": "2026-12-04T23:21:00.000Z",
-     "tipo": "noticia",
      "numero": null
     }
    ]
