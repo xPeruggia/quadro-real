@@ -1,23 +1,90 @@
 {
- "geradoEm": "2026-12-07T02:56:40.749Z",
+ "geradoEm": "2026-12-07T22:41:34.974Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-07T02:56:40.749Z",
+   "ultimoSucesso": "2026-12-07T22:41:34.974Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-07T02:56:40.749Z",
+   "ultimoSucesso": "2026-12-07T22:41:34.974Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21345",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC anuncia leilões de swap cambial tradicional para fins de rolagem dos contratos vincendos em 1º de fevereiro de 2027",
+   "resumo": "",
+   "publicadoEm": "2026-12-07T21:30:10Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21345/nota",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48890",
+   "tipo": "Notícia institucional",
+   "titulo": " Censo Demográfico aponta que 72,76% das lideranças indígenas têm entre 30 e 59 anos de idade",
+   "resumo": "Divulgação traz dados inéditos sobre lideranças e localidades indígenas do país. - Foto: Marcelo Camargo/ Agência Brasil O IBGE divulgou, nesta segunda-feira (07), dados do Censo Demográfico 2022: Localidades indígenas: Principais características...",
+   "publicadoEm": "2026-12-07T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48890-censo2022indigena.html",
+   "editorias": "censo2020",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48904",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE disponibiliza Agenda semanal com programações para os dias 7 a 11 de dezembro",
+   "resumo": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (7) a Agenda IBGE para a semana de 7 a 11 de dezembro de 2026. A publicação reúne os principais compromissos da...",
+   "publicadoEm": "2026-12-07T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48904-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-7-a-11-de-dezembro.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48930",
+   "tipo": "Notícia institucional",
+   "titulo": "De 8 a 10/12, Natal será o centro do mundo das estatísticas, geociências e dados",
+   "resumo": "Destaques CONFEST/CONFEGE coloca em debate a importância para o IBGE, o Brasil e o mundo, em especial o Sul Global, a reunião de mil especialistas num cenário de grande mudança geopolítica, de inovação e desigualdade na Era Digital. Com representação dos...",
+   "publicadoEm": "2026-12-07T01:27:31-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48930-de-8-a-10-12-natal-sera-o-centro-do-mundo-das-estatisticas-geociencias-e-dados.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
@@ -206,7 +273,7 @@
    "fonteNome": "Agência de Notícias do IBGE",
    "id": "ibge-48874",
    "tipo": "Notícia institucional",
-   "titulo": "Confest/Confege 2026 terá Cuidadoteca Infantil gratuita para ampliar participação de responsáveis por crianças",
+   "titulo": "Cuidoteca gratuita na Confest/Confege 2026 facilita participação de pais e responsáveis",
    "resumo": "Participar de uma conferência pode ser um desafio para quem tem crianças pequenas sob sua responsabilidade. A necessidade de conciliar horários escolares, disponibilidade de rede de apoio e compromissos profissionais frequentemente impede a presença de...",
    "publicadoEm": "2026-12-03T01:00:00-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48874-confest-confege-2026-tera-cuidadoteca-infantil-gratuita-para-ampliar-participacao-de-responsaveis-por-criancas.html",
@@ -640,57 +707,6 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48750",
-   "tipo": "Divulgação de dado oficial",
-   "titulo": "O IPCA-15 é de 0,22% em novembro ",
-   "resumo": "O Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) apresentou alta de 0,22% em novembro, 0,10 ponto percentual (p.p.) abaixo da taxa registrada em outubro (0,32%). O IPCA-15 acumula alta de 4,38% no ano e, em 12 meses, de 4,64%, acima dos 4,62%...",
-   "publicadoEm": "2026-11-26T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48750-ipca15novrelease.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48751",
-   "tipo": "Notícia institucional",
-   "titulo": "Em novembro IPCA-15 é de 0,22%  ",
-   "resumo": "Tomate é o subitem do IPCA-15 com maior variação mensal registrada em novembro, com aumento de 38,92%. - Foto: Valter Campanato/Agência Brasil A prévia da inflação apresentou alta de 0,22% em novembro, 0,10 ponto percentual (p.p.) abaixo de outubro...",
-   "publicadoEm": "2026-11-26T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48751-noticiaipca15novembro.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48754",
-   "tipo": "Divulgação de dado oficial",
-   "titulo": "Índice de Preços ao Produtor (IPP) é de 0,98% em outubro",
-   "resumo": "Em outubro de 2026, os preços da indústria geral, que engloba as indústrias extrativas e de transformação, variaram 0,98% frente a setembro, terceiro resultado positivo seguido, mas abaixo da variação de setembro frente a agosto (1,53%). Nessa...",
-   "publicadoEm": "2026-11-26T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48754-indice-de-precos-ao-produtor-ipp-e-de-0-98-em-outubro.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
    "id": "ibge-48755",
    "tipo": "Notícia institucional",
    "titulo": "Preços da indústria sobem 0,98% em outubro, puxados por alimentos e combustíveis",
@@ -795,22 +811,6 @@
    "publicadoEm": "2026-11-19T17:31:41Z",
    "link": "https://www.bcb.gov.br/detalhenoticia/21324/nota",
    "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21323",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC divulga Fluxo cambial mensal",
-   "resumo": "",
-   "publicadoEm": "2026-11-18T17:31:13Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21323/nota",
-   "categoria": "dados",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,
