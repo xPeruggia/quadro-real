@@ -1,19 +1,19 @@
 {
- "geradoEm": "2026-12-07T22:41:34.974Z",
+ "geradoEm": "2026-12-08T02:47:38.739Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-07T22:41:34.974Z",
+   "ultimoSucesso": "2026-12-08T02:47:38.739Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-07T22:41:34.974Z",
+   "ultimoSucesso": "2026-12-08T02:47:38.739Z",
    "url": null
   }
  ],
@@ -60,6 +60,23 @@
    "resumo": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (7) a Agenda IBGE para a semana de 7 a 11 de dezembro de 2026. A publicação reúne os principais compromissos da...",
    "publicadoEm": "2026-12-07T09:00:00-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48904-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-7-a-11-de-dezembro.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48935",
+   "tipo": "Notícia institucional",
+   "titulo": "Espaço Censos da CONFEST/CONFEGE 2026 discutirá os desafios e as inovações dos censos da próxima década",
+   "resumo": "Mesa de abertura do Espaço Censos A mesa de abertura terá início às 14h, no dia 8/12, no espaço Censos, no pavilhão Morton e reunirá as seguintes autoridades e técnicos: - Marcio Pochmann, presidente do IBGE- Fernando Souza Damasco, - Coordenador-Geral...",
+   "publicadoEm": "2026-12-07T07:54:05-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48935-espaco-censos-da-confest-confege-2026-discutira-os-desafios-e-as-inovacoes-dos-censos-da-proxima-decada-no-brasil.html",
    "editorias": "ibge",
    "categoria": "institucional",
    "verificacoes": {
@@ -696,23 +713,6 @@
    "resumo": "Em 2025, a necessidade de financiamento líquida do Governo Geral foi de R$ 936,2 bilhões, apresentando aumento de 27,1% em relação a 2024. Esse resultado ocorreu, principalmente, em virtude do crescimento de 11,4% da despesa total, em contraposição ao...",
    "publicadoEm": "2026-11-26T10:00:00-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48745-conta-intermediaria-2025.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48755",
-   "tipo": "Notícia institucional",
-   "titulo": "Preços da indústria sobem 0,98% em outubro, puxados por alimentos e combustíveis",
-   "resumo": "Carnes bovinas e de frango ficaram mais caras na porta da fábrica e mantiveram o setor de alimentos como a principal influência do IPP em outubro - Foto: Gilson Abreu/AEN Os preços da indústria brasileira subiram 0,98% em outubro de 2026. É a terceira...",
-   "publicadoEm": "2026-11-26T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48755-precos-da-industria-sobem-0-98-em-outubro-puxados-por-alimentos-e-combustiveis.html",
    "editorias": "economicas",
    "categoria": "dados",
    "verificacoes": {
