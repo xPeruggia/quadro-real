@@ -1,23 +1,108 @@
 {
- "geradoEm": "2026-12-08T07:21:13.386Z",
+ "geradoEm": "2026-12-08T21:16:42.084Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-08T07:21:13.386Z",
+   "ultimoSucesso": "2026-12-08T21:16:42.084Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-08T07:21:13.386Z",
+   "ultimoSucesso": "2026-12-08T21:16:42.084Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48933",
+   "tipo": "Notícia institucional",
+   "titulo": "Comércio varia 0,1% em outubro e marca três meses de estabilidade",
+   "resumo": "Apenas a atividade de hipermercados e supermercados apresentou alta na passagem de setembro para outubro - Foto: Acervo IBGE O volume de vendas do comércio varejista brasileiro registrou variação de 0,1% em outubro na comparação com setembro de 2026, na...",
+   "publicadoEm": "2026-12-08T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48932",
+   "tipo": "Divulgação de dado oficial",
+   "titulo": "Em outubro, comércio varejista registra variação de 0,1%",
+   "resumo": "É o terceiro mês consecutivo de variações positivas próximas de zero (+0,2% em agosto e +0,1% em setembro). No trimestre encerrado em outubro, o comércio variou 0,1%, após o recuo de 0,2% no trimestre encerrado em setembro de 2026. Período Varejo Varejo...",
+   "publicadoEm": "2026-12-08T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48932-em-outubro-comercio-varejista-registra-variacao-de-0-1.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48967",
+   "tipo": "Notícia institucional",
+   "titulo": "CONFEST/CONFEGE 2026 conta com palestras silenciosas na abertura da conferência em Natal (RN)",
+   "resumo": "A CONFEST/CONFEGE 2026 começou nesta terça-feira (8), em Natal (RN), trazendo para o público um modelo já adotado em grandes eventos internacionais: as palestras silenciosas. Com o uso de fones de ouvido conectados a diferentes canais de áudio,...",
+   "publicadoEm": "2026-12-08T04:29:50-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48967-confest-confege-2026-conta-com-palestras-silenciosas-na-abertura-da-conferencia-em-natal-rn-saiba-como-participar.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48951",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE lança nova edição do Atlas Nacional Milton Santos na Confest/Confege 2026",
+   "resumo": "A publicação reúne mapas acompanhados de análises geográficas. - Foto: Divulgação O Instituto Brasileiro de Geografia e Estatística (IBGE) lança hoje, 8 de dezembro, o Atlas Nacional do Brasil Milton Santos 2026, nova edição de uma das mais importantes...",
+   "publicadoEm": "2026-12-08T02:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48951-ibge-lanca-nova-edicao-do-atlas-nacional-milton-santos-e-amplia-acesso-ao-conhecimento-sobre-o-territorio-brasileiro.html",
+   "editorias": "geociencias",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48956",
+   "tipo": "Notícia institucional",
+   "titulo": "Com Centro de Convenções lotado, IBGE inicia Confest/Confege 2026 em Natal, no Rio Grande do Norte",
+   "resumo": "Autoridades e técnicos abriram a convenção, que contou também com apresentações artísticas. Foto: Hiago Martins O IBGE iniciou nesta terça-feira (8) a Conferência Nacional dos Agentes Produtores e Usuários de Dados (Confest/Confege) 2026 com solenidade...",
+   "publicadoEm": "2026-12-08T01:32:10-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48956-ibge-inicia-confest-confege-2026-em-natal-no-rio-grande-do-norte.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
@@ -548,40 +633,6 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48760",
-   "tipo": "Notícia institucional",
-   "titulo": "Expectativa de vida ao nascer sobe para 76,9 anos no Brasil em 2025 ",
-   "resumo": "Mulheres mantêm vantagem na longevidade: expectativa de vida alcança 80,1 anos, contra 73,5 anos entre os homens. - Foto: Marcelo Camargo/Agência Brasil A expectativa de vida ao nascer da população brasileira chegou a 76,9 anos em 2025, um aumento de 3,1...",
-   "publicadoEm": "2026-11-27T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48760-tabuasmortalidade2026.html",
-   "editorias": "sociais",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48781",
-   "tipo": "Notícia institucional",
-   "titulo": "Despesas com alimentação e saúde ganham espaço no orçamento das famílias",
-   "resumo": "Cerca de 67,9% da despesa total mensal familiar com alimentação foram destinados ao consumo dentro de casa, e 32,1% ao consumo fora. - Foto: Acervo IBGE Despesas com alimentação aumentaram a participação no orçamento total das famílias de 13,1% para...",
-   "publicadoEm": "2026-11-27T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48781-despesas-com-alimentacao-e-saude-ganham-espaco-no-orcamento-das-familias.html",
-   "editorias": "sociais",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
    "id": "ibge-48780",
    "tipo": "Notícia institucional",
    "titulo": "Famílias de maior renda recebem, em média, 34 vezes mais que as de menor renda",
@@ -594,64 +645,6 @@
     "fonteOficial": true,
     "semConteudoPolitico": true,
     "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48778",
-   "tipo": "Divulgação de dado oficial",
-   "titulo": "Taxa de desocupação é de 5,1% e taxa de subutilização é de 12,7% no trimestre encerrado em outubro",
-   "resumo": "A taxa de desocupação (5,1%) no trimestre encerrado em outubro caiu 0,2 p.p. (ponto percentual) frente ao trimestre terminado em julho (5,3%) e recuou 0,4 p.p. ante o trimestre de agosto a outubro de 2025 (5,4%). Indicador/Período Ago-Set-Out 2026...",
-   "publicadoEm": "2026-11-27T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48778-pnad-continua-taxa-de-desocupacao-e-de-5-1-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-outubro.html",
-   "editorias": "sociais",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": {
-     "ok": false,
-     "descricao": "taxa de desocupação de ago–out/2025",
-     "valorNoticia": 5.1,
-     "candidatos": [
-      {
-       "serie": "desemprego",
-       "periodo": "2025-10",
-       "valor": 5.4
-      }
-     ],
-     "nota": "O número citado não foi encontrado na série oficial (taxa de desocupação de ago–out/2025). Pode se referir a outro recorte; recomendamos ler a fonte."
-    }
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48783",
-   "tipo": "Notícia institucional",
-   "titulo": "Desocupação fica em 5,1% e iguala menor valor da série ",
-   "resumo": "Ocupação em Transporte, armazenagem e correio subiu 2,6%, o equivalente a mais 164 mil pessoas - Foto: Pexels A taxa de desocupação para o trimestre móvel referente aos meses de agosto a outubro de 2026 ficou em 5,1%, e fica igual ao menor valor da série...",
-   "publicadoEm": "2026-11-27T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48783-desocupacao-fica-em-5-1-e-iguala-menor-valor-da-serie.html",
-   "editorias": "sociais",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": {
-     "ok": false,
-     "descricao": "taxa de desocupação de jun–ago/2026",
-     "valorNoticia": 5.1,
-     "candidatos": [
-      {
-       "serie": "desemprego",
-       "periodo": "2026-08",
-       "valor": 5.3
-      }
-     ],
-     "nota": "O número citado não foi encontrado na série oficial (taxa de desocupação de jun–ago/2026). Pode se referir a outro recorte; recomendamos ler a fonte."
-    }
    }
   },
   {
@@ -697,23 +690,6 @@
    "resumo": "",
    "publicadoEm": "2026-11-26T11:34:13Z",
    "link": "https://www.bcb.gov.br/detalhenoticia/21331/nota",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48745",
-   "tipo": "Divulgação de dado oficial",
-   "titulo": "Finanças Públicas: necessidade de financiamento do governo cresceu 27,1% em 2025",
-   "resumo": "Em 2025, a necessidade de financiamento líquida do Governo Geral foi de R$ 936,2 bilhões, apresentando aumento de 27,1% em relação a 2024. Esse resultado ocorreu, principalmente, em virtude do crescimento de 11,4% da despesa total, em contraposição ao...",
-   "publicadoEm": "2026-11-26T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48745-conta-intermediaria-2025.html",
-   "editorias": "economicas",
    "categoria": "dados",
    "verificacoes": {
     "fonteOficial": true,
