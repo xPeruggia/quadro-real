@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-08T02:47:38.739Z",
+ "geradoEm": "2026-12-08T07:21:13.386Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -8,7 +8,7 @@
    "nome": "g1",
    "idioma": "pt",
    "ok": true,
-   "materias": 135
+   "materias": 133
   },
   {
    "id": "folha",
@@ -22,7 +22,7 @@
    "nome": "Estadão",
    "idioma": "pt",
    "ok": true,
-   "materias": 52
+   "materias": 53
   },
   {
    "id": "cnn",
@@ -43,7 +43,7 @@
    "nome": "El País",
    "idioma": "es",
    "ok": true,
-   "materias": 5
+   "materias": 4
   },
   {
    "id": "agenciabrasil",
@@ -71,7 +71,7 @@
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 169
+   "materias": 175
   },
   {
    "id": "cartacapital",
@@ -95,8 +95,699 @@
    "materias": 20
   }
  ],
- "totalMaterias": 624,
+ "totalMaterias": 631,
  "comparacoes": [
+  {
+   "id": "https://www.gazetadopovo.com.br/ideias/um-ano-depois-pais-falha-em-proibir-menores-nas-redes-sociais/",
+   "veiculos": 6,
+   "primeiro": "2026-12-07T20:44:43.000Z",
+   "ultimo": "2026-12-08T03:00:01.000Z",
+   "comuns": [
+    "proibir",
+    "menores",
+    "redes",
+    "sociais",
+    "Reino",
+    "Unido"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Um ano depois, país falha em proibir menores nas redes sociais",
+     "tituloMarcado": [
+      [
+       "Um",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ano",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "depois,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "país",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "falha",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proibir",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "redes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sociais",
+       false
+      ]
+     ],
+     "trecho": "Redes sociais registraram queda no número de contas, mas número de adolescentes com acesso não caiu após lei.",
+     "link": "https://www.gazetadopovo.com.br/ideias/um-ano-depois-pais-falha-em-proibir-menores-nas-redes-sociais/",
+     "publicadoEm": "2026-12-07T20:44:43.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Reino Unido proibirá redes para menores de 16 anos a partir de maio de 2027",
+     "tituloMarcado": [
+      [
+       "Reino",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Unido",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proibirá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "redes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "16",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "partir",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "maio",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "2027",
+       false
+      ]
+     ],
+     "trecho": "Restrição deve ser uma das mais abrangentes do mundo, visando plataformas que apresentam \"feeds infinitos\" ou algoritmos projetados para manter os usuários engajados",
+     "link": "https://www.cnnbrasil.com.br/internacional/reino-unido-proibira-redes-para-menores-de-16-anos-a-partir-de-maio-de-2027/",
+     "publicadoEm": "2026-12-07T22:56:10.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "bbc",
+     "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
+     "tituloMarcado": [
+      [
+       "Como",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "funcionar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proibição",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "redes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sociais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "16",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Reino",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Unido",
+       false
+      ]
+     ],
+     "trecho": "Governo britânico definiu uma data para o banimento, 26 de maio de 2027, e outros detalhes sobre a proibição.",
+     "link": "https://www.bbc.com/portuguese/articles/c9p83d037m68o?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-08T02:02:03.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Reino Unido proibirá menores de 16 anos nas redes sociais em 2027",
+     "tituloMarcado": [
+      [
+       "Reino",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Unido",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proibirá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "16",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "redes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sociais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "2027",
+       false
+      ]
+     ],
+     "trecho": "Medida inclui checagem de idade, multas de até 18 milhões de libras e incentivo a atividades presenciais",
+     "link": "https://www.poder360.com.br/poder-internacional/reino-unido-proibira-menores-de-16-anos-nas-redes-sociais-em-2027/",
+     "publicadoEm": "2026-12-08T02:06:13.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Reino Unido proíbe menores de 16 anos de acessarem redes sociais",
+     "tituloMarcado": [
+      [
+       "Reino",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Unido",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proíbe",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "16",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acessarem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "redes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sociais",
+       false
+      ]
+     ],
+     "trecho": "As novas medidas não afetarão os serviços de mensagens, de e-mail, chamadas de voz ou de vídeo, jogos online nem plataformas de streaming de áudio",
+     "link": "https://www.cartacapital.com.br/mundo/reino-unido-proibe-menores-de-16-anos-de-acessarem-redes-sociais/",
+     "publicadoEm": "2026-12-08T02:15:03.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
+     "tituloMarcado": [
+      [
+       "Como",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "funcionar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proibição",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "redes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sociais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "16",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Reino",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Unido",
+       false
+      ]
+     ],
+     "trecho": "Reino Unido planeja 'toque de recolher digital' para tirar jovens das redes sociais durante a madrugada O governo britânico confirmou que menores de 16 anos no Reino Unido serão proibidos de ter contas em redes sociais…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/08/como-vai-funcionar-proibicao-de-redes-sociais-para-menores-de-16-anos-no-reino-unido.ghtml",
+     "publicadoEm": "2026-12-08T03:00:01.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
   {
    "id": "https://g1.globo.com/economia/noticia/2026/12/07/pacote-do-governo-preve-decreto-presidencial-para-taxar-titulos-como-lci-e-lca-com-iof.ghtml",
    "veiculos": 5,
@@ -678,964 +1369,6 @@
    ]
   },
   {
-   "id": "https://www.gazetadopovo.com.br/ideias/um-ano-depois-pais-falha-em-proibir-menores-nas-redes-sociais/",
-   "veiculos": 4,
-   "primeiro": "2026-12-07T20:44:43.000Z",
-   "ultimo": "2026-12-08T02:06:13.000Z",
-   "comuns": [
-    "proibir",
-    "menores",
-    "redes",
-    "sociais",
-    "Reino",
-    "Unido"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Um ano depois, país falha em proibir menores nas redes sociais",
-     "tituloMarcado": [
-      [
-       "Um",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ano",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "depois,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "país",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "falha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proibir",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "menores",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "redes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sociais",
-       false
-      ]
-     ],
-     "trecho": "Redes sociais registraram queda no número de contas, mas número de adolescentes com acesso não caiu após lei.",
-     "link": "https://www.gazetadopovo.com.br/ideias/um-ano-depois-pais-falha-em-proibir-menores-nas-redes-sociais/",
-     "publicadoEm": "2026-12-07T20:44:43.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Reino Unido proibirá redes para menores de 16 anos a partir de maio de 2027",
-     "tituloMarcado": [
-      [
-       "Reino",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Unido",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proibirá",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "redes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "menores",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "16",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "partir",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "maio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2027",
-       false
-      ]
-     ],
-     "trecho": "Restrição deve ser uma das mais abrangentes do mundo, visando plataformas que apresentam \"feeds infinitos\" ou algoritmos projetados para manter os usuários engajados",
-     "link": "https://www.cnnbrasil.com.br/internacional/reino-unido-proibira-redes-para-menores-de-16-anos-a-partir-de-maio-de-2027/",
-     "publicadoEm": "2026-12-07T22:56:10.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "bbc",
-     "titulo": "Como vai funcionar proibição de redes sociais para menores de 16 anos no Reino Unido",
-     "tituloMarcado": [
-      [
-       "Como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "funcionar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proibição",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "redes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sociais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "menores",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "16",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Reino",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Unido",
-       false
-      ]
-     ],
-     "trecho": "Governo britânico definiu uma data para o banimento, 26 de maio de 2027, e outros detalhes sobre a proibição.",
-     "link": "https://www.bbc.com/portuguese/articles/c9p83d037m68o?at_medium=RSS&at_campaign=rss",
-     "publicadoEm": "2026-12-08T02:02:03.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Reino Unido proibirá menores de 16 anos nas redes sociais em 2027",
-     "tituloMarcado": [
-      [
-       "Reino",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Unido",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proibirá",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "menores",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "16",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "redes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sociais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2027",
-       false
-      ]
-     ],
-     "trecho": "Medida inclui checagem de idade, multas de até 18 milhões de libras e incentivo a atividades presenciais",
-     "link": "https://www.poder360.com.br/poder-internacional/reino-unido-proibira-menores-de-16-anos-nas-redes-sociais-em-2027/",
-     "publicadoEm": "2026-12-08T02:06:13.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/brasil/criminosos-atacam-hospital-na-bolivia-em-tentativa-frustrada-de-resgatar-pablo-escobar-goiano-npr/",
-   "veiculos": 4,
-   "primeiro": "2026-12-07T16:07:36.000Z",
-   "ultimo": "2026-12-08T01:10:34.000Z",
-   "comuns": [
-    "Bolívia",
-    "resgatar"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Criminosos atacam hospital na Bolívia em tentativa frustrada de resgatar ‘Pablo Escobar goiano’",
-     "tituloMarcado": [
-      [
-       "Criminosos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atacam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "hospital",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolívia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tentativa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "frustrada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "resgatar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "‘Pablo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Escobar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "goiano’",
-       false
-      ]
-     ],
-     "trecho": "RIO – Um grupo de aproximadamente 20 homens armados invadiu um hospital em Santa Cruz de la Sierra, na Bolívia, na madrugada desta segunda-feira, 7, na tentativa de resgatar o traficante brasileiro Engri Júnior de…",
-     "link": "https://www.estadao.com.br/brasil/criminosos-atacam-hospital-na-bolivia-em-tentativa-frustrada-de-resgatar-pablo-escobar-goiano-npr/",
-     "publicadoEm": "2026-12-07T16:07:36.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Grupo armado invade clínica na Bolívia para resgatar narcotraficante brasileiro ligado ao PCC",
-     "tituloMarcado": [
-      [
-       "Grupo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "armado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "invade",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "clínica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolívia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "resgatar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "narcotraficante",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "brasileiro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ligado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PCC",
-       false
-      ]
-     ],
-     "trecho": "Os criminosos usaram reféns como escudos humanos durante a tentativa de libertar o brasileiro, apontado como líder de facção ligada ao PCC.",
-     "link": "https://www.gazetadopovo.com.br/mundo/grupo-armado-invade-clinica-na-bolivia-para-resgatar-narcotraficante-brasileiro-ligado-ao-pcc/",
-     "publicadoEm": "2026-12-07T21:10:05.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Bolívia declara emergência após invasão para resgatar \"Pablo Escobar goiano\"",
-     "tituloMarcado": [
-      [
-       "Bolívia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "declara",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "emergência",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "invasão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "resgatar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "\"Pablo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Escobar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "goiano\"",
-       false
-      ]
-     ],
-     "trecho": "Grupo armado invadiu hospital na capital para tentar resgatar Engri Junior de Almeida Maia, considerado criminoso mais procurado em GO",
-     "link": "https://www.metropoles.com/distrito-federal/na-mira/bolivia-declara-emergencia-apos-invasao-para-resgatar-pablo-escobar-goiano",
-     "publicadoEm": "2026-12-08T00:43:57.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Cerca de 30 homens invadem hospital na Bolívia para tentar resgatar chefe de facção criminosa de Goiás ligada ao PCC",
-     "tituloMarcado": [
-      [
-       "Cerca",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "30",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "homens",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "invadem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "hospital",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolívia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tentar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "resgatar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chefe",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "facção",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "criminosa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Goiás",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ligada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PCC",
-       false
-      ]
-     ],
-     "trecho": "Bandidos tentam resgatar traficante brasileiro internado em hospital da Bolívia Na Bolívia, cerca de 30 homens invadiram um hospital para tentar resgatar o chefe de uma facção criminosa de Goiás ligada ao PCC. Engri…",
-     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/cerca-de-30-homens-invadem-hospital-na-bolivia-para-tentar-resgatar-chefe-de-faccao-criminosa-de-goias-ligada-ao-pcc.ghtml",
-     "publicadoEm": "2026-12-08T01:10:34.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
    "id": "https://g1.globo.com/economia/negocios/noticia/2026/12/07/tesla-spacex-fusao.ghtml",
    "veiculos": 4,
    "primeiro": "2026-12-07T11:52:22.000Z",
@@ -2057,899 +1790,6 @@
      "trecho": "O bilionário Elon Musk havia anunciado em outubro a criação de comitês especiais em suas duas maiores empresas para estudar a fusão",
      "link": "https://www.cartacapital.com.br/mundo/negociacoes-para-fusao-entre-spacex-e-tesla-fracassam/",
      "publicadoEm": "2026-12-08T01:10:29.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/politica/assembleia-aprova-indicacao-de-paulo-dantas-para-o-tce-de-alagoas/",
-   "veiculos": 4,
-   "primeiro": "2026-12-07T21:37:02.000Z",
-   "ultimo": "2026-12-08T00:40:00.000Z",
-   "comuns": [
-    "aprova",
-    "Paulo",
-    "Dantas",
-    "Alagoas"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Assembleia aprova indicação de Paulo Dantas para o TCE de Alagoas",
-     "tituloMarcado": [
-      [
-       "Assembleia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "indicação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Paulo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Dantas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "TCE",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Alagoas",
-       false
-      ]
-     ],
-     "trecho": "Ex-governador, que renunciou no último domingo (6), assumirá vaga de conselheiro no Tribunal de Contas do estado",
-     "link": "https://www.cnnbrasil.com.br/politica/assembleia-aprova-indicacao-de-paulo-dantas-para-o-tce-de-alagoas/",
-     "publicadoEm": "2026-12-07T21:37:02.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Em sessão relâmpago, Assembleia Legislativa de Alagoas aprova Paulo Dantas para o TCE",
-     "tituloMarcado": [
-      [
-       "Em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sessão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "relâmpago,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Assembleia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Legislativa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Alagoas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Paulo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Dantas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "TCE",
-       false
-      ]
-     ],
-     "trecho": "Ex-governador renunciou no domingo e foi indicado por aliado que o sucedeu. Deputados deram aval em votação secreta para cargo vitalício de R$ 41,8 mil mensais",
-     "link": "https://www.cartacapital.com.br/politica/em-sessao-relampago-assembleia-legislativa-de-alagoas-aprova-paulo-dantas-para-o-tce/",
-     "publicadoEm": "2026-12-07T22:34:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Paulo Dantas é aprovado para o TCE-AL 1 dia após renunciar ao governo",
-     "tituloMarcado": [
-      [
-       "Paulo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Dantas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprovado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "TCE-AL",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "1",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "renunciar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ]
-     ],
-     "trecho": "A vaga de conselheiro era ocupada por Otávio Lessa, irmão de Ronaldo Lessa, ex-vice-governador de Alagoas",
-     "link": "https://www.poder360.com.br/poder-brasil/paulo-dantas-e-aprovado-para-o-tce-al-1-dia-apos-renunciar-ao-governo/",
-     "publicadoEm": "2026-12-08T00:10:02.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Governador de Alagoas ganha vaga no Tribunal de Contas em tramitação a jato após renúncia",
-     "tituloMarcado": [
-      [
-       "Governador",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Alagoas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ganha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vaga",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Tribunal",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Contas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tramitação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jato",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "renúncia",
-       false
-      ]
-     ],
-     "trecho": "Um dia depois de renunciar ao cargo, o agora ex-governador de Alagoas Paulo Dantas (MDB) foi aprovado nesta segunda-feira (7) para uma vaga no TCE (Tribunal de Contas do Estado).",
-     "link": "https://www1.folha.uol.com.br/poder/2026/12/governador-de-alagoas-ganha-vaga-no-tribunal-de-contas-em-tramitacao-a-jato-apos-renuncia.shtml",
-     "publicadoEm": "2026-12-08T00:40:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/republica/anvisa-afasta-diretor-investigado-pela-policia-federal-por-suspeita-de-trafico-de-influencia/",
-   "veiculos": 4,
-   "primeiro": "2026-12-07T18:06:45.000Z",
-   "ultimo": "2026-12-08T00:28:55.000Z",
-   "comuns": [
-    "Anvisa",
-    "diretor",
-    "afasta"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Anvisa afasta diretor investigado pela Polícia Federal por suspeita de tráfico de influência",
-     "tituloMarcado": [
-      [
-       "Anvisa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "afasta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diretor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "investigado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pela",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Polícia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Federal",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "suspeita",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tráfico",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "influência",
-       true
-      ]
-     ],
-     "trecho": "Anvisa afasta diretor alvo de investigação da PF por atuação em favor de fabricantes de canetas emagrecedoras.",
-     "link": "https://www.gazetadopovo.com.br/republica/anvisa-afasta-diretor-investigado-pela-policia-federal-por-suspeita-de-trafico-de-influencia/",
-     "publicadoEm": "2026-12-07T18:06:45.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Anvisa afasta diretor do comando da fiscalização após denúncias de favorecimento a laboratórios",
-     "tituloMarcado": [
-      [
-       "Anvisa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "afasta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diretor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comando",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscalização",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "denúncias",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "favorecimento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "laboratórios",
-       true
-      ]
-     ],
-     "trecho": "A Agência Nacional de Vigilância Sanitária (Anvisa) afastou Daniel Fernandes Pereira do comando das áreas de fiscalização após denúncias de suposto favorecimento a laboratórios envolvidos na liberação de canetas…",
-     "link": "https://www.estadao.com.br/brasil/anvisa-afasta-daniel-pereira-comando-fiscalizacao-suspeita-favorecer-laboratorios-npr/",
-     "publicadoEm": "2026-12-07T18:49:50.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Anvisa coloca sob supervisão diretor investigado por canetas emagrecedoras",
-     "tituloMarcado": [
-      [
-       "Anvisa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "coloca",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sob",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "supervisão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diretor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "investigado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "canetas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "emagrecedoras",
-       false
-      ]
-     ],
-     "trecho": "A Anvisa (Agência Nacional de Vigilância Sanitária) decidiu colocar sob supervisão do diretor-presidente, Leandro Safatle, o setor comandado por Daniel Meirelles Fernandes Pereira, alvo de investigação da PF (Polícia…",
-     "link": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/anvisa-coloca-sob-supervisao-diretor-investigado-por-canetas-emagrecedoras.shtml",
-     "publicadoEm": "2026-12-07T19:36:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Diretor da Anvisa suspeito de favorecer empresas de canetas emagrecedoras é afastado do cargo",
-     "tituloMarcado": [
-      [
-       "Diretor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Anvisa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "suspeito",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "favorecer",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "empresas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "canetas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "emagrecedoras",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "afastado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cargo",
-       true
-      ]
-     ],
-     "trecho": "Anvisa afasta o diretor Daniel Pereira do comando da área de fiscalização A Anvisa afastou o diretor Daniel Pereira do comando de área de fiscalização. Ele é investigado pela Polícia Federal por suspeita de favorecer…",
-     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/diretor-da-anvisa-suspeito-de-favorecer-empresas-de-canetas-emagrecedoras-e-afastado-do-cargo.ghtml",
-     "publicadoEm": "2026-12-08T00:28:55.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -3425,497 +2265,6 @@
    ]
   },
   {
-   "id": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/07/entidades-alertam-que-projeto-criminaliza-fechamento-de-contas-de-qualquer-pessoa-investigada-nao-so-de-politicos.ghtml",
-   "veiculos": 4,
-   "primeiro": "2026-12-07T13:20:01.000Z",
-   "ultimo": "2026-12-07T21:25:50.000Z",
-   "comuns": [
-    "alertam",
-    "projeto",
-    "Setor",
-    "crime"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "Entidades alertam que projeto criminaliza fechamento de contas de qualquer pessoa investigada, não só de políticos",
-     "tituloMarcado": [
-      [
-       "Entidades",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alertam",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "projeto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "criminaliza",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fechamento",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "qualquer",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pessoa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "investigada,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "só",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "políticos",
-       false
-      ]
-     ],
-     "trecho": "Um projeto de lei que está na pauta de votação do Senado pode impedir que bancos encerrem contas não apenas de pessoas politicamente expostas (PEPs), como políticos e autoridades, mas também de qualquer pessoa que seja…",
-     "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/07/entidades-alertam-que-projeto-criminaliza-fechamento-de-contas-de-qualquer-pessoa-investigada-nao-so-de-politicos.ghtml",
-     "publicadoEm": "2026-12-07T13:20:01.000Z",
-     "tipo": "coluna",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Setor bancário alerta que projeto sobre restrição a políticos favorece o crime organizado",
-     "tituloMarcado": [
-      [
-       "Setor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bancário",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "projeto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "restrição",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "políticos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "favorece",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "crime",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "organizado",
-       false
-      ]
-     ],
-     "trecho": "Entidades do setor bancário alertam que projeto pautado no Senado enfraquece combate à lavagem de dinheiro e ao crime.",
-     "link": "https://www.gazetadopovo.com.br/republica/setor-bancario-alerta-que-projeto-sobre-restricao-a-politicos-favorece-o-crime-organizado/",
-     "publicadoEm": "2026-12-07T17:35:33.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Projeto que pune bancos por discriminação a PEPs pode afetar combate ao crime, diz setor financeiro",
-     "tituloMarcado": [
-      [
-       "Projeto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pune",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bancos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "discriminação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PEPs",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pode",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "afetar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "combate",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "crime,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "setor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "financeiro",
-       false
-      ]
-     ],
-     "trecho": "Entidades do setor financeiro questionam projeto de lei que pune bancos por discriminação contra pessoas expostas politicamente (PEPs) e apontam que ele pode enfraquecer instrumentos de combate ao crime organizado. O…",
-     "link": "https://www.estadao.com.br/politica/projeto-que-pune-bancos-por-discriminacao-de-pep-pode-afetar-combate-ao-crime-diz-setor-financeiro-nprp/",
-     "publicadoEm": "2026-12-07T18:34:57.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Setor financeiro alerta que PL pode enfraquecer combate ao crime organizado",
-     "tituloMarcado": [
-      [
-       "Setor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "financeiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PL",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pode",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "enfraquecer",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "combate",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "crime",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "organizado",
-       false
-      ]
-     ],
-     "trecho": "Em nota, entidades do segmento afirmam que aprovação de projeto que criminaliza a recusa de abertura ou manutenção de contas bancárias a políticos e pessoas investigadas vai contra recomendações internacionais",
-     "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/setor-financeiro-alerta-que-pl-pode-enfraquecer-combate-ao-crime-organizado/",
-     "publicadoEm": "2026-12-07T21:25:50.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
    "id": "https://www.gazetadopovo.com.br/vozes/coluna-esplanada/futuro-ministro-da-fazenda-trabuco-vai-escolher-presidentes-do-bb-e-da-caixa/",
    "veiculos": 4,
    "primeiro": "2026-12-07T11:10:00.000Z",
@@ -4316,32 +2665,26 @@
    ]
   },
   {
-   "id": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/politicos-e-economistas-se-manifestam-sobre-pacote-de-ajuste-fiscal-do-governo-que-preve-corte-de-r-78-bilhoes-em-despesas.ghtml",
+   "id": "https://www.cartacapital.com.br/mundo/quem-e-o-ex-general-que-pode-se-tornar-o-novo-premie-de-israel/",
    "veiculos": 3,
-   "primeiro": "2026-12-07T23:56:46.000Z",
-   "ultimo": "2026-12-08T02:00:00.000Z",
+   "primeiro": "2026-12-07T23:26:35.000Z",
+   "ultimo": "2026-12-08T06:00:00.000Z",
    "comuns": [
-    "economistas",
-    "pacote",
-    "ajuste",
-    "fiscal"
+    "pode",
+    "Israel",
+    "Quem",
+    "ex-general",
+    "tornar",
+    "novo"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "g1",
-     "titulo": "Políticos e economistas se manifestam sobre pacote de ajuste fiscal do governo que prevê corte de R$ 78 bilhões em despesas",
+     "veiculo": "cartacapital",
+     "titulo": "Quem é o ex-general que pode se tornar o novo premiê de Israel",
      "tituloMarcado": [
       [
-       "Políticos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
+       "Quem",
        false
       ],
       [
@@ -4349,7 +2692,39 @@
        ""
       ],
       [
-       "economistas",
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ex-general",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
        false
       ],
       [
@@ -4365,7 +2740,86 @@
        ""
       ],
       [
-       "manifestam",
+       "tornar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "premiê",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Israel",
+       false
+      ]
+     ],
+     "trecho": "Filho de imigrantes marroquinos, o ex-chefe militar de 66 anos cresceu na cidade portuária de Eilat, no sul de Israel",
+     "link": "https://www.cartacapital.com.br/mundo/quem-e-o-ex-general-que-pode-se-tornar-o-novo-premie-de-israel/",
+     "publicadoEm": "2026-12-07T23:26:35.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "O que pode mudar em Israel com adversários de Netanyahu no poder",
+     "tituloMarcado": [
+      [
+       "O",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mudar",
        true
       ],
       [
@@ -4373,7 +2827,1006 @@
        ""
       ],
       [
-       "sobre",
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Israel",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "adversários",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Netanyahu",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "poder",
+       true
+      ]
+     ],
+     "trecho": "Gadi Eisenkot, líder do partido Yashar, anunciou acordo para formar governo em Israel, mas confirmação e futuro da coalizão seguem incertos",
+     "link": "https://www.gazetadopovo.com.br/mundo/que-pode-mudar-israel-adversarios-netanyahu-poder-se-durarem-desta-vez/",
+     "publicadoEm": "2026-12-08T00:50:52.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Quem é o ex-general que pode se tornar o novo premiê de Israel",
+     "tituloMarcado": [
+      [
+       "Quem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ex-general",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tornar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "premiê",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Israel",
+       false
+      ]
+     ],
+     "trecho": "O ex-chefe das Forças Armadas de Israel Gadi Eisenkot, candidato ao cargo de primeiro-ministro nas próximas eleições do país, participa de uma sessão da MUNI EXPO, conferência municipal realizada em Tel Aviv, Israel…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/08/quem-e-o-ex-general-que-pode-se-tornar-o-novo-premie-de-israel.ghtml",
+     "publicadoEm": "2026-12-08T06:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/brasil/criminosos-atacam-hospital-na-bolivia-em-tentativa-frustrada-de-resgatar-pablo-escobar-goiano-npr/",
+   "veiculos": 3,
+   "primeiro": "2026-12-07T16:07:36.000Z",
+   "ultimo": "2026-12-08T05:07:08.000Z",
+   "comuns": [
+    "Pablo",
+    "Escobar",
+    "atacam",
+    "hospital",
+    "Bolívia",
+    "tentativa"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Criminosos atacam hospital na Bolívia em tentativa frustrada de resgatar ‘Pablo Escobar goiano’",
+     "tituloMarcado": [
+      [
+       "Criminosos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atacam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "hospital",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolívia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tentativa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "frustrada",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "resgatar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘Pablo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Escobar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "goiano’",
+       false
+      ]
+     ],
+     "trecho": "RIO – Um grupo de aproximadamente 20 homens armados invadiu um hospital em Santa Cruz de la Sierra, na Bolívia, na madrugada desta segunda-feira, 7, na tentativa de resgatar o traficante brasileiro Engri Júnior de…",
+     "link": "https://www.estadao.com.br/brasil/criminosos-atacam-hospital-na-bolivia-em-tentativa-frustrada-de-resgatar-pablo-escobar-goiano-npr/",
+     "publicadoEm": "2026-12-07T16:07:36.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Fundador de facção e de ‘alta periculosidade’: saiba quem é o 'Pablo Escobar de Goiás', alvo de tentativa de resgate na Bolívia",
+     "tituloMarcado": [
+      [
+       "Fundador",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "facção",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘alta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "periculosidade’:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "saiba",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Pablo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Escobar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Goiás',",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alvo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tentativa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "resgate",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolívia",
+       false
+      ]
+     ],
+     "trecho": "Criminosos invadem hospital na Bolívia para tentar resgatar 'Pablo Escobar de Goiás' Engri Júnior de Almeida Maia, de 38 anos, o criminoso que um grupo de homens armados teria tentado resgatar de um hospital na Bolívia…",
+     "link": "https://g1.globo.com/go/goias/noticia/2026/12/08/fundador-de-faccao-e-de-alta-periculosidade-saiba-quem-e-o-pablo-escobar-de-goias-alvo-de-tentativa-de-resgate-na-bolivia.ghtml",
+     "publicadoEm": "2026-12-08T03:00:01.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "\"Pablo Escobar\" goiano: extradição era debatida quando hospital foi atacado",
+     "tituloMarcado": [
+      [
+       "\"Pablo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Escobar\"",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "goiano:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "extradição",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "era",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "debatida",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quando",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "hospital",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "foi",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atacado",
+       false
+      ]
+     ],
+     "trecho": "Defesa de Engri Junior de Almeida Maia afirmou que havia procedimento na Justiça de Goiás para viabilizar volta do narcotraficante ao Brasil",
+     "link": "https://www.metropoles.com/distrito-federal/entorno/pablo-escobar-goiano-extradicao-era-debatida-quando-hospital-foi-atacado",
+     "publicadoEm": "2026-12-08T05:07:08.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/mundo/2026/12/extrema-direita-pode-chegar-ao-poder-na-alemanha-nesta-terca-feira-8.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-07T20:52:00.000Z",
+   "ultimo": "2026-12-08T05:00:00.000Z",
+   "comuns": [
+    "Alemanha",
+    "nazista"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Extrema direita pode chegar ao poder em estado da Alemanha nesta terça (8)",
+     "tituloMarcado": [
+      [
+       "Extrema",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "direita",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chegar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "poder",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estado",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Alemanha",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nesta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terça",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "(8)",
+       false
+      ]
+     ],
+     "trecho": "A Alemanha pode eleger seu primeiro governante de extrema direita desde o nazismo nesta terça-feira (8). Ulrich Siegmund, da AfD (Alternativa para a Alemanha), concorre como favorito ao cargo de ministro-presidente…",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/extrema-direita-pode-chegar-ao-poder-na-alemanha-nesta-terca-feira-8.shtml",
+     "publicadoEm": "2026-12-07T20:52:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Alemanha devolve à Grécia artefatos pré-históricos levados por arqueólogo nazista",
+     "tituloMarcado": [
+      [
+       "Alemanha",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "devolve",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Grécia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "artefatos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pré-históricos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "levados",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "arqueólogo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nazista",
+       false
+      ]
+     ],
+     "trecho": "Peças foram retiradas de uma caverna durante a ocupação alemã, em 1941, e permaneceram desaparecidas por décadas",
+     "link": "https://veja.abril.com.br/ciencia/alemanha-devolve-a-grecia-artefatos-pre-historicos-levados-por-arqueologo-nazista/",
+     "publicadoEm": "2026-12-07T21:55:58.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Ascensão da ultradireita na Alemanha provoca 'revisão' do passado nazista",
+     "tituloMarcado": [
+      [
+       "Ascensão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ultradireita",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Alemanha",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "provoca",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'revisão'",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "passado",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nazista",
+       false
+      ]
+     ],
+     "trecho": "AfD é classificado como extrema direita na Alemanha Há décadas, a Alemanha transformou a reflexão crítica sobre a guerra e os regimes violentos em uma questão central de sua identidade nacional. O Ministério das…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/08/ascensao-da-ultradireita-na-alemanha-provoca-revisao-do-passado-nazista.ghtml",
+     "publicadoEm": "2026-12-08T05:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
+   "veiculos": 3,
+   "primeiro": "2026-12-08T00:44:22.000Z",
+   "ultimo": "2026-12-08T03:00:00.000Z",
+   "comuns": [
+    "bancos",
+    "Big",
+    "Techs",
+    "Produtores",
+    "rurais",
+    "ricos"
+   ],
+   "politica": "Lula",
+   "materias": [
+    {
+     "veiculo": "bbc",
+     "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste fiscal de Lula?",
+     "tituloMarcado": [
+      [
+       "Produtores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rurais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ricos,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bancos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Big",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Techs:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pagar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "imposto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novo",
        false
       ],
       [
@@ -4406,46 +3859,6 @@
       ],
       [
        "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prevê",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "corte",
        true
       ],
       [
@@ -4461,54 +3874,22 @@
        ""
       ],
       [
-       "R$",
+       "Lula?",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "78",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bilhões",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "despesas",
-       true
       ]
      ],
-     "trecho": "Pacote de ajuste fiscal anunciado pelo governo repercute entre políticos e economistas Políticos e economistas se manifestaram sobre o novo pacote de ajuste fiscal. A maioria das medidas anunciadas nesta segunda-feira…",
-     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/07/politicos-e-economistas-se-manifestam-sobre-pacote-de-ajuste-fiscal-do-governo-que-preve-corte-de-r-78-bilhoes-em-despesas.ghtml",
-     "publicadoEm": "2026-12-07T23:56:46.000Z",
+     "trecho": "Governo projeta impacto de R$ 645,9 bilhões até 2030 com cortes de gastos e novos impostos; medidas precisam ser aprovadas no Congresso.",
+     "link": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-08T00:44:22.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "veja",
-     "titulo": "Novo pacote é mais uma cópia do fracasso do arcabouço fiscal, diz economista",
+     "veiculo": "poder360",
+     "titulo": "Governo apresenta PL que taxa big techs e eleva tributo dos bancos",
      "tituloMarcado": [
       [
-       "Novo",
+       "Governo",
        true
       ],
       [
@@ -4516,7 +3897,23 @@
        ""
       ],
       [
-       "pacote",
+       "apresenta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PL",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
        false
       ],
       [
@@ -4524,7 +3921,150 @@
        ""
       ],
       [
-       "é",
+       "taxa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "big",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "techs",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "eleva",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tributo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bancos",
+       false
+      ]
+     ],
+     "trecho": "Arrecadação vai para saúde mental e fortalecimento do jornalismo; proposta também aumenta a CSLL dos bancos de 20% para 25%",
+     "link": "https://www.poder360.com.br/poder-congresso/governo-apresenta-pl-que-taxa-big-techs-e-eleva-tributo-dos-bancos/",
+     "publicadoEm": "2026-12-08T02:54:19.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+     "tituloMarcado": [
+      [
+       "Produtores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rurais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ricos,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bancos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Big",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Techs:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pagar",
        false
       ],
       [
@@ -4540,7 +4080,7 @@
        ""
       ],
       [
-       "uma",
+       "imposto",
        false
       ],
       [
@@ -4548,8 +4088,40 @@
        ""
       ],
       [
-       "cópia",
-       true
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pacote",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ajuste",
+       false
       ],
       [
        " ",
@@ -4564,150 +4136,23 @@
        ""
       ],
       [
-       "fracasso",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "arcabouço",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "economista",
+       "Lula?",
        false
       ]
      ],
-     "trecho": "Economista avalia as medidas anunciadas pelo governo Lula para conter o avanço dos gastos públicos",
-     "link": "https://veja.abril.com.br/economia/novo-pacote-e-mais-uma-copia-do-fracasso-do-arcabouco-fiscal-diz-economista/",
-     "publicadoEm": "2026-12-08T01:21:58.000Z",
+     "trecho": "Economista analisa pacote fiscal anunciado pelo governo O governo do presidente Luiz Inácio Lula da Silva (PT) anunciou nesta segunda-feira (7/12) um novo pacote de ações para equilibrar as contas públicas, com um…",
+     "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/08/produtores-rurais-ricos-bancos-e-big-techs-quem-vai-pagar-mais-imposto-com-novo-pacote-de-ajuste-do-lula.ghtml",
+     "publicadoEm": "2026-12-08T03:00:00.000Z",
      "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Pacote sinaliza ajuste, mas não corrige desequilíbrio das contas, avaliam economistas",
-     "tituloMarcado": [
-      [
-       "Pacote",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sinaliza",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuste,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "corrige",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desequilíbrio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "das",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contas,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "avaliam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "economistas",
-       false
-      ]
-     ],
-     "trecho": "Economistas avaliam que o novo pacote fiscal do governo Lula (PT) é um sinal positivo de ajuste e traz avanços, como o limite de 1,8% ao crescimento real das despesas, mas é insuficiente para corrigir o desequilíbrio…",
-     "link": "https://www1.folha.uol.com.br/mercado/2026/12/pacote-sinaliza-ajuste-mas-nao-corrige-desequilibrio-das-contas-avaliam-economistas.shtml",
-     "publicadoEm": "2026-12-08T02:00:00.000Z",
-     "tipo": "noticia",
-     "numero": null
+     "numero": {
+      "ok": true,
+      "descricao": "meta Selic vigente na semana da nota",
+      "serie": "selic",
+      "periodo": "2026-12-08",
+      "valorNoticia": 13.75,
+      "valorSerie": 13.75,
+      "nota": "13,75% confere com a série oficial (meta Selic vigente na semana da nota)."
+     }
     }
    ]
   },
@@ -5126,436 +4571,6 @@
    ]
   },
   {
-   "id": "https://g1.globo.com/mundo/noticia/2026/12/07/eua-preparam-suspensao-de-ajuda-a-ucrania-e-retirada-de-tropas-da-europa-em-caso-de-shutdown-diz-jornal.ghtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-08T00:06:06.000Z",
-   "ultimo": "2026-12-08T01:39:09.000Z",
-   "comuns": [
-    "Ucrânia",
-    "retirada",
-    "caso",
-    "EUA",
-    "preparam",
-    "suspensão"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "EUA preparam suspensão de ajuda à Ucrânia e retirada de tropas da Europa em caso de 'shutdown', diz jornal",
-     "tituloMarcado": [
-      [
-       "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "preparam",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "suspensão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ucrânia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "retirada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tropas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Europa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'shutdown',",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jornal",
-       false
-      ]
-     ],
-     "trecho": "Brasil pode ter papel importante em negociação pelo fim da guerra na Ucrânia, diz Zelensky O secretário de Defesa dos Estados Unidos, Pete Hegseth, está preparando a suspensão de toda a assistência à Ucrânia e retirar…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/07/eua-preparam-suspensao-de-ajuda-a-ucrania-e-retirada-de-tropas-da-europa-em-caso-de-shutdown-diz-jornal.ghtml",
-     "publicadoEm": "2026-12-08T00:06:06.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Hegseth prepara retirada de apoio à Ucrânia em caso de shutdown, diz jornal",
-     "tituloMarcado": [
-      [
-       "Hegseth",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prepara",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "retirada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apoio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ucrânia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "shutdown,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jornal",
-       false
-      ]
-     ],
-     "trecho": "Medida também incluiria a remoção de tropas americanas da Ásia, Europa e África se agências governamentais interromperem suas atividades",
-     "link": "https://www.cnnbrasil.com.br/internacional/hegseth-prepara-retirada-de-apoio-a-ucrania-em-caso-de-shutdown-diz-jornal/",
-     "publicadoEm": "2026-12-08T00:08:42.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Trump ameaça retirar tropas da Europa e suspender ajuda à Ucrânia caso governo dos EUA seja paralisado",
-     "tituloMarcado": [
-      [
-       "Trump",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ameaça",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "retirar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tropas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Europa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "suspender",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ucrânia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "seja",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "paralisado",
-       true
-      ]
-     ],
-     "trecho": "Trump ameaça retirar tropas americanas da Europa e suspender ajuda à Ucrânia caso Congresso não evite paralisação do governo federal.",
-     "link": "https://www.gazetadopovo.com.br/mundo/trump-ameaca-retirar-tropas-da-europa-e-suspender-ajuda-a-ucrania-caso-governo-dos-eua-seja-paralisado/",
-     "publicadoEm": "2026-12-08T01:39:09.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
    "id": "https://www1.folha.uol.com.br/poder/2026/12/valdemar-vai-aos-eua-se-encontrar-com-eduardo-bolsonaro-em-meio-a-racha-no-pl.shtml",
    "veiculos": 3,
    "primeiro": "2026-12-07T22:39:00.000Z",
@@ -5938,6 +4953,388 @@
    ]
   },
   {
+   "id": "https://www.gazetadopovo.com.br/economia/trabuco-afirma-que-medidas-de-ajuste-nao-sao-bala-de-prata-mas-fortalecem-arcabouco-fiscal-de-lula/",
+   "veiculos": 3,
+   "primeiro": "2026-12-07T19:51:24.000Z",
+   "ultimo": "2026-12-08T01:21:58.000Z",
+   "comuns": [
+    "arcabouço",
+    "fiscal",
+    "Trabuco",
+    "não",
+    "bala",
+    "prata"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Trabuco afirma que medidas de ajuste não são bala de prata mas fortalecem arcabouço fiscal de Lula",
+     "tituloMarcado": [
+      [
+       "Trabuco",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "afirma",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "medidas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ajuste",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "são",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bala",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "prata",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fortalecem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "arcabouço",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       true
+      ]
+     ],
+     "trecho": "Futuro ministro da Fazenda afirma que pacote de ajuste fiscal fortalece arcabouço e ajuda a baixar os juros no país.",
+     "link": "https://www.gazetadopovo.com.br/economia/trabuco-afirma-que-medidas-de-ajuste-nao-sao-bala-de-prata-mas-fortalecem-arcabouco-fiscal-de-lula/",
+     "publicadoEm": "2026-12-07T19:51:24.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Trabuco diz que pacote fiscal fortalece arcabouço, mas não é ‘bala de prata’",
+     "tituloMarcado": [
+      [
+       "Trabuco",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pacote",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fortalece",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "arcabouço,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘bala",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "prata’",
+       false
+      ]
+     ],
+     "trecho": "Futuro ministro da Fazenda reafirmou que as medidas dão suporte ao controle dos gastos, mas vê 'processo contínuo' de 'fortalecimento das regras fiscais'",
+     "link": "https://www.cartacapital.com.br/economia/trabuco-diz-que-pacote-fiscal-fortalece-arcabouco-mas-nao-e-bala-de-prata/",
+     "publicadoEm": "2026-12-07T21:28:19.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Novo pacote é mais uma cópia do fracasso do arcabouço fiscal, diz economista",
+     "tituloMarcado": [
+      [
+       "Novo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pacote",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "uma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cópia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fracasso",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "arcabouço",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "economista",
+       true
+      ]
+     ],
+     "trecho": "Economista avalia as medidas anunciadas pelo governo Lula para conter o avanço dos gastos públicos",
+     "link": "https://veja.abril.com.br/economia/novo-pacote-e-mais-uma-copia-do-fracasso-do-arcabouco-fiscal-diz-economista/",
+     "publicadoEm": "2026-12-08T01:21:58.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
    "id": "https://g1.globo.com/economia/noticia/2026/12/07/pix-bate-novo-recorde-e-registra-3305-milhoes-de-transacoes-em-um-dia.ghtml",
    "veiculos": 3,
    "primeiro": "2026-12-07T12:13:54.000Z",
@@ -6266,412 +5663,6 @@
      "trecho": "Recorde anterior havia sido registrado no início de novembro",
      "link": "https://www.cartacapital.com.br/economia/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia/",
      "publicadoEm": "2026-12-08T00:41:28.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/brasil/prefeitura-de-sao-luis-pede-que-justica-acabe-com-acao-do-mp-sobre-estatua-da-havan-npr/",
-   "veiculos": 3,
-   "primeiro": "2026-12-06T11:02:45.000Z",
-   "ultimo": "2026-12-07T23:09:54.000Z",
-   "comuns": [
-    "Prefeitura",
-    "São",
-    "Luís",
-    "estátua",
-    "Havan",
-    "pede"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Prefeitura de São Luís pede que Justiça acabe com ação do MP sobre estátua da Havan",
-     "tituloMarcado": [
-      [
-       "Prefeitura",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "São",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Luís",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Justiça",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acabe",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "MP",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estátua",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Havan",
-       false
-      ]
-     ],
-     "trecho": "A prefeitura de São Luís anunciou em nota no sábado, 5, que solicitou à Justiça a extinção da Ação Civil Pública ajuizada pelo Ministério Público do Maranhão, que trata da instalação da estátua da Havan. O MP do…",
-     "link": "https://www.estadao.com.br/brasil/prefeitura-de-sao-luis-pede-que-justica-acabe-com-acao-do-mp-sobre-estatua-da-havan-npr/",
-     "publicadoEm": "2026-12-06T11:02:45.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Prefeitura de São Luís defende estátua da Havan e pede fim de ação do Ministério Público",
-     "tituloMarcado": [
-      [
-       "Prefeitura",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "São",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Luís",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "defende",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estátua",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Havan",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ministério",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Público",
-       true
-      ]
-     ],
-     "trecho": "Entenda o impasse entre a prefeitura de São Luís e o Ministério Público sobre o licenciamento da réplica de 35 metros da Estátua da Liberdade.",
-     "link": "https://www.gazetadopovo.com.br/brasil/prefeitura-de-sao-luis-defende-estatua-da-havan-e-pede-fim-de-acao-do-ministerio-publico/",
-     "publicadoEm": "2026-12-06T13:17:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Autorização da estátua da Havan em São Luís depende de avaliação técnica da prefeitura",
-     "tituloMarcado": [
-      [
-       "Autorização",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estátua",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Havan",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "São",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Luís",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "depende",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "avaliação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "técnica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prefeitura",
-       false
-      ]
-     ],
-     "trecho": "Estátua da Havan precisa de autorização específica A Prefeitura de São Luís divulgou, por meio de um parecer jurídico acolhido nesta segunda-feira (7), que a autorização para a instalação da réplica da Estátua da…",
-     "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/07/autorizacao-da-estatua-da-havan-em-sao-luis-depende-de-avaliacao-tecnica-da-prefeitura.ghtml",
-     "publicadoEm": "2026-12-07T23:09:54.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -7070,428 +6061,6 @@
      "trecho": "O dólar fechou em leve queda nesta segunda-feira (7), cotado a R$ 5,6941, após reduzir boa parte das perdas registradas ao longo do dia. O movimento ocorreu em meio à reação dos investidores ao pacote fiscal apresentado…",
      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
      "publicadoEm": "2026-12-07T22:34:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/economia/governo-apresenta-2-etapa-de-ajuste-com-pec-com-impacto-de-ate-r-78-bi-em-2027-veja-medidas/",
-   "veiculos": 3,
-   "primeiro": "2026-12-07T18:39:49.000Z",
-   "ultimo": "2026-12-07T22:01:49.000Z",
-   "comuns": [
-    "novo",
-    "fiscal",
-    "governo",
-    "gasto",
-    "pacote",
-    "ajuste"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Teto de 1,8% para alta do gasto, taxação a bancos, agro e big tech: o novo pacote fiscal do governo",
-     "tituloMarcado": [
-      [
-       "Teto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "1,8%",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gasto,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "taxação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bancos,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "agro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "big",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tech:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pacote",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ]
-     ],
-     "trecho": "BRASÍLIA - O governo Lula apresentou nesta segunda-feira, 7, um pacote com novas medidas de contenção de gastos e aumento de receitas para tentar reequilibrar as contas públicas e estabilizar a trajetória da dívida. O…",
-     "link": "https://www.estadao.com.br/economia/governo-apresenta-2-etapa-de-ajuste-com-pec-com-impacto-de-ate-r-78-bi-em-2027-veja-medidas/",
-     "publicadoEm": "2026-12-07T18:39:49.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões",
-     "tituloMarcado": [
-      [
-       "Governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apresenta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pacote",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reduzir",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gastos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "públicos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "100",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bilhões",
-       true
-      ]
-     ],
-     "trecho": "Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões",
-     "link": "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml",
-     "publicadoEm": "2026-12-07T20:27:34.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Governo propõe novo ajuste fiscal com impacto de R$ 100,4 bi; veja medidas",
-     "tituloMarcado": [
-      [
-       "Governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "propõe",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "impacto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "100,4",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bi;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "veja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "medidas",
-       true
-      ]
-     ],
-     "trecho": "Pacote reúne ações de controle dos gastos públicos, revisão de benefícios e mudanças na tributação; gatilho poderá restringir o avanço dos gastos a um percentual inferior a 1,8% ao ano",
-     "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-novo-ajuste-fiscal-com-impacto-de-r-1004-bi-veja-medidas/",
-     "publicadoEm": "2026-12-07T22:01:49.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -8353,24 +6922,25 @@
    ]
   },
   {
-   "id": "https://www.gazetadopovo.com.br/republica/bets-podem-patrocinar-a-copa-do-mundo-feminina-de-2027-mesmo-com-proibicao-no-brasil/",
+   "id": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/07/entidades-alertam-que-projeto-criminaliza-fechamento-de-contas-de-qualquer-pessoa-investigada-nao-so-de-politicos.ghtml",
    "veiculos": 3,
-   "primeiro": "2026-12-06T14:07:39.000Z",
-   "ultimo": "2026-12-07T20:55:00.000Z",
+   "primeiro": "2026-12-07T13:20:01.000Z",
+   "ultimo": "2026-12-07T18:34:57.000Z",
    "comuns": [
-    "Copa",
-    "Mundo",
-    "Feminina",
-    "2027"
+    "projeto",
+    "alertam",
+    "políticos",
+    "Setor",
+    "crime"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "gazetadopovo",
-     "titulo": "Bets podem patrocinar a Copa do Mundo Feminina de 2027 mesmo com proibição no Brasil",
+     "veiculo": "g1",
+     "titulo": "Entidades alertam que projeto criminaliza fechamento de contas de qualquer pessoa investigada, não só de políticos",
      "tituloMarcado": [
       [
-       "Bets",
+       "Entidades",
        true
       ],
       [
@@ -8378,7 +6948,31 @@
        ""
       ],
       [
-       "podem",
+       "alertam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "projeto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "criminaliza",
        true
       ],
       [
@@ -8386,7 +6980,150 @@
        ""
       ],
       [
-       "patrocinar",
+       "fechamento",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "qualquer",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pessoa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "investigada,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "só",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "políticos",
+       false
+      ]
+     ],
+     "trecho": "Um projeto de lei que está na pauta de votação do Senado pode impedir que bancos encerrem contas não apenas de pessoas politicamente expostas (PEPs), como políticos e autoridades, mas também de qualquer pessoa que seja…",
+     "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/07/entidades-alertam-que-projeto-criminaliza-fechamento-de-contas-de-qualquer-pessoa-investigada-nao-so-de-politicos.ghtml",
+     "publicadoEm": "2026-12-07T13:20:01.000Z",
+     "tipo": "coluna",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Setor bancário alerta que projeto sobre restrição a políticos favorece o crime organizado",
+     "tituloMarcado": [
+      [
+       "Setor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bancário",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alerta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "projeto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "restrição",
        true
       ],
       [
@@ -8402,7 +7139,7 @@
        ""
       ],
       [
-       "Copa",
+       "políticos",
        false
       ],
       [
@@ -8410,245 +7147,7 @@
        ""
       ],
       [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mundo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Feminina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2027",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mesmo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proibição",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Brasil",
-       true
-      ]
-     ],
-     "trecho": "Lei da Copa mantém autorização para exposição de marcas de apostas no Mundial, apesar da proibição de publicidade das bets no Brasil.",
-     "link": "https://www.gazetadopovo.com.br/republica/bets-podem-patrocinar-a-copa-do-mundo-feminina-de-2027-mesmo-com-proibicao-no-brasil/",
-     "publicadoEm": "2026-12-06T14:07:39.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Lei aprova ajustes nas férias escolares em razão da Copa do Mundo Feminina",
-     "tituloMarcado": [
-      [
-       "Lei",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajustes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "férias",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escolares",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "razão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Copa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mundo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Feminina",
-       false
-      ]
-     ],
-     "trecho": "Evento esportivo será sediado no Brasil pela primeira vez entre os dias 24 de junho, dia da abertura, e 25 de julho de 2027, data em que será realizada a final do mundial",
-     "link": "https://www.cnnbrasil.com.br/educacao/lei-aprova-ajustes-nas-ferias-escolares-em-razao-da-copa-do-mundo-feminina/",
-     "publicadoEm": "2026-12-07T20:51:05.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Veja os potes e como será o sorteio da Copa do Mundo feminina 2027",
-     "tituloMarcado": [
-      [
-       "Veja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "potes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "será",
+       "favorece",
        true
       ],
       [
@@ -8664,7 +7163,46 @@
        ""
       ],
       [
-       "sorteio",
+       "crime",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "organizado",
+       true
+      ]
+     ],
+     "trecho": "Entidades do setor bancário alertam que projeto pautado no Senado enfraquece combate à lavagem de dinheiro e ao crime.",
+     "link": "https://www.gazetadopovo.com.br/republica/setor-bancario-alerta-que-projeto-sobre-restricao-a-politicos-favorece-o-crime-organizado/",
+     "publicadoEm": "2026-12-07T17:35:33.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Projeto que pune bancos por discriminação a PEPs pode afetar combate ao crime, diz setor financeiro",
+     "tituloMarcado": [
+      [
+       "Projeto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pune",
        true
       ],
       [
@@ -8672,7 +7210,15 @@
        ""
       ],
       [
-       "da",
+       "bancos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
        false
       ],
       [
@@ -8680,7 +7226,15 @@
        ""
       ],
       [
-       "Copa",
+       "discriminação",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
        false
       ],
       [
@@ -8688,7 +7242,39 @@
        ""
       ],
       [
-       "do",
+       "PEPs",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "afetar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "combate",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
        false
       ],
       [
@@ -8696,7 +7282,7 @@
        ""
       ],
       [
-       "Mundo",
+       "crime,",
        false
       ],
       [
@@ -8704,7 +7290,7 @@
        ""
       ],
       [
-       "feminina",
+       "diz",
        false
       ],
       [
@@ -8712,13 +7298,21 @@
        ""
       ],
       [
-       "2027",
+       "setor",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "financeiro",
+       true
       ]
      ],
-     "trecho": "A Fifa divulgou nesta segunda-feira (7) a última atualização do ranking das seleções femininas em 2026. Será a partir dessa classificação que a entidade vai realizar na sexta-feira (11), às 13h30 (de Brasília), no Rio…",
-     "link": "https://www1.folha.uol.com.br/esporte/2026/12/veja-os-potes-e-como-sera-o-sorteio-da-copa-do-mundo-feminina-2027.shtml",
-     "publicadoEm": "2026-12-07T20:55:00.000Z",
+     "trecho": "Entidades do setor financeiro questionam projeto de lei que pune bancos por discriminação contra pessoas expostas politicamente (PEPs) e apontam que ele pode enfraquecer instrumentos de combate ao crime organizado. O…",
+     "link": "https://www.estadao.com.br/politica/projeto-que-pune-bancos-por-discriminacao-de-pep-pode-afetar-combate-ao-crime-diz-setor-financeiro-nprp/",
+     "publicadoEm": "2026-12-07T18:34:57.000Z",
      "tipo": "noticia",
      "numero": null
     }
