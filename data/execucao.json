@@ -1,7 +1,7 @@
 {
- "inicio": "2026-12-09T06:16:44.706Z",
- "fim": "2026-12-09T06:24:28.850Z",
- "segundos": 464,
+ "inicio": "2026-12-09T23:58:43.997Z",
+ "fim": "2026-12-10T00:04:26.445Z",
+ "segundos": 342,
  "partes": [
   "series",
   "orcamento",
@@ -12,169 +12,175 @@
   "tributos",
   "seguranca"
  ],
- "chamadas": 187,
- "falhas": 1,
- "repeticoes": 4,
+ "chamadas": 256,
+ "falhas": 0,
+ "repeticoes": 1,
  "status": {
   "confere": 6,
   "fonte-unica": 6
  },
- "avisos": [
-  {
-   "parte": "tributos",
-   "mensagem": "Propostas na Câmara: fetch failed. Mantida a lista anterior."
-  }
- ],
+ "avisos": [],
  "fontes": [
   {
    "host": "apisidra.ibge.gov.br",
    "chamadas": 8,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 6921
+   "ms": 4672
   },
   {
    "host": "api.bcb.gov.br",
-   "chamadas": 34,
+   "chamadas": 33,
    "falhas": 0,
-   "repeticoes": 1,
-   "ms": 17746
+   "repeticoes": 0,
+   "ms": 11488
   },
   {
    "host": "olinda.bcb.gov.br",
    "chamadas": 11,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 5068
+   "ms": 3661
   },
   {
    "host": "apidatalake.tesouro.gov.br",
    "chamadas": 33,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 44498
+   "ms": 34880
   },
   {
    "host": "dadosabertos.camara.leg.br",
-   "chamadas": 78,
-   "falhas": 5,
-   "repeticoes": 2,
-   "ms": 150636
+   "chamadas": 149,
+   "falhas": 0,
+   "repeticoes": 1,
+   "ms": 150531
   },
   {
    "host": "servicodados.ibge.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 351
+   "ms": 291
   },
   {
    "host": "www.bcb.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 937
+   "ms": 8051
   },
   {
    "host": "g1.globo.com",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1644
+   "ms": 1269
   },
   {
    "host": "feeds.folha.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1078
+   "ms": 858
   },
   {
    "host": "www.estadao.com.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 483
+   "ms": 510
   },
   {
    "host": "www.cnnbrasil.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 480
+   "ms": 304
   },
   {
    "host": "feeds.bbci.co.uk",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 333
+   "ms": 342
   },
   {
    "host": "feeds.elpais.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 194
+   "ms": 98
   },
   {
    "host": "agenciabrasil.ebc.com.br",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 915
+   "ms": 497
   },
   {
    "host": "www.poder360.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 92
+   "ms": 145
   },
   {
    "host": "rss.uol.com.br",
-   "chamadas": 2,
+   "chamadas": 1,
    "falhas": 0,
-   "repeticoes": 1,
-   "ms": 28775
+   "repeticoes": 0,
+   "ms": 572
   },
   {
    "host": "www.gazetadopovo.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 329
+   "ms": 254
   },
   {
    "host": "www.cartacapital.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 183
+   "ms": 130
   },
   {
    "host": "veja.abril.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1914
+   "ms": 156
   },
   {
    "host": "www.metropoles.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 547
+   "ms": 253
   },
   {
    "host": "www.gov.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 65313
+   "ms": 52341
   }
  ],
  "historico": [
+  {
+   "inicio": "2026-12-09T23:58:43.997Z",
+   "segundos": 342,
+   "chamadas": 256,
+   "falhas": 0,
+   "status": {
+    "confere": 6,
+    "fonte-unica": 6
+   },
+   "avisos": 0
+  },
   {
    "inicio": "2026-12-09T06:16:44.706Z",
    "segundos": 464,
@@ -817,17 +823,6 @@
    "inicio": "2026-11-19T02:53:09.901Z",
    "segundos": 318,
    "chamadas": 254,
-   "falhas": 0,
-   "status": {
-    "confere": 6,
-    "fonte-unica": 6
-   },
-   "avisos": 0
-  },
-  {
-   "inicio": "2026-11-18T21:06:48.990Z",
-   "segundos": 305,
-   "chamadas": 255,
    "falhas": 0,
    "status": {
     "confere": 6,

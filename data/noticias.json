@@ -1,23 +1,125 @@
 {
- "geradoEm": "2026-12-09T06:16:44.706Z",
+ "geradoEm": "2026-12-09T23:58:43.997Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-09T06:16:44.706Z",
+   "ultimoSucesso": "2026-12-09T23:58:43.997Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-09T06:16:44.706Z",
+   "ultimoSucesso": "2026-12-09T23:58:43.997Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48976",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE lança plataforma colaborativa para preparar o 1º Censo Nacional da População em Situação de Rua",
+   "resumo": "Sociedade poderá contribuir. - Foto: Divulgação O Instituto Brasileiro de Geografia e Estatística (IBGE) lança, nesta quarta-feira (9), durante a Conferência Nacional de Estatística (CONFEST), a plataforma SOMAR, Sistema de Mapeamento Colaborativo e...",
+   "publicadoEm": "2026-12-09T10:45:14-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48976-ibge-lanca-plataforma-de-mapeamento-colaborativo-para-preparar-o-1-censo-nacional-da-populacao-em-situacao-de-rua.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48973",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE lança Base Cartográfica Contínua do Rio Grande do Norte na escala 1:100.000",
+   "resumo": "O IBGE lança hoje a Base Cartográfica Vetorial Contínua do Estado do Rio Grande do Norte (BC100_RN), na escala 1:100.000. O produto integra o Projeto BC100, iniciativa que tem como objetivo produzir bases cartográficas contínuas nessa escala para as 27...",
+   "publicadoEm": "2026-12-09T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48973-ibge-lanca-base-cartografica-continua-do-rio-grande-do-norte-na-escala-1-100-000.html",
+   "editorias": "geociencias",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48949",
+   "tipo": "Notícia institucional",
+   "titulo": "Número de nascimentos aumenta em 2025 após seis anos de queda",
+   "resumo": "O número de registros em cartórios aumentou 3,0%, o equivalente a 70.793 nascimentos em 2025, na comparação com o ano anterior - Foto: Pxhere O País registrou 2.447.694 nascimentos ocorridos em 2025, interrompendo uma sequência de seis anos de queda. Em...",
+   "publicadoEm": "2026-12-09T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48949-numero-de-nascimentos-aumenta-em-2025-apos-seis-anos-de-queda.html",
+   "editorias": "sociais",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48968",
+   "tipo": "Divulgação de dado oficial",
+   "titulo": "Em outubro, indústria recua em 9 dos 15 locais pesquisados",
+   "resumo": "Com a queda de 0,2% na produção industrial em outubro de 2026, na série com ajuste sazonal, 9 dos 15 locais pesquisados pelo IBGE acompanharam esse movimento negativo. Ceará (-6,8%), Pernambuco (-6,5%) e Rio Grande do Sul (-4,4%) apresentaram os recuos...",
+   "publicadoEm": "2026-12-09T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48968-em-outubro-industria-recua-em-9-dos-15-locais-pesquisados.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48969",
+   "tipo": "Notícia institucional",
+   "titulo": "Produção industrial recua em 9 dos 15 locais pesquisados em outubro",
+   "resumo": "O Ceará teve a queda mais intensa da produção industrial em outubro, frente a setembro - Foto: Foto: Helene Santos/Governo do Ceará A produção industrial apresentou taxas negativas em 9 dos 15 locais pesquisados pelo IBGE em outubro, na comparação com...",
+   "publicadoEm": "2026-12-09T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48969-producao-industrial-recua-em-9-dos-15-locais-pesquisados-em-outubro.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-48996",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE abre consulta pública para discutir conteúdo dos questionários do 14º Censo Demográfico Domiciliar",
+   "resumo": "Página oficial da consulta. - Foto: Divulgação O Instituto Brasileiro de Geografia e Estatística (IBGE) lança, nesta quarta-feira (9), uma consulta pública temática para reunir contribuições da sociedade sobre o conteúdo do 14º Censo Demográfico...",
+   "publicadoEm": "2026-12-09T05:21:33-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48996-ibge-abre-consulta-publica-para-discutir-conteudo-dos-questionarios-do-14-censo-demografico-domiciliar.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
@@ -549,63 +651,12 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48789",
-   "tipo": "Notícia institucional",
-   "titulo": "Novo modelo do IBGE amplia precisão na conversão de altitudes para usuários da geoinformação",
-   "resumo": "Nem todas as altitudes são medidas da mesma forma. - Foto: Brasil Escola O IBGE lançou, nesta segunda-feira (30), o hgeoHNOR2025, novo modelo de conversão de altitudes que traz avanços na precisão dos cálculos utilizados pela comunidade da geoinformação....",
-   "publicadoEm": "2026-11-30T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48789-novo-modelo-do-ibge-amplia-precisao-na-conversao-de-altitudes-para-usuarios-da-geoinformacao.html",
-   "editorias": "geociencias",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48806",
-   "tipo": "Notícia institucional",
-   "titulo": "Com inclusão de nova área, IPCA e INPC atualizam suas cestas",
-   "resumo": "A nova estrutura incorpora mudanças observadas nos gastos das famílias. - Foto: Pexels O Instituto Brasileiro de Geografia e Estatística (IBGE) apresentou, nesta segunda-feira (30), as novas estruturas de ponderação do Sistema Nacional de Índices de...",
-   "publicadoEm": "2026-11-30T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48806-com-inclusao-de-nova-area-ipca-e-inpc-atualizam-suas-cestas.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
    "id": "ibge-48808",
    "tipo": "Notícia institucional",
    "titulo": "Última semana de inscrições para a maior conferência latino-americana sobre dados e geociências",
    "resumo": "Faltam poucos dias para garantir participação presencial na Conferência Nacional dos Agentes Produtores e Usuários de Dados (CONFEST/CONFEGE 2026), promovida pelo IBGE. As inscrições gratuitas foram prorrogadas até 6 de dezembro para o evento, que...",
    "publicadoEm": "2026-11-30T01:59:11-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48808-ultima-semana-de-inscricoes-para-a-maior-conferencia-latino-americana-sobre-dados-e-geociencias-em-natal-rn.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48794",
-   "tipo": "Notícia institucional",
-   "titulo": "Caicó (RN): IBGE destaca alcance global e oportunidades da CONFEST/CONFEGE 2026 no Seridó potiguar",
-   "resumo": "O Instituto Brasileiro de Geografia e Estatística (IBGE) realizou nesta quinta-feira (26), no campus da Universidade do Estado do Rio Grande do Norte (UERN), em Caicó, no Seridó potiguar, uma coletiva pública para apresentar a programação e as...",
-   "publicadoEm": "2026-11-27T12:49:29-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48794-em-caico-rn-no-serido-potiguar-ibge-destaca-participacao-global-e-oportunidades-da-confest-confege-2026.html",
    "editorias": "ibge",
    "categoria": "institucional",
    "verificacoes": {
@@ -624,57 +675,6 @@
    "publicadoEm": "2026-11-27T11:32:01Z",
    "link": "https://www.bcb.gov.br/detalhenoticia/21338/nota",
    "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48780",
-   "tipo": "Notícia institucional",
-   "titulo": "Famílias de maior renda recebem, em média, 34 vezes mais que as de menor renda",
-   "resumo": "Entre as famílias de menor renda, a média foi de R$ 2.005,91 mensais, enquanto entre as classes mais altas o rendimento chegou a R$ 68.260,93 por mês - Foto: Alicia Nijdam/Wikimedia O rendimento total e a variação patrimonial das famílias brasileiras...",
-   "publicadoEm": "2026-11-27T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48780-familias-de-maior-renda-recebem-em-media-34-vezes-mais-que-as-de-menor-renda.html",
-   "editorias": "sociais",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48801",
-   "tipo": "Notícia institucional",
-   "titulo": "Resultados da POF 2024-2025 são apresentados em coletiva em Brasília",
-   "resumo": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou nesta sexta-feira (27), em coletiva pública realizada no Plenário 2 do Anexo II da Câmara dos Deputados, em Brasília (DF), os primeiros resultados da Pesquisa de Orçamentos Familiares...",
-   "publicadoEm": "2026-11-27T04:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48801-resultados-da-pof-2024-2025-sao-apresentados-em-coletiva-em-brasilia-e-reforcam-papel-das-estatisticas-para-politicas-publicas.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48803",
-   "tipo": "Notícia institucional",
-   "titulo": "CONFEST/CONFEGE 2026: Conheça mais de cem palestrantes confirmados",
-   "resumo": "O recurso dos cards evidencia a amplitude temática e institucional do evento, que reúne especialistas nacionais e internacionais. - Foto: Divulgação A página de palestrantes e moderadores confirmados da Conferência Nacional dos Agentes Produtores e...",
-   "publicadoEm": "2026-11-27T03:03:31-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48803-confest-confege-2026-conheca-mais-de-cem-palestrantes-confirmados.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,
