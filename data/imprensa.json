@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-12T06:22:37.916Z",
+ "geradoEm": "2026-12-12T11:37:51.250Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -8,7 +8,7 @@
    "nome": "g1",
    "idioma": "pt",
    "ok": true,
-   "materias": 146
+   "materias": 144
   },
   {
    "id": "folha",
@@ -22,7 +22,7 @@
    "nome": "Estadão",
    "idioma": "pt",
    "ok": true,
-   "materias": 55
+   "materias": 57
   },
   {
    "id": "cnn",
@@ -36,21 +36,21 @@
    "nome": "BBC News Brasil",
    "idioma": "pt",
    "ok": true,
-   "materias": 18
+   "materias": 17
   },
   {
    "id": "elpais",
    "nome": "El País",
    "idioma": "es",
    "ok": true,
-   "materias": 2
+   "materias": 3
   },
   {
    "id": "agenciabrasil",
    "nome": "Agência Brasil",
    "idioma": "pt",
    "ok": true,
-   "materias": 16
+   "materias": 17
   },
   {
    "id": "poder360",
@@ -71,7 +71,7 @@
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 319
+   "materias": 307
   },
   {
    "id": "cartacapital",
@@ -95,787 +95,17 @@
    "materias": 20
   }
  ],
- "totalMaterias": 793,
+ "totalMaterias": 786,
  "comparacoes": [
-  {
-   "id": "https://www.cnnbrasil.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
-   "veiculos": 8,
-   "primeiro": "2026-12-11T20:52:52.000Z",
-   "ultimo": "2026-12-12T02:28:16.000Z",
-   "comuns": [
-    "Congresso",
-    "fiscal",
-    "promulga",
-    "ajuste",
-    "PEC",
-    "governo"
-   ],
-   "politica": "Lula",
-   "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Congresso promulga PEC do ajuste fiscal proposta pelo governo Lula",
-     "tituloMarcado": [
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promulga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PEC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proposta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ]
-     ],
-     "trecho": "Texto integra segunda rodada do pacote de medidas da equipe econômica e é voltado ao reequilíbrio das contas públicas; Planalto articulou avanço da iniciativa e tramitação no Legislativo levou apenas quatro dias",
-     "link": "https://www.cnnbrasil.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
-     "publicadoEm": "2026-12-11T20:52:52.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Congresso promulga PEC do ajuste fiscal do governo Lula",
-     "tituloMarcado": [
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promulga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PEC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ]
-     ],
-     "trecho": "Proposta sobre as contas públicas foi aprovada no Senado e na Câmara. Cerimônia teve a presença de ministros",
-     "link": "https://veja.abril.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
-     "publicadoEm": "2026-12-11T21:08:26.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Qual é a avaliação dos economistas sobre o pacote fiscal do governo aprovado pelo Congresso?",
-     "tituloMarcado": [
-      [
-       "Qual",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "avaliação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "economistas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pacote",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprovado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Congresso?",
-       false
-      ]
-     ],
-     "trecho": "Os economistas avaliam que o pacote de ajuste fiscal enviado pelo governo e votado pelo Congresso Nacional não endereçou um dos principais pontos de pressão das despesas do País — os gastos obrigatórios — e ficou menor…",
-     "link": "https://www.estadao.com.br/economia/avaliacao-economistas-pacote-fiscal/",
-     "publicadoEm": "2026-12-11T21:36:09.000Z",
-     "tipo": "noticia",
-     "numero": {
-      "ok": true,
-      "descricao": "meta Selic vigente na semana da nota",
-      "serie": "selic",
-      "periodo": "2026-12-11",
-      "valorNoticia": 13.75,
-      "valorSerie": 13.75,
-      "nota": "13,75% confere com a série oficial (meta Selic vigente na semana da nota)."
-     }
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Congresso promulga PEC do ajuste fiscal do governo Lula",
-     "tituloMarcado": [
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promulga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PEC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ]
-     ],
-     "trecho": "A projeção do governo é economizar cerca de 78 bilhões de reais por ano a partir de 2027",
-     "link": "https://www.cartacapital.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
-     "publicadoEm": "2026-12-11T21:45:29.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
-     "tituloMarcado": [
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promulga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "emenda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "constitucional",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ]
-     ],
-     "trecho": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, de 2026, que traz uma série de medidas de ajuste fiscal da economia. A sessão foi presidida pelo presidente do Congresso e do Senado…",
-     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
-     "publicadoEm": "2026-12-11T23:08:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
-     "tituloMarcado": [
-      [
-       "Ajuste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promulga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PEC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "trava",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gastos,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Câmara",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "libera",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "financiamento",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "empresas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "campanhas",
-       true
-      ]
-     ],
-     "trecho": "Congresso aprova pacote de ajuste, mas reduz a economia prevista pelo governo Já era madrugada quando os deputados aprovaram o texto do projeto de lei para aumentar a arrecadação. Mudando o que veio do Senado. O texto…",
-     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
-     "publicadoEm": "2026-12-12T00:03:04.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Veja fotos da promulgação do pacote fiscal de Lula no Congresso",
-     "tituloMarcado": [
-      [
-       "Veja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fotos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promulgação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pacote",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Congresso",
-       false
-      ]
-     ],
-     "trecho": "Cerimônia foi realizada no plenário do Senado nesta 6ª feira (11.dez); ministro Bruno Moretti e presidentes das duas Casas participaram do evento",
-     "link": "https://www.poder360.com.br/poder-congresso/veja-fotos-da-promulgacao-do-pacote-fiscal-de-lula-no-congresso/",
-     "publicadoEm": "2026-12-12T00:55:33.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Congresso promulga PEC do ajuste fiscal do governo Lula",
-     "tituloMarcado": [
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promulga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PEC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ]
-     ],
-     "trecho": "Congresso promulgou a PEC do ajuste fiscal apresentada pelo governo Lula para conter gastos.",
-     "link": "https://www.gazetadopovo.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
-     "publicadoEm": "2026-12-12T02:28:16.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
   {
    "id": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-cobrara-valdemar-rejeitar-qualquer-negociacao-lula/",
    "veiculos": 5,
    "primeiro": "2026-12-11T12:10:03.000Z",
-   "ultimo": "2026-12-12T02:36:00.000Z",
+   "ultimo": "2026-12-12T11:23:44.000Z",
    "comuns": [
     "Flávio",
     "Valdemar",
-    "PL",
-    "comando"
+    "PL"
    ],
    "politica": "Lula",
    "materias": [
@@ -1036,7 +266,7 @@
       ],
       [
        "fundação",
-       false
+       true
       ],
       [
        " ",
@@ -1205,101 +435,6 @@
      "numero": null
     },
     {
-     "veiculo": "poder360",
-     "titulo": "Flávio e Eduardo pedem a Valdemar comando de fundação do PL",
-     "tituloMarcado": [
-      [
-       "Flávio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eduardo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pedem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Valdemar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comando",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fundação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PL",
-       false
-      ]
-     ],
-     "trecho": "Encontro nos EUA tenta conter racha interno após atritos entre Eduardo Bolsonaro e Nikolas Ferreira, que divergem sobre rumos do partido",
-     "link": "https://www.poder360.com.br/poder-partidos-politicos/flavio-e-eduardo-pedem-a-valdemar-comando-de-fundacao-do-pl/",
-     "publicadoEm": "2026-12-12T01:40:32.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
      "veiculo": "folha",
      "titulo": "Flávio e Eduardo Bolsonaro encontram Valdemar nos EUA e pedem comando de órgão do PL",
      "tituloMarcado": [
@@ -1337,7 +472,7 @@
       ],
       [
        "encontram",
-       true
+       false
       ],
       [
        " ",
@@ -1377,7 +512,7 @@
       ],
       [
        "pedem",
-       false
+       true
       ],
       [
        " ",
@@ -1425,6 +560,101 @@
      "publicadoEm": "2026-12-12T02:36:00.000Z",
      "tipo": "noticia",
      "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Em encontro com Valdemar, Flávio e Eduardo defendem PL mais ideológico",
+     "tituloMarcado": [
+      [
+       "Em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "encontro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Valdemar,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Flávio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Eduardo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "defendem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PL",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ideológico",
+       true
+      ]
+     ],
+     "trecho": "O presidente do Partido Liberal (PL), Valdemar Costa Neto, se encontrou nos Estados Unidos (EUA) nesta sexta-feira (11) com os irmãos Flávio e Eduardo Bolsonaro, filhos do ex-presidente Jair Bolsonaro, que cumpre prisão…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/12/valdemar-encontra-eduardo-e-flavio-nos-eua-em-meio-a-racha-no-pl.ghtml",
+     "publicadoEm": "2026-12-12T11:23:44.000Z",
+     "tipo": "noticia",
+     "numero": null
     }
    ]
   },
@@ -1432,12 +662,12 @@
    "id": "https://www.cartacapital.com.br/justica/pgr-defende-adiar-fim-da-escala-6x1-stf-marca-julgamento-para-proxima-semana/",
    "veiculos": 5,
    "primeiro": "2026-12-11T22:12:06.000Z",
-   "ultimo": "2026-12-12T00:43:20.000Z",
+   "ultimo": "2026-12-11T23:35:51.000Z",
    "comuns": [
     "escala",
     "PGR",
     "adiar",
-    "fim"
+    "iniciar"
    ],
    "politica": null,
    "materias": [
@@ -1566,7 +796,7 @@
       ],
       [
        "pede",
-       true
+       false
       ],
       [
        " ",
@@ -1660,6 +890,117 @@
      "trecho": "O procurador-geral da República, Paulo Gonet, defendeu nesta sexta-feira (11) o adiamento do início da transição para o fim da escala 6x1, marcado para a próxima quarta-feira (16).",
      "link": "https://www1.folha.uol.com.br/mercado/2026/12/pgr-pede-para-adiar-inicio-da-transicao-para-o-fim-da-escala-6x1-prevista-para-quarta-feira.shtml",
      "publicadoEm": "2026-12-11T22:57:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Gonet vê prazo insuficiente e pede que STF adie início da escala 5×2",
+     "tituloMarcado": [
+      [
+       "Gonet",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vê",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "prazo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "insuficiente",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pede",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "adie",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "início",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escala",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "5×2",
+       false
+      ]
+     ],
+     "trecho": "Procurador-geral da República afirmou que dois meses são insuficientes para a adequação das empresas às novas jornadas de trabalho",
+     "link": "https://www.cnnbrasil.com.br/politica/gonet-ve-prazo-insuficiente-e-pede-que-stf-adie-inicio-da-escala-5x2/",
+     "publicadoEm": "2026-12-11T22:59:19.000Z",
      "tipo": "noticia",
      "numero": null
     },
@@ -1820,13 +1161,28 @@
      "publicadoEm": "2026-12-11T23:35:51.000Z",
      "tipo": "noticia",
      "numero": null
-    },
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/mundo/noticia/2026/12/12/explosoes-em-fabrica-em-belgrado-na-servia.ghtml",
+   "veiculos": 4,
+   "primeiro": "2026-12-12T05:23:23.000Z",
+   "ultimo": "2026-12-12T11:12:30.000Z",
+   "comuns": [
+    "Explosões",
+    "Sérvia",
+    "deixam",
+    "feridos"
+   ],
+   "politica": null,
+   "materias": [
     {
-     "veiculo": "veja",
-     "titulo": "O pedido de Paulo Gonet ao STF às vésperas do fim da escala 6×1",
+     "veiculo": "g1",
+     "titulo": "Explosões em complexo industrial na Sérvia deixam mais de 1.000 feridos; moradores foram evacuados",
      "tituloMarcado": [
       [
-       "O",
+       "Explosões",
        false
       ],
       [
@@ -1834,7 +1190,364 @@
        ""
       ],
       [
-       "pedido",
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "complexo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "industrial",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sérvia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "1.000",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "feridos;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "moradores",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "foram",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "evacuados",
+       true
+      ]
+     ],
+     "trecho": "Explosões em complexo industrial na Sérvia deixam mortos e feridos Mais de 1.000 pessoas ficaram feridas após uma série de explosões em uma fábrica de explosivos perto de Belgrado, capital da Sérvia, neste sábado (12)…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/12/explosoes-em-fabrica-em-belgrado-na-servia.ghtml",
+     "publicadoEm": "2026-12-12T05:23:23.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Explosão em complexo industrial deixa ao menos 700 feridos na Sérvia",
+     "tituloMarcado": [
+      [
+       "Explosão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "complexo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "industrial",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "700",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "feridos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sérvia",
+       false
+      ]
+     ],
+     "trecho": "Autoridades municipais orientaram os moradores de Baric a deixarem o local devido ao risco de explosões secundárias",
+     "link": "https://www.cnnbrasil.com.br/internacional/explosao-em-area-industrial-deixa-feridos-na-servia-dizem-autoridades/",
+     "publicadoEm": "2026-12-12T07:03:53.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "bbc",
+     "titulo": "Explosão de grandes proporções em fábrica deixa mortos e feridos na Sérvia",
+     "tituloMarcado": [
+      [
+       "Explosão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "grandes",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proporções",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fábrica",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "feridos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sérvia",
+       false
+      ]
+     ],
+     "trecho": "Várias pessoas morreram e mais de 700 ficaram feridas após uma explosão em uma fábrica de explosivos perto de Belgrado, informa o ministro do Interior da Sérvia.",
+     "link": "https://www.bbc.com/portuguese/articles/c94gn6z4gpk2o?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-12T10:11:04.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "uol",
+     "titulo": "Explosões em fábrica na Sérvia deixam centenas de feridos e vários mortos",
+     "tituloMarcado": [
+      [
+       "Explosões",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fábrica",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sérvia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "centenas",
        true
       ],
       [
@@ -1850,7 +1563,23 @@
        ""
       ],
       [
-       "Paulo",
+       "feridos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vários",
        true
       ],
       [
@@ -1858,7 +1587,42 @@
        ""
       ],
       [
-       "Gonet",
+       "mortos",
+       false
+      ]
+     ],
+     "trecho": "Pelo menos 700 pessoas ficaram feridas e várias morreram após explosões registradas na madrugada de sábado (12) em uma fábrica de explosivos perto de Belgrado, capital da Sérvia, que provocou danos generalizados e…",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/12/explosoes-em-fabrica-na-servia-deixam-centenas-de-feridos-e-varios-mortos.htm",
+     "publicadoEm": "2026-12-12T11:12:30.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-tenta-tirar-ultima-pedra-do-caminho-para-chegar-a-decisao-mundial.shtml",
+   "veiculos": 4,
+   "primeiro": "2026-12-12T02:00:00.000Z",
+   "ultimo": "2026-12-12T10:00:48.000Z",
+   "comuns": [
+    "Palmeiras"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Palmeiras tenta tirar última pedra do caminho para chegar à decisão mundial",
+     "tituloMarcado": [
+      [
+       "Palmeiras",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tenta",
        true
       ],
       [
@@ -1866,31 +1630,23 @@
        ""
       ],
       [
-       "ao",
-       false
+       "tirar",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "STF",
-       false
+       "última",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "às",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vésperas",
+       "pedra",
        true
       ],
       [
@@ -1906,8 +1662,111 @@
        ""
       ],
       [
-       "fim",
+       "caminho",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chegar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "decisão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mundial",
+       true
+      ]
+     ],
+     "trecho": "Superado o Toluca, do México, o Palmeiras tem mais um obstáculo no caminho para a decisão da Copa Intercontinental. A equipe alviverde encara na tarde de sábado (12) o Mamelodi Sundowns, da África do Sul, no estádio…",
+     "link": "https://www1.folha.uol.com.br/esporte/2026/12/palmeiras-tenta-tirar-ultima-pedra-do-caminho-para-chegar-a-decisao-mundial.shtml",
+     "publicadoEm": "2026-12-12T02:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Palmeiras x Mamelodi tem prorrogação? Veja regra da Copa Intercontinental",
+     "tituloMarcado": [
+      [
+       "Palmeiras",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "x",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mamelodi",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "prorrogação?",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Veja",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "regra",
+       true
       ],
       [
        " ",
@@ -1922,7 +1781,7 @@
        ""
       ],
       [
-       "escala",
+       "Copa",
        false
       ],
       [
@@ -1930,38 +1789,193 @@
        ""
       ],
       [
-       "6×1",
+       "Intercontinental",
        false
       ]
      ],
-     "trecho": "Chefe da PGR enviou parecer sobre o tema ao ministro Flávio Dino",
-     "link": "https://veja.abril.com.br/politica/o-pedido-de-paulo-gonet-ao-stf-as-vesperas-do-fim-da-escala-6x1/",
-     "publicadoEm": "2026-12-12T00:43:20.000Z",
+     "trecho": "Após eliminar o Toluca, clube paulista segue na caminhada em busca do tão sonhado título mundial neste sábado (12)",
+     "link": "https://www.cnnbrasil.com.br/esportes/futebol/futebol-internacional/palmeiras-x-mamelodi-tem-prorrogacao-veja-regra-da-copa-intercontinental/",
+     "publicadoEm": "2026-12-12T09:00:33.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Palmeiras encara mais uma decisão na Copa Intercontinental",
+     "tituloMarcado": [
+      [
+       "Palmeiras",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "encara",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "uma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "decisão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Copa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Intercontinental",
+       false
+      ]
+     ],
+     "trecho": "Verdão encara o Mamelodi Sundowns pela Copa Challenger se passar da fase semifinal encara o PSG, da França.",
+     "link": "https://www.cartacapital.com.br/esporte/palmeiras-encara-mais-uma-decisao-na-copa-intercontinental/",
+     "publicadoEm": "2026-12-12T10:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Palmeiras x Mamelodi Sundowns: onde assistir, horário e escalações",
+     "tituloMarcado": [
+      [
+       "Palmeiras",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "x",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mamelodi",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sundowns:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "onde",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "assistir,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "horário",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escalações",
+       true
+      ]
+     ],
+     "trecho": "Verdão enfrenta campeão africano neste sábado, 12, de olho em uma vaga na decisão contra o PSG",
+     "link": "https://veja.abril.com.br/esporte/palmeiras-x-mamelodi-sundowns-onde-assistir-horario-e-escalacoes/",
+     "publicadoEm": "2026-12-12T10:00:48.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://www.cnnbrasil.com.br/infra/aneel-aprova-tarifa-de-energia-com-precos-diferentes-por-horario/",
-   "veiculos": 5,
-   "primeiro": "2026-12-11T19:55:40.000Z",
-   "ultimo": "2026-12-12T00:30:31.000Z",
+   "id": "https://www.gazetadopovo.com.br/mundo/quem-e-gadi-eisenkot-opositor-de-netanyahu-e-novo-primeiro-ministro-de-israel/",
+   "veiculos": 4,
+   "primeiro": "2026-12-10T20:56:21.000Z",
+   "ultimo": "2026-12-12T07:30:16.000Z",
    "comuns": [
-    "Aneel",
-    "tarifa",
-    "horário",
-    "aprova",
-    "consumo"
+    "Netanyahu",
+    "Israel"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "cnn",
-     "titulo": "Aneel aprova tarifa de energia elétrica com preços diferentes por horário",
+     "veiculo": "gazetadopovo",
+     "titulo": "Quem é Gadi Eisenkot, opositor de Netanyahu e novo primeiro-ministro de Israel",
      "tituloMarcado": [
       [
-       "Aneel",
+       "Quem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
        false
       ],
       [
@@ -1969,7 +1983,31 @@
        ""
       ],
       [
-       "aprova",
+       "Gadi",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Eisenkot,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "opositor",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
       ],
       [
@@ -1977,7 +2015,102 @@
        ""
       ],
       [
-       "tarifa",
+       "Netanyahu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "primeiro-ministro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Israel",
+       false
+      ]
+     ],
+     "trecho": "Ex-comandante das forças israelenses, Gadi Eisenkot perdeu um filho na guerra em Gaza e vai suceder Benjamin Netanyahu no governo.",
+     "link": "https://www.gazetadopovo.com.br/mundo/quem-e-gadi-eisenkot-opositor-de-netanyahu-e-novo-primeiro-ministro-de-israel/",
+     "publicadoEm": "2026-12-10T20:56:21.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "bbc",
+     "titulo": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
+     "tituloMarcado": [
+      [
+       "O",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "brasileiro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "espera",
        false
       ],
       [
@@ -1993,7 +2126,7 @@
        ""
       ],
       [
-       "energia",
+       "Israel",
        false
       ],
       [
@@ -2001,15 +2134,7 @@
        ""
       ],
       [
-       "elétrica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
+       "após",
        false
       ],
       [
@@ -2017,7 +2142,7 @@
        ""
       ],
       [
-       "preços",
+       "queda",
        false
       ],
       [
@@ -2025,15 +2150,7 @@
        ""
       ],
       [
-       "diferentes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
+       "de",
        false
       ],
       [
@@ -2041,16 +2158,650 @@
        ""
       ],
       [
-       "horário",
+       "Netanyahu",
        false
       ]
      ],
-     "trecho": "Tarifa Hora Certa alcançará cerca de 5,8 milhões de imóveis e incentivará o uso nos horários mais baratos; agência flexibiliza a transição para parte dos usuários com geração distribuída até 2045",
-     "link": "https://www.cnnbrasil.com.br/infra/aneel-aprova-tarifa-de-energia-com-precos-diferentes-por-horario/",
-     "publicadoEm": "2026-12-11T19:55:40.000Z",
+     "trecho": "Saída de Benjamin Netanyahu e chegada ao poder de Gadi Eisenkot abrem possibilidade de reaproximação, segundo diplomatas.",
+     "link": "https://www.bbc.com/portuguese/articles/cmgrek8qdjq9o?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-11T16:36:39.000Z",
      "tipo": "noticia",
      "numero": null
     },
+    {
+     "veiculo": "folha",
+     "titulo": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
+     "tituloMarcado": [
+      [
+       "O",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "brasileiro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "espera",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Israel",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "queda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Netanyahu",
+       false
+      ]
+     ],
+     "trecho": "A saída de Binyamin Netanyahu do cargo de primeiro-ministro de Israel e a chegada ao poder de Gadi Eisenkot abriram na avaliação de integrantes da diplomacia brasileira, uma possibilidade de reaproximação entre Brasil e…",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/o-que-o-governo-brasileiro-espera-de-israel-apos-queda-de-netanyahu.shtml",
+     "publicadoEm": "2026-12-12T07:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Netanyahu perde escudo político e pode ter que encarar a Justiça de Israel",
+     "tituloMarcado": [
+      [
+       "Netanyahu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "perde",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escudo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "político",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ter",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "encarar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Justiça",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Israel",
+       false
+      ]
+     ],
+     "trecho": "Benjamin Netanyahu enfrenta três processos na Justiça de Israel e também é acusado de cometer crimes de guerra e contra a humanidade",
+     "link": "https://www.metropoles.com/mundo/netanyahu-perde-escudo-politico-e-pode-ter-que-encarar-a-justica-de-israel",
+     "publicadoEm": "2026-12-12T07:30:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-que-libera-doacoes-de-empresas-a-campanhas/",
+   "veiculos": 4,
+   "primeiro": "2026-12-11T20:55:12.000Z",
+   "ultimo": "2026-12-12T02:28:16.000Z",
+   "comuns": [
+    "Congresso",
+    "promulga",
+    "ajuste",
+    "fiscal",
+    "PEC"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Congresso promulga PEC do ajuste fiscal que libera doações de empresas a campanhas",
+     "tituloMarcado": [
+      [
+       "Congresso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promulga",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PEC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ajuste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "libera",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "doações",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "empresas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "campanhas",
+       false
+      ]
+     ],
+     "trecho": "BRASÍLIA - O Congresso Nacional promulgou nesta sexta-feira, 11, a proposta de emenda à Constituição (PEC) que prevê medidas de contenção de despesas em caso de aumento da dívida pública e restabelece a possibilidade de…",
+     "link": "https://www.estadao.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-que-libera-doacoes-de-empresas-a-campanhas/",
+     "publicadoEm": "2026-12-11T20:55:12.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Congresso promulga emenda constitucional do ajuste fiscal",
+     "tituloMarcado": [
+      [
+       "Congresso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promulga",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "emenda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "constitucional",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ajuste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal",
+       false
+      ]
+     ],
+     "trecho": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, de 2026, que traz uma série de medidas de ajuste fiscal da economia. A sessão foi presidida pelo presidente do Congresso e do Senado…",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-promulga-emenda-do-ajuste-fiscal-0",
+     "publicadoEm": "2026-12-11T23:08:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
+     "tituloMarcado": [
+      [
+       "Ajuste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Congresso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promulga",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PEC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trava",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "gastos,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Câmara",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "libera",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "financiamento",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "empresas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "campanhas",
+       false
+      ]
+     ],
+     "trecho": "Congresso aprova pacote de ajuste, mas reduz a economia prevista pelo governo Já era madrugada quando os deputados aprovaram o texto do projeto de lei para aumentar a arrecadação. Mudando o que veio do Senado. O texto…",
+     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
+     "publicadoEm": "2026-12-12T00:03:04.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Congresso promulga PEC do ajuste fiscal do governo Lula",
+     "tituloMarcado": [
+      [
+       "Congresso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promulga",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PEC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ajuste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       true
+      ]
+     ],
+     "trecho": "Congresso promulgou a PEC do ajuste fiscal apresentada pelo governo Lula para conter gastos.",
+     "link": "https://www.gazetadopovo.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
+     "publicadoEm": "2026-12-12T02:28:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
+   "veiculos": 4,
+   "primeiro": "2026-12-11T21:16:00.000Z",
+   "ultimo": "2026-12-12T00:30:31.000Z",
+   "comuns": [
+    "Aneel",
+    "tarifa",
+    "horário",
+    "aprova",
+    "consumo"
+   ],
+   "politica": null,
+   "materias": [
     {
      "veiculo": "agenciabrasil",
      "titulo": "Aneel aprova tarifa por horário para unidades com alto consumo",
@@ -2192,7 +2943,7 @@
       ],
       [
        "preço",
-       false
+       true
       ],
       [
        " ",
@@ -2446,7 +3197,7 @@
       ],
       [
        "energia",
-       false
+       true
       ],
       [
        " ",
@@ -2498,23 +3249,26 @@
    ]
   },
   {
-   "id": "https://www.estadao.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-que-libera-doacoes-de-empresas-a-campanhas/",
-   "veiculos": 4,
-   "primeiro": "2026-12-11T20:55:12.000Z",
-   "ultimo": "2026-12-12T03:16:09.000Z",
+   "id": "https://www1.folha.uol.com.br/mundo/2026/12/lider-separatista-catalao-carles-puigdemont-retorna-a-espanha-apos-9-anos-exilado.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-12T10:46:00.000Z",
+   "ultimo": "2026-12-12T11:32:32.000Z",
    "comuns": [
-    "empresas",
-    "Congresso",
-    "campanhas"
+    "Líder",
+    "separatista",
+    "catalão",
+    "Espanha",
+    "após",
+    "anos"
    ],
-   "politica": "candidato",
+   "politica": null,
    "materias": [
     {
-     "veiculo": "estadao",
-     "titulo": "Congresso promulga PEC do ajuste fiscal que libera doações de empresas a campanhas",
+     "veiculo": "folha",
+     "titulo": "Líder separatista catalão Carles Puigdemont retorna à Espanha após 9 anos exilado",
      "tituloMarcado": [
       [
-       "Congresso",
+       "Líder",
        false
       ],
       [
@@ -2522,7 +3276,7 @@
        ""
       ],
       [
-       "promulga",
+       "separatista",
        false
       ],
       [
@@ -2530,7 +3284,15 @@
        ""
       ],
       [
-       "PEC",
+       "catalão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Carles",
        true
       ],
       [
@@ -2538,15 +3300,7 @@
        ""
       ],
       [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuste",
+       "Puigdemont",
        true
       ],
       [
@@ -2554,7 +3308,7 @@
        ""
       ],
       [
-       "fiscal",
+       "retorna",
        true
       ],
       [
@@ -2562,7 +3316,7 @@
        ""
       ],
       [
-       "que",
+       "à",
        false
       ],
       [
@@ -2570,70 +3324,54 @@
        ""
       ],
       [
-       "libera",
+       "Espanha",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "9",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "exilado",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "doações",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "empresas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "campanhas",
-       false
       ]
      ],
-     "trecho": "BRASÍLIA - O Congresso Nacional promulgou nesta sexta-feira, 11, a proposta de emenda à Constituição (PEC) que prevê medidas de contenção de despesas em caso de aumento da dívida pública e restabelece a possibilidade de…",
-     "link": "https://www.estadao.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-que-libera-doacoes-de-empresas-a-campanhas/",
-     "publicadoEm": "2026-12-11T20:55:12.000Z",
+     "trecho": "Carles Puigdemont, que liderou a tentativa fracassada de independência da Catalunha em 2017, retornou à Espanha neste sábado (12), após nove anos de exílio, com o objetivo de reconstruir o movimento separatista enquanto…",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/lider-separatista-catalao-carles-puigdemont-retorna-a-espanha-apos-9-anos-exilado.shtml",
+     "publicadoEm": "2026-12-12T10:46:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "folha",
-     "titulo": "Corrupção e rebote sobre gasto são riscos de doação empresarial a campanhas, dizem especialistas",
+     "veiculo": "uol",
+     "titulo": "Líder separatista da Catalunha volta à Espanha após nove anos",
      "tituloMarcado": [
       [
-       "Corrupção",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
+       "Líder",
        false
       ],
       [
@@ -2641,15 +3379,7 @@
        ""
       ],
       [
-       "rebote",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
+       "separatista",
        false
       ],
       [
@@ -2657,31 +3387,7 @@
        ""
       ],
       [
-       "gasto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "são",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "riscos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
+       "da",
        false
       ],
       [
@@ -2689,7 +3395,7 @@
        ""
       ],
       [
-       "doação",
+       "Catalunha",
        false
       ],
       [
@@ -2697,7 +3403,7 @@
        ""
       ],
       [
-       "empresarial",
+       "volta",
        false
       ],
       [
@@ -2705,7 +3411,7 @@
        ""
       ],
       [
-       "a",
+       "à",
        false
       ],
       [
@@ -2713,7 +3419,7 @@
        ""
       ],
       [
-       "campanhas,",
+       "Espanha",
        false
       ],
       [
@@ -2721,7 +3427,7 @@
        ""
       ],
       [
-       "dizem",
+       "após",
        false
       ],
       [
@@ -2729,87 +3435,103 @@
        ""
       ],
       [
-       "especialistas",
-       true
+       "nove",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
       ]
      ],
-     "trecho": "A retomada do financiamento de empresas a campanhas eleitorais, aprovada no Congresso Nacional na PEC (proposta de emenda à Constituição) de ajuste fiscal apresentada pelo governo Lula (PT), pode incentivar a corrupção…",
-     "link": "https://www1.folha.uol.com.br/poder/2026/12/corrupcao-e-rebote-sobre-gasto-sao-riscos-de-doacao-empresarial-a-campanhas-dizem-especialistas.shtml",
-     "publicadoEm": "2026-12-12T02:00:00.000Z",
+     "trecho": "íder separatista da Catalunha volta à Espanha após nove anos - Carles Puigdemont retorna a Barcelona após ser beneficiado por lei de anistia. Ex-presidente regional, que fugiu para a Bélgica apó...",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/deutschewelle/2026/12/12/lider-separatista-da-catalunha-volta-a-espanha-apos-nove-anos.htm",
+     "publicadoEm": "2026-12-12T11:14:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "g1",
-     "titulo": "Candidato vai voltar a receber doação de empresas? Entenda o que muda com medida aprovada pelo Congresso",
+     "titulo": "Líder separatista catalão volta à Espanha nove anos após deixar o país",
      "tituloMarcado": [
       [
-       "Candidato",
+       "Líder",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "separatista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "catalão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "volta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Espanha",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nove",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixar",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "voltar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "receber",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "doação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "empresas?",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Entenda",
-       false
       ],
       [
        " ",
@@ -2824,190 +3546,39 @@
        ""
       ],
       [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "muda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "medida",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprovada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Congresso",
-       false
-      ]
-     ],
-     "trecho": "Câmara durante votação da PEC do ajuste fiscal Bruno Spada/Câmara dos Deputados A Câmara dos Deputados aprovou, nesta sexta-feira (11), a volta do financiamento empresarial em campanhas eleitorais no contexto da votação…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/12/candidato-vai-voltar-a-receber-doacao-de-empresas-entenda-o-que-muda-com-medida-aprovada-pelo-congresso.ghtml",
-     "publicadoEm": "2026-12-12T03:00:00.000Z",
-     "tipo": "noticia",
-     "numero": {
-      "ok": false,
-      "descricao": "IPCA de set/2015",
-      "valorNoticia": 30,
-      "candidatos": [
-       {
-        "serie": "ipcaMes",
-        "periodo": "2015-09",
-        "valor": 0.54
-       },
-       {
-        "serie": "ipca12m",
-        "periodo": "2015-09",
-        "valor": 9.49
-       }
-      ],
-      "nota": "O número citado não foi encontrado na série oficial (IPCA de set/2015). Pode se referir a outro recorte; recomendamos ler a fonte."
-     }
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Congresso promulga retorno de doações empresariais para campanhas eleitorais",
-     "tituloMarcado": [
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promulga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "retorno",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "doações",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "empresariais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "campanhas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "eleitorais",
+       "país",
        true
       ]
      ],
-     "trecho": "O Congresso promulgou a volta das doações de empresas nas eleições. Entenda a articulação política e o impacto no financiamento das campanhas eleitorais.",
-     "link": "https://www.gazetadopovo.com.br/republica/congresso-promulga-retorno-de-doacoes-empresariais-para-campanhas-eleitorais/",
-     "publicadoEm": "2026-12-12T03:16:09.000Z",
+     "trecho": "Líder separatista catalão, Carles Puigdemont, olha pela janela durante um voo para a Espanha no sábado, 12 de dezembro de 2026, retornando após nove anos de exílio voluntário. AP/Emilio Morenatti Carles Puigdemont, que…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/12/lider-separatista-catalao-volta-a-espanha-nove-anos-apos-deixar-o-pais.ghtml",
+     "publicadoEm": "2026-12-12T11:32:32.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/julgamento-sobre-prisao-de-augusto-lima-e-cancelado-apos-devolucao-de-relatoria-para-mendonca/",
-   "veiculos": 4,
-   "primeiro": "2026-12-11T20:13:00.000Z",
-   "ultimo": "2026-12-12T00:19:16.000Z",
+   "id": "https://www.gazetadopovo.com.br/republica/ciro-nogueira-assume-secretaria-em-teresina-apos-primeira-derrota-eleitoral-em-26-anos/",
+   "veiculos": 3,
+   "primeiro": "2026-12-11T13:14:43.000Z",
+   "ultimo": "2026-12-12T11:15:00.000Z",
    "comuns": [
-    "Augusto",
-    "Lima",
-    "Ex-sócio",
-    "Vorcaro",
-    "internado"
+    "Ciro",
+    "Nogueira",
+    "assume",
+    "secretaria",
+    "Teresina",
+    "antecipa"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "estadao",
-     "titulo": "Julgamento sobre prisão de Augusto Lima é cancelado após devolução de relatoria para Mendonça",
+     "veiculo": "gazetadopovo",
+     "titulo": "Ciro Nogueira assume secretaria em Teresina após primeira derrota eleitoral em 26 anos",
      "tituloMarcado": [
       [
-       "Julgamento",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
+       "Ciro",
        false
       ],
       [
@@ -3015,15 +3586,7 @@
        ""
       ],
       [
-       "prisão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
+       "Nogueira",
        false
       ],
       [
@@ -3031,7 +3594,7 @@
        ""
       ],
       [
-       "Augusto",
+       "assume",
        false
       ],
       [
@@ -3039,134 +3602,7 @@
        ""
       ],
       [
-       "Lima",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cancelado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "devolução",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "relatoria",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mendonça",
-       true
-      ]
-     ],
-     "trecho": "BRASÍLIA - O julgamento sobre a manutenção da prisão preventiva do ex-sócio do Banco Master Augusto Ferreira Lima, que estava marcado para esta sexta-feira, 11, no plenário virtual do Supremo Tribunal Federal (STF), foi…",
-     "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/julgamento-sobre-prisao-de-augusto-lima-e-cancelado-apos-devolucao-de-relatoria-para-mendonca/",
-     "publicadoEm": "2026-12-11T20:13:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Ex-sócio de Vorcaro, Augusto Lima é internado em Brasília após mal-estar",
-     "tituloMarcado": [
-      [
-       "Ex-sócio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Vorcaro,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Augusto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lima",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "internado",
+       "secretaria",
        false
       ],
       [
@@ -3182,7 +3618,7 @@
        ""
       ],
       [
-       "Brasília",
+       "Teresina",
        false
       ],
       [
@@ -3191,6 +3627,38 @@
       ],
       [
        "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "primeira",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "derrota",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "eleitoral",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
        false
       ],
       [
@@ -3198,22 +3666,30 @@
        ""
       ],
       [
-       "mal-estar",
+       "26",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
        true
       ]
      ],
-     "trecho": "Empresário está preso preventiva na Papudinha desde 28 de novembro; STF analisaria prisão nesta sexta (11), mas caso foi adiado após troca de relatoria do Master",
-     "link": "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-internado-em-brasilia-apos-mal-estar/",
-     "publicadoEm": "2026-12-11T23:32:50.000Z",
+     "trecho": "Parlamentar tem a mãe como primeira suplente, que cedeu oportunidade para ex-prefeito.",
+     "link": "https://www.gazetadopovo.com.br/republica/ciro-nogueira-assume-secretaria-em-teresina-apos-primeira-derrota-eleitoral-em-26-anos/",
+     "publicadoEm": "2026-12-11T13:14:43.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "cartacapital",
-     "titulo": "Augusto Lima, ex-sócio de Vorcaro, passa mal na Papudinha e é internado",
+     "veiculo": "estadao",
+     "titulo": "Ciro Nogueira antecipa saída do Senado para assumir secretaria na Prefeitura de Teresina",
      "tituloMarcado": [
       [
-       "Augusto",
+       "Ciro",
        false
       ],
       [
@@ -3221,7 +3697,7 @@
        ""
       ],
       [
-       "Lima,",
+       "Nogueira",
        false
       ],
       [
@@ -3229,7 +3705,7 @@
        ""
       ],
       [
-       "ex-sócio",
+       "antecipa",
        false
       ],
       [
@@ -3237,7 +3713,7 @@
        ""
       ],
       [
-       "de",
+       "saída",
        false
       ],
       [
@@ -3245,7 +3721,7 @@
        ""
       ],
       [
-       "Vorcaro,",
+       "do",
        false
       ],
       [
@@ -3253,16 +3729,32 @@
        ""
       ],
       [
-       "passa",
-       true
+       "Senado",
+       false
       ],
       [
        " ",
        ""
       ],
       [
-       "mal",
-       true
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "assumir",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "secretaria",
+       false
       ],
       [
        " ",
@@ -3277,46 +3769,7 @@
        ""
       ],
       [
-       "Papudinha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "internado",
-       false
-      ]
-     ],
-     "trecho": "Segundo boletim médico divulgado pelo hospital, ele foi diagnosticado com epilepsia",
-     "link": "https://www.cartacapital.com.br/politica/augusto-lima-ex-socio-de-vorcaro-passa-mal-na-papudinha-e-e-internado/",
-     "publicadoEm": "2026-12-12T00:03:02.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Ex-sócio de Vorcaro, Augusto Lima é internado em Brasília",
-     "tituloMarcado": [
-      [
-       "Ex-sócio",
+       "Prefeitura",
        false
       ],
       [
@@ -3332,85 +3785,166 @@
        ""
       ],
       [
-       "Vorcaro,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Augusto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lima",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "internado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Brasília",
+       "Teresina",
        false
       ]
      ],
-     "trecho": "Lima está detido desde 28 de novembro; STF julgaria nesta 6ª feira (11.dez) a manutenção de sua prisão preventiva, mas o julgamento foi cancelado após caso voltar a André Mendonça",
-     "link": "https://www.poder360.com.br/poder-justica/ex-socio-de-vorcaro-augusto-lima-e-internado-em-brasilia/",
-     "publicadoEm": "2026-12-12T00:19:16.000Z",
+     "trecho": "Após não conquistar a reeleição em outubro, o senador Ciro Nogueira (PP-PI) vai assumir a Secretaria Municipal de Articulação Institucional de Teresina (PI). O ato foi publicado nesta quinta-feira, 10, assinado pelo…",
+     "link": "https://www.estadao.com.br/politica/ciro-nogueira-antecipa-saida-senado-secretaria-prefeitura-teresina-nprp/",
+     "publicadoEm": "2026-12-12T01:04:50.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "uol",
+     "titulo": "Ciro Nogueira antecipa saída do Senado para assumir Secretaria na prefeitura de Teresina",
+     "tituloMarcado": [
+      [
+       "Ciro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Nogueira",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "antecipa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "saída",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Senado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "assumir",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Secretaria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "prefeitura",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Teresina",
+       false
+      ]
+     ],
+     "trecho": "Após não conquistar a reeleição em outubro, o senador Ciro Nogueira (PP-PI) vai assumir a Secretaria Municipal de Articulação Institucional de Teresina (PI). O ato foi publicado nesta quinta-feira, 10, assinado pelo…",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/12/ciro-nogueira-antecipa-saida-do-senado-para-assumir-secretaria-na-prefeitura-de-teresina.htm",
+     "publicadoEm": "2026-12-12T11:15:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
-   "veiculos": 4,
-   "primeiro": "2026-12-11T17:23:08.000Z",
-   "ultimo": "2026-12-11T22:30:00.000Z",
+   "id": "https://www1.folha.uol.com.br/cotidiano/2026/12/rio-de-janeiro-tera-controle-de-acesso-as-praias-com-revista-de-banhistas-a-partir-deste-domingo.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-12T00:25:00.000Z",
+   "ultimo": "2026-12-12T11:12:47.000Z",
    "comuns": [
-    "folgas",
-    "escala",
-    "regras",
-    "compensar"
+    "Rio",
+    "terá",
+    "acesso",
+    "praias",
+    "controle",
+    "revista"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "g1",
-     "titulo": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
+     "veiculo": "folha",
+     "titulo": "Rio de Janeiro terá controle de acesso às praias com revista de banhistas a partir deste domingo",
      "tituloMarcado": [
       [
-       "Fim",
+       "Rio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Janeiro",
        true
       ],
       [
@@ -3418,7 +3952,7 @@
        ""
       ],
       [
-       "da",
+       "terá",
        false
       ],
       [
@@ -3426,7 +3960,7 @@
        ""
       ],
       [
-       "escala",
+       "controle",
        false
       ],
       [
@@ -3434,15 +3968,7 @@
        ""
       ],
       [
-       "6x1:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "portaria",
+       "de",
        false
       ],
       [
@@ -3450,198 +3976,8 @@
        ""
       ],
       [
-       "define",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "regras",
+       "acesso",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "manter",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "salários",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "compensar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "folgas",
-       false
-      ]
-     ],
-     "trecho": "Fim da escala 6x1: como empresas antecipam mudanças na jornada de trabalho. Reprodução/EPTV O Ministério do Trabalho e Emprego (MTE) publicou nesta sexta-feira (11) uma portaria que muda regras sobre o descanso semanal…",
-     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
-     "publicadoEm": "2026-12-11T17:23:08.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Governo altera novamente regras da 5×2 para manter salários e compensar folgas",
-     "tituloMarcado": [
-      [
-       "Governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "altera",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novamente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "regras",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "5×2",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "manter",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "salários",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "compensar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "folgas",
-       false
-      ]
-     ],
-     "trecho": "Nova portaria muda regras de pagamento para trabalhadores remunerados por produção e permite acordos coletivos para compensação de dias de descanso.",
-     "link": "https://www.gazetadopovo.com.br/economia/governo-altera-novamente-regras-5x2-manter-salarios-compensar-folgas/",
-     "publicadoEm": "2026-12-11T18:59:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Governo amplia exceções às regras de concessão de folgas na escala 5×2",
-     "tituloMarcado": [
-      [
-       "Governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "amplia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "exceções",
-       true
       ],
       [
        " ",
@@ -3656,7 +3992,23 @@
        ""
       ],
       [
-       "regras",
+       "praias",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "revista",
        false
       ],
       [
@@ -3672,111 +4024,8 @@
        ""
       ],
       [
-       "concessão",
+       "banhistas",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "folgas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escala",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "5×2",
-       false
-      ]
-     ],
-     "trecho": "Nova portaria do Ministério do Trabalho permite que mais categorias profissionais negociem a compensação de descansos semanais durante período de transição",
-     "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-amplia-excecoes-as-regras-de-concessao-de-folgas-na-escala-5x2/",
-     "publicadoEm": "2026-12-11T20:52:52.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
-     "tituloMarcado": [
-      [
-       "Escala",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "5x2:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "portaria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estende",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "compensação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "folgas",
-       false
       ],
       [
        " ",
@@ -3791,7 +4040,7 @@
        ""
       ],
       [
-       "mais",
+       "partir",
        false
       ],
       [
@@ -3799,157 +4048,30 @@
        ""
       ],
       [
-       "categorias",
-       true
+       "deste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "domingo",
+       false
       ]
      ],
-     "trecho": "A cinco dias do fim da escala 6x1, o Ministério do Trabalho e Emprego (MTE) publicou nesta sexta-feira (11) a Portaria 2.184/2026, que altera as regras de implementação da escala 5 por 2, prevista para substituir…",
-     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
-     "publicadoEm": "2026-12-11T22:30:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/casos-graves-de-covid-aumentam-em-dez-estados-e-no-df-aponta-fiocruz.shtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-11T23:37:00.000Z",
-   "ultimo": "2026-12-12T05:00:47.000Z",
-   "comuns": [
-    "Covid",
-    "Casos",
-    "estados",
-    "DF",
-    "alta"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "Casos graves de Covid aumentam em dez estados e no DF, aponta Fiocruz",
-     "tituloMarcado": [
-      [
-       "Casos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "graves",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Covid",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aumentam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dez",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estados",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "DF,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aponta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fiocruz",
-       true
-      ]
-     ],
-     "trecho": "Os casos de síndrome respiratória aguda grave (Srag) associados à Covid-19 estão em alta no Brasil.",
-     "link": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/casos-graves-de-covid-aumentam-em-dez-estados-e-no-df-aponta-fiocruz.shtml",
-     "publicadoEm": "2026-12-11T23:37:00.000Z",
+     "trecho": "A Prefeitura do Rio de Janeiro vai instalar gradis e fazer revistas de banhistas com detectores de metais em pontos de acesso às praias da cidade a partir deste domingo (13).",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/rio-de-janeiro-tera-controle-de-acesso-as-praias-com-revista-de-banhistas-a-partir-deste-domingo.shtml",
+     "publicadoEm": "2026-12-12T00:25:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "poder360",
-     "titulo": "DF e mais 3 Estados entram em alerta por alta em casos de covid",
+     "veiculo": "g1",
+     "titulo": "Praia mais visitada por turistas estrangeiros no Rio, Copacabana lidera registros de roubos e furtos na orla, que terá controle de acesso",
      "tituloMarcado": [
       [
-       "DF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
+       "Praia",
        false
       ],
       [
@@ -3965,39 +4087,7 @@
        ""
       ],
       [
-       "3",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Estados",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entram",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
+       "visitada",
        true
       ],
       [
@@ -4013,7 +4103,302 @@
        ""
       ],
       [
-       "alta",
+       "turistas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estrangeiros",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Copacabana",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lidera",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "registros",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "roubos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "furtos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "orla,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "controle",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acesso",
+       false
+      ]
+     ],
+     "trecho": "Rio anuncia operação de combate a furtos e roubos na orla da cidade As praias mais visitadas por turistas estrangeiros no Rio de Janeiro estão entre as que terão controle de acesso e revistas durante o verão, conforme…",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/12/numeros-crimes-zona-sul-prefeitura.ghtml",
+     "publicadoEm": "2026-12-12T08:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Rio terá revista nos acesso às praias por 60 dias a partir deste domingo",
+     "tituloMarcado": [
+      [
+       "Rio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "revista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acesso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "às",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "praias",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "60",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dias",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "partir",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "domingo",
+       false
+      ]
+     ],
+     "trecho": "Prefeitura do RJ diz que a Operação Tolerância Zero contra o crime será iniciada nesse domingo (13/12)",
+     "link": "https://www.metropoles.com/brasil/rio-tera-revista-nos-acesso-as-praias-por-60-dias-a-partir-deste-domingo",
+     "publicadoEm": "2026-12-12T11:12:47.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/12/violentas-explosoes-em-fabrica-na-servia-deixam-mortos-e-cerca-de-700-feridos.htm",
+   "veiculos": 3,
+   "primeiro": "2026-12-12T10:58:11.000Z",
+   "ultimo": "2026-12-12T11:05:00.000Z",
+   "comuns": [
+    "explosões",
+    "fábrica",
+    "Sérvia",
+    "deixam",
+    "mortos",
+    "700"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "uol",
+     "titulo": "Violentas explosões em fábrica na Sérvia deixam mortos e cerca de 700 feridos",
+     "tituloMarcado": [
+      [
+       "Violentas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "explosões",
        false
       ],
       [
@@ -4029,7 +4414,7 @@
        ""
       ],
       [
-       "casos",
+       "fábrica",
        false
       ],
       [
@@ -4037,7 +4422,7 @@
        ""
       ],
       [
-       "de",
+       "na",
        false
       ],
       [
@@ -4045,38 +4430,7 @@
        ""
       ],
       [
-       "covid",
-       false
-      ]
-     ],
-     "trecho": "A incidência de casos graves de covid-19 é maior entre crianças menores de 2 anos e a mortalidade é mais elevada entre os idosos",
-     "link": "https://www.poder360.com.br/poder-saude/df-e-mais-3-estados-entram-em-alerta-por-alta-em-casos-de-covid/",
-     "publicadoEm": "2026-12-12T01:31:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Infectologistas afirmam que alta da Covid não pede pânico, mas atenção",
-     "tituloMarcado": [
-      [
-       "Infectologistas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "afirmam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
+       "Sérvia",
        false
       ],
       [
@@ -4084,7 +4438,7 @@
        ""
       ],
       [
-       "alta",
+       "deixam",
        false
       ],
       [
@@ -4092,168 +4446,8 @@
        ""
       ],
       [
-       "da",
+       "mortos",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Covid",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pânico,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atenção",
-       true
-      ]
-     ],
-     "trecho": "Especialistas explicam que alta nos casos é esperada e ocorre devido ao escape vacinal do vírus da Covid-19 e a uma menor taxa de vacinação",
-     "link": "https://www.metropoles.com/saude/infectologistas-afirmam-que-alta-da-covid-nao-pede-panico-mas-atencao",
-     "publicadoEm": "2026-12-12T05:00:47.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/economia/apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-agro/",
-   "veiculos": 3,
-   "primeiro": "2026-12-11T03:56:09.000Z",
-   "ultimo": "2026-12-12T04:36:30.000Z",
-   "comuns": [
-    "Senado",
-    "aprova",
-    "projeto",
-    "EUA",
-    "lei",
-    "evita"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Após mudanças do Senado, Câmara aprova projeto que taxa big techs e títulos do agro",
-     "tituloMarcado": [
-      [
-       "Após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mudanças",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Senado,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Câmara",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "projeto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "taxa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "big",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "techs",
-       true
       ],
       [
        " ",
@@ -4268,70 +4462,7 @@
        ""
       ],
       [
-       "títulos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "agro",
-       true
-      ]
-     ],
-     "trecho": "Câmara aprova emendas do Senado ao projeto de lei do ajuste fiscal e texto segue para sanção de Lula.",
-     "link": "https://www.gazetadopovo.com.br/economia/apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-agro/",
-     "publicadoEm": "2026-12-11T03:56:09.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "uol",
-     "titulo": "Senado dos EUA aprova lei de financiamento e evita paralisação do governo",
-     "tituloMarcado": [
-      [
-       "Senado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lei",
+       "cerca",
        false
       ],
       [
@@ -4347,8 +4478,87 @@
        ""
       ],
       [
-       "financiamento",
-       true
+       "700",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "feridos",
+       false
+      ]
+     ],
+     "trecho": "árias explosões de grande intensidade ocorreram na madrugada deste sábado (12) em uma fábrica de explosivos localizada a cerca de 30 quilômetros de Belgrado, capital sérvia. Cerca de 700 feridos fora...",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/rfi/2026/12/12/violentas-explosoes-em-fabrica-na-servia-deixam-mortos-e-cerca-de-700-feridos.htm",
+     "publicadoEm": "2026-12-12T10:58:11.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Violentas explosões em fábrica na Sérvia deixam mortos e cerca de 700 feridos",
+     "tituloMarcado": [
+      [
+       "Violentas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "explosões",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fábrica",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sérvia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortos",
+       false
       ],
       [
        " ",
@@ -4363,78 +4573,7 @@
        ""
       ],
       [
-       "evita",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "paralisação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ]
-     ],
-     "trecho": "O Senado dos EUA aprovou na noite desta sexta-feira (11) um projeto de lei provisório para evitar a paralisação do governo federal.",
-     "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/12/senado-dos-eua-aprova-verba-e-evita-paralisacao-apos-pressao-de-trump.ghtm",
-     "publicadoEm": "2026-12-12T03:05:56.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Senado dos EUA aprova projeto de lei para evitar paralisação do governo",
-     "tituloMarcado": [
-      [
-       "Senado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "projeto",
+       "cerca",
        false
       ],
       [
@@ -4450,7 +4589,7 @@
        ""
       ],
       [
-       "lei",
+       "700",
        false
       ],
       [
@@ -4458,45 +4597,132 @@
        ""
       ],
       [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "evitar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "paralisação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
+       "feridos",
        false
       ]
      ],
-     "trecho": "Proposta aprovada na Câmara dos Representantes, que estende financiamento para agências federais até 19 de março, segue agora para sanção do presidente Donald Trump",
-     "link": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-aprova-projeto-de-lei-para-evitar-paralisacao-do-governo/",
-     "publicadoEm": "2026-12-12T04:36:30.000Z",
+     "trecho": "Várias explosões de grande intensidade ocorreram na madrugada deste sábado (12) em uma fábrica de explosivos localizada a cerca de 30 quilômetros de Belgrado, capital sérvia. Cerca de 700 feridos foram atendidos pelos…",
+     "link": "https://www.cartacapital.com.br/agencia/violentas-explosoes-em-fabrica-na-servia-deixam-mortos-e-cerca-de-700-feridos/",
+     "publicadoEm": "2026-12-12T10:58:11.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Explosão em fábrica de explosivos na Sérvia deixa mortos e fere ao menos 700",
+     "tituloMarcado": [
+      [
+       "Explosão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fábrica",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "explosivos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sérvia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fere",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "700",
+       false
+      ]
+     ],
+     "trecho": "Uma explosão em uma fábrica de explosivos atingiu um subúrbio de Belgrado, capital da Sérvia, na madrugada deste sábado (12), ferindo cerca de 700 pessoas, matando um número ainda desconhecido de outras e causando danos…",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/explosao-em-fabrica-de-explosivos-na-servia-deixa-mortos-e-fere-ao-menos-700.shtml",
+     "publicadoEm": "2026-12-12T11:05:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -4506,13 +4732,13 @@
    "id": "https://www.estadao.com.br/brasil/resgatados-desaparecidos-apos-sumico-de-pesqueiro-no-litoral-do-rs/",
    "veiculos": 3,
    "primeiro": "2026-12-11T12:40:37.000Z",
-   "ultimo": "2026-12-12T03:00:00.000Z",
+   "ultimo": "2026-12-12T10:49:06.000Z",
    "comuns": [
     "15",
     "desaparecidos",
     "RS",
-    "Buscas",
-    "barco"
+    "seguem",
+    "após"
    ],
    "politica": null,
    "materias": [
@@ -4562,7 +4788,7 @@
       ],
       [
        "seguem",
-       true
+       false
       ],
       [
        " ",
@@ -4578,7 +4804,7 @@
       ],
       [
        "após",
-       true
+       false
       ],
       [
        " ",
@@ -4649,7 +4875,7 @@
      "tituloMarcado": [
       [
        "Buscas",
-       false
+       true
       ],
       [
        " ",
@@ -4689,7 +4915,7 @@
       ],
       [
        "barco",
-       false
+       true
       ],
       [
        " ",
@@ -4732,10 +4958,18 @@
     },
     {
      "veiculo": "g1",
-     "titulo": "Barco que naufragou no RS tinha 53 anos e navegava há 27 dias; Marinha busca por 15 desaparecidos",
+     "titulo": "Sobrevivente de naufrágio no RS infartou e passa por hemodiálise após rabdomiólise grave; outros 4 seguem internados e 15 estão desaparecidos",
      "tituloMarcado": [
       [
-       "Barco",
+       "Sobrevivente",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
       ],
       [
@@ -4743,15 +4977,7 @@
        ""
       ],
       [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "naufragou",
+       "naufrágio",
        true
       ],
       [
@@ -4775,23 +5001,7 @@
        ""
       ],
       [
-       "tinha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "53",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
+       "infartou",
        true
       ],
       [
@@ -4807,48 +5017,8 @@
        ""
       ],
       [
-       "navegava",
+       "passa",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "há",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "27",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dias;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Marinha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "busca",
-       false
       ],
       [
        " ",
@@ -4856,6 +5026,78 @@
       ],
       [
        "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "hemodiálise",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rabdomiólise",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "grave;",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "outros",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "4",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "seguem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "internados",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
        false
       ],
       [
@@ -4871,53 +5113,47 @@
        ""
       ],
       [
+       "estão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
        "desaparecidos",
        false
       ]
      ],
-     "trecho": "Sobreviventes de barco que sumiu no RS ficam 36 horas à deriva; 15 seguem desaparecidos O barco pesqueiro Alalunga V, que naufragou no Litoral Norte do Rio Grande do Sul, havia partido de Itajaí, em Santa Catarina, no…",
-     "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/barco-naufragou-rs-navegava-marinha-busca-desaparecidos.ghtml",
-     "publicadoEm": "2026-12-12T03:00:00.000Z",
+     "trecho": "VÍDEO mostra momento após o resgate de tripulantes que ficaram à deriva no mar do RS Um dos sobreviventes do naufrágio de um barco pesqueiro no Litoral Norte do Rio Grande do Sul, que sofreu um infarto após o resgate…",
+     "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/sobrevivente-naufragio-estado-saude.ghtml",
+     "publicadoEm": "2026-12-12T10:49:06.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://veja.abril.com.br/cultura/tenho-certeza-de-que-estou-do-lado-certo-marina-ruy-barbosa-sobre-apoio-a-lula/",
+   "id": "https://g1.globo.com/ciencia/noticia/2026/12/12/indigenas-faziam-paes-e-os-enterravam-na-amazonia-ha-800-anos-revela-estudo.ghtml",
    "veiculos": 3,
-   "primeiro": "2026-12-11T22:26:40.000Z",
-   "ultimo": "2026-12-12T01:52:46.000Z",
+   "primeiro": "2026-12-12T07:00:00.000Z",
+   "ultimo": "2026-12-12T09:44:09.000Z",
    "comuns": [
-    "Barbosa",
-    "Marina",
-    "Ruy",
-    "medalha"
+    "pães",
+    "Amazônia",
+    "800",
+    "anos",
+    "Indígenas",
+    "faziam"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "veja",
-     "titulo": "‘Tenho certeza de que estou do lado certo’: Marina Ruy Barbosa sobre apoio a Lula",
+     "veiculo": "g1",
+     "titulo": "Indígenas faziam pães e os enterravam na Amazônia há 800 anos, revela estudo",
      "tituloMarcado": [
       [
-       "‘Tenho",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "certeza",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
+       "Indígenas",
        false
       ],
       [
@@ -4925,7 +5161,7 @@
        ""
       ],
       [
-       "que",
+       "faziam",
        false
       ],
       [
@@ -4933,7 +5169,301 @@
        ""
       ],
       [
-       "estou",
+       "pães",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "enterravam",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Amazônia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "há",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "800",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "revela",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estudo",
+       false
+      ]
+     ],
+     "trecho": "Os pesquisadores Laura Furquim e Gilton Mendes dos Santos, com o Pão 12. Anteriormente identificado como fungo, esse pão está no Instituto Nacional de Pesquisas da Amazônia (Inpa), que autorizou a amostragem Geraldo…",
+     "link": "https://g1.globo.com/ciencia/noticia/2026/12/12/indigenas-faziam-paes-e-os-enterravam-na-amazonia-ha-800-anos-revela-estudo.ghtml",
+     "publicadoEm": "2026-12-12T07:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Arqueólogos identificam pães amazônicos com até 800 anos",
+     "tituloMarcado": [
+      [
+       "Arqueólogos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "identificam",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pães",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "amazônicos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "800",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ]
+     ],
+     "trecho": "Arqueólogos estão começando a desvendar uma tradição complexa e ainda misteriosa de produção de pães que já existia na Amazônia séculos antes da chegada dos europeus. Ao que tudo indica, trata-se de uma tradição…",
+     "link": "https://www1.folha.uol.com.br/ciencia/2026/12/arqueologos-identificam-paes-amazonicos-com-ate-800-anos.shtml",
+     "publicadoEm": "2026-12-12T09:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Indígenas amazônicos faziam pães há 800 anos, mostra estudo",
+     "tituloMarcado": [
+      [
+       "Indígenas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "amazônicos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "faziam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pães",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "há",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "800",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mostra",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estudo",
+       false
+      ]
+     ],
+     "trecho": "Trabalho indica que a panificação não foi uma inovação exclusiva das sociedades agrícolas do Oriente Médio ou da bacia do Mediterrâneo",
+     "link": "https://www.metropoles.com/ciencia/indigenas-amazonicos-faziam-paes-ha-800-anos-mostra-estudo",
+     "publicadoEm": "2026-12-12T09:44:09.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.metropoles.com/brasil/temporais-devem-atingir-5-estados-do-pais-durante-o-fim-de-semana",
+   "veiculos": 3,
+   "primeiro": "2026-12-12T07:30:39.000Z",
+   "ultimo": "2026-12-12T08:00:00.000Z",
+   "comuns": [
+    "fim",
+    "semana",
+    "Temporais",
+    "devem",
+    "chuva",
+    "cidades"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "metropoles",
+     "titulo": "Temporais devem atingir 5 estados do país durante o fim de semana",
+     "tituloMarcado": [
+      [
+       "Temporais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "devem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atingir",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "5",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estados",
        true
       ],
       [
@@ -4949,7 +5479,7 @@
        ""
       ],
       [
-       "lado",
+       "país",
        true
       ],
       [
@@ -4957,7 +5487,7 @@
        ""
       ],
       [
-       "certo’:",
+       "durante",
        true
       ],
       [
@@ -4965,7 +5495,7 @@
        ""
       ],
       [
-       "Marina",
+       "o",
        false
       ],
       [
@@ -4973,7 +5503,7 @@
        ""
       ],
       [
-       "Ruy",
+       "fim",
        false
       ],
       [
@@ -4981,7 +5511,7 @@
        ""
       ],
       [
-       "Barbosa",
+       "de",
        false
       ],
       [
@@ -4989,16 +5519,143 @@
        ""
       ],
       [
-       "sobre",
+       "semana",
        false
-      ],
+      ]
+     ],
+     "trecho": "Avisos do Inmet indicam risco de temporais, granizo e rajadas de vento; instabilidade deve persistir durante o fim de semana",
+     "link": "https://www.metropoles.com/brasil/temporais-devem-atingir-5-estados-do-pais-durante-o-fim-de-semana",
+     "publicadoEm": "2026-12-12T07:30:39.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Calor e chuva devem marcar o fim de semana nas cidades do Vale e região; veja a previsão do tempo",
+     "tituloMarcado": [
       [
-       " ",
-       ""
-      ],
-      [
-       "apoio",
+       "Calor",
        true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chuva",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "devem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "marcar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fim",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "semana",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cidades",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Vale",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "região;",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "veja",
+       false
       ],
       [
        " ",
@@ -5013,449 +5670,7 @@
        ""
       ],
       [
-       "Lula",
-       true
-      ]
-     ],
-     "trecho": "Atriz discursou ao receber Medalha Rui Barbosa nesta sexta-feira, 11",
-     "link": "https://veja.abril.com.br/cultura/tenho-certeza-de-que-estou-do-lado-certo-marina-ruy-barbosa-sobre-apoio-a-lula/",
-     "publicadoEm": "2026-12-11T22:26:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Marina Ruy Barbosa recebe medalha que leva o nome de seu tataravô",
-     "tituloMarcado": [
-      [
-       "Marina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ruy",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Barbosa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recebe",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "medalha",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "leva",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nome",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "seu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tataravô",
-       true
-      ]
-     ],
-     "trecho": "Marina Ruy Barbosa, 31, recebeu nesta sexta-feira (11) a Medalha Rui Barbosa, a mais alta honraria concedida pela fundação que leva o nome de seu tataravô. A cerimônia contou com a presença da ministra da Cultura…",
-     "link": "https://f5.folha.uol.com.br/celebridades/2026/12/marina-ruy-barbosa-recebe-medalha-que-leva-o-nome-de-seu-tataravo.shtml",
-     "publicadoEm": "2026-12-12T01:49:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Janones é homenageado com Medalha Rui Barbosa",
-     "tituloMarcado": [
-      [
-       "Janones",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "homenageado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Medalha",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rui",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Barbosa",
-       false
-      ]
-     ],
-     "trecho": "Janones coordenou o canal de WhatsApp “Exército do Lula”, responsável pela mobilização digital da campanha do petista.",
-     "link": "https://www.gazetadopovo.com.br/republica/janones-e-homenageado-com-medalha-rui-barbosa/",
-     "publicadoEm": "2026-12-12T01:52:46.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/mundo/quem-e-gadi-eisenkot-opositor-de-netanyahu-e-novo-primeiro-ministro-de-israel/",
-   "veiculos": 3,
-   "primeiro": "2026-12-10T20:56:21.000Z",
-   "ultimo": "2026-12-12T01:38:40.000Z",
-   "comuns": [
-    "Israel",
-    "Eisenkot",
-    "Netanyahu",
-    "brasileiro"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Quem é Gadi Eisenkot, opositor de Netanyahu e novo primeiro-ministro de Israel",
-     "tituloMarcado": [
-      [
-       "Quem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gadi",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eisenkot,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "opositor",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Netanyahu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "primeiro-ministro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Israel",
-       false
-      ]
-     ],
-     "trecho": "Ex-comandante das forças israelenses, Gadi Eisenkot perdeu um filho na guerra em Gaza e vai suceder Benjamin Netanyahu no governo.",
-     "link": "https://www.gazetadopovo.com.br/mundo/quem-e-gadi-eisenkot-opositor-de-netanyahu-e-novo-primeiro-ministro-de-israel/",
-     "publicadoEm": "2026-12-10T20:56:21.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "bbc",
-     "titulo": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
-     "tituloMarcado": [
-      [
-       "O",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "brasileiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "espera",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Israel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "queda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Netanyahu",
-       false
-      ]
-     ],
-     "trecho": "Saída de Benjamin Netanyahu e chegada ao poder de Gadi Eisenkot abrem possibilidade de reaproximação, segundo diplomatas.",
-     "link": "https://www.bbc.com/portuguese/articles/cmgrek8qdjq9o?at_medium=RSS&at_campaign=rss",
-     "publicadoEm": "2026-12-11T16:36:39.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Brasil parabeniza Eisenkot e pede “retomada do diálogo” com Israel",
-     "tituloMarcado": [
-      [
-       "Brasil",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "parabeniza",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eisenkot",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“retomada",
+       "previsão",
        true
       ],
       [
@@ -5471,7 +5686,70 @@
        ""
       ],
       [
-       "diálogo”",
+       "tempo",
+       false
+      ]
+     ],
+     "trecho": "Confira a previsão do tempo nas cidades da região O fim de semana deve ser de temperaturas elevadas e pancadas de chuvas nas cidades do Vale do Paraíba, Litoral Norte e região bragantina. De acordo com o meteorologista…",
+     "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/12/calor-e-chuva-devem-marcar-o-fim-de-semana-nas-cidades-do-vale-e-regiao-veja-a-previsao-do-tempo.ghtml",
+     "publicadoEm": "2026-12-12T08:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Cidades paulistas têm alerta para chuva intensa com rajadas de ventos no fim de semana",
+     "tituloMarcado": [
+      [
+       "Cidades",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "paulistas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "têm",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alerta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chuva",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "intensa",
        true
       ],
       [
@@ -5487,13 +5765,61 @@
        ""
       ],
       [
-       "Israel",
+       "rajadas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ventos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fim",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "semana",
        false
       ]
      ],
-     "trecho": "Governo brasileiro comentou a escolha do novo primeiro-ministro, que substituirá Benjamin Netanyahu; Itamaraty reforçou defesa do Estado Palestino e fez apelo para que chefe israelense tome \"medidas concretas\" para…",
-     "link": "https://www.cnnbrasil.com.br/politica/brasil-parabeniza-eisenkot-e-pede-retomada-do-dialogo-com-israel/",
-     "publicadoEm": "2026-12-12T01:38:40.000Z",
+     "trecho": "Todo o estado de São Paulo entrou em alerta para a ocorrência de chuva persistente, temporais e possibilidade de rajadas de vento neste fim de semana, segundo a Defesa Civil estadual. A previsão indica condições…",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/cidades-paulistas-tem-alerta-para-chuva-intensa-com-rajadas-de-ventos-no-fim-de-semana.shtml",
+     "publicadoEm": "2026-12-12T08:00:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -6223,26 +6549,43 @@
    ]
   },
   {
-   "id": "https://www.estadao.com.br/brasil/suspeito-atirar-matar-prefeito-rio-bonito-preso-rj-npr/",
+   "id": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/julgamento-sobre-prisao-de-augusto-lima-e-cancelado-apos-devolucao-de-relatoria-para-mendonca/",
    "veiculos": 3,
-   "primeiro": "2026-12-11T18:52:46.000Z",
-   "ultimo": "2026-12-11T23:55:48.000Z",
+   "primeiro": "2026-12-11T20:13:00.000Z",
+   "ultimo": "2026-12-12T00:03:02.000Z",
    "comuns": [
-    "prefeito",
-    "Rio",
-    "Bonito",
-    "Suspeito",
-    "preso"
+    "Augusto",
+    "Lima",
+    "após",
+    "Ex-sócio",
+    "Vorcaro",
+    "internado"
    ],
    "politica": null,
    "materias": [
     {
      "veiculo": "estadao",
-     "titulo": "Suspeito de atirar e matar prefeito de Rio Bonito é preso no RJ",
+     "titulo": "Julgamento sobre prisão de Augusto Lima é cancelado após devolução de relatoria para Mendonça",
      "tituloMarcado": [
       [
-       "Suspeito",
+       "Julgamento",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "prisão",
+       true
       ],
       [
        " ",
@@ -6257,15 +6600,7 @@
        ""
       ],
       [
-       "atirar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
+       "Augusto",
        false
       ],
       [
@@ -6273,39 +6608,7 @@
        ""
       ],
       [
-       "matar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prefeito",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bonito",
+       "Lima",
        false
       ],
       [
@@ -6321,38 +6624,7 @@
        ""
       ],
       [
-       "preso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "RJ",
-       true
-      ]
-     ],
-     "trecho": "RIO – Um homem suspeito de atirar e matar o prefeito de Rio Bonito, Marcos Abrahão, de 64 anos, foi preso nesta sexta-feira, 11, na Avenida Brasil, na zona norte do Rio de Janeiro. Abrahão foi assassinado na…",
-     "link": "https://www.estadao.com.br/brasil/suspeito-atirar-matar-prefeito-rio-bonito-preso-rj-npr/",
-     "publicadoEm": "2026-12-11T18:52:46.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Polícia prende primeiro suspeito pela morte do prefeito de Rio Bonito",
-     "tituloMarcado": [
-      [
-       "Polícia",
+       "cancelado",
        true
       ],
       [
@@ -6360,56 +6632,16 @@
        ""
       ],
       [
-       "prende",
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "devolução",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "primeiro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "suspeito",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pela",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "morte",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prefeito",
-       false
       ],
       [
        " ",
@@ -6424,7 +6656,15 @@
        ""
       ],
       [
-       "Rio",
+       "relatoria",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
        false
       ],
       [
@@ -6432,62 +6672,22 @@
        ""
       ],
       [
-       "Bonito",
-       false
+       "Mendonça",
+       true
       ]
      ],
-     "trecho": "Suspeito tem anotações por homicídio e furto e já havia sido condenado a 32 anos de prisão; comparsa esta foragido",
-     "link": "https://veja.abril.com.br/brasil/policia-prende-primeiro-suspeito-pela-morte-do-prefeito-de-rio-bonito/",
-     "publicadoEm": "2026-12-11T21:12:57.000Z",
+     "trecho": "BRASÍLIA - O julgamento sobre a manutenção da prisão preventiva do ex-sócio do Banco Master Augusto Ferreira Lima, que estava marcado para esta sexta-feira, 11, no plenário virtual do Supremo Tribunal Federal (STF), foi…",
+     "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/julgamento-sobre-prisao-de-augusto-lima-e-cancelado-apos-devolucao-de-relatoria-para-mendonca/",
+     "publicadoEm": "2026-12-11T20:13:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "cnn",
-     "titulo": "Homem preso confessa que matou prefeito de Rio Bonito",
+     "titulo": "Ex-sócio de Vorcaro, Augusto Lima é internado em Brasília após mal-estar",
      "tituloMarcado": [
       [
-       "Homem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "preso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "confessa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "matou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prefeito",
+       "Ex-sócio",
        false
       ],
       [
@@ -6503,7 +6703,7 @@
        ""
       ],
       [
-       "Rio",
+       "Vorcaro,",
        false
       ],
       [
@@ -6511,13 +6711,172 @@
        ""
       ],
       [
-       "Bonito",
+       "Augusto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lima",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "internado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Brasília",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mal-estar",
+       true
+      ]
+     ],
+     "trecho": "Empresário está preso preventiva na Papudinha desde 28 de novembro; STF analisaria prisão nesta sexta (11), mas caso foi adiado após troca de relatoria do Master",
+     "link": "https://www.cnnbrasil.com.br/politica/ex-socio-de-vorcaro-augusto-lima-e-internado-em-brasilia-apos-mal-estar/",
+     "publicadoEm": "2026-12-11T23:32:50.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Augusto Lima, ex-sócio de Vorcaro, passa mal na Papudinha e é internado",
+     "tituloMarcado": [
+      [
+       "Augusto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lima,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ex-sócio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Vorcaro,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "passa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mal",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Papudinha",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "internado",
        false
       ]
      ],
-     "trecho": "Ele é tio de um vereador da cidade que protocolou pedido de cassação do prefeito e foi localizado na Av. Brasil dentro de um carro, ao lado da esposa; veículo tinha roupas, alimentos e materiais de limpeza que seriam…",
-     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/homem-preso-confessa-que-matou-prefeito-de-rio-bonito/",
-     "publicadoEm": "2026-12-11T23:55:48.000Z",
+     "trecho": "Segundo boletim médico divulgado pelo hospital, ele foi diagnosticado com epilepsia",
+     "link": "https://www.cartacapital.com.br/politica/augusto-lima-ex-socio-de-vorcaro-passa-mal-na-papudinha-e-e-internado/",
+     "publicadoEm": "2026-12-12T00:03:02.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -6923,6 +7282,324 @@
       ],
       "nota": "O número citado não foi encontrado na série oficial (IPCA de nov/2026). Pode se referir a outro recorte; recomendamos ler a fonte."
      }
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-11T17:23:08.000Z",
+   "ultimo": "2026-12-11T22:30:00.000Z",
+   "comuns": [
+    "compensar",
+    "folgas",
+    "escala",
+    "portaria",
+    "regras",
+    "manter"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
+     "tituloMarcado": [
+      [
+       "Fim",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escala",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "6x1:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "portaria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "define",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "regras",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "manter",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "salários",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "compensar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "folgas",
+       false
+      ]
+     ],
+     "trecho": "Fim da escala 6x1: como empresas antecipam mudanças na jornada de trabalho. Reprodução/EPTV O Ministério do Trabalho e Emprego (MTE) publicou nesta sexta-feira (11) uma portaria que muda regras sobre o descanso semanal…",
+     "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
+     "publicadoEm": "2026-12-11T17:23:08.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Governo altera novamente regras da 5×2 para manter salários e compensar folgas",
+     "tituloMarcado": [
+      [
+       "Governo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "altera",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novamente",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "regras",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "5×2",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "manter",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "salários",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "compensar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "folgas",
+       false
+      ]
+     ],
+     "trecho": "Nova portaria muda regras de pagamento para trabalhadores remunerados por produção e permite acordos coletivos para compensação de dias de descanso.",
+     "link": "https://www.gazetadopovo.com.br/economia/governo-altera-novamente-regras-5x2-manter-salarios-compensar-folgas/",
+     "publicadoEm": "2026-12-11T18:59:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Escala 5x2: portaria estende compensação de folgas a mais categorias",
+     "tituloMarcado": [
+      [
+       "Escala",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "5x2:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "portaria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estende",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "compensação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "folgas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "categorias",
+       true
+      ]
+     ],
+     "trecho": "A cinco dias do fim da escala 6x1, o Ministério do Trabalho e Emprego (MTE) publicou nesta sexta-feira (11) a Portaria 2.184/2026, que altera as regras de implementação da escala 5 por 2, prevista para substituir…",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+     "publicadoEm": "2026-12-11T22:30:00.000Z",
+     "tipo": "noticia",
+     "numero": null
     }
    ]
   },
