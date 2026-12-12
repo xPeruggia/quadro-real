@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-11T11:15:50.023Z",
+ "geradoEm": "2026-12-12T02:19:58.766Z",
  "fonte": {
   "orgao": "Banco Central do Brasil",
   "sistema": "PTAX (Olinda)",
@@ -283,7 +283,8 @@
     ["2026-12-07",5.6706],
     ["2026-12-08",5.7726],
     ["2026-12-09",5.6853],
-    ["2026-12-10",5.7344]
+    ["2026-12-10",5.7344],
+    ["2026-12-11",5.7407]
    ],
    "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@moeda='USD'&@dataInicial='11-06-2025'&@dataFinalCotacao='12-11-2026'&$filter=tipoBoletim%20eq%20'Fechamento'&$format=json&$select=cotacaoVenda,dataHoraCotacao"
   },
@@ -563,7 +564,8 @@
     ["2026-12-07",6.1617],
     ["2026-12-08",6.2783],
     ["2026-12-09",6.1867],
-    ["2026-12-10",6.1834]
+    ["2026-12-10",6.1834],
+    ["2026-12-11",6.1919]
    ],
    "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@moeda='EUR'&@dataInicial='11-06-2025'&@dataFinalCotacao='12-11-2026'&$filter=tipoBoletim%20eq%20'Fechamento'&$format=json&$select=cotacaoVenda,dataHoraCotacao"
   },
@@ -843,7 +845,8 @@
     ["2026-12-07",7.3695],
     ["2026-12-08",7.5113],
     ["2026-12-09",7.4199],
-    ["2026-12-10",7.4163]
+    ["2026-12-10",7.4163],
+    ["2026-12-11",7.4204]
    ],
    "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@moeda='GBP'&@dataInicial='11-06-2025'&@dataFinalCotacao='12-11-2026'&$filter=tipoBoletim%20eq%20'Fechamento'&$format=json&$select=cotacaoVenda,dataHoraCotacao"
   },
@@ -1123,7 +1126,8 @@
     ["2026-12-07",0.03537],
     ["2026-12-08",0.03594],
     ["2026-12-09",0.03528],
-    ["2026-12-10",0.03547]
+    ["2026-12-10",0.03547],
+    ["2026-12-11",0.0356]
    ],
    "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@moeda='JPY'&@dataInicial='11-06-2025'&@dataFinalCotacao='12-11-2026'&$filter=tipoBoletim%20eq%20'Fechamento'&$format=json&$select=cotacaoVenda,dataHoraCotacao"
   },
@@ -1403,7 +1407,8 @@
     ["2026-12-07",6.6572],
     ["2026-12-08",6.7587],
     ["2026-12-09",6.6604],
-    ["2026-12-10",6.6363]
+    ["2026-12-10",6.6363],
+    ["2026-12-11",6.669]
    ],
    "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@moeda='CHF'&@dataInicial='11-06-2025'&@dataFinalCotacao='12-11-2026'&$filter=tipoBoletim%20eq%20'Fechamento'&$format=json&$select=cotacaoVenda,dataHoraCotacao"
   },
@@ -1683,7 +1688,8 @@
     ["2026-12-07",3.9824],
     ["2026-12-08",4.0481],
     ["2026-12-09",3.9819],
-    ["2026-12-10",3.9822]
+    ["2026-12-10",3.9822],
+    ["2026-12-11",3.9946]
    ],
    "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@moeda='CAD'&@dataInicial='11-06-2025'&@dataFinalCotacao='12-11-2026'&$filter=tipoBoletim%20eq%20'Fechamento'&$format=json&$select=cotacaoVenda,dataHoraCotacao"
   }

@@ -1,23 +1,138 @@
 {
- "geradoEm": "2026-12-11T11:15:50.023Z",
+ "geradoEm": "2026-12-12T02:19:58.766Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-11T11:15:50.023Z",
+   "ultimoSucesso": "2026-12-12T02:19:58.766Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-11T11:15:50.023Z",
+   "ultimoSucesso": "2026-12-12T02:19:58.766Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21356",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
+   "resumo": "",
+   "publicadoEm": "2026-12-11T18:00:24Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21356/nota",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21357",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC divulgará a Pesquisa Firmus do 4º trimestre de 2026 em 14 de dezembro",
+   "resumo": "",
+   "publicadoEm": "2026-12-11T14:00:06Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21357/nota",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21354",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC divulga o IBC-Br de outubro de 2026",
+   "resumo": "",
+   "publicadoEm": "2026-12-11T12:00:49Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21354/nota",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49019",
+   "tipo": "Divulgação de dado oficial",
+   "titulo": "IPCA fica em 0,36% em novembro",
+   "resumo": "Período  Taxa (%) Novembro de 2026 0,36 Outubro de 2026  0,14 Novembro de 2025  0,18 Acumulado no ano  4,47 Acumulado em 12 meses  4,82 O Índice Nacional de Preços ao Consumidor Amplo (IPCA) de novembro foi de 0,36%, 0,22 ponto percentual (p.p.) acima da...",
+   "publicadoEm": "2026-12-11T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": {
+     "ok": true,
+     "descricao": "IPCA de nov/2026",
+     "serie": "ipcaMes",
+     "periodo": "2026-11",
+     "valorNoticia": 0.36,
+     "valorSerie": 0.36,
+     "nota": "0,36% confere com a série oficial (IPCA de nov/2026)."
+    }
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49010",
+   "tipo": "Notícia institucional",
+   "titulo": "Custos da construção variam 0,23% em novembro e registram menor taxa do ano",
+   "resumo": "Em outubro, o índice havia registrado taxa de 0,29% - Foto: Bruno Cecim/Agência Pará O Índice Nacional da Construção Civil (Sinapi), divulgado pelo IBGE nesta sexta-feira (11), variou 0,23% em novembro de 2026, ficando 0,06 ponto percentual (p.p.) abaixo...",
+   "publicadoEm": "2026-12-11T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49010-custos-da-construcao-variam-0-23-em-novembro-e-registram-menor-taxa-do-ano.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49020",
+   "tipo": "Notícia institucional",
+   "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
+   "resumo": "Tomate (43,36%) registra maior impacto individual no IPCA de novembro (0,16 p.p.) e acumula alta de 172,04% em 2026 - Foto: Winfredor/Wikimedia commons O Índice de Preços ao Consumido Amplo (IPCA) acelerou de 0,14% em outubro para 0,36% em novembro, um...",
+   "publicadoEm": "2026-12-11T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": {
+     "ok": true,
+     "descricao": "IPCA de nov/2026",
+     "serie": "ipcaMes",
+     "periodo": "2026-11",
+     "valorNoticia": 0.36,
+     "valorSerie": 0.36,
+     "nota": "0,36% confere com a série oficial (IPCA de nov/2026)."
+    }
+   }
+  },
   {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
@@ -670,130 +785,6 @@
    "resumo": "",
    "publicadoEm": "2026-12-02T11:02:36Z",
    "link": "https://www.bcb.gov.br/detalhenoticia/21340/nota",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48823",
-   "tipo": "Divulgação de dado oficial",
-   "titulo": "PIB varia -0,4% no terceiro trimestre de 2026",
-   "resumo": "No terceiro trimestre de 2026, o Produto Interno Bruto (PIB) recuou 0,4% frente ao segundo trimestre de 2026, na série com ajuste sazonal. Pela ótica da produção, houve resultados positivos na Agropecuária (0,6%) e na Indústria (1,0%), enquanto os...",
-   "publicadoEm": "2026-12-02T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48823-pib-varia-0-4-no-terceiro-trimestre-de-2026.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": {
-     "ok": true,
-     "descricao": "PIB do 3º trimestre de 2026",
-     "serie": "pibTri",
-     "periodo": "2026-09",
-     "valorNoticia": -0.4,
-     "valorSerie": -0.4,
-     "nota": "-0,4% confere com a série oficial (PIB do 3º trimestre de 2026)."
-    }
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48824",
-   "tipo": "Notícia institucional",
-   "titulo": "PIB recua 0,4% no terceiro trimestre, puxado pela queda nos Serviços",
-   "resumo": "Comércio recuou 1,3% no terceiro trimestre e foi a atividade que mais pesou na queda dos Serviços - Foto: Wilfredor/Wikimedia Commons O Produto Interno Bruto (PIB) do país recuou 0,4% no terceiro trimestre de 2026, frente ao segundo trimestre, na série...",
-   "publicadoEm": "2026-12-02T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48824-pib-recua-0-4-no-terceiro-trimestre-puxado-pela-queda-nos-servicos.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": {
-     "ok": false,
-     "descricao": "PIB do 3º trimestre de 2026",
-     "valorNoticia": 0.4,
-     "candidatos": [
-      {
-       "serie": "pibTri",
-       "periodo": "2026-09",
-       "valor": -0.4
-      },
-      {
-       "serie": "pib4tri",
-       "periodo": "2026-09",
-       "valor": 1.9
-      }
-     ],
-     "nota": "O número citado não foi encontrado na série oficial (PIB do 3º trimestre de 2026). Pode se referir a outro recorte; recomendamos ler a fonte."
-    }
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48866",
-   "tipo": "Notícia institucional",
-   "titulo": "Live tira dúvidas sobre Competição Internacional de Pôsteres Estatísticos, inscrições seguem até 31/12",
-   "resumo": "Bianca Walsh e Marcos Balster explicaram como funciona a competição. - Foto: Marcos Filipe Sousa Estudantes e professores da Educação Básica e do Ensino Superior têm até 31 de dezembro de 2026 para se inscrever na etapa brasileira da Competição...",
-   "publicadoEm": "2026-12-02T04:12:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48866-live-tira-duvidas-sobre-competicao-internacional-de-posteres-estatisticos-inscricoes-seguem-ate-31-12.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21339",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC divulga Estatísticas Fiscais à imprensa",
-   "resumo": "",
-   "publicadoEm": "2026-11-30T11:33:49Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21339/nota",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21338",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC divulga Estatísticas Monetárias e de Crédito à imprensa",
-   "resumo": "",
-   "publicadoEm": "2026-11-27T11:32:01Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21338/nota",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21331",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC divulga Estatísticas do Setor Externo à imprensa",
-   "resumo": "",
-   "publicadoEm": "2026-11-26T11:34:13Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21331/nota",
    "categoria": "dados",
    "verificacoes": {
     "fonteOficial": true,

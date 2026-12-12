@@ -1,6 +1,39 @@
 {
- "atualizadoEm": "2026-12-11T11:15:50.023Z",
+ "atualizadoEm": "2026-12-12T02:19:58.766Z",
  "entradas": [
+  {
+   "em": "2026-12-11",
+   "tipo": "novo",
+   "serie": "ipca12m",
+   "periodo": "2026-11",
+   "valor": 4.82,
+   "anterior": {
+    "periodo": "2026-10",
+    "valor": 4.63
+   }
+  },
+  {
+   "em": "2026-12-11",
+   "tipo": "novo",
+   "serie": "ipcaMes",
+   "periodo": "2026-11",
+   "valor": 0.36,
+   "anterior": {
+    "periodo": "2026-10",
+    "valor": 0.14
+   }
+  },
+  {
+   "em": "2026-12-11",
+   "tipo": "revisao",
+   "serie": "dolar",
+   "periodo": "2026-12",
+   "valor": 5.6737,
+   "anterior": {
+    "periodo": "2026-12",
+    "valor": 5.6653
+   }
+  },
   {
    "em": "2026-12-10",
    "tipo": "revisao",

@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-11T11:15:50.023Z",
+ "geradoEm": "2026-12-12T02:19:58.766Z",
  "temas": [
   {
    "id": "precos",
@@ -50,7 +50,7 @@
     "nomeOficial": "IPCA - Variação acumulada em 12 meses",
     "unidadeOficial": null,
     "url": "https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2265/p/last%2012",
-    "consultadoEm": "2026-12-11T11:15:50.023Z"
+    "consultadoEm": "2026-12-12T02:19:58.766Z"
    },
    "conferencia": {
     "tipo": "sgs",
@@ -61,9 +61,9 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados/ultimos/12?formato=json",
     "tolerancia": 0.0050000010000000004,
     "status": "confere",
-    "periodo": "2026-10",
-    "valorPrimaria": 4.63,
-    "valorConferencia": 4.63,
+    "periodo": "2026-11",
+    "valorPrimaria": 4.82,
+    "valorConferencia": 4.82,
     "diferenca": 0,
     "comparados": 12,
     "conferidos": 12,
@@ -72,12 +72,12 @@
    },
    "status": "confere",
    "ultimo": {
-    "periodo": "2026-10",
-    "valor": 4.63
+    "periodo": "2026-11",
+    "valor": 4.82
    },
    "anterior": {
-    "periodo": "2026-09",
-    "valor": 4.58
+    "periodo": "2026-10",
+    "valor": 4.63
    },
    "ultimoDiario": null,
    "ultimosDiarios": null,
@@ -86,18 +86,18 @@
      "tipo": "sidra",
      "orgao": "IBGE",
      "rotulo": "SIDRA 1737",
-     "url": "https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2265/p/202610",
-     "periodo": "2026-10",
-     "valorEsperado": 4.63,
+     "url": "https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2265/p/202611",
+     "periodo": "2026-11",
+     "valorEsperado": 4.82,
      "inverterSinal": false
     },
     {
      "tipo": "sgs",
      "orgao": "Banco Central do Brasil",
      "rotulo": "SGS 13522",
-     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=01/10/2026&dataFinal=01/10/2026",
-     "periodo": "2026-10",
-     "valorEsperado": 4.63,
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13522/dados?formato=json&dataInicial=01/11/2026&dataFinal=01/11/2026",
+     "periodo": "2026-11",
+     "valorEsperado": 4.82,
      "inverterSinal": false
     }
    ],
@@ -243,7 +243,8 @@
     ["2026-07",4.44],
     ["2026-08",4.22],
     ["2026-09",4.58],
-    ["2026-10",4.63]
+    ["2026-10",4.63],
+    ["2026-11",4.82]
    ]
   },
   "ipcaMes": {
@@ -266,7 +267,7 @@
     "nomeOficial": "IPCA - Variação mensal",
     "unidadeOficial": null,
     "url": "https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63/p/last%2012",
-    "consultadoEm": "2026-12-11T11:15:50.023Z"
+    "consultadoEm": "2026-12-12T02:19:58.766Z"
    },
    "conferencia": {
     "tipo": "sgs",
@@ -277,9 +278,9 @@
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/12?formato=json",
     "tolerancia": 0.0050000010000000004,
     "status": "confere",
-    "periodo": "2026-10",
-    "valorPrimaria": 0.14,
-    "valorConferencia": 0.14,
+    "periodo": "2026-11",
+    "valorPrimaria": 0.36,
+    "valorConferencia": 0.36,
     "diferenca": 0,
     "comparados": 12,
     "conferidos": 12,
@@ -288,12 +289,12 @@
    },
    "status": "confere",
    "ultimo": {
-    "periodo": "2026-10",
-    "valor": 0.14
+    "periodo": "2026-11",
+    "valor": 0.36
    },
    "anterior": {
-    "periodo": "2026-09",
-    "valor": 0.82
+    "periodo": "2026-10",
+    "valor": 0.14
    },
    "ultimoDiario": null,
    "ultimosDiarios": null,
@@ -302,18 +303,18 @@
      "tipo": "sidra",
      "orgao": "IBGE",
      "rotulo": "SIDRA 1737",
-     "url": "https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63/p/202610",
-     "periodo": "2026-10",
-     "valorEsperado": 0.14,
+     "url": "https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63/p/202611",
+     "periodo": "2026-11",
+     "valorEsperado": 0.36,
      "inverterSinal": false
     },
     {
      "tipo": "sgs",
      "orgao": "Banco Central do Brasil",
      "rotulo": "SGS 433",
-     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/10/2026&dataFinal=01/10/2026",
-     "periodo": "2026-10",
-     "valorEsperado": 0.14,
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01/11/2026&dataFinal=01/11/2026",
+     "periodo": "2026-11",
+     "valorEsperado": 0.36,
      "inverterSinal": false
     }
    ],
@@ -459,7 +460,8 @@
     ["2026-07",0.07],
     ["2026-08",-0.32],
     ["2026-09",0.82],
-    ["2026-10",0.14]
+    ["2026-10",0.14],
+    ["2026-11",0.36]
    ]
   },
   "selic": {
@@ -480,7 +482,7 @@
     "codigo": 432,
     "referencia": "Série 432 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-11T11:15:50.023Z"
+    "consultadoEm": "2026-12-12T02:19:58.766Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
@@ -764,7 +766,7 @@
     "codigo": 1,
     "referencia": "Série 1 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-11T11:15:50.023Z"
+    "consultadoEm": "2026-12-12T02:19:58.766Z"
    },
    "conferencia": {
     "tipo": "ptax",
@@ -772,12 +774,12 @@
     "sistema": "PTAX",
     "referencia": "Serviço PTAX (Olinda)",
     "descricao": "Consultamos a cotação do mesmo dia no serviço PTAX do Banco Central, um sistema separado do SGS.",
-    "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao='12-10-2026'&$format=json",
+    "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao='12-11-2026'&$format=json",
     "tolerancia": 0.00005,
     "status": "confere",
-    "periodo": "2026-12-10",
-    "valorPrimaria": 5.7344,
-    "valorConferencia": 5.7344,
+    "periodo": "2026-12-11",
+    "valorPrimaria": 5.7407,
+    "valorConferencia": 5.7407,
     "diferenca": 0,
     "comparados": 1,
     "conferidos": 1,
@@ -786,18 +788,17 @@
    "status": "confere",
    "ultimo": {
     "periodo": "2026-12",
-    "valor": 5.6653
+    "valor": 5.6737
    },
    "anterior": {
     "periodo": "2026-11",
     "valor": 5.6645
    },
    "ultimoDiario": {
-    "data": "2026-12-10",
-    "valor": 5.7344
+    "data": "2026-12-11",
+    "valor": 5.7407
    },
    "ultimosDiarios": [
-    ["2026-08-03",5.0723],
     ["2026-08-04",5.1053],
     ["2026-08-05",5.1154],
     ["2026-08-06",5.1017],
@@ -886,16 +887,17 @@
     ["2026-12-07",5.6706],
     ["2026-12-08",5.7726],
     ["2026-12-09",5.6853],
-    ["2026-12-10",5.7344]
+    ["2026-12-10",5.7344],
+    ["2026-12-11",5.7407]
    ],
    "noNavegador": [
     {
      "tipo": "sgs",
      "orgao": "Banco Central do Brasil",
      "rotulo": "SGS 1",
-     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=10/12/2026&dataFinal=10/12/2026",
-     "periodo": "2026-12-10",
-     "valorEsperado": 5.7344,
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=11/12/2026&dataFinal=11/12/2026",
+     "periodo": "2026-12-11",
+     "valorEsperado": 5.7407,
      "inverterSinal": false
     }
    ],
@@ -1043,7 +1045,7 @@
     ["2026-09",5.1447],
     ["2026-10",5.1294],
     ["2026-11",5.6645],
-    ["2026-12",5.6653]
+    ["2026-12",5.6737]
    ]
   },
   "pibTri": {
@@ -1066,7 +1068,7 @@
     "nomeOficial": "Taxa trimestre contra trimestre imediatamente anterior",
     "unidadeOficial": null,
     "url": "https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6564/p/last%2012/c11255/90707",
-    "consultadoEm": "2026-12-11T11:15:50.023Z"
+    "consultadoEm": "2026-12-12T02:19:58.766Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
@@ -1161,7 +1163,7 @@
     "nomeOficial": "Taxa acumulada ao longo do ano (em relação ao mesmo período do ano anterior)",
     "unidadeOficial": "%",
     "url": "https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6563/p/last%2012/c11255/90707",
-    "consultadoEm": "2026-12-11T11:15:50.023Z"
+    "consultadoEm": "2026-12-12T02:19:58.766Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
@@ -1256,7 +1258,7 @@
     "nomeOficial": "Taxa de desocupação, na semana de referência, das pessoas de 14 anos ou mais de idade",
     "unidadeOficial": "%",
     "url": "https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/last%2012",
-    "consultadoEm": "2026-12-11T11:15:50.023Z"
+    "consultadoEm": "2026-12-12T02:19:58.766Z"
    },
    "conferencia": {
     "tipo": "sgs",
@@ -1472,7 +1474,7 @@
     "nomeOficial": "Rendimento médio mensal real das pessoas de 14 anos ou mais de idade ocupadas na semana de referência com rendimento de trabalho, habitualmente recebido em todos os trabalhos",
     "unidadeOficial": "Reais",
     "url": "https://apisidra.ibge.gov.br/values/t/6390/n1/all/v/5933/p/last%2012",
-    "consultadoEm": "2026-12-11T11:15:50.023Z"
+    "consultadoEm": "2026-12-12T02:19:58.766Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
@@ -1659,7 +1661,7 @@
     "codigo": 13762,
     "referencia": "Série 13762 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-11T11:15:50.023Z"
+    "consultadoEm": "2026-12-12T02:19:58.766Z"
    },
    "conferencia": {
     "tipo": "razao",
@@ -1864,7 +1866,7 @@
     "codigo": 13761,
     "referencia": "Série 13761 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13761/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-11T11:15:50.023Z"
+    "consultadoEm": "2026-12-12T02:19:58.766Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
@@ -2051,7 +2053,7 @@
     "codigo": 4513,
     "referencia": "Série 4513 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-11T11:15:50.023Z"
+    "consultadoEm": "2026-12-12T02:19:58.766Z"
    },
    "conferencia": {
     "tipo": "razao",
@@ -2258,7 +2260,7 @@
     "codigo": 5793,
     "referencia": "Série 5793 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-11T11:15:50.023Z"
+    "consultadoEm": "2026-12-12T02:19:58.766Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
@@ -2584,7 +2586,8 @@
     ["2026-07",7657.73],
     ["2026-08",7633.23],
     ["2026-09",7695.82],
-    ["2026-10",7706.59]
+    ["2026-10",7706.59],
+    ["2026-11",7734.33]
    ]
   },
   "pib12m": {
