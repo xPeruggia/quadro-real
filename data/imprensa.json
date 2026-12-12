@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-12T02:19:58.766Z",
+ "geradoEm": "2026-12-12T06:22:37.916Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -8,7 +8,7 @@
    "nome": "g1",
    "idioma": "pt",
    "ok": true,
-   "materias": 145
+   "materias": 146
   },
   {
    "id": "folha",
@@ -43,7 +43,7 @@
    "nome": "El País",
    "idioma": "es",
    "ok": true,
-   "materias": 3
+   "materias": 2
   },
   {
    "id": "agenciabrasil",
@@ -71,7 +71,7 @@
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 322
+   "materias": 319
   },
   {
    "id": "cartacapital",
@@ -95,19 +95,20 @@
    "materias": 20
   }
  ],
- "totalMaterias": 789,
+ "totalMaterias": 793,
  "comparacoes": [
   {
    "id": "https://www.cnnbrasil.com.br/politica/congresso-promulga-pec-do-ajuste-fiscal-proposta-pelo-governo-lula/",
    "veiculos": 8,
    "primeiro": "2026-12-11T20:52:52.000Z",
-   "ultimo": "2026-12-12T02:17:09.000Z",
+   "ultimo": "2026-12-12T02:28:16.000Z",
    "comuns": [
-    "promulga",
-    "fiscal",
     "Congresso",
+    "fiscal",
+    "promulga",
     "ajuste",
-    "PEC"
+    "PEC",
+    "governo"
    ],
    "politica": "Lula",
    "materias": [
@@ -199,117 +200,6 @@
      "numero": null
     },
     {
-     "veiculo": "estadao",
-     "titulo": "Congresso promulga PEC do ajuste fiscal que libera doações de empresas a campanhas",
-     "tituloMarcado": [
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promulga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PEC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "libera",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "doações",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "empresas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "campanhas",
-       false
-      ]
-     ],
-     "trecho": "BRASÍLIA - O Congresso Nacional promulgou nesta sexta-feira, 11, a proposta de emenda à Constituição (PEC) que prevê medidas de contenção de despesas em caso de aumento da dívida pública e restabelece a possibilidade de…",
-     "link": "https://www.estadao.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-que-libera-doacoes-de-empresas-a-campanhas/",
-     "publicadoEm": "2026-12-11T20:55:12.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
      "veiculo": "veja",
      "titulo": "Congresso promulga PEC do ajuste fiscal do governo Lula",
      "tituloMarcado": [
@@ -387,6 +277,141 @@
      "publicadoEm": "2026-12-11T21:08:26.000Z",
      "tipo": "noticia",
      "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Qual é a avaliação dos economistas sobre o pacote fiscal do governo aprovado pelo Congresso?",
+     "tituloMarcado": [
+      [
+       "Qual",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "avaliação",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "economistas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pacote",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aprovado",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pelo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Congresso?",
+       false
+      ]
+     ],
+     "trecho": "Os economistas avaliam que o pacote de ajuste fiscal enviado pelo governo e votado pelo Congresso Nacional não endereçou um dos principais pontos de pressão das despesas do País — os gastos obrigatórios — e ficou menor…",
+     "link": "https://www.estadao.com.br/economia/avaliacao-economistas-pacote-fiscal/",
+     "publicadoEm": "2026-12-11T21:36:09.000Z",
+     "tipo": "noticia",
+     "numero": {
+      "ok": true,
+      "descricao": "meta Selic vigente na semana da nota",
+      "serie": "selic",
+      "periodo": "2026-12-11",
+      "valorNoticia": 13.75,
+      "valorSerie": 13.75,
+      "nota": "13,75% confere com a série oficial (meta Selic vigente na semana da nota)."
+     }
     },
     {
      "veiculo": "cartacapital",
@@ -608,7 +633,7 @@
       ],
       [
        "Câmara",
-       false
+       true
       ],
       [
        " ",
@@ -616,7 +641,7 @@
       ],
       [
        "libera",
-       false
+       true
       ],
       [
        " ",
@@ -640,7 +665,7 @@
       ],
       [
        "empresas",
-       false
+       true
       ],
       [
        " ",
@@ -656,7 +681,7 @@
       ],
       [
        "campanhas",
-       false
+       true
       ]
      ],
      "trecho": "Congresso aprova pacote de ajuste, mas reduz a economia prevista pelo governo Já era madrugada quando os deputados aprovaram o texto do projeto de lei para aumentar a arrecadação. Mudando o que veio do Senado. O texto…",
@@ -711,7 +736,7 @@
       ],
       [
        "pacote",
-       true
+       false
       ],
       [
        " ",
@@ -762,10 +787,10 @@
     },
     {
      "veiculo": "gazetadopovo",
-     "titulo": "Câmara aprova PEC do ajuste fiscal em segundo turno e texto segue à promulgação",
+     "titulo": "Congresso promulga PEC do ajuste fiscal do governo Lula",
      "tituloMarcado": [
       [
-       "Câmara",
+       "Congresso",
        false
       ],
       [
@@ -773,8 +798,8 @@
        ""
       ],
       [
-       "aprova",
-       true
+       "promulga",
+       false
       ],
       [
        " ",
@@ -813,7 +838,7 @@
        ""
       ],
       [
-       "em",
+       "do",
        false
       ],
       [
@@ -821,7 +846,61 @@
        ""
       ],
       [
-       "segundo",
+       "governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ]
+     ],
+     "trecho": "Congresso promulgou a PEC do ajuste fiscal apresentada pelo governo Lula para conter gastos.",
+     "link": "https://www.gazetadopovo.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
+     "publicadoEm": "2026-12-12T02:28:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-cobrara-valdemar-rejeitar-qualquer-negociacao-lula/",
+   "veiculos": 5,
+   "primeiro": "2026-12-11T12:10:03.000Z",
+   "ultimo": "2026-12-12T02:36:00.000Z",
+   "comuns": [
+    "Flávio",
+    "Valdemar",
+    "PL",
+    "comando"
+   ],
+   "politica": "Lula",
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Flávio Bolsonaro cobrará Valdemar a rejeitar qualquer negociação com Lula",
+     "tituloMarcado": [
+      [
+       "Flávio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cobrará",
        true
       ],
       [
@@ -829,7 +908,142 @@
        ""
       ],
       [
-       "turno",
+       "Valdemar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rejeitar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "qualquer",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "negociação",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       true
+      ]
+     ],
+     "trecho": "Senador quer discutir o comando do PL e a participação da família Bolsonaro nas decisões da legenda.",
+     "link": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-cobrara-valdemar-rejeitar-qualquer-negociacao-lula/",
+     "publicadoEm": "2026-12-11T12:10:03.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Flávio diz ter pedido a Valdemar comando de fundação milionária e cargos estratégicos no PL",
+     "tituloMarcado": [
+      [
+       "Flávio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ter",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pedido",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Valdemar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comando",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "milionária",
        true
       ],
       [
@@ -845,7 +1059,7 @@
        ""
       ],
       [
-       "texto",
+       "cargos",
        true
       ],
       [
@@ -853,7 +1067,7 @@
        ""
       ],
       [
-       "segue",
+       "estratégicos",
        true
       ],
       [
@@ -861,7 +1075,7 @@
        ""
       ],
       [
-       "à",
+       "no",
        false
       ],
       [
@@ -869,13 +1083,346 @@
        ""
       ],
       [
-       "promulgação",
+       "PL",
        false
       ]
      ],
-     "trecho": "Texto passou pela Câmara com alterações após aprovação do Senado, mas sem necessidade de uma nova análise.",
-     "link": "https://www.gazetadopovo.com.br/republica/camara-aprova-pec-ajuste-fiscal-segundo-turno-texto-segue-promulgacao/",
-     "publicadoEm": "2026-12-12T02:17:09.000Z",
+     "trecho": "BRASÍLIA — O senador Flávio Bolsonaro (PL-RJ), candidato derrotado na eleição presidencial, afirmou nesta sexta-feira, 11, que ele e seu irmão Eduardo Bolsonaro pediram o comando da fundação do Partido Liberal ao…",
+     "link": "https://www.estadao.com.br/politica/flavio-diz-ter-pedido-a-valdemar-comando-de-fundacao-milionaria-e-cargos-estrategicos-no-pl/",
+     "publicadoEm": "2026-12-11T21:52:28.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "PL diz que reunião de Valdemar com Flávio tratou de reorganização da sigla",
+     "tituloMarcado": [
+      [
+       "PL",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reunião",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Valdemar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Flávio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tratou",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reorganização",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sigla",
+       true
+      ]
+     ],
+     "trecho": "Em meio à disputa interna, Flávio e Eduardo reivindicam mais poder no comando do partido",
+     "link": "https://www.cnnbrasil.com.br/politica/pl-diz-que-reuniao-de-valdemar-com-flavio-tratou-de-reorganizacao-da-sigla/",
+     "publicadoEm": "2026-12-11T22:38:44.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Flávio e Eduardo pedem a Valdemar comando de fundação do PL",
+     "tituloMarcado": [
+      [
+       "Flávio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Eduardo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pedem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Valdemar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comando",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PL",
+       false
+      ]
+     ],
+     "trecho": "Encontro nos EUA tenta conter racha interno após atritos entre Eduardo Bolsonaro e Nikolas Ferreira, que divergem sobre rumos do partido",
+     "link": "https://www.poder360.com.br/poder-partidos-politicos/flavio-e-eduardo-pedem-a-valdemar-comando-de-fundacao-do-pl/",
+     "publicadoEm": "2026-12-12T01:40:32.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Flávio e Eduardo Bolsonaro encontram Valdemar nos EUA e pedem comando de órgão do PL",
+     "tituloMarcado": [
+      [
+       "Flávio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Eduardo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "encontram",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Valdemar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pedem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comando",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "órgão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PL",
+       false
+      ]
+     ],
+     "trecho": "Em meio a uma escalada do racha entre alas do PL, o senador Flávio Bolsonaro (PL -RJ) e seu irmão, o ex-deputado federal Eduardo Bolsonaro, se encontraram com o presidente da sigla, Valdemar Costa Neto, que viajou aos…",
+     "link": "https://www1.folha.uol.com.br/poder/2026/12/flavio-e-eduardo-bolsonaro-encontram-valdemar-nos-eua-e-pedem-comando-de-orgao-do-pl.shtml",
+     "publicadoEm": "2026-12-12T02:36:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -883,12 +1430,14 @@
   },
   {
    "id": "https://www.cartacapital.com.br/justica/pgr-defende-adiar-fim-da-escala-6x1-stf-marca-julgamento-para-proxima-semana/",
-   "veiculos": 8,
+   "veiculos": 5,
    "primeiro": "2026-12-11T22:12:06.000Z",
    "ultimo": "2026-12-12T00:43:20.000Z",
    "comuns": [
     "escala",
-    "PGR"
+    "PGR",
+    "adiar",
+    "fim"
    ],
    "politica": null,
    "materias": [
@@ -1004,133 +1553,6 @@
      "numero": null
     },
     {
-     "veiculo": "g1",
-     "titulo": "Escala 5x2: PGR defende mais tempo para a implementação da redução da jornada de trabalho",
-     "tituloMarcado": [
-      [
-       "Escala",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "5x2:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PGR",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "defende",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tempo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "implementação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "redução",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jornada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "trabalho",
-       true
-      ]
-     ],
-     "trecho": "O Procurador-Geral da República Paulo Gonet Victor Piemonte/STF A Procuradoria Geral da República (PGR) enviou ao Supremo Tribunal Federal (STF) nesta sexta-feira (11) uma manifestação em que defende mais tempo para que…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/11/escala-5x2-pgr-defende-mais-tempo-para-a-implementacao-da-reducao-da-jornada-de-trabalho.ghtml",
-     "publicadoEm": "2026-12-11T22:12:43.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
      "veiculo": "folha",
      "titulo": "PGR pede para adiar transição para escala 5x2, prevista para iniciar na quarta-feira",
      "tituloMarcado": [
@@ -1144,7 +1566,7 @@
       ],
       [
        "pede",
-       false
+       true
       ],
       [
        " ",
@@ -1168,7 +1590,7 @@
       ],
       [
        "transição",
-       false
+       true
       ],
       [
        " ",
@@ -1242,117 +1664,6 @@
      "numero": null
     },
     {
-     "veiculo": "cnn",
-     "titulo": "Gonet vê prazo insuficiente e pede que STF adie início da escala 5×2",
-     "tituloMarcado": [
-      [
-       "Gonet",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vê",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prazo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "insuficiente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "adie",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "início",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escala",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "5×2",
-       false
-      ]
-     ],
-     "trecho": "Procurador-geral da República afirmou que dois meses são insuficientes para a adequação das empresas às novas jornadas de trabalho",
-     "link": "https://www.cnnbrasil.com.br/politica/gonet-ve-prazo-insuficiente-e-pede-que-stf-adie-inicio-da-escala-5x2/",
-     "publicadoEm": "2026-12-11T22:59:19.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
      "veiculo": "estadao",
      "titulo": "PGR defende adiamento do início da escala 5X2",
      "tituloMarcado": [
@@ -1374,7 +1685,7 @@
       ],
       [
        "adiamento",
-       false
+       true
       ],
       [
        " ",
@@ -1511,125 +1822,6 @@
      "numero": null
     },
     {
-     "veiculo": "poder360",
-     "titulo": "PGR pede ao STF adiamento da transição para o fim da 6 X 1",
-     "tituloMarcado": [
-      [
-       "PGR",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "adiamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "transição",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "6",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "X",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "1",
-       false
-      ]
-     ],
-     "trecho": "Gonet considera insuficiente o prazo de adaptação das empresas; jornada semanal cairia de 44 para 42 horas na 4ª feira (16.dez)",
-     "link": "https://www.poder360.com.br/poder-justica/pgr-pede-ao-stf-adiamento-da-transicao-para-o-fim-da-6-x-1/",
-     "publicadoEm": "2026-12-11T23:42:34.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
      "veiculo": "veja",
      "titulo": "O pedido de Paulo Gonet ao STF às vésperas do fim da escala 6×1",
      "tituloMarcado": [
@@ -1667,7 +1859,7 @@
       ],
       [
        "Gonet",
-       false
+       true
       ],
       [
        " ",
@@ -2306,110 +2498,23 @@
    ]
   },
   {
-   "id": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-cobrara-valdemar-rejeitar-qualquer-negociacao-lula/",
+   "id": "https://www.estadao.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-que-libera-doacoes-de-empresas-a-campanhas/",
    "veiculos": 4,
-   "primeiro": "2026-12-11T12:10:03.000Z",
-   "ultimo": "2026-12-12T01:40:32.000Z",
+   "primeiro": "2026-12-11T20:55:12.000Z",
+   "ultimo": "2026-12-12T03:16:09.000Z",
    "comuns": [
-    "Flávio",
-    "Valdemar",
-    "PL"
+    "empresas",
+    "Congresso",
+    "campanhas"
    ],
-   "politica": "Lula",
+   "politica": "candidato",
    "materias": [
     {
-     "veiculo": "gazetadopovo",
-     "titulo": "Flávio Bolsonaro cobrará Valdemar a rejeitar qualquer negociação com Lula",
-     "tituloMarcado": [
-      [
-       "Flávio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cobrará",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Valdemar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rejeitar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "qualquer",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "negociação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       true
-      ]
-     ],
-     "trecho": "Senador quer discutir o comando do PL e a participação da família Bolsonaro nas decisões da legenda.",
-     "link": "https://www.gazetadopovo.com.br/republica/flavio-bolsonaro-cobrara-valdemar-rejeitar-qualquer-negociacao-lula/",
-     "publicadoEm": "2026-12-11T12:10:03.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
      "veiculo": "estadao",
-     "titulo": "Flávio diz ter pedido a Valdemar comando de fundação milionária e cargos estratégicos no PL",
+     "titulo": "Congresso promulga PEC do ajuste fiscal que libera doações de empresas a campanhas",
      "tituloMarcado": [
       [
-       "Flávio",
+       "Congresso",
        false
       ],
       [
@@ -2417,7 +2522,7 @@
        ""
       ],
       [
-       "diz",
+       "promulga",
        false
       ],
       [
@@ -2425,294 +2530,8 @@
        ""
       ],
       [
-       "ter",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pedido",
+       "PEC",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Valdemar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comando",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fundação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "milionária",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cargos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estratégicos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PL",
-       false
-      ]
-     ],
-     "trecho": "BRASÍLIA — O senador Flávio Bolsonaro (PL-RJ), candidato derrotado na eleição presidencial, afirmou nesta sexta-feira, 11, que ele e seu irmão Eduardo Bolsonaro pediram o comando da fundação do Partido Liberal ao…",
-     "link": "https://www.estadao.com.br/politica/flavio-diz-ter-pedido-a-valdemar-comando-de-fundacao-milionaria-e-cargos-estrategicos-no-pl/",
-     "publicadoEm": "2026-12-11T21:52:28.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "PL diz que reunião de Valdemar com Flávio tratou de reorganização da sigla",
-     "tituloMarcado": [
-      [
-       "PL",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reunião",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Valdemar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Flávio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tratou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reorganização",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sigla",
-       true
-      ]
-     ],
-     "trecho": "Em meio à disputa interna, Flávio e Eduardo reivindicam mais poder no comando do partido",
-     "link": "https://www.cnnbrasil.com.br/politica/pl-diz-que-reuniao-de-valdemar-com-flavio-tratou-de-reorganizacao-da-sigla/",
-     "publicadoEm": "2026-12-11T22:38:44.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Flávio e Eduardo pedem a Valdemar comando de fundação do PL",
-     "tituloMarcado": [
-      [
-       "Flávio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eduardo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pedem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Valdemar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comando",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fundação",
-       false
       ],
       [
        " ",
@@ -2727,35 +2546,7 @@
        ""
       ],
       [
-       "PL",
-       false
-      ]
-     ],
-     "trecho": "Encontro nos EUA tenta conter racha interno após atritos entre Eduardo Bolsonaro e Nikolas Ferreira, que divergem sobre rumos do partido",
-     "link": "https://www.poder360.com.br/poder-partidos-politicos/flavio-e-eduardo-pedem-a-valdemar-comando-de-fundacao-do-pl/",
-     "publicadoEm": "2026-12-12T01:40:32.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/mundo/quem-e-gadi-eisenkot-opositor-de-netanyahu-e-novo-primeiro-ministro-de-israel/",
-   "veiculos": 4,
-   "primeiro": "2026-12-10T20:56:21.000Z",
-   "ultimo": "2026-12-12T01:38:40.000Z",
-   "comuns": [
-    "Israel",
-    "Eisenkot"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Quem é Gadi Eisenkot, opositor de Netanyahu e novo primeiro-ministro de Israel",
-     "tituloMarcado": [
-      [
-       "Quem",
+       "ajuste",
        true
       ],
       [
@@ -2763,103 +2554,8 @@
        ""
       ],
       [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gadi",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eisenkot,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "opositor",
+       "fiscal",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Netanyahu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "primeiro-ministro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Israel",
-       false
-      ]
-     ],
-     "trecho": "Ex-comandante das forças israelenses, Gadi Eisenkot perdeu um filho na guerra em Gaza e vai suceder Benjamin Netanyahu no governo.",
-     "link": "https://www.gazetadopovo.com.br/mundo/quem-e-gadi-eisenkot-opositor-de-netanyahu-e-novo-primeiro-ministro-de-israel/",
-     "publicadoEm": "2026-12-10T20:56:21.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "bbc",
-     "titulo": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
-     "tituloMarcado": [
-      [
-       "O",
-       false
       ],
       [
        " ",
@@ -2874,32 +2570,16 @@
        ""
       ],
       [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "brasileiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "espera",
+       "libera",
        true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "doações",
+       false
       ],
       [
        " ",
@@ -2914,7 +2594,7 @@
        ""
       ],
       [
-       "Israel",
+       "empresas",
        false
       ],
       [
@@ -2922,23 +2602,7 @@
        ""
       ],
       [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "queda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
+       "a",
        false
       ],
       [
@@ -2946,47 +2610,23 @@
        ""
       ],
       [
-       "Netanyahu",
+       "campanhas",
        false
       ]
      ],
-     "trecho": "Saída de Benjamin Netanyahu e chegada ao poder de Gadi Eisenkot abrem possibilidade de reaproximação, segundo diplomatas.",
-     "link": "https://www.bbc.com/portuguese/articles/cmgrek8qdjq9o?at_medium=RSS&at_campaign=rss",
-     "publicadoEm": "2026-12-11T16:36:39.000Z",
+     "trecho": "BRASÍLIA - O Congresso Nacional promulgou nesta sexta-feira, 11, a proposta de emenda à Constituição (PEC) que prevê medidas de contenção de despesas em caso de aumento da dívida pública e restabelece a possibilidade de…",
+     "link": "https://www.estadao.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-que-libera-doacoes-de-empresas-a-campanhas/",
+     "publicadoEm": "2026-12-11T20:55:12.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "g1",
-     "titulo": "Israel tem novo governo, e Gadi Eisenkot faz de investigação sobre ataques do Hamas uma prioridade",
+     "veiculo": "folha",
+     "titulo": "Corrupção e rebote sobre gasto são riscos de doação empresarial a campanhas, dizem especialistas",
      "tituloMarcado": [
       [
-       "Israel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo,",
-       false
+       "Corrupção",
+       true
       ],
       [
        " ",
@@ -3001,39 +2641,7 @@
        ""
       ],
       [
-       "Gadi",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eisenkot",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "faz",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "investigação",
+       "rebote",
        true
       ],
       [
@@ -3049,7 +2657,7 @@
        ""
       ],
       [
-       "ataques",
+       "gasto",
        true
       ],
       [
@@ -3057,15 +2665,7 @@
        ""
       ],
       [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Hamas",
+       "são",
        true
       ],
       [
@@ -3073,7 +2673,15 @@
        ""
       ],
       [
-       "uma",
+       "riscos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
       ],
       [
@@ -3081,30 +2689,62 @@
        ""
       ],
       [
-       "prioridade",
+       "doação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "empresarial",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "campanhas,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dizem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "especialistas",
        true
       ]
      ],
-     "trecho": "Novo primeiro-ministro de Israel promete combater violência contra palestinos Israel começou nesta sexta-feira (11) a virar a página de quase 17 anos de predomínio político de Benjamin Netanyahu. E precisa dar respostas…",
-     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/israel-tem-novo-governo-e-gadi-eisenkot-faz-de-investigacao-sobre-ataques-do-hamas-uma-prioridade.ghtml",
-     "publicadoEm": "2026-12-12T00:13:46.000Z",
+     "trecho": "A retomada do financiamento de empresas a campanhas eleitorais, aprovada no Congresso Nacional na PEC (proposta de emenda à Constituição) de ajuste fiscal apresentada pelo governo Lula (PT), pode incentivar a corrupção…",
+     "link": "https://www1.folha.uol.com.br/poder/2026/12/corrupcao-e-rebote-sobre-gasto-sao-riscos-de-doacao-empresarial-a-campanhas-dizem-especialistas.shtml",
+     "publicadoEm": "2026-12-12T02:00:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "cnn",
-     "titulo": "Brasil parabeniza Eisenkot e pede “retomada do diálogo” com Israel",
+     "veiculo": "g1",
+     "titulo": "Candidato vai voltar a receber doação de empresas? Entenda o que muda com medida aprovada pelo Congresso",
      "tituloMarcado": [
       [
-       "Brasil",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "parabeniza",
+       "Candidato",
        true
       ],
       [
@@ -3112,7 +2752,7 @@
        ""
       ],
       [
-       "Eisenkot",
+       "vai",
        false
       ],
       [
@@ -3120,15 +2760,7 @@
        ""
       ],
       [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
+       "voltar",
        true
       ],
       [
@@ -3136,15 +2768,7 @@
        ""
       ],
       [
-       "“retomada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
+       "a",
        false
       ],
       [
@@ -3152,7 +2776,63 @@
        ""
       ],
       [
-       "diálogo”",
+       "receber",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "doação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "empresas?",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Entenda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "muda",
        true
       ],
       [
@@ -3168,182 +2848,7 @@
        ""
       ],
       [
-       "Israel",
-       false
-      ]
-     ],
-     "trecho": "Governo brasileiro comentou a escolha do novo primeiro-ministro, que substituirá Benjamin Netanyahu; Itamaraty reforçou defesa do Estado Palestino e fez apelo para que chefe israelense tome \"medidas concretas\" para…",
-     "link": "https://www.cnnbrasil.com.br/politica/brasil-parabeniza-eisenkot-e-pede-retomada-do-dialogo-com-israel/",
-     "publicadoEm": "2026-12-12T01:38:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/politica/fachin-diz-que-cuida-da-imagem-do-stf-ao-nao-colocar-nada-debaixo-do-tapete/",
-   "veiculos": 4,
-   "primeiro": "2026-12-11T21:43:59.000Z",
-   "ultimo": "2026-12-12T01:16:11.000Z",
-   "comuns": [
-    "Fachin",
-    "STF",
-    "não",
-    "debaixo",
-    "tapete",
-    "imagem"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Fachin diz que cuida da imagem do STF ao ‘não colocar nada debaixo do tapete’",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cuida",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "imagem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "‘não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "colocar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "debaixo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tapete’",
-       false
-      ]
-     ],
-     "trecho": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, afirmou nesta sexta-feira, 11, que cuida da imagem da Corte ao não colocar nada “debaixo do tapete” e dar encaminhamento a situações que exijam apuração. O…",
-     "link": "https://www.estadao.com.br/politica/fachin-diz-que-cuida-da-imagem-do-stf-ao-nao-colocar-nada-debaixo-do-tapete/",
-     "publicadoEm": "2026-12-11T21:43:59.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Fachin diz zelar pela imagem do STF e não deixar “nada debaixo do tapete”",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "zelar",
+       "medida",
        true
       ],
       [
@@ -3351,55 +2856,7 @@
        ""
       ],
       [
-       "pela",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "imagem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixar",
+       "aprovada",
        true
       ],
       [
@@ -3407,7 +2864,7 @@
        ""
       ],
       [
-       "“nada",
+       "pelo",
        false
       ],
       [
@@ -3415,157 +2872,39 @@
        ""
       ],
       [
-       "debaixo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tapete”",
+       "Congresso",
        false
       ]
      ],
-     "trecho": "Presidente do Supremo rebate críticas sobre crise de imagem da Corte, sustenta necessidade de transparência sobre supersalários e prevê conclusão de código de ética em 2027",
-     "link": "https://www.cnnbrasil.com.br/politica/fachin-diz-zelar-pela-imagem-do-stf-e-nao-deixar-nada-debaixo-do-tapete/",
-     "publicadoEm": "2026-12-11T23:50:59.000Z",
+     "trecho": "Câmara durante votação da PEC do ajuste fiscal Bruno Spada/Câmara dos Deputados A Câmara dos Deputados aprovou, nesta sexta-feira (11), a volta do financiamento empresarial em campanhas eleitorais no contexto da votação…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/12/candidato-vai-voltar-a-receber-doacao-de-empresas-entenda-o-que-muda-com-medida-aprovada-pelo-congresso.ghtml",
+     "publicadoEm": "2026-12-12T03:00:00.000Z",
      "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Em meio à crise no STF, Fachin diz \"não colocar nada debaixo do tapete\"",
-     "tituloMarcado": [
-      [
-       "Em",
-       false
+     "numero": {
+      "ok": false,
+      "descricao": "IPCA de set/2015",
+      "valorNoticia": 30,
+      "candidatos": [
+       {
+        "serie": "ipcaMes",
+        "periodo": "2015-09",
+        "valor": 0.54
+       },
+       {
+        "serie": "ipca12m",
+        "periodo": "2015-09",
+        "valor": 9.49
+       }
       ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "crise",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "\"não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "colocar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "debaixo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tapete\"",
-       false
-      ]
-     ],
-     "trecho": "Presidente do Supremo, Edson Fachin disse \"cuidar bem\" da imagem da instituição em meio a desgaste causado pelas revelações do caso Master",
-     "link": "https://www.metropoles.com/sao-paulo/em-meio-a-crise-no-stf-fachin-diz-nao-colocar-nada-debaixo-do-tapete",
-     "publicadoEm": "2026-12-12T00:06:58.000Z",
-     "tipo": "noticia",
-     "numero": null
+      "nota": "O número citado não foi encontrado na série oficial (IPCA de set/2015). Pode se referir a outro recorte; recomendamos ler a fonte."
+     }
     },
     {
      "veiculo": "gazetadopovo",
-     "titulo": "Fachin diz que cuida da imagem do STF ao não colocar crise “debaixo do tapete”",
+     "titulo": "Congresso promulga retorno de doações empresariais para campanhas eleitorais",
      "tituloMarcado": [
       [
-       "Fachin",
+       "Congresso",
        false
       ],
       [
@@ -3573,7 +2912,7 @@
        ""
       ],
       [
-       "diz",
+       "promulga",
        false
       ],
       [
@@ -3581,7 +2920,15 @@
        ""
       ],
       [
-       "que",
+       "retorno",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
       ],
       [
@@ -3589,7 +2936,7 @@
        ""
       ],
       [
-       "cuida",
+       "doações",
        false
       ],
       [
@@ -3597,7 +2944,7 @@
        ""
       ],
       [
-       "da",
+       "empresariais",
        false
       ],
       [
@@ -3605,7 +2952,7 @@
        ""
       ],
       [
-       "imagem",
+       "para",
        false
       ],
       [
@@ -3613,7 +2960,7 @@
        ""
       ],
       [
-       "do",
+       "campanhas",
        false
       ],
       [
@@ -3621,69 +2968,13 @@
        ""
       ],
       [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "colocar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "crise",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“debaixo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tapete”",
-       false
+       "eleitorais",
+       true
       ]
      ],
-     "trecho": "Declaração de Fachin ocorre em meio ao desgaste causado pelas investigações sobre menções a ministros no caso Master.",
-     "link": "https://www.gazetadopovo.com.br/republica/fachin-diz-que-cuida-da-imagem-do-stf-ao-nao-colocar-crise-debaixo-do-tapete/",
-     "publicadoEm": "2026-12-12T01:16:11.000Z",
+     "trecho": "O Congresso promulgou a volta das doações de empresas nas eleições. Entenda a articulação política e o impacto no financiamento das campanhas eleitorais.",
+     "link": "https://www.gazetadopovo.com.br/republica/congresso-promulga-retorno-de-doacoes-empresariais-para-campanhas-eleitorais/",
+     "publicadoEm": "2026-12-12T03:16:09.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -4521,6 +3812,1078 @@
    ]
   },
   {
+   "id": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/casos-graves-de-covid-aumentam-em-dez-estados-e-no-df-aponta-fiocruz.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-11T23:37:00.000Z",
+   "ultimo": "2026-12-12T05:00:47.000Z",
+   "comuns": [
+    "Covid",
+    "Casos",
+    "estados",
+    "DF",
+    "alta"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Casos graves de Covid aumentam em dez estados e no DF, aponta Fiocruz",
+     "tituloMarcado": [
+      [
+       "Casos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "graves",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Covid",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aumentam",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dez",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "DF,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aponta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fiocruz",
+       true
+      ]
+     ],
+     "trecho": "Os casos de síndrome respiratória aguda grave (Srag) associados à Covid-19 estão em alta no Brasil.",
+     "link": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/casos-graves-de-covid-aumentam-em-dez-estados-e-no-df-aponta-fiocruz.shtml",
+     "publicadoEm": "2026-12-11T23:37:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "DF e mais 3 Estados entram em alerta por alta em casos de covid",
+     "tituloMarcado": [
+      [
+       "DF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "3",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Estados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entram",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alerta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "casos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "covid",
+       false
+      ]
+     ],
+     "trecho": "A incidência de casos graves de covid-19 é maior entre crianças menores de 2 anos e a mortalidade é mais elevada entre os idosos",
+     "link": "https://www.poder360.com.br/poder-saude/df-e-mais-3-estados-entram-em-alerta-por-alta-em-casos-de-covid/",
+     "publicadoEm": "2026-12-12T01:31:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Infectologistas afirmam que alta da Covid não pede pânico, mas atenção",
+     "tituloMarcado": [
+      [
+       "Infectologistas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "afirmam",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Covid",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pede",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pânico,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atenção",
+       true
+      ]
+     ],
+     "trecho": "Especialistas explicam que alta nos casos é esperada e ocorre devido ao escape vacinal do vírus da Covid-19 e a uma menor taxa de vacinação",
+     "link": "https://www.metropoles.com/saude/infectologistas-afirmam-que-alta-da-covid-nao-pede-panico-mas-atencao",
+     "publicadoEm": "2026-12-12T05:00:47.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.gazetadopovo.com.br/economia/apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-agro/",
+   "veiculos": 3,
+   "primeiro": "2026-12-11T03:56:09.000Z",
+   "ultimo": "2026-12-12T04:36:30.000Z",
+   "comuns": [
+    "Senado",
+    "aprova",
+    "projeto",
+    "EUA",
+    "lei",
+    "evita"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Após mudanças do Senado, Câmara aprova projeto que taxa big techs e títulos do agro",
+     "tituloMarcado": [
+      [
+       "Após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mudanças",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Senado,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Câmara",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aprova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "projeto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "taxa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "big",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "techs",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "títulos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "agro",
+       true
+      ]
+     ],
+     "trecho": "Câmara aprova emendas do Senado ao projeto de lei do ajuste fiscal e texto segue para sanção de Lula.",
+     "link": "https://www.gazetadopovo.com.br/economia/apos-mudancas-do-senado-camara-aprova-projeto-que-taxa-big-techs-e-titulos-do-agro/",
+     "publicadoEm": "2026-12-11T03:56:09.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "uol",
+     "titulo": "Senado dos EUA aprova lei de financiamento e evita paralisação do governo",
+     "tituloMarcado": [
+      [
+       "Senado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aprova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "financiamento",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "evita",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "paralisação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ]
+     ],
+     "trecho": "O Senado dos EUA aprovou na noite desta sexta-feira (11) um projeto de lei provisório para evitar a paralisação do governo federal.",
+     "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/12/senado-dos-eua-aprova-verba-e-evita-paralisacao-apos-pressao-de-trump.ghtm",
+     "publicadoEm": "2026-12-12T03:05:56.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Senado dos EUA aprova projeto de lei para evitar paralisação do governo",
+     "tituloMarcado": [
+      [
+       "Senado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aprova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "projeto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "evitar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "paralisação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ]
+     ],
+     "trecho": "Proposta aprovada na Câmara dos Representantes, que estende financiamento para agências federais até 19 de março, segue agora para sanção do presidente Donald Trump",
+     "link": "https://www.cnnbrasil.com.br/internacional/senado-dos-eua-aprova-projeto-de-lei-para-evitar-paralisacao-do-governo/",
+     "publicadoEm": "2026-12-12T04:36:30.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/brasil/resgatados-desaparecidos-apos-sumico-de-pesqueiro-no-litoral-do-rs/",
+   "veiculos": 3,
+   "primeiro": "2026-12-11T12:40:37.000Z",
+   "ultimo": "2026-12-12T03:00:00.000Z",
+   "comuns": [
+    "15",
+    "desaparecidos",
+    "RS",
+    "Buscas",
+    "barco"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Dez são resgatados e 15 seguem desaparecidos após sumiço de pesqueiro no litoral do RS",
+     "tituloMarcado": [
+      [
+       "Dez",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "são",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "resgatados",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "15",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "seguem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desaparecidos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sumiço",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pesqueiro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "litoral",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "RS",
+       false
+      ]
+     ],
+     "trecho": "Dez das 25 pessoas que estavam a bordo da embarcação pesqueira Alalunga V, que desapareceu no litoral do Rio Grande do Sul, foram resgatadas nesta quinta-feira, 10, e outras 15 continuam desaparecidas, segundo a Força…",
+     "link": "https://www.estadao.com.br/brasil/resgatados-desaparecidos-apos-sumico-de-pesqueiro-no-litoral-do-rs/",
+     "publicadoEm": "2026-12-11T12:40:37.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Buscas por 15 tripulantes de barco desaparecido continuam no RS",
+     "tituloMarcado": [
+      [
+       "Buscas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "15",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tripulantes",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "barco",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desaparecido",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "continuam",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "RS",
+       false
+      ]
+     ],
+     "trecho": "Equipes de resgate intensificam varredura no litoral gaúcho após resgate inicial de parte da tripulação do Alalunga V; 10 dos 25 tripulantes foram resgatados",
+     "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/buscas-por-15-tripulantes-de-barco-desaparecido-continuam-no-rs/",
+     "publicadoEm": "2026-12-12T01:13:06.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Barco que naufragou no RS tinha 53 anos e navegava há 27 dias; Marinha busca por 15 desaparecidos",
+     "tituloMarcado": [
+      [
+       "Barco",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "naufragou",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "RS",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tinha",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "53",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "navegava",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "há",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "27",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dias;",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Marinha",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "busca",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "15",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desaparecidos",
+       false
+      ]
+     ],
+     "trecho": "Sobreviventes de barco que sumiu no RS ficam 36 horas à deriva; 15 seguem desaparecidos O barco pesqueiro Alalunga V, que naufragou no Litoral Norte do Rio Grande do Sul, havia partido de Itajaí, em Santa Catarina, no…",
+     "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/12/barco-naufragou-rs-navegava-marinha-busca-desaparecidos.ghtml",
+     "publicadoEm": "2026-12-12T03:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
    "id": "https://veja.abril.com.br/cultura/tenho-certeza-de-que-estou-do-lado-certo-marina-ruy-barbosa-sobre-apoio-a-lula/",
    "veiculos": 3,
    "primeiro": "2026-12-11T22:26:40.000Z",
@@ -4829,26 +5192,32 @@
    ]
   },
   {
-   "id": "https://www.estadao.com.br/brasil/resgatados-desaparecidos-apos-sumico-de-pesqueiro-no-litoral-do-rs/",
+   "id": "https://www.gazetadopovo.com.br/mundo/quem-e-gadi-eisenkot-opositor-de-netanyahu-e-novo-primeiro-ministro-de-israel/",
    "veiculos": 3,
-   "primeiro": "2026-12-11T12:40:37.000Z",
-   "ultimo": "2026-12-12T01:13:06.000Z",
+   "primeiro": "2026-12-10T20:56:21.000Z",
+   "ultimo": "2026-12-12T01:38:40.000Z",
    "comuns": [
-    "15",
-    "desaparecidos",
-    "Dez",
-    "são",
-    "resgatados",
-    "seguem"
+    "Israel",
+    "Eisenkot",
+    "Netanyahu",
+    "brasileiro"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "estadao",
-     "titulo": "Dez são resgatados e 15 seguem desaparecidos após sumiço de pesqueiro no litoral do RS",
+     "veiculo": "gazetadopovo",
+     "titulo": "Quem é Gadi Eisenkot, opositor de Netanyahu e novo primeiro-ministro de Israel",
      "tituloMarcado": [
       [
-       "Dez",
+       "Quem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
        false
       ],
       [
@@ -4856,7 +5225,15 @@
        ""
       ],
       [
-       "são",
+       "Gadi",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Eisenkot,",
        false
       ],
       [
@@ -4864,7 +5241,23 @@
        ""
       ],
       [
-       "resgatados",
+       "opositor",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Netanyahu",
        false
       ],
       [
@@ -4880,7 +5273,23 @@
        ""
       ],
       [
-       "15",
+       "novo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "primeiro-ministro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
       ],
       [
@@ -4888,7 +5297,22 @@
        ""
       ],
       [
-       "seguem",
+       "Israel",
+       false
+      ]
+     ],
+     "trecho": "Ex-comandante das forças israelenses, Gadi Eisenkot perdeu um filho na guerra em Gaza e vai suceder Benjamin Netanyahu no governo.",
+     "link": "https://www.gazetadopovo.com.br/mundo/quem-e-gadi-eisenkot-opositor-de-netanyahu-e-novo-primeiro-ministro-de-israel/",
+     "publicadoEm": "2026-12-10T20:56:21.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "bbc",
+     "titulo": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
+     "tituloMarcado": [
+      [
+       "O",
        false
       ],
       [
@@ -4896,7 +5320,55 @@
        ""
       ],
       [
-       "desaparecidos",
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "brasileiro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "espera",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Israel",
        false
       ],
       [
@@ -4912,7 +5384,7 @@
        ""
       ],
       [
-       "sumiço",
+       "queda",
        true
       ],
       [
@@ -4928,7 +5400,30 @@
        ""
       ],
       [
-       "pesqueiro",
+       "Netanyahu",
+       false
+      ]
+     ],
+     "trecho": "Saída de Benjamin Netanyahu e chegada ao poder de Gadi Eisenkot abrem possibilidade de reaproximação, segundo diplomatas.",
+     "link": "https://www.bbc.com/portuguese/articles/cmgrek8qdjq9o?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-11T16:36:39.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Brasil parabeniza Eisenkot e pede “retomada do diálogo” com Israel",
+     "tituloMarcado": [
+      [
+       "Brasil",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "parabeniza",
        true
       ],
       [
@@ -4936,7 +5431,7 @@
        ""
       ],
       [
-       "no",
+       "Eisenkot",
        false
       ],
       [
@@ -4944,8 +5439,24 @@
        ""
       ],
       [
-       "litoral",
+       "e",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pede",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“retomada",
+       true
       ],
       [
        " ",
@@ -4960,449 +5471,55 @@
        ""
       ],
       [
-       "RS",
+       "diálogo”",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Israel",
        false
       ]
      ],
-     "trecho": "Dez das 25 pessoas que estavam a bordo da embarcação pesqueira Alalunga V, que desapareceu no litoral do Rio Grande do Sul, foram resgatadas nesta quinta-feira, 10, e outras 15 continuam desaparecidas, segundo a Força…",
-     "link": "https://www.estadao.com.br/brasil/resgatados-desaparecidos-apos-sumico-de-pesqueiro-no-litoral-do-rs/",
-     "publicadoEm": "2026-12-11T12:40:37.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Barco de pesca naufraga no litoral gaúcho; dez sobreviventes são resgatados, e 15 seguem desaparecidos",
-     "tituloMarcado": [
-      [
-       "Barco",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pesca",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "naufraga",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "litoral",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gaúcho;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dez",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobreviventes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "são",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "resgatados,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "15",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "seguem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desaparecidos",
-       false
-      ]
-     ],
-     "trecho": "Equipes da Marinha buscam, há mais de 30 horas, 15 tripulantes do barco pesqueiro que desapareceu no litoral do Rio Grande do Sul O barco pesqueiro Alalunga V tinha saído 12 de novembro do porto de Itajaí, em Santa…",
-     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/barco-de-pesca-naufraga-no-litoral-gaucho-dez-sobreviventes-sao-resgatados-e-15-seguem-desaparecidos.ghtml",
-     "publicadoEm": "2026-12-11T23:42:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Buscas por 15 tripulantes de barco desaparecido continuam no RS",
-     "tituloMarcado": [
-      [
-       "Buscas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "15",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tripulantes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "barco",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desaparecido",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "continuam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "RS",
-       false
-      ]
-     ],
-     "trecho": "Equipes de resgate intensificam varredura no litoral gaúcho após resgate inicial de parte da tripulação do Alalunga V; 10 dos 25 tripulantes foram resgatados",
-     "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/buscas-por-15-tripulantes-de-barco-desaparecido-continuam-no-rs/",
-     "publicadoEm": "2026-12-12T01:13:06.000Z",
+     "trecho": "Governo brasileiro comentou a escolha do novo primeiro-ministro, que substituirá Benjamin Netanyahu; Itamaraty reforçou defesa do Estado Palestino e fez apelo para que chefe israelense tome \"medidas concretas\" para…",
+     "link": "https://www.cnnbrasil.com.br/politica/brasil-parabeniza-eisenkot-e-pede-retomada-do-dialogo-com-israel/",
+     "publicadoEm": "2026-12-12T01:38:40.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://www.cnnbrasil.com.br/politica/mendonca-enfrentar-os-poderosos-implica-arriscar-a-propria-vida/",
+   "id": "https://www.estadao.com.br/politica/fachin-diz-que-cuida-da-imagem-do-stf-ao-nao-colocar-nada-debaixo-do-tapete/",
    "veiculos": 3,
-   "primeiro": "2026-12-11T20:40:18.000Z",
-   "ultimo": "2026-12-12T01:07:30.000Z",
+   "primeiro": "2026-12-11T21:43:59.000Z",
+   "ultimo": "2026-12-12T01:16:11.000Z",
    "comuns": [
-    "Mendonça",
-    "Enfrentar",
-    "poderosos",
-    "emociona"
+    "Fachin",
+    "imagem",
+    "STF",
+    "não",
+    "debaixo",
+    "tapete"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "cnn",
-     "titulo": "Mendonça: Enfrentar os poderosos implica arriscar a própria vida",
+     "veiculo": "estadao",
+     "titulo": "Fachin diz que cuida da imagem do STF ao ‘não colocar nada debaixo do tapete’",
      "tituloMarcado": [
       [
-       "Mendonça:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Enfrentar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "poderosos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "implica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "arriscar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "própria",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vida",
-       true
-      ]
-     ],
-     "trecho": "Ministro do Supremo deu a declaração durante agenda em São Paulo, nesta sexta-feira (12); mais cedo, criticou decisão de Flávio Dino sobre o Instituto Iter, do qual foi sócio",
-     "link": "https://www.cnnbrasil.com.br/politica/mendonca-enfrentar-os-poderosos-implica-arriscar-a-propria-vida/",
-     "publicadoEm": "2026-12-11T20:40:18.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Mendonça rebate Dino e se emociona ao falar sobre enfrentar poderosos",
-     "tituloMarcado": [
-      [
-       "Mendonça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rebate",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Dino",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "emociona",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "falar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "enfrentar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "poderosos",
-       false
-      ]
-     ],
-     "trecho": "Mendonça rebateu Dino e afirmou que enfrentar poderosos \"implica arriscar a própria vida e a própria imagem\".",
-     "link": "https://www.gazetadopovo.com.br/republica/mendonca-rebate-dino-e-se-emociona-ao-falar-sobre-enfrentar-poderosos/",
-     "publicadoEm": "2026-12-11T22:16:29.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Mendonça se emociona e diz que paga preço por enfrentar poderosos",
-     "tituloMarcado": [
-      [
-       "Mendonça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "emociona",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
+       "Fachin",
        false
       ],
       [
@@ -5426,23 +5543,7 @@
        ""
       ],
       [
-       "paga",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "preço",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
+       "cuida",
        false
       ],
       [
@@ -5450,7 +5551,7 @@
        ""
       ],
       [
-       "enfrentar",
+       "da",
        false
       ],
       [
@@ -5458,37 +5559,356 @@
        ""
       ],
       [
-       "poderosos",
+       "imagem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "colocar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nada",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "debaixo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tapete’",
        false
       ]
      ],
-     "trecho": "Ministro do STF se emocionou durante evento em São Paulo, horas após a iniciativa de Dino que pode levar a uma investigação contra ele",
-     "link": "https://www.metropoles.com/colunas/manoela-alcantara/mendonca-preco-poderosos",
-     "publicadoEm": "2026-12-12T01:07:30.000Z",
-     "tipo": "coluna",
+     "trecho": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, afirmou nesta sexta-feira, 11, que cuida da imagem da Corte ao não colocar nada “debaixo do tapete” e dar encaminhamento a situações que exijam apuração. O…",
+     "link": "https://www.estadao.com.br/politica/fachin-diz-que-cuida-da-imagem-do-stf-ao-nao-colocar-nada-debaixo-do-tapete/",
+     "publicadoEm": "2026-12-11T21:43:59.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Fachin diz zelar pela imagem do STF e não deixar “nada debaixo do tapete”",
+     "tituloMarcado": [
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "zelar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pela",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "imagem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“nada",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "debaixo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tapete”",
+       false
+      ]
+     ],
+     "trecho": "Presidente do Supremo rebate críticas sobre crise de imagem da Corte, sustenta necessidade de transparência sobre supersalários e prevê conclusão de código de ética em 2027",
+     "link": "https://www.cnnbrasil.com.br/politica/fachin-diz-zelar-pela-imagem-do-stf-e-nao-deixar-nada-debaixo-do-tapete/",
+     "publicadoEm": "2026-12-11T23:50:59.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Fachin diz que cuida da imagem do STF ao não colocar crise “debaixo do tapete”",
+     "tituloMarcado": [
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cuida",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "imagem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "colocar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "crise",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“debaixo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tapete”",
+       false
+      ]
+     ],
+     "trecho": "Declaração de Fachin ocorre em meio ao desgaste causado pelas investigações sobre menções a ministros no caso Master.",
+     "link": "https://www.gazetadopovo.com.br/republica/fachin-diz-que-cuida-da-imagem-do-stf-ao-nao-colocar-crise-debaixo-do-tapete/",
+     "publicadoEm": "2026-12-12T01:16:11.000Z",
+     "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://www1.folha.uol.com.br/esporte/2026/12/flamengo-anuncia-a-contratacao-do-tecnico-uruguaio-joaquin-papa.shtml",
+   "id": "https://www.gazetadopovo.com.br/ideias/por-que-nem-a-direita-nem-a-esquerda-conseguem-governar-sem-kassab/",
    "veiculos": 3,
-   "primeiro": "2026-12-11T20:46:00.000Z",
-   "ultimo": "2026-12-12T00:20:12.000Z",
+   "primeiro": "2026-12-10T20:32:46.000Z",
+   "ultimo": "2026-12-12T00:15:51.000Z",
    "comuns": [
-    "Flamengo",
-    "Joaquín",
-    "Papa",
-    "contratação"
+    "Kassab",
+    "governar",
+    "Lula",
+    "Ministério",
+    "Cidades"
    ],
-   "politica": null,
+   "politica": "esquerda",
    "materias": [
     {
-     "veiculo": "folha",
-     "titulo": "Flamengo anuncia a contratação do técnico uruguaio Joaquín Papa",
+     "veiculo": "gazetadopovo",
+     "titulo": "Por que nem a direita nem a esquerda conseguem governar sem Kassab?",
      "tituloMarcado": [
       [
-       "Flamengo",
+       "Por",
        false
       ],
       [
@@ -5496,7 +5916,15 @@
        ""
       ],
       [
-       "anuncia",
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nem",
        true
       ],
       [
@@ -5512,23 +5940,7 @@
        ""
       ],
       [
-       "contratação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "técnico",
+       "direita",
        true
       ],
       [
@@ -5536,7 +5948,7 @@
        ""
       ],
       [
-       "uruguaio",
+       "nem",
        true
       ],
       [
@@ -5544,7 +5956,7 @@
        ""
       ],
       [
-       "Joaquín",
+       "a",
        false
       ],
       [
@@ -5552,246 +5964,48 @@
        ""
       ],
       [
-       "Papa",
+       "esquerda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "conseguem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Kassab?",
        false
       ]
      ],
-     "trecho": "O Flamengo acertou a contratação do técnico Joaquín Papa. O uruguaio assinou um compromisso de duas temporadas com o clube rubro-negro e trabalhará com Eduardo Barroca, que chega para o ocupar um novo cargo, criado pelo…",
-     "link": "https://www1.folha.uol.com.br/esporte/2026/12/flamengo-anuncia-a-contratacao-do-tecnico-uruguaio-joaquin-papa.shtml",
-     "publicadoEm": "2026-12-11T20:46:00.000Z",
+     "trecho": "Entenda como Gilberto Kassab (PSD) construiu uma força política capaz de atravessar governos e influenciar o poder em Brasília.",
+     "link": "https://www.gazetadopovo.com.br/ideias/por-que-nem-a-direita-nem-a-esquerda-conseguem-governar-sem-kassab/",
+     "publicadoEm": "2026-12-10T20:32:46.000Z",
      "tipo": "noticia",
      "numero": null
     },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Jornalista detona contratação de Joaquín Papa: “Aposta no Flamengo é praticamente dar errado”",
-     "tituloMarcado": [
-      [
-       "Jornalista",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "detona",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contratação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Joaquín",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Papa:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“Aposta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Flamengo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "praticamente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "errado”",
-       true
-      ]
-     ],
-     "trecho": "No \"Bate-Pronto\", da Jovem Pan, Felippe Facincani questionou o currículo do uruguaio e fez um alerta preocupante sobre o futuro rubro-negro na Gávea",
-     "link": "https://www.cartacapital.com.br/esporte/jornalista-detona-contratacao-de-joaquin-papa-aposta-no-flamengo-e-praticamente-dar-errado/",
-     "publicadoEm": "2026-12-11T22:30:05.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Confira os títulos de Joaquín Papa, novo treinador do Flamengo, na carreira",
-     "tituloMarcado": [
-      [
-       "Confira",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "títulos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Joaquín",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Papa,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "treinador",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Flamengo,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "carreira",
-       true
-      ]
-     ],
-     "trecho": "O Flamengo anunciou, nesta sexta-feira (11/12), a contratação do uruguaio que estava no Independiente del Valle, do Equador",
-     "link": "https://www.metropoles.com/esportes/confira-os-titulos-de-joaquin-papa-novo-treinador-do-flamengo-na-carreira",
-     "publicadoEm": "2026-12-12T00:20:12.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-11T20:13:00.000Z",
-   "ultimo": "2026-12-12T00:15:51.000Z",
-   "comuns": [
-    "Lula",
-    "Kassab",
-    "Cidades",
-    "convida",
-    "Ministério"
-   ],
-   "politica": "Lula",
-   "materias": [
     {
      "veiculo": "folha",
      "titulo": "Lula convida Kassab para o Ministério das Cidades e acerta espaço do MDB e PSD no governo",
@@ -5806,7 +6020,7 @@
       ],
       [
        "convida",
-       false
+       true
       ],
       [
        " ",
@@ -5926,99 +6140,12 @@
       ],
       [
        "governo",
-       true
+       false
       ]
      ],
      "trecho": "O presidente Lula (PT) convidou o ex-prefeito e presidente do PSD, Gilberto Kassab, para chefiar o Ministério das Cidades em seu quarto mandato. Segundo aliados, o deputado federal Domingos Neto (PSD-CE) assumirá o…",
      "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-a-mdb-aceitar-isnaldo-renan-filho-e-jader-filho-como-ministros-mas-diz-que-so-anuncia-apos-g20.shtml",
      "publicadoEm": "2026-12-11T20:13:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Lula convida Kassab e Domingos Neto para Cidades e Agricultura",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "convida",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Kassab",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Domingos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Neto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Cidades",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Agricultura",
-       true
-      ]
-     ],
-     "trecho": "Os convites foram feitos durante reunião no Palácio da Alvorada nesta 6ª feira (11.dez)",
-     "link": "https://www.poder360.com.br/poder-governo/lula-convida-kassab-e-domingos-neto-para-cidades-e-agricultura/",
-     "publicadoEm": "2026-12-11T23:48:05.000Z",
      "tipo": "noticia",
      "numero": null
     },
@@ -6796,516 +6923,6 @@
       ],
       "nota": "O número citado não foi encontrado na série oficial (IPCA de nov/2026). Pode se referir a outro recorte; recomendamos ler a fonte."
      }
-    }
-   ]
-  },
-  {
-   "id": "https://www.bbc.com/portuguese/articles/c6vg2d205ex7o?at_medium=RSS&at_campaign=rss",
-   "veiculos": 3,
-   "primeiro": "2026-12-11T18:05:40.000Z",
-   "ultimo": "2026-12-11T21:14:13.000Z",
-   "comuns": [
-    "vapes",
-    "maconha",
-    "lei",
-    "EUA",
-    "limita",
-    "THC"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "bbc",
-     "titulo": "Balas de goma, vapes e bebidas de maconha: o que muda com nova lei nos EUA que limita o THC em produtos",
-     "tituloMarcado": [
-      [
-       "Balas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "goma,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vapes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bebidas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "maconha:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "muda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "limita",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "THC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "produtos",
-       false
-      ]
-     ],
-     "trecho": "Balas de goma, bebidas e cigarros eletrônicos serão retirados das prateleiras em todo o país com a entrada em vigor de uma nova proibição.",
-     "link": "https://www.bbc.com/portuguese/articles/c6vg2d205ex7o?at_medium=RSS&at_campaign=rss",
-     "publicadoEm": "2026-12-11T18:05:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Balas de goma, vapes e bebidas de maconha: o que muda com nova lei nos EUA que limita o THC em produtos",
-     "tituloMarcado": [
-      [
-       "Balas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "goma,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vapes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bebidas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "maconha:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "muda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "limita",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "THC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "produtos",
-       false
-      ]
-     ],
-     "trecho": "Uma nova restrição a produtos populares à base de THC derivados do cânhamo -incluindo balas de goma, bebidas e cigarros eletrônicos vendidos em lojas- deve entrar em vigor nos Estados Unidos nesta sexta-feira (11).",
-     "link": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/balas-de-goma-vapes-e-bebidas-de-maconha-o-que-muda-com-nova-lei-nos-eua-que-limita-o-thc-em-produtos.shtml",
-     "publicadoEm": "2026-12-11T18:41:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Vapes, gummies e refrigerantes de maconha: entra em vigor lei que limita THC nos EUA",
-     "tituloMarcado": [
-      [
-       "Vapes,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gummies",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "refrigerantes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "maconha:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entra",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vigor",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "limita",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "THC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ]
-     ],
-     "trecho": "Novas regras que diminuem quantidade da substância por embalagem prejudicam a maioria dos produtos de cannabis vendidos no país",
-     "link": "https://veja.abril.com.br/mundo/vapes-gummies-e-refrigerantes-de-maconha-entra-em-vigor-lei-que-limita-thc-nos-eua/",
-     "publicadoEm": "2026-12-11T21:14:13.000Z",
-     "tipo": "noticia",
-     "numero": null
     }
    ]
   },
