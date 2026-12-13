@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-13T05:04:30.146Z",
+ "geradoEm": "2026-12-13T09:22:02.733Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -8,7 +8,7 @@
    "nome": "g1",
    "idioma": "pt",
    "ok": true,
-   "materias": 130
+   "materias": 127
   },
   {
    "id": "folha",
@@ -22,7 +22,7 @@
    "nome": "Estadão",
    "idioma": "pt",
    "ok": true,
-   "materias": 54
+   "materias": 53
   },
   {
    "id": "cnn",
@@ -64,14 +64,14 @@
    "nome": "UOL",
    "idioma": "pt",
    "ok": true,
-   "materias": 14
+   "materias": 15
   },
   {
    "id": "gazetadopovo",
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 228
+   "materias": 223
   },
   {
    "id": "cartacapital",
@@ -95,29 +95,26 @@
    "materias": 20
   }
  ],
- "totalMaterias": 679,
+ "totalMaterias": 676,
  "comparacoes": [
   {
-   "id": "https://g1.globo.com/mundo/noticia/2026/12/12/senado-dos-eua-aprova-financiamento-para-evitar-paralisacao-do-governo.ghtml",
-   "veiculos": 5,
-   "primeiro": "2026-12-12T12:15:10.000Z",
-   "ultimo": "2026-12-12T23:05:34.000Z",
+   "id": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
+   "veiculos": 4,
+   "primeiro": "2026-12-11T14:24:00.000Z",
+   "ultimo": "2026-12-13T07:30:13.000Z",
    "comuns": [
-    "evitar",
-    "paralisação",
-    "governo",
-    "Trump",
-    "sanciona",
-    "EUA"
+    "G20",
+    "Estados",
+    "Unidos"
    ],
-   "politica": null,
+   "politica": "oposição",
    "materias": [
     {
      "veiculo": "g1",
-     "titulo": "Senado dos EUA aprova financiamento para evitar paralisação do governo",
+     "titulo": "Brasil lidera oposição a propostas de Trump sobre energia e comércio e acirra disputa econômica com os EUA no G20",
      "tituloMarcado": [
       [
-       "Senado",
+       "Brasil",
        true
       ],
       [
@@ -125,7 +122,127 @@
        ""
       ],
       [
-       "dos",
+       "lidera",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "oposição",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "propostas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trump",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "energia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comércio",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acirra",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "disputa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "econômica",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
        false
       ],
       [
@@ -134,14 +251,6 @@
       ],
       [
        "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
        true
       ],
       [
@@ -149,7 +258,7 @@
        ""
       ],
       [
-       "financiamento",
+       "no",
        false
       ],
       [
@@ -157,70 +266,22 @@
        ""
       ],
       [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "evitar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "paralisação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
+       "G20",
        false
       ]
      ],
-     "trecho": "O presidente dos Estados Unidos, Donald Trump, durante conversa com jornalistas em 20 de outubro de 2026 REUTERS/Kevin Lamarque O Senado dos Estados Unidos aprovou, na noite desta sexta-feira (11), um projeto de lei que…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/12/senado-dos-eua-aprova-financiamento-para-evitar-paralisacao-do-governo.ghtml",
-     "publicadoEm": "2026-12-12T12:15:10.000Z",
+     "trecho": "'O povo disse: o futuro do Brasil pertence a nós', diz Lula citando Trump e big techs Brasil e Estados Unidos caminham para um novo confronto na cúpula do G20, que será realizada na próxima semana, em Miami, nos Estados…",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
+     "publicadoEm": "2026-12-11T14:24:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "gazetadopovo",
-     "titulo": "Trump sanciona verba provisória e evita paralisação do governo americano até 19 de março",
+     "titulo": "Governo Lula critica gestão dos Estados Unidos no G20 antes de encontro de líderes em Miami",
      "tituloMarcado": [
       [
-       "Trump",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sanciona",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "verba",
+       "Governo",
        true
       ],
       [
@@ -228,7 +289,15 @@
        ""
       ],
       [
-       "provisória",
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "critica",
        true
       ],
       [
@@ -236,238 +305,8 @@
        ""
       ],
       [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "evita",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "paralisação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "americano",
+       "gestão",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "até",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "19",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "março",
-       true
-      ]
-     ],
-     "trecho": "Projeto aprovado pelo Senado por 82 votos a 14 mantém abertas as principais agências federais e adia para março as disputas sobre gastos e defesa",
-     "link": "https://www.gazetadopovo.com.br/mundo/trump-sanciona-verba-provisoria-e-evita-paralisacao-do-governo-americano-ate-19-de-marco/",
-     "publicadoEm": "2026-12-12T18:50:08.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Trump sanciona projeto de financiamento para evitar “shutdown” do governo",
-     "tituloMarcado": [
-      [
-       "Trump",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sanciona",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "projeto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "financiamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "evitar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“shutdown”",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ]
-     ],
-     "trecho": "Proposta foi aprovada no último dia possível no Senado, após a Câmara já ter dado aval; orçamento está garantido até março de 2027",
-     "link": "https://www.cnnbrasil.com.br/internacional/trump-sanciona-projeto-de-financiamento-para-evitar-shutdown-do-governo/",
-     "publicadoEm": "2026-12-12T19:02:45.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Trump sanciona projeto que evita paralisação do governo dos EUA",
-     "tituloMarcado": [
-      [
-       "Trump",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sanciona",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "projeto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "evita",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "paralisação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
       ],
       [
        " ",
@@ -482,22 +321,7 @@
        ""
       ],
       [
-       "EUA",
-       false
-      ]
-     ],
-     "trecho": "O presidente dos Estados Unidos, Donald Trump, sancionou medida para evitar uma paralisação do governo que poderia causar sérios prejuízos, informou a Casa Branca neste sábado (13). O Senado norte-americano aprovou por…",
-     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
-     "publicadoEm": "2026-12-12T19:47:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Trump sanciona projeto de financiamento e evita paralisação nos EUA",
-     "tituloMarcado": [
-      [
-       "Trump",
+       "Estados",
        false
       ],
       [
@@ -505,7 +329,7 @@
        ""
       ],
       [
-       "sanciona",
+       "Unidos",
        false
       ],
       [
@@ -513,7 +337,23 @@
        ""
       ],
       [
-       "projeto",
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "G20",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "antes",
        false
       ],
       [
@@ -529,7 +369,15 @@
        ""
       ],
       [
-       "financiamento",
+       "encontro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
       ],
       [
@@ -537,7 +385,7 @@
        ""
       ],
       [
-       "e",
+       "líderes",
        false
       ],
       [
@@ -545,7 +393,7 @@
        ""
       ],
       [
-       "evita",
+       "em",
        false
       ],
       [
@@ -553,7 +401,54 @@
        ""
       ],
       [
-       "paralisação",
+       "Miami",
+       true
+      ]
+     ],
+     "trecho": "Governo Lula aponta paralisação de pautas climáticas e exclusão da África do Sul antes da cúpula G20 em Miami.",
+     "link": "https://www.gazetadopovo.com.br/economia/governo-lula-critica-gestao-dos-estados-unidos-no-g20-antes-de-encontro-de-lideres-em-miami/",
+     "publicadoEm": "2026-12-13T01:03:06.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Lula embarca para o G20, nos Estados Unidos, neste domingo (13)",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "embarca",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "G20,",
        false
       ],
       [
@@ -569,52 +464,54 @@
        ""
       ],
       [
-       "EUA",
+       "Estados",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Unidos,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "domingo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "(13)",
+       true
       ]
      ],
-     "trecho": "Texto assegura o financiamento de órgãos federais até 19 de março de 2027",
-     "link": "https://www.poder360.com.br/poder-internacional/trump-sanciona-projeto-de-financiamento-e-evita-paralisacao-nos-eua/",
-     "publicadoEm": "2026-12-12T23:05:34.000Z",
+     "trecho": "Presidente terá reunião com sindicalistas americanos e líderes de outros países; chefe do Executivo prevê fechar escolha de novos ministros após retorno ao Brasil",
+     "link": "https://www.cnnbrasil.com.br/politica/lula-embarca-para-o-g20-nos-estados-unidos-neste-domingo-13/",
+     "publicadoEm": "2026-12-13T06:40:03.000Z",
      "tipo": "noticia",
      "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cartacapital.com.br/agencia/gaza-recebe-novo-governo-israelense-com-ceticismo-e-continua-a-enfrentar-ataques/",
-   "veiculos": 4,
-   "primeiro": "2026-12-12T15:32:06.000Z",
-   "ultimo": "2026-12-13T02:35:11.000Z",
-   "comuns": [
-    "governo",
-    "israelense",
-    "protesto"
-   ],
-   "politica": null,
-   "materias": [
+    },
     {
-     "veiculo": "cartacapital",
-     "titulo": "Gaza recebe novo governo israelense com ceticismo e continua a enfrentar ataques",
+     "veiculo": "metropoles",
+     "titulo": "G20 se reúne nos Estados Unidos em meio a impasses e com grupo rachado",
      "tituloMarcado": [
       [
-       "Gaza",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recebe",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
+       "G20",
        false
       ],
       [
@@ -622,7 +519,7 @@
        ""
       ],
       [
-       "governo",
+       "se",
        false
       ],
       [
@@ -630,7 +527,71 @@
        ""
       ],
       [
-       "israelense",
+       "reúne",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Estados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Unidos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "meio",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "impasses",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
        false
       ],
       [
@@ -646,7 +607,7 @@
        ""
       ],
       [
-       "ceticismo",
+       "grupo",
        true
       ],
       [
@@ -654,1682 +615,13 @@
        ""
       ],
       [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "continua",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "enfrentar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ataques",
+       "rachado",
        true
       ]
      ],
-     "trecho": "O novo primeiro-ministro israelense, Gadi Eisenkot, conseguiu afastar Benjamin Netanyahu do poder. Ao redor do mundo, diversos países expressam um certo alívio. Do lado palestino, o presidente Mahmoud Abbas afirma estar…",
-     "link": "https://www.cartacapital.com.br/agencia/gaza-recebe-novo-governo-israelense-com-ceticismo-e-continua-a-enfrentar-ataques/",
-     "publicadoEm": "2026-12-12T15:32:06.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Polícia prende cinco em protesto da direita contra governo Eisenkot em Tel Aviv",
-     "tituloMarcado": [
-      [
-       "Polícia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prende",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cinco",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "protesto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "direita",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eisenkot",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Tel",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Aviv",
-       true
-      ]
-     ],
-     "trecho": "Manifestantes bloquearam a rodovia Ayalon; ato rival reuniu milhares a favor do novo premiê. Hamas diz que gabinete mantém a política de ataques de Netanyahu.",
-     "link": "https://www.gazetadopovo.com.br/mundo/policia-prende-cinco-em-protesto-da-direita-contra-governo-eisenkot-em-tel-aviv/",
-     "publicadoEm": "2026-12-12T20:35:22.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Israelenses protestam a favor e contra governo do premiê Gadi Eisenkot",
-     "tituloMarcado": [
-      [
-       "Israelenses",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "protestam",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "favor",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "premiê",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gadi",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eisenkot",
-       false
-      ]
-     ],
-     "trecho": "Israelenses foram às ruas de Tel Aviv neste sábado (12) em manifestações de apoio e de oposição ao governo do novo primeiro-ministro Gadi Eisenkot, eleito na quinta-feira (10) pelo Knesset, o Parlamento de Israel.",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/israelenses-protestam-a-favor-e-contra-governo-do-premie-gadi-eisenkot.shtml",
-     "publicadoEm": "2026-12-12T23:01:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Israel tem protestos pró e contra novo governo, após queda de Netanyahu",
-     "tituloMarcado": [
-      [
-       "Israel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "protestos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pró",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "queda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Netanyahu",
-       true
-      ]
-     ],
-     "trecho": "Israelenses celebraram vitória de Gadi Eisenkot na Praça dos Reféns, em Tel Aviv, a poucos metros de um bloqueio de uma rodovia por manifestantes contrários ao novo governo",
-     "link": "https://www.cnnbrasil.com.br/internacional/israel-tem-protestos-pro-e-contra-novo-governo-apos-queda-de-netanyahu/",
-     "publicadoEm": "2026-12-13T02:35:11.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.poder360.com.br/poder-congresso/michelle-rebate-critica-de-flavio-sobre-lealdade-a-bolsonaro/",
-   "veiculos": 4,
-   "primeiro": "2026-12-12T22:25:15.000Z",
-   "ultimo": "2026-12-13T00:37:00.000Z",
-   "comuns": [
-    "Michelle",
-    "Flávio",
-    "Bolsonaro"
-   ],
-   "politica": "Bolsonaro",
-   "materias": [
-    {
-     "veiculo": "poder360",
-     "titulo": "Michelle rebate crítica de Flávio sobre lealdade a Bolsonaro",
-     "tituloMarcado": [
-      [
-       "Michelle",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rebate",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "crítica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Flávio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lealdade",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ]
-     ],
-     "trecho": "Senador criticou a ex-primeira-dama por não declarar apoio a Marinho, nome de Bolsonaro para o comando do Senado",
-     "link": "https://www.poder360.com.br/poder-congresso/michelle-rebate-critica-de-flavio-sobre-lealdade-a-bolsonaro/",
-     "publicadoEm": "2026-12-12T22:25:15.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Disputa pelo comando do Senado provoca novo atrito entre Michelle e Flávio Bolsonaro",
-     "tituloMarcado": [
-      [
-       "Disputa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comando",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Senado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "provoca",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atrito",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Michelle",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Flávio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ]
-     ],
-     "trecho": "Michelle rebate críticas de Flávio sobre apoio a Rogério Marinho e expõe divergências que se arrastam desde a campanha presidencial",
-     "link": "https://www.gazetadopovo.com.br/republica/disputa-pelo-comando-do-senado-provoca-novo-atrito-entre-michelle-e-flavio-bolsonaro/",
-     "publicadoEm": "2026-12-12T23:32:43.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Michelle rebate Flávio Bolsonaro: ‘Continuo cuidando e amando o meu marido’",
-     "tituloMarcado": [
-      [
-       "Michelle",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rebate",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Flávio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "‘Continuo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cuidando",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "amando",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "marido’",
-       false
-      ]
-     ],
-     "trecho": "Em mais um capítulo dos embates públicos entre a ex-primeira-dama Michelle Bolsonaro (PL) e o senador Flávio Bolsonaro (PL-RJ), a senadora eleita pelo Distrito Federal usou as redes sociais para reafirmar a sua lealdade…",
-     "link": "https://www.estadao.com.br/politica/michelle-rebate-flavio-bolsonaro-continuo-cuidando-e-amando-o-meu-marido/",
-     "publicadoEm": "2026-12-13T00:23:27.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Michelle responde a cobrança de Flávio sobre não apoiar Rogério Marinho: 'Minha aliança é com meu marido'",
-     "tituloMarcado": [
-      [
-       "Michelle",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "responde",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cobrança",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Flávio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apoiar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rogério",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Marinho:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'Minha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aliança",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "marido'",
-       false
-      ]
-     ],
-     "trecho": "A ex-primeira-dama Michelle Bolsonaro (PL -DF) rebateu nas redes sociais fala do seu enteado, o senador Flávio Bolsonaro (PL-RJ), em que ele cobra a madrasta por não apoiar a candidatura de Rogério Marinho (PL-RN) à…",
-     "link": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/michelle-responde-a-cobranca-de-flavio-sobre-nao-apoiar-rogerio-marinho-minha-alianca-e-com-meu-marido.shtml",
-     "publicadoEm": "2026-12-13T00:37:00.000Z",
-     "tipo": "coluna",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
-   "veiculos": 4,
-   "primeiro": "2026-12-12T17:48:00.000Z",
-   "ultimo": "2026-12-13T00:12:29.000Z",
-   "comuns": [
-    "Sérvia",
-    "explosão",
-    "fábrica"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
-     "tituloMarcado": [
-      [
-       "Sérvia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "decreta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "luto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nacional",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "três",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dias",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "explosão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fábrica",
-       false
-      ]
-     ],
-     "trecho": "A Sérvia decretou luto nacional de três dias após violenta explosão, ocorrida na madrugada de hoje (11), numa fábrica de explosivos perto de Belgrado, que deixou pelo menos 11 mortos, anunciou o primeiro-ministro…",
-     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
-     "publicadoEm": "2026-12-12T17:48:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Explosão na Sérvia: Especialista alerta sobre efeitos à saúde a longo prazo",
-     "tituloMarcado": [
-      [
-       "Explosão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sérvia:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Especialista",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "efeitos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "saúde",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "longo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prazo",
-       true
-      ]
-     ],
-     "trecho": "De toda forma, autoridades afirmaram que não parece haver qualquer risco significativo de radiação após caso em fábrica de explosivos",
-     "link": "https://www.cnnbrasil.com.br/internacional/explosao-na-servia-especialista-alerta-sobre-efeitos-a-saude-a-longo-prazo/",
-     "publicadoEm": "2026-12-12T19:20:09.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "bbc",
-     "titulo": "Explosão de grandes proporções em fábrica deixa pelo menos 11 mortos e mais de 1,7 mil feridos na Sérvia",
-     "tituloMarcado": [
-      [
-       "Explosão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "grandes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proporções",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fábrica",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "menos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "11",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mortos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "1,7",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mil",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "feridos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sérvia",
-       false
-      ]
-     ],
-     "trecho": "Várias pessoas morreram e mais de 700 ficaram feridas após uma explosão em uma fábrica de explosivos perto de Belgrado, informa o ministro do Interior da Sérvia.",
-     "link": "https://www.bbc.com/portuguese/articles/c94gn6z4gpk2o?at_medium=RSS&at_campaign=rss",
-     "publicadoEm": "2026-12-12T21:55:25.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Tragédia em fábrica de explosivos na Sérvia mata 11 pessoas e fere mais de 1,7 mil",
-     "tituloMarcado": [
-      [
-       "Tragédia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fábrica",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "explosivos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sérvia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mata",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "11",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pessoas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fere",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "1,7",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mil",
-       false
-      ]
-     ],
-     "trecho": "Tragédia em fábrica de explosivos mata 11 e fere mais de 1,7 mil na Sérvia A Sérvia decretou luto nacional de três dias por causa da tragédia em uma fábrica de explosivos militares que matou onze pessoas e feriu mais de…",
-     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/tragedia-em-fabrica-de-explosivos-na-servia-mata-11-pessoas-e-fere-mais-de-17-mil.ghtml",
-     "publicadoEm": "2026-12-13T00:12:29.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cartacapital.com.br/esporte/marcelo-teixeira-e-reeleito-presidente-do-santos-para-trienio-2027-2029/",
-   "veiculos": 4,
-   "primeiro": "2026-12-12T20:51:48.000Z",
-   "ultimo": "2026-12-12T22:12:26.000Z",
-   "comuns": [
-    "Teixeira",
-    "reeleito",
-    "presidente",
-    "Santos",
-    "Marcelo"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Marcelo Teixeira é reeleito presidente do Santos para triênio 2027-2029",
-     "tituloMarcado": [
-      [
-       "Marcelo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Teixeira",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reeleito",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presidente",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Santos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "triênio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2027-2029",
-       true
-      ]
-     ],
-     "trecho": "Candidato da Chapa 03 (\"Aqui é Santos\"), atual mandatário recebeu 6.061 votos neste sábado (12), na Vila Belmiro, e superou Ivan Luduvice e Maurício Maruca nas urnas.",
-     "link": "https://www.cartacapital.com.br/esporte/marcelo-teixeira-e-reeleito-presidente-do-santos-para-trienio-2027-2029/",
-     "publicadoEm": "2026-12-12T20:51:48.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Com apoio de Neymar Pai, Marcelo Teixeira é reeleito presidente do Santos",
-     "tituloMarcado": [
-      [
-       "Com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apoio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Neymar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Pai,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Marcelo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Teixeira",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reeleito",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presidente",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Santos",
-       false
-      ]
-     ],
-     "trecho": "Teixeira foi reeleito para o triênio 2027-2029 com 6.061 votos de associados do clube, que puderam votar presencial ou remotamente até às 17h",
-     "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/com-apoio-de-neymar-pai-marcelo-teixeira-e-reeleito-presidente-do-santos/",
-     "publicadoEm": "2026-12-12T20:52:20.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Teixeira é reeleito presidente do Santos em maior eleição da história do clube",
-     "tituloMarcado": [
-      [
-       "Teixeira",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reeleito",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presidente",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Santos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "maior",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "eleição",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "história",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "clube",
-       true
-      ]
-     ],
-     "trecho": "Marcelo Teixeira, 62, foi reeleito neste sábado (12) presidente do Santos para mandato no próximo triênio, de 2027 a 2029, em pleito com colégio eleitoral recorde na história do clube. Ao todo, foram 10.190 votantes…",
-     "link": "https://www1.folha.uol.com.br/esporte/2026/12/teixeira-e-reeleito-presidente-do-santos-em-maior-eleicao-da-historia-do-clube.shtml",
-     "publicadoEm": "2026-12-12T21:01:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Marcelo Teixeira é reeleito presidente do Santos",
-     "tituloMarcado": [
-      [
-       "Marcelo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Teixeira",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reeleito",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presidente",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Santos",
-       false
-      ]
-     ],
-     "trecho": "Dirigente recebeu 59,4% dos votos; vai comandar o clube paulista pelo 8º mandato",
-     "link": "https://www.poder360.com.br/poder-sportsmkt/marcelo-teixeira-e-reeleito-presidente-do-santos/",
-     "publicadoEm": "2026-12-12T22:12:26.000Z",
+     "trecho": "Presidido pelos Estados Unidos, o G20 se reúne em Miami nesta semana para a Cúpula de Líderes do bloco, que ocorre anualmente",
+     "link": "https://www.metropoles.com/mundo/g20-se-reune-nos-estados-unidos-em-meio-a-impasses-e-com-grupo-rachado",
+     "publicadoEm": "2026-12-13T07:30:13.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -2770,47 +1062,25 @@
    ]
   },
   {
-   "id": "https://www.estadao.com.br/economia/avaliacao-economistas-pacote-fiscal/",
+   "id": "https://g1.globo.com/mundo/noticia/2026/12/12/senado-dos-eua-aprova-financiamento-para-evitar-paralisacao-do-governo.ghtml",
    "veiculos": 4,
-   "primeiro": "2026-12-11T21:36:09.000Z",
-   "ultimo": "2026-12-12T13:00:00.000Z",
+   "primeiro": "2026-12-12T12:15:10.000Z",
+   "ultimo": "2026-12-12T19:47:00.000Z",
    "comuns": [
-    "fiscal",
-    "Congresso",
-    "Ajuste"
+    "evitar",
+    "governo",
+    "paralisação",
+    "Trump",
+    "sanciona"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "estadao",
-     "titulo": "Qual é a avaliação dos economistas sobre o pacote fiscal do governo aprovado pelo Congresso?",
+     "veiculo": "g1",
+     "titulo": "Senado dos EUA aprova financiamento para evitar paralisação do governo",
      "tituloMarcado": [
       [
-       "Qual",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "avaliação",
+       "Senado",
        true
       ],
       [
@@ -2819,847 +1089,6 @@
       ],
       [
        "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "economistas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pacote",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprovado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Congresso?",
-       false
-      ]
-     ],
-     "trecho": "Os economistas avaliam que o pacote de ajuste fiscal enviado pelo governo e votado pelo Congresso Nacional não endereçou um dos principais pontos de pressão das despesas do País — os gastos obrigatórios — e ficou menor…",
-     "link": "https://www.estadao.com.br/economia/avaliacao-economistas-pacote-fiscal/",
-     "publicadoEm": "2026-12-11T21:36:09.000Z",
-     "tipo": "noticia",
-     "numero": {
-      "ok": true,
-      "descricao": "meta Selic vigente na semana da nota",
-      "serie": "selic",
-      "periodo": "2026-12-11",
-      "valorNoticia": 13.75,
-      "valorSerie": 13.75,
-      "nota": "13,75% confere com a série oficial (meta Selic vigente na semana da nota)."
-     }
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
-     "tituloMarcado": [
-      [
-       "Ajuste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promulga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PEC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "trava",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gastos,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Câmara",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "libera",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "financiamento",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "empresas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "campanhas",
-       true
-      ]
-     ],
-     "trecho": "Congresso aprova pacote de ajuste, mas reduz a economia prevista pelo governo Já era madrugada quando os deputados aprovaram o texto do projeto de lei para aumentar a arrecadação. Mudando o que veio do Senado. O texto…",
-     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
-     "publicadoEm": "2026-12-12T00:03:04.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Congresso promulga PEC do ajuste fiscal do governo Lula",
-     "tituloMarcado": [
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promulga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PEC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       true
-      ]
-     ],
-     "trecho": "Congresso promulgou a PEC do ajuste fiscal apresentada pelo governo Lula para conter gastos.",
-     "link": "https://www.gazetadopovo.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
-     "publicadoEm": "2026-12-12T02:28:16.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Entenda o que muda com o pacote de ajuste fiscal",
-     "tituloMarcado": [
-      [
-       "Entenda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "muda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pacote",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscal",
-       false
-      ]
-     ],
-     "trecho": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143/2026, que estabelece mecanismos de contenção de despesas públicas quando a dívida aumenta em relação ao Produto Interno Bruto (PIB). A…",
-     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
-     "publicadoEm": "2026-12-12T13:00:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-putin-participara-do-g20-por-video-zelensky-fica-de-fora/",
-   "veiculos": 3,
-   "primeiro": "2026-12-13T02:05:57.000Z",
-   "ultimo": "2026-12-13T03:10:51.000Z",
-   "comuns": [
-    "Trump",
-    "Putin",
-    "participará",
-    "G20",
-    "videoconferência"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Trump diz que Putin participará do G20 por vídeo; Zelensky fica de fora",
-     "tituloMarcado": [
-      [
-       "Trump",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Putin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "participará",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "G20",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vídeo;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Zelensky",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fora",
-       true
-      ]
-     ],
-     "trecho": "Presidente dos EUA afirmou que, na sua avaliação, o presidente russo quer chegar a um acordo para acabar com a guerra da Ucrânia mais do que o líder ucraniano",
-     "link": "https://www.cnnbrasil.com.br/internacional/trump-diz-que-putin-participara-do-g20-por-video-zelensky-fica-de-fora/",
-     "publicadoEm": "2026-12-13T02:05:57.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Putin participará de reunião do G20 por videoconferência, diz Donald Trump",
-     "tituloMarcado": [
-      [
-       "Putin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "participará",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reunião",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "G20",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "videoconferência,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Donald",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Trump",
-       false
-      ]
-     ],
-     "trecho": "Participação do diplomata russo foi confirmada pelo presidente dos EUA, neste sábado (12/12), durante desembarque na Flórida",
-     "link": "https://www.metropoles.com/mundo/putin-participara-de-reuniao-do-g20-por-videoconferencia-diz-donald-trump",
-     "publicadoEm": "2026-12-13T02:51:48.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "uol",
-     "titulo": "Putin participará do G20 por videoconferência, afirma Trump",
-     "tituloMarcado": [
-      [
-       "Putin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "participará",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "G20",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "videoconferência,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "afirma",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Trump",
-       false
-      ]
-     ],
-     "trecho": "O presidente dos EUA, Donald Trump, afirmou que o líder russo Vladimir Putin participará por videoconferência da próxima cúpula do G20, que começa amanhã (14) na Flórida.",
-     "link": "https://noticias.uol.com.br/internacional/ultimas-noticias/2026/12/13/putin-participara-do-g20-por-videoconferencia-afirma-trump.ghtm",
-     "publicadoEm": "2026-12-13T03:10:51.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-11T14:24:00.000Z",
-   "ultimo": "2026-12-13T02:47:40.000Z",
-   "comuns": [
-    "G20",
-    "Brasil",
-    "lidera",
-    "EUA",
-    "critica"
-   ],
-   "politica": "oposição",
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "Brasil lidera oposição a propostas de Trump sobre energia e comércio e acirra disputa econômica com os EUA no G20",
-     "tituloMarcado": [
-      [
-       "Brasil",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lidera",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "oposição",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "propostas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Trump",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "energia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comércio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acirra",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "disputa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "econômica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
        false
       ],
       [
@@ -3675,7 +1104,15 @@
        ""
       ],
       [
-       "no",
+       "aprova",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "financiamento",
        false
       ],
       [
@@ -3683,38 +1120,54 @@
        ""
       ],
       [
-       "G20",
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "evitar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "paralisação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
        false
       ]
      ],
-     "trecho": "'O povo disse: o futuro do Brasil pertence a nós', diz Lula citando Trump e big techs Brasil e Estados Unidos caminham para um novo confronto na cúpula do G20, que será realizada na próxima semana, em Miami, nos Estados…",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
-     "publicadoEm": "2026-12-11T14:24:00.000Z",
+     "trecho": "O presidente dos Estados Unidos, Donald Trump, durante conversa com jornalistas em 20 de outubro de 2026 REUTERS/Kevin Lamarque O Senado dos Estados Unidos aprovou, na noite desta sexta-feira (11), um projeto de lei que…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/12/senado-dos-eua-aprova-financiamento-para-evitar-paralisacao-do-governo.ghtml",
+     "publicadoEm": "2026-12-12T12:15:10.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "gazetadopovo",
-     "titulo": "Governo Lula critica gestão dos Estados Unidos no G20 antes de encontro de líderes em Miami",
+     "titulo": "Trump sanciona verba provisória e evita paralisação do governo americano até 19 de março",
      "tituloMarcado": [
       [
-       "Governo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "critica",
+       "Trump",
        false
       ],
       [
@@ -3722,8 +1175,262 @@
        ""
       ],
       [
-       "gestão",
+       "sanciona",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "verba",
        true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "provisória",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "evita",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "paralisação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "americano",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "19",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "março",
+       true
+      ]
+     ],
+     "trecho": "Projeto aprovado pelo Senado por 82 votos a 14 mantém abertas as principais agências federais e adia para março as disputas sobre gastos e defesa",
+     "link": "https://www.gazetadopovo.com.br/mundo/trump-sanciona-verba-provisoria-e-evita-paralisacao-do-governo-americano-ate-19-de-marco/",
+     "publicadoEm": "2026-12-12T18:50:08.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Trump sanciona projeto de financiamento para evitar “shutdown” do governo",
+     "tituloMarcado": [
+      [
+       "Trump",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sanciona",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "projeto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "financiamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "evitar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“shutdown”",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ]
+     ],
+     "trecho": "Proposta foi aprovada no último dia possível no Senado, após a Câmara já ter dado aval; orçamento está garantido até março de 2027",
+     "link": "https://www.cnnbrasil.com.br/internacional/trump-sanciona-projeto-de-financiamento-para-evitar-shutdown-do-governo/",
+     "publicadoEm": "2026-12-12T19:02:45.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Trump sanciona projeto que evita paralisação do governo dos EUA",
+     "tituloMarcado": [
+      [
+       "Trump",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sanciona",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "projeto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "evita",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "paralisação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
       ],
       [
        " ",
@@ -3738,23 +1445,39 @@
        ""
       ],
       [
-       "Estados",
-       true
-      ],
+       "EUA",
+       false
+      ]
+     ],
+     "trecho": "O presidente dos Estados Unidos, Donald Trump, sancionou medida para evitar uma paralisação do governo que poderia causar sérios prejuízos, informou a Casa Branca neste sábado (13). O Senado norte-americano aprovou por…",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
+     "publicadoEm": "2026-12-12T19:47:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://veja.abril.com.br/agenda-verde/previsao-do-tempo-neste-domingo-13-sao-paulo-tera-calor-de-31c-e-pancadas-de-chuva/",
+   "veiculos": 3,
+   "primeiro": "2026-12-12T23:00:31.000Z",
+   "ultimo": "2026-12-13T08:00:00.000Z",
+   "comuns": [
+    "tempo",
+    "São",
+    "Paulo",
+    "Previsão",
+    "domingo",
+    "13"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "veja",
+     "titulo": "Previsão do tempo neste domingo, 13: São Paulo terá calor de 31°C e pancadas de chuva",
+     "tituloMarcado": [
       [
-       " ",
-       ""
-      ],
-      [
-       "Unidos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
+       "Previsão",
        false
       ],
       [
@@ -3762,7 +1485,7 @@
        ""
       ],
       [
-       "G20",
+       "do",
        false
       ],
       [
@@ -3770,7 +1493,63 @@
        ""
       ],
       [
-       "antes",
+       "tempo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "domingo,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "13:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "São",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paulo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terá",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "calor",
        false
       ],
       [
@@ -3786,7 +1565,23 @@
        ""
       ],
       [
-       "encontro",
+       "31°C",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pancadas",
        true
       ],
       [
@@ -3802,7 +1597,253 @@
        ""
       ],
       [
-       "líderes",
+       "chuva",
+       true
+      ]
+     ],
+     "trecho": "Instabilidades devem marcar o encerramento do fim de semana em diferentes regiões do país",
+     "link": "https://veja.abril.com.br/agenda-verde/previsao-do-tempo-neste-domingo-13-sao-paulo-tera-calor-de-31c-e-pancadas-de-chuva/",
+     "publicadoEm": "2026-12-12T23:00:31.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Previsão do tempo hoje para São Paulo (SP): sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "tituloMarcado": [
+      [
+       "Previsão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tempo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "hoje",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "São",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paulo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "(SP):",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sol",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "algumas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nuvens;",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chove",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rápido",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "durante",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "noite",
+       true
+      ]
+     ],
+     "trecho": "Previsão do tempo hoje em São Paulo g1 A previsão do tempo para este domingo (13) para São Paulo (SP) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 30ºC e as mínimas de 20ºC…",
+     "link": "https://g1.globo.com/sp/sao-paulo/previsao-do-tempo/noticia/2026/12/13/previsao-do-tempo-hoje-para-sao-paulo-sp-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+     "publicadoEm": "2026-12-13T04:14:08.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Domingo (13) deve ter calor e risco de temporais em São Paulo",
+     "tituloMarcado": [
+      [
+       "Domingo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "(13)",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deve",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ter",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "calor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "risco",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "temporais",
        false
       ],
       [
@@ -3818,22 +1859,174 @@
        ""
       ],
       [
-       "Miami",
-       true
+       "São",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paulo",
+       false
       ]
      ],
-     "trecho": "Governo Lula aponta paralisação de pautas climáticas e exclusão da África do Sul antes da cúpula G20 em Miami.",
-     "link": "https://www.gazetadopovo.com.br/economia/governo-lula-critica-gestao-dos-estados-unidos-no-g20-antes-de-encontro-de-lideres-em-miami/",
-     "publicadoEm": "2026-12-13T01:03:06.000Z",
+     "trecho": "O domingo (13) deve ser de calor e pancadas de chuva na Grande São Paulo, com possibilidade de temporais principalmente entre a tarde e a noite.",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/domingo-13-deve-ter-calor-e-risco-de-temporais-em-sao-paulo.shtml",
+     "publicadoEm": "2026-12-13T08:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/cotidiano/2026/12/homem-resgatado-apos-naufragio-morre-quatro-sobreviventes-estao-com-rabdomiolise-e-marinha-busca-15-desaparecidos.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-12T17:41:00.000Z",
+   "ultimo": "2026-12-13T08:00:00.000Z",
+   "comuns": [
+    "naufrágio",
+    "sobreviventes",
+    "Marinha",
+    "15",
+    "desaparecidos",
+    "RS"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Homem resgatado após naufrágio morre; quatro sobreviventes estão com rabdomiólise, e Marinha busca 15 desaparecidos",
+     "tituloMarcado": [
+      [
+       "Homem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "resgatado",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "naufrágio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "morre;",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quatro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobreviventes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rabdomiólise,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Marinha",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "busca",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "15",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desaparecidos",
+       false
+      ]
+     ],
+     "trecho": "Um dos homens resgatados no mar após o naufrágio de uma embarcação na região entre o Rio Grande do Sul e Santa Catarina morreu no final da manhã deste sábado (12). A morte de Edmilson Paulo da Silva, 53, foi confirmada…",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/homem-resgatado-apos-naufragio-morre-quatro-sobreviventes-estao-com-rabdomiolise-e-marinha-busca-15-desaparecidos.shtml",
+     "publicadoEm": "2026-12-12T17:41:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "metropoles",
-     "titulo": "EUA não respondem críticas do Brasil e esperam diálogo produtivo no G20",
+     "veiculo": "cnn",
+     "titulo": "RS: Sobreviventes de naufrágio improvisaram jangada com botijões de gás",
      "tituloMarcado": [
       [
-       "EUA",
+       "RS:",
        false
       ],
       [
@@ -3841,7 +2034,31 @@
        ""
       ],
       [
-       "não",
+       "Sobreviventes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "naufrágio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "improvisaram",
        true
       ],
       [
@@ -3849,7 +2066,7 @@
        ""
       ],
       [
-       "respondem",
+       "jangada",
        true
       ],
       [
@@ -3857,7 +2074,7 @@
        ""
       ],
       [
-       "críticas",
+       "com",
        false
       ],
       [
@@ -3865,7 +2082,15 @@
        ""
       ],
       [
-       "do",
+       "botijões",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
       ],
       [
@@ -3873,7 +2098,46 @@
        ""
       ],
       [
-       "Brasil",
+       "gás",
+       true
+      ]
+     ],
+     "trecho": "Vítimas ficaram mais de 24 horas à deriva após barco de pesca naufragar no Litoral Norte do estado; 15 continuam desaparecidos desde a última quarta-feira (9)",
+     "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/rs-sobreviventes-de-naufragio-improvisaram-jangada-com-botijoes-de-gas/",
+     "publicadoEm": "2026-12-12T23:54:50.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Naufrágio no RS: Marinha e PF apuram circunstâncias do acidente no mar que deixou 1 morto, 15 desaparecidos e 9 sobreviventes",
+     "tituloMarcado": [
+      [
+       "Naufrágio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "RS:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Marinha",
        false
       ],
       [
@@ -3889,7 +2153,7 @@
        ""
       ],
       [
-       "esperam",
+       "PF",
        true
       ],
       [
@@ -3897,7 +2161,7 @@
        ""
       ],
       [
-       "diálogo",
+       "apuram",
        true
       ],
       [
@@ -3905,7 +2169,23 @@
        ""
       ],
       [
-       "produtivo",
+       "circunstâncias",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acidente",
        true
       ],
       [
@@ -3921,13 +2201,748 @@
        ""
       ],
       [
-       "G20",
+       "mar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixou",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "1",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "morto,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "15",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desaparecidos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "9",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobreviventes",
        false
       ]
      ],
-     "trecho": "Segundo porta-voz do governo dos EUA, o governo de Donald Trump está orgulhoso de sediar o encontro do G20 nos próximos dias",
-     "link": "https://www.metropoles.com/mundo/eua-nao-respondem-criticas-do-brasil-e-esperam-dialogo-produtivo-no-g20",
-     "publicadoEm": "2026-12-13T02:47:40.000Z",
+     "trecho": "Seguem buscas por 15 desaparecidos após naufrágio no RS O naufrágio do barco pesqueiro Alalunga V na última quarta-feira (9), no litoral do Rio Grande do Sul, é alvo de apurações da Marinha do Brasil e da Polícia…",
+     "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/13/naufragio-rs-marinha-pf-apuram-circunstancias-acidente-mar-rs.ghtml",
+     "publicadoEm": "2026-12-13T08:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.bbc.com/portuguese/articles/cmedq45yyyl2o?at_medium=RSS&at_campaign=rss",
+   "veiculos": 3,
+   "primeiro": "2026-12-11T10:04:38.000Z",
+   "ultimo": "2026-12-13T07:00:01.000Z",
+   "comuns": [
+    "argentinos",
+    "governo",
+    "Milei",
+    "três",
+    "anos"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "bbc",
+     "titulo": "Número de argentinos morando no Brasil mais que dobra no governo Milei",
+     "tituloMarcado": [
+      [
+       "Número",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "argentinos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "morando",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Brasil",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dobra",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Milei",
+       false
+      ]
+     ],
+     "trecho": "Deterioração do mercado de trabalho argentino e maior mobilidade de pessoas entre os países estão entre as causas apontadas por especialistas ouvidos pela BBC News Brasil.",
+     "link": "https://www.bbc.com/portuguese/articles/cmedq45yyyl2o?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-11T10:04:38.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Governo Milei elimina 2,8 mil normas burocráticas em três anos na Argentina",
+     "tituloMarcado": [
+      [
+       "Governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Milei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "elimina",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "2,8",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mil",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "normas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "burocráticas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "três",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Argentina",
+       false
+      ]
+     ],
+     "trecho": "Confira os resultados das reformas de Milei após três anos de governo, com destaque para o mercado de aluguéis e a redução da burocracia na Argentina.",
+     "link": "https://www.gazetadopovo.com.br/mundo/governo-milei-elimina-28-mil-normas-burocraticas-em-tres-anos-na-argentina/",
+     "publicadoEm": "2026-12-12T03:26:46.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Ajuste fiscal aprofunda crise social na Argentina após três anos de governo Milei",
+     "tituloMarcado": [
+      [
+       "Ajuste",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aprofunda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "crise",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "social",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Argentina",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "três",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Milei",
+       false
+      ]
+     ],
+     "trecho": "Presidente da Argentina, Javier Milei. Antonio Becerra Pegoraro/Reuters A pobreza e a indigência voltaram a crescer na Argentina porque a inflação acelerou sem que os salários conseguissem acompanhar o ritmo dos preços…",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/13/ajuste-fiscal-aprofunda-crise-social-na-argentina-apos-tres-anos-de-governo-milei.ghtml",
+     "publicadoEm": "2026-12-13T07:00:01.000Z",
+     "tipo": "noticia",
+     "numero": {
+      "ok": false,
+      "descricao": "taxa de desocupação de nov/2025–jan/2026",
+      "valorNoticia": 32.3,
+      "candidatos": [
+       {
+        "serie": "desemprego",
+        "periodo": "2026-01",
+        "valor": 5.4
+       }
+      ],
+      "nota": "O número citado não foi encontrado na série oficial (taxa de desocupação de nov/2025–jan/2026). Pode se referir a outro recorte; recomendamos ler a fonte."
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://www.gazetadopovo.com.br/mundo/netanyahu-convoca-protesto-na-praca-kaplan-contra-eisenkot-argentina-sauda-novo-governo/",
+   "veiculos": 3,
+   "primeiro": "2026-12-11T17:21:16.000Z",
+   "ultimo": "2026-12-13T02:35:11.000Z",
+   "comuns": [
+    "protesto",
+    "governo",
+    "Netanyahu",
+    "Eisenkot",
+    "novo",
+    "Israelenses"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Netanyahu convoca protesto na praça Kaplan contra Eisenkot; Argentina saúda novo governo",
+     "tituloMarcado": [
+      [
+       "Netanyahu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "convoca",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "protesto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "praça",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Kaplan",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Eisenkot;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Argentina",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "saúda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ]
+     ],
+     "trecho": "Líder da oposição pede mobilização em Tel Aviv no sábado. Premiê diz que inimigos de Israel não terão \"período de graça\", e Buenos Aires reafirma aliança estratégica.",
+     "link": "https://www.gazetadopovo.com.br/mundo/netanyahu-convoca-protesto-na-praca-kaplan-contra-eisenkot-argentina-sauda-novo-governo/",
+     "publicadoEm": "2026-12-11T17:21:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Israelenses protestam a favor e contra governo do premiê Gadi Eisenkot",
+     "tituloMarcado": [
+      [
+       "Israelenses",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "protestam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "favor",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "premiê",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Gadi",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Eisenkot",
+       false
+      ]
+     ],
+     "trecho": "Israelenses foram às ruas de Tel Aviv neste sábado (12) em manifestações de apoio e de oposição ao governo do novo primeiro-ministro Gadi Eisenkot, eleito na quinta-feira (10) pelo Knesset, o Parlamento de Israel.",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/israelenses-protestam-a-favor-e-contra-governo-do-premie-gadi-eisenkot.shtml",
+     "publicadoEm": "2026-12-12T23:01:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Israel tem protestos pró e contra novo governo, após queda de Netanyahu",
+     "tituloMarcado": [
+      [
+       "Israel",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "protestos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pró",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "queda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Netanyahu",
+       false
+      ]
+     ],
+     "trecho": "Israelenses celebraram vitória de Gadi Eisenkot na Praça dos Reféns, em Tel Aviv, a poucos metros de um bloqueio de uma rodovia por manifestantes contrários ao novo governo",
+     "link": "https://www.cnnbrasil.com.br/internacional/israel-tem-protestos-pro-e-contra-novo-governo-apos-queda-de-netanyahu/",
+     "publicadoEm": "2026-12-13T02:35:11.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -4282,26 +3297,25 @@
    ]
   },
   {
-   "id": "https://www.gazetadopovo.com.br/vida-e-cidadania/justica-valida-justa-causa-de-gravida-apos-empresa-encontrar-atestado-fraudado-em-seu-chatgpt/",
+   "id": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
    "veiculos": 3,
-   "primeiro": "2026-12-12T17:01:11.000Z",
-   "ultimo": "2026-12-13T01:21:45.000Z",
+   "primeiro": "2026-12-12T00:03:04.000Z",
+   "ultimo": "2026-12-13T02:00:00.000Z",
    "comuns": [
-    "Justiça",
-    "grávida",
-    "atestado",
-    "ChatGPT",
-    "justa",
-    "causa"
+    "Congresso",
+    "Ajuste",
+    "fiscal",
+    "promulga",
+    "PEC"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "gazetadopovo",
-     "titulo": "Justiça valida justa causa de grávida após empresa encontrar atestado fraudado em seu ChatGPT",
+     "veiculo": "g1",
+     "titulo": "Ajuste fiscal: Congresso promulga PEC que trava gastos, e Câmara libera financiamento de empresas a campanhas",
      "tituloMarcado": [
       [
-       "Justiça",
+       "Ajuste",
        false
       ],
       [
@@ -4309,7 +3323,47 @@
        ""
       ],
       [
-       "valida",
+       "fiscal:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Congresso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promulga",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PEC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trava",
        true
       ],
       [
@@ -4317,7 +3371,15 @@
        ""
       ],
       [
-       "justa",
+       "gastos,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
        false
       ],
       [
@@ -4325,8 +3387,24 @@
        ""
       ],
       [
-       "causa",
-       false
+       "Câmara",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "libera",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "financiamento",
+       true
       ],
       [
        " ",
@@ -4341,127 +3419,8 @@
        ""
       ],
       [
-       "grávida",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
+       "empresas",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "empresa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "encontrar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atestado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fraudado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "seu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ChatGPT",
-       false
-      ]
-     ],
-     "trecho": "A falsificação foi descoberta pelo empregador após a funcionária deixar sua conta pessoal do ChatGPT aberta no computador corporativo",
-     "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/justica-valida-justa-causa-de-gravida-apos-empresa-encontrar-atestado-fraudado-em-seu-chatgpt/",
-     "publicadoEm": "2026-12-12T17:01:11.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Justiça mantém demissão por justa causa a funcionária grávida que falsificou atestado usando ChatGPT",
-     "tituloMarcado": [
-      [
-       "Justiça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mantém",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "demissão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "justa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "causa",
-       false
       ],
       [
        " ",
@@ -4476,187 +3435,118 @@
        ""
       ],
       [
-       "funcionária",
+       "campanhas",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "grávida",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "falsificou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atestado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "usando",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ChatGPT",
-       false
       ]
      ],
-     "trecho": "A Justiça do Trabalho rejeitou uma ação trabalhista movida por uma funcionária grávida demitida por justa causa após usar o ChatGPT para falsificar um atestado. Ela alegava que as provas que levaram a empresa a…",
-     "link": "https://www.estadao.com.br/brasil/justica-mantem-demissao-por-justa-causa-a-funcionaria-gravida-que-falsificou-atestado-usando-chatgpt/",
-     "publicadoEm": "2026-12-12T20:13:40.000Z",
-     "tipo": "noticia",
-     "numero": {
-      "ok": false,
-      "descricao": "taxa de desocupação de out–dez/2025",
-      "valorNoticia": 40,
-      "candidatos": [
-       {
-        "serie": "desemprego",
-        "periodo": "2025-12",
-        "valor": 5.1
-       }
-      ],
-      "nota": "O número citado não foi encontrado na série oficial (taxa de desocupação de out–dez/2025). Pode se referir a outro recorte; recomendamos ler a fonte."
-     }
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Justiça mantém demissão de grávida que usou ChatGPT em atestado",
-     "tituloMarcado": [
-      [
-       "Justiça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mantém",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "demissão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "grávida",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "usou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ChatGPT",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atestado",
-       false
-      ]
-     ],
-     "trecho": "Empresa identificou a adulteração de uma declaração médica ao consultar conversas da mulher com a IA em computador corporativo",
-     "link": "https://www.poder360.com.br/poder-justica/justica-mantem-demissao-de-gravida-que-usou-chatgpt-em-atestado/",
-     "publicadoEm": "2026-12-13T01:21:45.000Z",
+     "trecho": "Congresso aprova pacote de ajuste, mas reduz a economia prevista pelo governo Já era madrugada quando os deputados aprovaram o texto do projeto de lei para aumentar a arrecadação. Mudando o que veio do Senado. O texto…",
+     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/11/congresso-aprova-projeto-que-cria-imposto-para-big-techs-e-promulga-pec-que-trava-gastos-camara-libera-financiamento-de-empresas-a-campanhas.ghtml",
+     "publicadoEm": "2026-12-12T00:03:04.000Z",
      "tipo": "noticia",
      "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/nacional/sul/rs/sobrevivente-de-naufragio-no-rs-nao-resiste-a-quadro-critico-e-morre-na-uti/",
-   "veiculos": 3,
-   "primeiro": "2026-12-12T17:17:22.000Z",
-   "ultimo": "2026-12-13T00:01:48.000Z",
-   "comuns": [
-    "naufrágio",
-    "Resgatado",
-    "RS",
-    "morre",
-    "Marinha",
-    "busca"
-   ],
-   "politica": null,
-   "materias": [
+    },
     {
-     "veiculo": "cnn",
-     "titulo": "Resgatado de naufrágio no RS não resiste a quadro crítico e morre na UTI",
+     "veiculo": "gazetadopovo",
+     "titulo": "Congresso promulga PEC do ajuste fiscal do governo Lula",
      "tituloMarcado": [
       [
-       "Resgatado",
+       "Congresso",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promulga",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PEC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ajuste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       true
+      ]
+     ],
+     "trecho": "Congresso promulgou a PEC do ajuste fiscal apresentada pelo governo Lula para conter gastos.",
+     "link": "https://www.gazetadopovo.com.br/economia/congresso-promulga-pec-do-ajuste-fiscal-do-governo-lula/",
+     "publicadoEm": "2026-12-12T02:28:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Congresso negocia pautas de interesse próprio no fim da legislatura",
+     "tituloMarcado": [
+      [
+       "Congresso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "negocia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pautas",
+       true
       ],
       [
        " ",
@@ -4671,8 +3561,16 @@
        ""
       ],
       [
-       "naufrágio",
-       false
+       "interesse",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "próprio",
+       true
       ],
       [
        " ",
@@ -4687,7 +3585,308 @@
        ""
       ],
       [
-       "RS",
+       "fim",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "legislatura",
+       true
+      ]
+     ],
+     "trecho": "O Congresso Nacional aprovou na sexta-feira (11) a PEC do ajuste fiscal do governo Lula (PT) com o corte nas emendas parlamentares reduzido a um terço, o fundo partidário fora dos cortes e a volta das doações de…",
+     "link": "https://www1.folha.uol.com.br/poder/2026/12/congresso-negocia-pautas-de-interesse-proprio-no-fim-da-legislatura.shtml",
+     "publicadoEm": "2026-12-13T02:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.gazetadopovo.com.br/republica/disputa-pelo-comando-do-senado-provoca-novo-atrito-entre-michelle-e-flavio-bolsonaro/",
+   "veiculos": 3,
+   "primeiro": "2026-12-12T23:32:43.000Z",
+   "ultimo": "2026-12-13T00:37:00.000Z",
+   "comuns": [
+    "Michelle",
+    "Flávio",
+    "Bolsonaro",
+    "meu",
+    "marido"
+   ],
+   "politica": "Bolsonaro",
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Disputa pelo comando do Senado provoca novo atrito entre Michelle e Flávio Bolsonaro",
+     "tituloMarcado": [
+      [
+       "Disputa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pelo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comando",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Senado",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "provoca",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atrito",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Michelle",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Flávio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ]
+     ],
+     "trecho": "Michelle rebate críticas de Flávio sobre apoio a Rogério Marinho e expõe divergências que se arrastam desde a campanha presidencial",
+     "link": "https://www.gazetadopovo.com.br/republica/disputa-pelo-comando-do-senado-provoca-novo-atrito-entre-michelle-e-flavio-bolsonaro/",
+     "publicadoEm": "2026-12-12T23:32:43.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Michelle rebate Flávio Bolsonaro: ‘Continuo cuidando e amando o meu marido’",
+     "tituloMarcado": [
+      [
+       "Michelle",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rebate",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Flávio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘Continuo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cuidando",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "amando",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "meu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "marido’",
+       false
+      ]
+     ],
+     "trecho": "Em mais um capítulo dos embates públicos entre a ex-primeira-dama Michelle Bolsonaro (PL) e o senador Flávio Bolsonaro (PL-RJ), a senadora eleita pelo Distrito Federal usou as redes sociais para reafirmar a sua lealdade…",
+     "link": "https://www.estadao.com.br/politica/michelle-rebate-flavio-bolsonaro-continuo-cuidando-e-amando-o-meu-marido/",
+     "publicadoEm": "2026-12-13T00:23:27.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Michelle responde a cobrança de Flávio sobre não apoiar Rogério Marinho: 'Minha aliança é com meu marido'",
+     "tituloMarcado": [
+      [
+       "Michelle",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "responde",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cobrança",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Flávio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
        false
       ],
       [
@@ -4703,7 +3902,7 @@
        ""
       ],
       [
-       "resiste",
+       "apoiar",
        true
       ],
       [
@@ -4711,127 +3910,40 @@
        ""
       ],
       [
-       "a",
+       "Rogério",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Marinho:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Minha",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aliança",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quadro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "crítico",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "morre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "UTI",
-       true
-      ]
-     ],
-     "trecho": "Edmilson Paulo da Silva, de 53 anos, nasceu em Itajaí (SC) e atuava como \"mestre\" do pesqueiro Alalunga V; ele teve infarto e rabdomiólise",
-     "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/sobrevivente-de-naufragio-no-rs-nao-resiste-a-quadro-critico-e-morre-na-uti/",
-     "publicadoEm": "2026-12-12T17:17:22.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Homem resgatado após naufrágio morre; quatro sobreviventes estão com rabdomiólise, e Marinha busca 15 desaparecidos",
-     "tituloMarcado": [
-      [
-       "Homem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "resgatado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "naufrágio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "morre;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quatro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobreviventes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estão",
-       true
       ],
       [
        " ",
@@ -4846,15 +3958,7 @@
        ""
       ],
       [
-       "rabdomiólise,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
+       "meu",
        false
       ],
       [
@@ -4862,197 +3966,14 @@
        ""
       ],
       [
-       "Marinha",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "busca",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "15",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desaparecidos",
-       true
-      ]
-     ],
-     "trecho": "Um dos homens resgatados no mar após o naufrágio de uma embarcação na região entre o Rio Grande do Sul e Santa Catarina morreu no final da manhã deste sábado (12). A morte de Edmilson Paulo da Silva, 53, foi confirmada…",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/homem-resgatado-apos-naufragio-morre-quatro-sobreviventes-estao-com-rabdomiolise-e-marinha-busca-15-desaparecidos.shtml",
-     "publicadoEm": "2026-12-12T17:41:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Marinha vai investigar se houve falha na comunicação para o início das buscas por vítimas de naufrágio no RS",
-     "tituloMarcado": [
-      [
-       "Marinha",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "investigar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "houve",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "falha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comunicação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "início",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "das",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "buscas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vítimas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "naufrágio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "RS",
+       "marido'",
        false
       ]
      ],
-     "trecho": "Morre um dos tripulantes resgatados do naufrágio no Rio Grande do Sul Morreu neste sábado (12) um dos dez marinheiros resgatados em um naufrágio no Rio Grande do Sul. As lágrimas provocadas por uma dor que não cabe no…",
-     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/12/morre-um-dos-tripulantes-resgatados-de-naufragio-no-rio-grande-do-sul.ghtml",
-     "publicadoEm": "2026-12-13T00:01:48.000Z",
-     "tipo": "noticia",
+     "trecho": "A ex-primeira-dama Michelle Bolsonaro (PL -DF) rebateu nas redes sociais fala do seu enteado, o senador Flávio Bolsonaro (PL-RJ), em que ele cobra a madrasta por não apoiar a candidatura de Rogério Marinho (PL-RN) à…",
+     "link": "https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/michelle-responde-a-cobranca-de-flavio-sobre-nao-apoiar-rogerio-marinho-minha-alianca-e-com-meu-marido.shtml",
+     "publicadoEm": "2026-12-13T00:37:00.000Z",
+     "tipo": "coluna",
      "numero": null
     }
    ]
@@ -5694,6 +4615,377 @@
      "trecho": "Manifestações ocorreram após eleição de político da AfD para governar o estado da Saxônia-Anhalt",
      "link": "https://veja.abril.com.br/mundo/protestos-contra-extrema-direita-reunem-milhares-de-pessoas-em-mais-de-40-cidades-da-alemanha/",
      "publicadoEm": "2026-12-12T22:41:20.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
+   "veiculos": 3,
+   "primeiro": "2026-12-12T17:48:00.000Z",
+   "ultimo": "2026-12-12T21:55:25.000Z",
+   "comuns": [
+    "Sérvia",
+    "explosão",
+    "fábrica"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
+     "tituloMarcado": [
+      [
+       "Sérvia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "decreta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "luto",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nacional",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "três",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dias",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "explosão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fábrica",
+       false
+      ]
+     ],
+     "trecho": "A Sérvia decretou luto nacional de três dias após violenta explosão, ocorrida na madrugada de hoje (11), numa fábrica de explosivos perto de Belgrado, que deixou pelo menos 11 mortos, anunciou o primeiro-ministro…",
+     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
+     "publicadoEm": "2026-12-12T17:48:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Explosão na Sérvia: Especialista alerta sobre efeitos à saúde a longo prazo",
+     "tituloMarcado": [
+      [
+       "Explosão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sérvia:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Especialista",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alerta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "efeitos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "saúde",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "longo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "prazo",
+       true
+      ]
+     ],
+     "trecho": "De toda forma, autoridades afirmaram que não parece haver qualquer risco significativo de radiação após caso em fábrica de explosivos",
+     "link": "https://www.cnnbrasil.com.br/internacional/explosao-na-servia-especialista-alerta-sobre-efeitos-a-saude-a-longo-prazo/",
+     "publicadoEm": "2026-12-12T19:20:09.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "bbc",
+     "titulo": "Explosão de grandes proporções em fábrica deixa pelo menos 11 mortos e mais de 1,7 mil feridos na Sérvia",
+     "tituloMarcado": [
+      [
+       "Explosão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "grandes",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proporções",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fábrica",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pelo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "11",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "1,7",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mil",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "feridos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sérvia",
+       false
+      ]
+     ],
+     "trecho": "Várias pessoas morreram e mais de 700 ficaram feridas após uma explosão em uma fábrica de explosivos perto de Belgrado, informa o ministro do Interior da Sérvia.",
+     "link": "https://www.bbc.com/portuguese/articles/c94gn6z4gpk2o?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-12T21:55:25.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -7091,26 +6383,25 @@
    ]
   },
   {
-   "id": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
+   "id": "https://www.cartacapital.com.br/esporte/marcelo-teixeira-e-reeleito-presidente-do-santos-para-trienio-2027-2029/",
    "veiculos": 3,
-   "primeiro": "2026-12-12T14:01:18.000Z",
-   "ultimo": "2026-12-12T20:25:14.000Z",
+   "primeiro": "2026-12-12T20:51:48.000Z",
+   "ultimo": "2026-12-12T21:01:00.000Z",
    "comuns": [
-    "Lula",
-    "ministros",
-    "anúncios",
-    "nomes",
-    "após",
-    "retornar"
+    "Teixeira",
+    "reeleito",
+    "presidente",
+    "Santos",
+    "Marcelo"
    ],
-   "politica": "Lula",
+   "politica": null,
    "materias": [
     {
-     "veiculo": "estadao",
-     "titulo": "Lula adia anúncios de ministros e diz que só confirmará nomes após retornar de viagem aos EUA",
+     "veiculo": "cartacapital",
+     "titulo": "Marcelo Teixeira é reeleito presidente do Santos para triênio 2027-2029",
      "tituloMarcado": [
       [
-       "Lula",
+       "Marcelo",
        false
       ],
       [
@@ -7118,15 +6409,7 @@
        ""
       ],
       [
-       "adia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anúncios",
+       "Teixeira",
        false
       ],
       [
@@ -7134,7 +6417,7 @@
        ""
       ],
       [
-       "de",
+       "é",
        false
       ],
       [
@@ -7142,7 +6425,7 @@
        ""
       ],
       [
-       "ministros",
+       "reeleito",
        false
       ],
       [
@@ -7150,7 +6433,7 @@
        ""
       ],
       [
-       "e",
+       "presidente",
        false
       ],
       [
@@ -7158,7 +6441,7 @@
        ""
       ],
       [
-       "diz",
+       "do",
        false
       ],
       [
@@ -7166,245 +6449,7 @@
        ""
       ],
       [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "só",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "confirmará",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nomes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "retornar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "viagem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       true
-      ]
-     ],
-     "trecho": "O presidente Luiz Inácio Lula da Silva (PT) decidiu adiar o anúncio dos ministros que integrarão a equipe de seu quarto mandato. A expectativa era que ao menos parte dos nomes fossem confirmados neste sábado, 12, em uma…",
-     "link": "https://www.estadao.com.br/politica/lula-anuncia-ministros-para-novo-mandato/",
-     "publicadoEm": "2026-12-12T14:01:18.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Lula prevê fechar nomes de novos ministros após retornar de viagem ao G20",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prevê",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fechar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nomes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ministros",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "retornar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "viagem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "G20",
-       false
-      ]
-     ],
-     "trecho": "Chefe do Executivo deve embarcar neste domingo (13) em viagem para a cerimônia da cúpula do G20, que ocorrerá em Miami, nos Estados Unidos",
-     "link": "https://www.cnnbrasil.com.br/politica/lula-preve-fechar-nomes-de-novos-ministros-apos-retornar-de-viagem-ao-g20/",
-     "publicadoEm": "2026-12-12T16:59:11.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Lula deixa anúncio de novos ministros para depois da cúpula do G20",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anúncio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ministros",
+       "Santos",
        false
       ],
       [
@@ -7420,7 +6465,7 @@
        ""
       ],
       [
-       "depois",
+       "triênio",
        true
       ],
       [
@@ -7428,7 +6473,22 @@
        ""
       ],
       [
-       "da",
+       "2027-2029",
+       true
+      ]
+     ],
+     "trecho": "Candidato da Chapa 03 (\"Aqui é Santos\"), atual mandatário recebeu 6.061 votos neste sábado (12), na Vila Belmiro, e superou Ivan Luduvice e Maurício Maruca nas urnas.",
+     "link": "https://www.cartacapital.com.br/esporte/marcelo-teixeira-e-reeleito-presidente-do-santos-para-trienio-2027-2029/",
+     "publicadoEm": "2026-12-12T20:51:48.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Com apoio de Neymar Pai, Marcelo Teixeira é reeleito presidente do Santos",
+     "tituloMarcado": [
+      [
+       "Com",
        false
       ],
       [
@@ -7436,8 +6496,72 @@
        ""
       ],
       [
-       "cúpula",
+       "apoio",
        true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Neymar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Pai,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Marcelo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Teixeira",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reeleito",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "presidente",
+       false
       ],
       [
        " ",
@@ -7452,35 +6576,22 @@
        ""
       ],
       [
-       "G20",
+       "Santos",
        false
       ]
      ],
-     "trecho": "Lula adia anúncio de novos ministros para depois da cúpula do G20 e avança nas negociações com partidos para definir a composição do governo",
-     "link": "https://www.gazetadopovo.com.br/republica/lula-deixa-anuncio-de-novos-ministros-para-depois-da-cupula-do-g20/",
-     "publicadoEm": "2026-12-12T20:25:14.000Z",
+     "trecho": "Teixeira foi reeleito para o triênio 2027-2029 com 6.061 votos de associados do clube, que puderam votar presencial ou remotamente até às 17h",
+     "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/com-apoio-de-neymar-pai-marcelo-teixeira-e-reeleito-presidente-do-santos/",
+     "publicadoEm": "2026-12-12T20:52:20.000Z",
      "tipo": "noticia",
      "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/politica/sarney-esta-em-bom-estado-e-sem-previsao-de-alta-diz-boletim-medico/",
-   "veiculos": 3,
-   "primeiro": "2026-12-12T16:59:00.000Z",
-   "ultimo": "2026-12-12T19:30:29.000Z",
-   "comuns": [
-    "Sarney",
-    "José"
-   ],
-   "politica": null,
-   "materias": [
+    },
     {
-     "veiculo": "cnn",
-     "titulo": "Sarney está em bom estado e sem previsão de alta, diz boletim médico",
+     "veiculo": "folha",
+     "titulo": "Teixeira é reeleito presidente do Santos em maior eleição da história do clube",
      "tituloMarcado": [
       [
-       "Sarney",
+       "Teixeira",
        false
       ],
       [
@@ -7488,7 +6599,39 @@
        ""
       ],
       [
-       "está",
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reeleito",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "presidente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Santos",
        false
       ],
       [
@@ -7504,7 +6647,7 @@
        ""
       ],
       [
-       "bom",
+       "maior",
        true
       ],
       [
@@ -7512,7 +6655,7 @@
        ""
       ],
       [
-       "estado",
+       "eleição",
        true
       ],
       [
@@ -7520,7 +6663,7 @@
        ""
       ],
       [
-       "e",
+       "da",
        false
       ],
       [
@@ -7528,15 +6671,7 @@
        ""
       ],
       [
-       "sem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "previsão",
+       "história",
        true
       ],
       [
@@ -7544,7 +6679,7 @@
        ""
       ],
       [
-       "de",
+       "do",
        false
       ],
       [
@@ -7552,171 +6687,13 @@
        ""
       ],
       [
-       "alta,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "boletim",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "médico",
+       "clube",
        true
       ]
      ],
-     "trecho": "Ex-presidente de 96 anos foi internado na quinta-feira (10) em São Luís (MA) para tratar de uma infecção urinária",
-     "link": "https://www.cnnbrasil.com.br/politica/sarney-esta-em-bom-estado-e-sem-previsao-de-alta-diz-boletim-medico/",
-     "publicadoEm": "2026-12-12T16:59:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "José Sarney é hospitalizado no Maranhão",
-     "tituloMarcado": [
-      [
-       "José",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sarney",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "hospitalizado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Maranhão",
-       true
-      ]
-     ],
-     "trecho": "O ex-presidente José Sarney, 96 anos, foi internado nesta semana em um hospital de São Luís, no Maranhão, para tratar uma infecção",
-     "link": "https://www.gazetadopovo.com.br/republica/jose-sarney-e-hospitalizado-no-maranhao/",
-     "publicadoEm": "2026-12-12T18:06:50.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Ex-presidente José Sarney é internado para tratar infecção urinária",
-     "tituloMarcado": [
-      [
-       "Ex-presidente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "José",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sarney",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "internado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tratar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "infecção",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "urinária",
-       true
-      ]
-     ],
-     "trecho": "O ex-presidente José Sarney, de 96 anos, está internado em São Luís, no Maranhão, para tratar uma infecção urinária. Segundo a direção do UDI Hospital, da Rede D’Or, o ex-presidente está em bom estado geral, mas não há…",
-     "link": "https://www.estadao.com.br/politica/ex-presidente-jose-sarney-e-internado-para-tratar-infeccao-urinaria/",
-     "publicadoEm": "2026-12-12T19:30:29.000Z",
+     "trecho": "Marcelo Teixeira, 62, foi reeleito neste sábado (12) presidente do Santos para mandato no próximo triênio, de 2027 a 2029, em pleito com colégio eleitoral recorde na história do clube. Ao todo, foram 10.190 votantes…",
+     "link": "https://www1.folha.uol.com.br/esporte/2026/12/teixeira-e-reeleito-presidente-do-santos-em-maior-eleicao-da-historia-do-clube.shtml",
+     "publicadoEm": "2026-12-12T21:01:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
