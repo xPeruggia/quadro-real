@@ -1,7 +1,7 @@
 {
- "inicio": "2026-12-14T00:42:43.954Z",
- "fim": "2026-12-14T00:50:26.126Z",
- "segundos": 462,
+ "inicio": "2026-12-14T04:08:28.350Z",
+ "fim": "2026-12-14T04:16:14.454Z",
+ "segundos": 466,
  "partes": [
   "series",
   "orcamento",
@@ -12,16 +12,20 @@
   "tributos",
   "seguranca"
  ],
- "chamadas": 256,
- "falhas": 17,
- "repeticoes": 0,
+ "chamadas": 258,
+ "falhas": 19,
+ "repeticoes": 2,
  "status": {
-  "confere": 2,
+  "confere": 1,
+  "sem-conferencia": 2,
   "falha": 6,
-  "fonte-unica": 3,
-  "sem-conferencia": 1
+  "fonte-unica": 3
  },
  "avisos": [
+  {
+   "parte": "series",
+   "mensagem": "ipcaMes: segunda fonte indisponível (HTTP 503)"
+  },
   {
    "parte": "series",
    "mensagem": "selic: coleta falhou (HTTP 503). Mantido o último dado válido."
@@ -61,150 +65,163 @@
    "chamadas": 8,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 6457
+   "ms": 5811
   },
   {
    "host": "api.bcb.gov.br",
-   "chamadas": 35,
-   "falhas": 25,
-   "repeticoes": 0,
-   "ms": 145278
+   "chamadas": 37,
+   "falhas": 27,
+   "repeticoes": 2,
+   "ms": 145815
   },
   {
    "host": "olinda.bcb.gov.br",
    "chamadas": 10,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 4230
+   "ms": 4469
   },
   {
    "host": "apidatalake.tesouro.gov.br",
    "chamadas": 33,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 24432
+   "ms": 28827
   },
   {
    "host": "dadosabertos.camara.leg.br",
    "chamadas": 148,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 75388
+   "ms": 71641
   },
   {
    "host": "servicodados.ibge.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 541
+   "ms": 273
   },
   {
    "host": "www.bcb.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 572
+   "ms": 730
   },
   {
    "host": "g1.globo.com",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1514
+   "ms": 2128
   },
   {
    "host": "feeds.folha.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 886
+   "ms": 1306
   },
   {
    "host": "www.estadao.com.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1357
+   "ms": 303
   },
   {
    "host": "www.cnnbrasil.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 332
+   "ms": 430
   },
   {
    "host": "feeds.bbci.co.uk",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 332
+   "ms": 82
   },
   {
    "host": "feeds.elpais.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 90
+   "ms": 100
   },
   {
    "host": "agenciabrasil.ebc.com.br",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 533
+   "ms": 593
   },
   {
    "host": "www.poder360.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 183
+   "ms": 165
   },
   {
    "host": "rss.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 178
+   "ms": 675
   },
   {
    "host": "www.gazetadopovo.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 166
+   "ms": 227
   },
   {
    "host": "www.cartacapital.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 206
+   "ms": 130
   },
   {
    "host": "veja.abril.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 36
+   "ms": 156
   },
   {
    "host": "www.metropoles.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 353
+   "ms": 428
   },
   {
    "host": "www.gov.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 53314
+   "ms": 52474
   }
  ],
  "historico": [
+  {
+   "inicio": "2026-12-14T04:08:28.350Z",
+   "segundos": 466,
+   "chamadas": 258,
+   "falhas": 19,
+   "status": {
+    "confere": 1,
+    "sem-conferencia": 2,
+    "falha": 6,
+    "fonte-unica": 3
+   },
+   "avisos": 9
+  },
   {
    "inicio": "2026-12-14T00:42:43.954Z",
    "segundos": 462,
@@ -852,17 +869,6 @@
    "inicio": "2026-11-23T21:05:57.779Z",
    "segundos": 465,
    "chamadas": 264,
-   "falhas": 3,
-   "status": {
-    "confere": 6,
-    "fonte-unica": 6
-   },
-   "avisos": 3
-  },
-  {
-   "inicio": "2026-11-23T02:04:24.577Z",
-   "segundos": 418,
-   "chamadas": 265,
    "falhas": 3,
    "status": {
     "confere": 6,

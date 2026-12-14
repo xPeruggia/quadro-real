@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-14T00:42:43.954Z",
+ "geradoEm": "2026-12-14T04:08:28.350Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -8,7 +8,7 @@
    "nome": "g1",
    "idioma": "pt",
    "ok": true,
-   "materias": 117
+   "materias": 118
   },
   {
    "id": "folha",
@@ -22,7 +22,7 @@
    "nome": "Estadão",
    "idioma": "pt",
    "ok": true,
-   "materias": 50
+   "materias": 49
   },
   {
    "id": "cnn",
@@ -71,7 +71,7 @@
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 149
+   "materias": 141
   },
   {
    "id": "cartacapital",
@@ -95,7 +95,7 @@
    "materias": 20
   }
  ],
- "totalMaterias": 580,
+ "totalMaterias": 561,
  "comparacoes": [
   {
    "id": "https://www.cnnbrasil.com.br/politica/dino-antecipa-voto-e-defende-manter-inicio-da-5x2-no-dia-16-de-dezembro/",
@@ -1044,6 +1044,744 @@
    ]
   },
   {
+   "id": "https://www.cnnbrasil.com.br/nacional/sul/rs/buscas-por-15-desaparecidos-em-naufragio-no-rs-seguem-neste-domingo-13/",
+   "veiculos": 6,
+   "primeiro": "2026-12-13T14:37:04.000Z",
+   "ultimo": "2026-12-13T23:55:57.000Z",
+   "comuns": [
+    "naufrágio",
+    "Buscas",
+    "desaparecidos",
+    "RS",
+    "15"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "cnn",
+     "titulo": "Buscas por 15 desaparecidos em naufrágio no RS seguem neste domingo (13)",
+     "tituloMarcado": [
+      [
+       "Buscas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "15",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desaparecidos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "naufrágio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "RS",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "seguem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "domingo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "(13)",
+       true
+      ]
+     ],
+     "trecho": "Equipes da Marinha e da Força Aérea mantêm a operação para localizar tripulantes da embarcação Alalunga V, que afundou no litoral norte gaúcho na última quarta-feira (9)",
+     "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/buscas-por-15-desaparecidos-em-naufragio-no-rs-seguem-neste-domingo-13/",
+     "publicadoEm": "2026-12-13T14:37:04.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Buscas por desaparecidos em naufrágio no RS se estendem por área de 6 mil km²; PF abre investigação",
+     "tituloMarcado": [
+      [
+       "Buscas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desaparecidos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "naufrágio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "RS",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estendem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "área",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "6",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mil",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "km²;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PF",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "abre",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "investigação",
+       true
+      ]
+     ],
+     "trecho": "A busca pelas 15 pessoas desaparecidas no naufrágio da embarcação pesqueira Alalunga V, que desapareceu no litoral do Rio Grande do Sul, entra em seu quarto dia, com a extensão da área de busca para 6 mil km², de acordo…",
+     "link": "https://www.estadao.com.br/brasil/buscas-por-desaparecidos-em-naufragio-no-rs-se-estendem-por-area-de-6-mil-km-pf-abre-investigacao-npr/",
+     "publicadoEm": "2026-12-13T15:50:57.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Naufrágio no RS: buscas por 15 pescadores continuam neste domingo",
+     "tituloMarcado": [
+      [
+       "Naufrágio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "RS:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "buscas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "15",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pescadores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "continuam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "domingo",
+       false
+      ]
+     ],
+     "trecho": "As buscas pelos 15 pescadores desaparecidos após o naufrágio da embarcação Alalunga V continuam neste domingo (13) no litoral norte do Rio Grande do Sul. A operação, coordenada pela Marinha do Brasil, conta com o apoio…",
+     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/naufragio-no-rs-buscas-por-15-pescadores-continuam-neste-domingo",
+     "publicadoEm": "2026-12-13T19:37:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Buscas por 15 pescadores desaparecidos após naufrágio no RS continuam",
+     "tituloMarcado": [
+      [
+       "Buscas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "15",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pescadores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desaparecidos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "naufrágio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "RS",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "continuam",
+       false
+      ]
+     ],
+     "trecho": "Marinha e FAB mobilizam aeronaves e navio em área de 6 mil km²",
+     "link": "https://www.cartacapital.com.br/sociedade/buscas-por-15-pescadores-desaparecidos-apos-naufragio-no-rs-continuam/",
+     "publicadoEm": "2026-12-13T20:07:18.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Buscas por desaparecidos após naufrágio no Sul se estendem por área de 6.000 km²",
+     "tituloMarcado": [
+      [
+       "Buscas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desaparecidos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "naufrágio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sul",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estendem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "área",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "6.000",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "km²",
+       false
+      ]
+     ],
+     "trecho": "As buscas pelas 15 pessoas que seguem desaparecidas após o naufrágio do barco pesqueiro Alalunga 5 no Sul do país continuam neste domingo (13). A operação é realizada pela Marinha do Brasil e pela FAB (Força Aérea…",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/buscas-por-desaparecidos-apos-naufragio-no-sul-se-estendem-por-area-de-6000-km2.shtml",
+     "publicadoEm": "2026-12-13T20:12:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Sem coletes e à deriva por 36 horas em jangada improvisada: como pescadores sobreviveram a naufrágio no RS; 15 seguem desaparecidos",
+     "tituloMarcado": [
+      [
+       "Sem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "coletes",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deriva",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "36",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "horas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "jangada",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "improvisada:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "como",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pescadores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobreviveram",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "naufrágio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "RS;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "15",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "seguem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desaparecidos",
+       false
+      ]
+     ],
+     "trecho": "O Fantástico acompanhou as buscas aos 15 pescadores que continuam desaparecidos no litoral gaúcho. Uma jangada improvisada com pedaços de madeira foi a salvação de dez pescadores que sobreviveram ao naufrágio de uma…",
+     "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/jangada-improvisada-pescadores-sobreviveram-naufragio.ghtml",
+     "publicadoEm": "2026-12-13T23:55:57.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
    "id": "https://www.gazetadopovo.com.br/economia/governo-lula-critica-gestao-dos-estados-unidos-no-g20-antes-de-encontro-de-lideres-em-miami/",
    "veiculos": 6,
    "primeiro": "2026-12-13T01:03:06.000Z",
@@ -1758,485 +2496,26 @@
    ]
   },
   {
-   "id": "https://www.cnnbrasil.com.br/nacional/sul/rs/buscas-por-15-desaparecidos-em-naufragio-no-rs-seguem-neste-domingo-13/",
-   "veiculos": 5,
-   "primeiro": "2026-12-13T14:37:04.000Z",
-   "ultimo": "2026-12-13T23:55:57.000Z",
+   "id": "https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml",
+   "veiculos": 4,
+   "primeiro": "2026-12-14T00:43:18.000Z",
+   "ultimo": "2026-12-14T03:25:00.000Z",
    "comuns": [
-    "desaparecidos",
-    "naufrágio",
-    "Buscas",
-    "RS",
-    "15"
+    "Morre",
+    "Paul",
+    "Martin",
+    "ex-primeiro-ministro",
+    "Canadá",
+    "88"
    ],
    "politica": null,
    "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Buscas por 15 desaparecidos em naufrágio no RS seguem neste domingo (13)",
-     "tituloMarcado": [
-      [
-       "Buscas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "15",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desaparecidos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "naufrágio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "RS",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "seguem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "neste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "domingo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "(13)",
-       true
-      ]
-     ],
-     "trecho": "Equipes da Marinha e da Força Aérea mantêm a operação para localizar tripulantes da embarcação Alalunga V, que afundou no litoral norte gaúcho na última quarta-feira (9)",
-     "link": "https://www.cnnbrasil.com.br/nacional/sul/rs/buscas-por-15-desaparecidos-em-naufragio-no-rs-seguem-neste-domingo-13/",
-     "publicadoEm": "2026-12-13T14:37:04.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Buscas por desaparecidos em naufrágio no RS se estendem por área de 6 mil km²; PF abre investigação",
-     "tituloMarcado": [
-      [
-       "Buscas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desaparecidos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "naufrágio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "RS",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estendem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "área",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "6",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mil",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "km²;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PF",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "abre",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "investigação",
-       true
-      ]
-     ],
-     "trecho": "A busca pelas 15 pessoas desaparecidas no naufrágio da embarcação pesqueira Alalunga V, que desapareceu no litoral do Rio Grande do Sul, entra em seu quarto dia, com a extensão da área de busca para 6 mil km², de acordo…",
-     "link": "https://www.estadao.com.br/brasil/buscas-por-desaparecidos-em-naufragio-no-rs-se-estendem-por-area-de-6-mil-km-pf-abre-investigacao-npr/",
-     "publicadoEm": "2026-12-13T15:50:57.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Buscas por 15 pescadores desaparecidos após naufrágio no RS continuam",
-     "tituloMarcado": [
-      [
-       "Buscas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "15",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pescadores",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desaparecidos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "naufrágio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "RS",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "continuam",
-       true
-      ]
-     ],
-     "trecho": "Marinha e FAB mobilizam aeronaves e navio em área de 6 mil km²",
-     "link": "https://www.cartacapital.com.br/sociedade/buscas-por-15-pescadores-desaparecidos-apos-naufragio-no-rs-continuam/",
-     "publicadoEm": "2026-12-13T20:07:18.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Buscas por desaparecidos após naufrágio no Sul se estendem por área de 6.000 km²",
-     "tituloMarcado": [
-      [
-       "Buscas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desaparecidos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "naufrágio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sul",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estendem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "área",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "6.000",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "km²",
-       false
-      ]
-     ],
-     "trecho": "As buscas pelas 15 pessoas que seguem desaparecidas após o naufrágio do barco pesqueiro Alalunga 5 no Sul do país continuam neste domingo (13). A operação é realizada pela Marinha do Brasil e pela FAB (Força Aérea…",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/buscas-por-desaparecidos-apos-naufragio-no-sul-se-estendem-por-area-de-6000-km2.shtml",
-     "publicadoEm": "2026-12-13T20:12:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
     {
      "veiculo": "g1",
-     "titulo": "Sem coletes e à deriva por 36 horas em jangada improvisada: como pescadores sobreviveram a naufrágio no RS; 15 seguem desaparecidos",
+     "titulo": "Morre Paul Martin, ex-primeiro-ministro do Canadá, aos 88 anos",
      "tituloMarcado": [
       [
-       "Sem",
+       "Morre",
        false
       ],
       [
@@ -2244,15 +2523,7 @@
        ""
       ],
       [
-       "coletes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
+       "Paul",
        false
       ],
       [
@@ -2260,7 +2531,7 @@
        ""
       ],
       [
-       "à",
+       "Martin,",
        false
       ],
       [
@@ -2268,223 +2539,7 @@
        ""
       ],
       [
-       "deriva",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "36",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "horas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jangada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "improvisada:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pescadores",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobreviveram",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "naufrágio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "RS;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "15",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "seguem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desaparecidos",
-       false
-      ]
-     ],
-     "trecho": "O Fantástico acompanhou as buscas aos 15 pescadores que continuam desaparecidos no litoral gaúcho. Uma jangada improvisada com pedaços de madeira foi a salvação de dez pescadores que sobreviveram ao naufrágio de uma…",
-     "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/jangada-improvisada-pescadores-sobreviveram-naufragio.ghtml",
-     "publicadoEm": "2026-12-13T23:55:57.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/internacional/leao-xiv-anuncia-primeira-nomeacao-de-novos-cardeais-do-papado/",
-   "veiculos": 5,
-   "primeiro": "2026-12-13T13:07:14.000Z",
-   "ultimo": "2026-12-13T19:26:59.000Z",
-   "comuns": [
-    "Leão",
-    "anuncia",
-    "cardeais",
-    "XIV",
-    "primeira",
-    "nomeação"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Leão XIV anuncia primeira nomeação de novos cardeais do papado",
-     "tituloMarcado": [
-      [
-       "Leão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "XIV",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anuncia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "primeira",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nomeação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cardeais",
+       "ex-primeiro-ministro",
        false
       ],
       [
@@ -2500,22 +2555,46 @@
        ""
       ],
       [
-       "papado",
-       true
+       "Canadá,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "88",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
       ]
      ],
-     "trecho": "Sete clérigos serão indicados, incluindo o arcebispo de Nova York, Ronald Hicks. Os cardeais são as mais altas autoridades da Igreja Católica depois do papa",
-     "link": "https://www.cnnbrasil.com.br/internacional/leao-xiv-anuncia-primeira-nomeacao-de-novos-cardeais-do-papado/",
-     "publicadoEm": "2026-12-13T13:07:14.000Z",
+     "trecho": "Primeiro-ministro canadense Paul Martin faz um discurso a altos funcionários públicos no Museu da Civilização em Gatineau, Quebec, Canadá, 20 de setembro de 2005 REUTERS/Chris Wattie/Foto de arquivo O…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/13/paul-martin-morre.ghtml",
+     "publicadoEm": "2026-12-14T00:43:18.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "gazetadopovo",
-     "titulo": "Papa Leão XIV anuncia primeira nomeação de cardeais de seu pontificado",
+     "veiculo": "cnn",
+     "titulo": "Ex-premiê do Canadá Paul Martin morre aos 88 anos",
      "tituloMarcado": [
       [
-       "Papa",
+       "Ex-premiê",
        false
       ],
       [
@@ -2523,7 +2602,7 @@
        ""
       ],
       [
-       "Leão",
+       "do",
        false
       ],
       [
@@ -2531,7 +2610,7 @@
        ""
       ],
       [
-       "XIV",
+       "Canadá",
        false
       ],
       [
@@ -2539,7 +2618,7 @@
        ""
       ],
       [
-       "anuncia",
+       "Paul",
        false
       ],
       [
@@ -2547,7 +2626,7 @@
        ""
       ],
       [
-       "primeira",
+       "Martin",
        false
       ],
       [
@@ -2555,7 +2634,7 @@
        ""
       ],
       [
-       "nomeação",
+       "morre",
        false
       ],
       [
@@ -2563,7 +2642,7 @@
        ""
       ],
       [
-       "de",
+       "aos",
        false
       ],
       [
@@ -2571,7 +2650,7 @@
        ""
       ],
       [
-       "cardeais",
+       "88",
        false
       ],
       [
@@ -2579,38 +2658,141 @@
        ""
       ],
       [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "seu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pontificado",
+       "anos",
        false
       ]
      ],
-     "trecho": "Papa Leão XIV anunciou no domingo a criação de sete novos cardeais, no consistório de 22 de fevereiro, incluindo o arcebispo de Nova York",
-     "link": "https://www.gazetadopovo.com.br/mundo/leao-xiv-anuncia-primeira-nomeacao-de-cardeais-de-seu-pontificado/",
-     "publicadoEm": "2026-12-13T13:35:11.000Z",
+     "trecho": "Ministro das Finanças por um longo período, Martin foi uma das figuras-chave na criação do G20, uma iniciativa voltada para lidar com uma série de calotes de dívidas em mercados emergentes",
+     "link": "https://www.cnnbrasil.com.br/internacional/ex-premie-do-canada-paul-martin-morre-aos-88-anos/",
+     "publicadoEm": "2026-12-14T01:28:55.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Morre Paul Martin, ex-premiê do Canadá e 1º presidente do G20, aos 88 anos",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paul",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Martin,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ex-premiê",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Canadá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "1º",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "presidente",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "G20,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "88",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ]
+     ],
+     "trecho": "Martin comandou o governo canadense por três anos e teve papel central na criação do G20",
+     "link": "https://www.metropoles.com/mundo/morre-paul-martin-ex-premie-do-canada-e-1o-presidente-do-g20-aos-88-anos",
+     "publicadoEm": "2026-12-14T02:36:15.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "folha",
-     "titulo": "Papa Leão 14 anuncia nomeação dos sete primeiros cardeais de seu pontificado",
+     "titulo": "Ex-primeiro-ministro canadense Paul Martin morre aos 88 anos",
      "tituloMarcado": [
       [
-       "Papa",
+       "Ex-primeiro-ministro",
        false
       ],
       [
@@ -2618,7 +2800,330 @@
        ""
       ],
       [
-       "Leão",
+       "canadense",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paul",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Martin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "88",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ]
+     ],
+     "trecho": "O ex-primeiro-ministro canadense Paul Martin, cujo mandato de dois anos terminou em 2006 após um escândalo herdado de seu antecessor, morreu neste domingo (13), informou o governo do Canadá. Ele tinha 88 anos.",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/ex-primeiro-ministro-canadense-paul-martin-morre-aos-88-anos.shtml",
+     "publicadoEm": "2026-12-14T03:25:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
+   "veiculos": 4,
+   "primeiro": "2026-12-14T01:00:59.000Z",
+   "ultimo": "2026-12-14T03:01:00.000Z",
+   "comuns": [
+    "Terremoto",
+    "China",
+    "39"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "Terremoto deixa 39 mortos e 90 feridos na China, diz agência",
+     "tituloMarcado": [
+      [
+       "Terremoto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "39",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "90",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "feridos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "China,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "agência",
+       false
+      ]
+     ],
+     "trecho": "Um terremoto de magnitude 5,6 atingiu a província de Gansu, no noroeste da China, nesta segunda-feira (14), e deixou pelo menos 39 mortos e 90 feridos, segundo a agência estatal chinesa Xinhua. A informação também foi…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/13/terremoto-china-gansu.ghtml",
+     "publicadoEm": "2026-12-14T01:00:59.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Terremoto de magnitude 5,4 atinge a China; agência estatal relata 39 mortes",
+     "tituloMarcado": [
+      [
+       "Terremoto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "magnitude",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "5,4",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atinge",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "China;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "agência",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estatal",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relata",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "39",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortes",
+       true
+      ]
+     ],
+     "trecho": "Equipes de resgate se dirigiram imediatamente ao local após e resgataram algumas pessoas que haviam ficado presas nos escombros, de acordo com a Xinhua",
+     "link": "https://www.cnnbrasil.com.br/internacional/terremoto-magnitude-54-china-deixa-morts/",
+     "publicadoEm": "2026-12-14T01:08:07.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Terremoto de 5,8 graus deixa pelo menos 14 mortos no noroeste da China",
+     "tituloMarcado": [
+      [
+       "Terremoto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "5,8",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "graus",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pelo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menos",
        false
       ],
       [
@@ -2634,7 +3139,7 @@
        ""
       ],
       [
-       "anuncia",
+       "mortos",
        false
       ],
       [
@@ -2642,7 +3147,7 @@
        ""
       ],
       [
-       "nomeação",
+       "no",
        false
       ],
       [
@@ -2650,15 +3155,7 @@
        ""
       ],
       [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sete",
+       "noroeste",
        true
       ],
       [
@@ -2666,7 +3163,7 @@
        ""
       ],
       [
-       "primeiros",
+       "da",
        false
       ],
       [
@@ -2674,8 +3171,147 @@
        ""
       ],
       [
-       "cardeais",
+       "China",
        false
+      ]
+     ],
+     "trecho": "Segundo a agência estatal chinesa Xinhua, o terremoto atingiu a província de Gansu, que fica no noroeste da China",
+     "link": "https://www.metropoles.com/mundo/terremoto-de-58-graus-deixa-pelo-menos-14-mortos-no-noroeste-da-china",
+     "publicadoEm": "2026-12-14T02:26:10.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Terremoto mata ao menos 39 pessoas e fere 66 na China",
+     "tituloMarcado": [
+      [
+       "Terremoto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mata",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "39",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pessoas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fere",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "66",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "China",
+       false
+      ]
+     ],
+     "trecho": "Ao menos 39 pessoas morreram e 66 ficaram feridas após um terremoto atingir o noroeste da China na madrugada desta segunda-feira (14), no horário local, informou a mídia estatal, citando autoridades do país.",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/terremoto-mata-ao-menos-16-pessoas-e-fere-66-na-china.shtml",
+     "publicadoEm": "2026-12-14T03:01:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/brasil/rio-tera-controle-de-acesso-as-praias-e-revista-a-partir-deste-domingo-saiba-como-vai-funcionar/",
+   "veiculos": 4,
+   "primeiro": "2026-12-13T08:30:00.000Z",
+   "ultimo": "2026-12-14T03:00:00.000Z",
+   "comuns": [
+    "Rio",
+    "praias"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Rio terá controle de acesso às praias e revista a partir deste domingo; saiba como vai funcionar",
+     "tituloMarcado": [
+      [
+       "Rio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terá",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "controle",
+       true
       ],
       [
        " ",
@@ -2690,7 +3326,15 @@
        ""
       ],
       [
-       "seu",
+       "acesso",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "às",
        false
       ],
       [
@@ -2698,22 +3342,7 @@
        ""
       ],
       [
-       "pontificado",
-       false
-      ]
-     ],
-     "trecho": "O papa Leão 14 anunciou neste domingo (13) a nomeação de sete novos membros do Colégio Cardinalício, os primeiros de seu pontificado, em um consistório que acontecerá de 22 a 25 de fevereiro de 2027 no Vaticano.",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/papa-leao-14-anuncia-nomeacao-dos-sete-primeiros-cardeais-de-seu-pontificado.shtml",
-     "publicadoEm": "2026-12-13T14:26:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Papa Leão XIV anuncia a criação de 7 novos cardeais",
-     "tituloMarcado": [
-      [
-       "Papa",
+       "praias",
        false
       ],
       [
@@ -2721,7 +3350,7 @@
        ""
       ],
       [
-       "Leão",
+       "e",
        false
       ],
       [
@@ -2729,16 +3358,8 @@
        ""
       ],
       [
-       "XIV",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anuncia",
-       false
+       "revista",
+       true
       ],
       [
        " ",
@@ -2753,7 +3374,102 @@
        ""
       ],
       [
-       "criação",
+       "partir",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "domingo;",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "saiba",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "como",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "funcionar",
+       true
+      ]
+     ],
+     "trecho": "A Prefeitura do Rio de Janeiro começa, neste domingo, 13, uma operação de segurança que prevê a revista de banhistas nas praias da cidade. A ação, batizada de Operação Tolerância Zero contra o Crime no Verão nas Praias…",
+     "link": "https://www.estadao.com.br/brasil/rio-tera-controle-de-acesso-as-praias-e-revista-a-partir-deste-domingo-saiba-como-vai-funcionar/",
+     "publicadoEm": "2026-12-13T08:30:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Operação Verão no Rio: críticas de trabalhadores, elogios de turistas",
+     "tituloMarcado": [
+      [
+       "Operação",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Verão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "críticas",
        true
       ],
       [
@@ -2769,7 +3485,23 @@
        ""
       ],
       [
-       "7",
+       "trabalhadores,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "elogios",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
       ],
       [
@@ -2777,30 +3509,22 @@
        ""
       ],
       [
-       "novos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cardeais",
-       false
+       "turistas",
+       true
       ]
      ],
-     "trecho": "As primeiras nomeações simbolizam uma nova etapa para a Igreja Católica",
-     "link": "https://www.cartacapital.com.br/mundo/papa-leao-xiv-anuncia-a-criacao-de-7-novos-cardeais/",
-     "publicadoEm": "2026-12-13T16:47:32.000Z",
+     "trecho": "O tempo nublado, apesar do calor úmido, afastou banhistas das praias neste domingo (13), primeiro dia da Operação Tolerância Zero Contra o Crime no Verão nas Praias, da prefeitura do Rio de Janeiro. Desde as 7h, agentes…",
+     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-verao-no-rio-criticas-de-trabalhadores-elogios-de-turistas",
+     "publicadoEm": "2026-12-13T21:44:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "veja",
-     "titulo": "Papa Leão XIV anuncia primeiros cardeais nomeados em seu pontificado; veja lista",
+     "veiculo": "poder360",
+     "titulo": "Saiba o que passa a ser proibido nas praias do Rio",
      "tituloMarcado": [
       [
-       "Papa",
+       "Saiba",
        false
       ],
       [
@@ -2808,7 +3532,7 @@
        ""
       ],
       [
-       "Leão",
+       "o",
        false
       ],
       [
@@ -2816,7 +3540,7 @@
        ""
       ],
       [
-       "XIV",
+       "que",
        false
       ],
       [
@@ -2824,7 +3548,15 @@
        ""
       ],
       [
-       "anuncia",
+       "passa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
        false
       ],
       [
@@ -2832,7 +3564,7 @@
        ""
       ],
       [
-       "primeiros",
+       "ser",
        false
       ],
       [
@@ -2840,7 +3572,15 @@
        ""
       ],
       [
-       "cardeais",
+       "proibido",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nas",
        false
       ],
       [
@@ -2848,7 +3588,7 @@
        ""
       ],
       [
-       "nomeados",
+       "praias",
        false
       ],
       [
@@ -2856,7 +3596,7 @@
        ""
       ],
       [
-       "em",
+       "do",
        false
       ],
       [
@@ -2864,7 +3604,38 @@
        ""
       ],
       [
-       "seu",
+       "Rio",
+       false
+      ]
+     ],
+     "trecho": "Operação Tolerância Zero mobilizará 2.000 agentes municipais por fim de semana para reforçar a segurança durante o verão",
+     "link": "https://www.poder360.com.br/poder-seguranca-publica/saiba-o-que-passa-a-ser-proibido-nas-praias-do-rio/",
+     "publicadoEm": "2026-12-13T21:50:19.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "'Tolerância Zero' nas praias do Rio tem 130 checagens de ficha criminal, apreensão de faca e 1 detido com drogas no 1º dia",
+     "tituloMarcado": [
+      [
+       "'Tolerância",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Zero'",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nas",
        false
       ],
       [
@@ -2872,7 +3643,7 @@
        ""
       ],
       [
-       "pontificado;",
+       "praias",
        false
       ],
       [
@@ -2880,7 +3651,7 @@
        ""
       ],
       [
-       "veja",
+       "do",
        false
       ],
       [
@@ -2888,13 +3659,149 @@
        ""
       ],
       [
-       "lista",
+       "Rio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "130",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "checagens",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ficha",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "criminal,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "apreensão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "faca",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "1",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "detido",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "drogas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "1º",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dia",
        true
       ]
      ],
-     "trecho": "Cerimônia para dar posse aos sete novos membros do Colégio Cardinalício será realizada em fevereiro do próximo ano",
-     "link": "https://veja.abril.com.br/mundo/papa-leao-xiv-anuncia-primeiros-cardeais-nomeados-em-seu-pontificado-veja-lista/",
-     "publicadoEm": "2026-12-13T19:26:59.000Z",
+     "trecho": "Grades, revistas e agentes: Rio inicia operação tolerância zero nas praias O primeiro dia da Operação Tolerância Zero contra o Crime nas praias do Rio, neste domingo (13), terminou com 130 abordagens com checagem de…",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/tolerancia-zero-nas-praias-do-rio-balanco-primeiro-dia.ghtml",
+     "publicadoEm": "2026-12-14T03:00:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -3231,395 +4138,6 @@
      "trecho": "Ex-presidente de 96 anos recebe tratamento para infecção do trato urinário",
      "link": "https://www.poder360.com.br/poder-brasil/sarney-apresenta-melhora-mas-segue-internado-sem-previsao-de-alta/",
      "publicadoEm": "2026-12-13T23:15:26.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/internacional/eua-usam-imagem-de-papai-noel-do-ice-para-ameacar-imigrantes-irregulares/",
-   "veiculos": 4,
-   "primeiro": "2026-12-13T21:13:57.000Z",
-   "ultimo": "2026-12-13T23:07:24.000Z",
-   "comuns": [
-    "Papai",
-    "Noel",
-    "ICE",
-    "imigrantes",
-    "ameaçar",
-    "usa"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "EUA usam imagem de “Papai Noel do ICE” para ameaçar imigrantes irregulares",
-     "tituloMarcado": [
-      [
-       "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "usam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "imagem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“Papai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Noel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ICE”",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ameaçar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "imigrantes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "irregulares",
-       false
-      ]
-     ],
-     "trecho": "Agência fez um chamado direto, afirmando: \"Prezados imigrantes ilegais: entrem na Lista dos Bonzinhos neste Natal. Autodeportem-se AGORA usando o aplicativo CBP HOME\"",
-     "link": "https://www.cnnbrasil.com.br/internacional/eua-usam-imagem-de-papai-noel-do-ice-para-ameacar-imigrantes-irregulares/",
-     "publicadoEm": "2026-12-13T21:13:57.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "ICE usa Papai Noel de IA para pressionar imigrantes",
-     "tituloMarcado": [
-      [
-       "ICE",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "usa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Papai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Noel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "IA",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pressionar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "imigrantes",
-       false
-      ]
-     ],
-     "trecho": "O governo dos Estados Unidos usou a imagem de um Papai Noel com uniforme do ICE, a polícia de imigração, para pressionar imigrantes em situação irregular a deixar o país voluntariamente.",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/ice-usa-papai-noel-de-ia-para-pressionar-imigrantes.shtml",
-     "publicadoEm": "2026-12-13T22:35:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "ICE usa imagem de Papai Noel para ameaçar imigrantes irregulares nos EUA",
-     "tituloMarcado": [
-      [
-       "ICE",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "usa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "imagem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Papai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Noel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ameaçar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "imigrantes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "irregulares",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ]
-     ],
-     "trecho": "Montagem criada por IA associa imigrantes detidos à lista de “desobedientes” do personagem natalino e incentiva a saída voluntária dos EUA",
-     "link": "https://www.metropoles.com/mundo/ice-usa-imagem-de-papai-noel-para-ameacar-imigrantes-irregulares-nos-eua",
-     "publicadoEm": "2026-12-13T22:36:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "ICE usa Papai Noel para ameaçar imigrantes em situação ilegal",
-     "tituloMarcado": [
-      [
-       "ICE",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "usa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Papai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Noel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ameaçar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "imigrantes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "situação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ilegal",
-       true
-      ]
-     ],
-     "trecho": "Imagem criada com ajuda de IA mostra personagem com colete da agência e incentiva autodeportação",
-     "link": "https://www.poder360.com.br/poder-internacional/ice-usa-papai-noel-para-ameacar-imigrantes-em-situacao-ilegal/",
-     "publicadoEm": "2026-12-13T23:07:24.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -4165,6 +4683,1546 @@
    ]
   },
   {
+   "id": "https://www.cnnbrasil.com.br/esportes/futebol/italia-e-campea-do-mundial-sub-17-apos-bater-espanha/",
+   "veiculos": 4,
+   "primeiro": "2026-12-13T18:52:25.000Z",
+   "ultimo": "2026-12-13T20:50:26.000Z",
+   "comuns": [
+    "Mundial",
+    "Espanha",
+    "Itália",
+    "campeã",
+    "Sub-17"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "cnn",
+     "titulo": "Itália é campeã do Mundial Sub-17 após bater Espanha",
+     "tituloMarcado": [
+      [
+       "Itália",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "campeã",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mundial",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sub-17",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bater",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Espanha",
+       false
+      ]
+     ],
+     "trecho": "Seleção da Itália superou a Espanha por 3 a 1 na final disputada neste domingo (13) no Catar, após eliminar o Brasil nas quartas",
+     "link": "https://www.cnnbrasil.com.br/esportes/futebol/italia-e-campea-do-mundial-sub-17-apos-bater-espanha/",
+     "publicadoEm": "2026-12-13T18:52:25.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Itália derrota a Espanha e se sagra campeã mundial sub-17",
+     "tituloMarcado": [
+      [
+       "Itália",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "derrota",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Espanha",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sagra",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "campeã",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mundial",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sub-17",
+       false
+      ]
+     ],
+     "trecho": "Em crise permanente no futebol masculino profissional, a Itália pode olhar para o futuro com otimismo: sua seleção sub-17 sagrou-se campeã mundial ao derrotar a Espanha por 3 a 1 na final, neste domingo (13), em Doha.",
+     "link": "https://www1.folha.uol.com.br/esporte/2026/12/italia-derrota-a-espanha-e-se-sagra-campea-mundial-sub-17.shtml",
+     "publicadoEm": "2026-12-13T18:56:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Esperança? Itália bate a Espanha e conquista o Mundial sub-17 pela primeira vez",
+     "tituloMarcado": [
+      [
+       "Esperança?",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Itália",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bate",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Espanha",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "conquista",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mundial",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sub-17",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pela",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "primeira",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vez",
+       true
+      ]
+     ],
+     "trecho": "Jovens passam a ser vistos como futuro para Azurra voltar aos tempos de glória no profissional",
+     "link": "https://veja.abril.com.br/mundo/esperanca-italia-bate-a-espanha-e-conquista-o-mundial-sub-17-pela-primeira-vez/",
+     "publicadoEm": "2026-12-13T19:11:23.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Espanha é campeã mundial também na vela e supera França em decisão no Rio",
+     "tituloMarcado": [
+      [
+       "Espanha",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "campeã",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mundial",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "também",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vela",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "supera",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "França",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "decisão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio",
+       true
+      ]
+     ],
+     "trecho": "Seleção espanhola conquista a SSL Gold Cup 2026 na Baía de Guanabara.",
+     "link": "https://www.cartacapital.com.br/esporte/espanha-e-campea-mundial-tambem-na-vela-e-supera-franca-em-decisao-no-rio/",
+     "publicadoEm": "2026-12-13T20:50:26.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.gazetadopovo.com.br/mundo/leao-xiv-anuncia-primeira-nomeacao-de-cardeais-de-seu-pontificado/",
+   "veiculos": 4,
+   "primeiro": "2026-12-13T13:35:11.000Z",
+   "ultimo": "2026-12-13T19:26:59.000Z",
+   "comuns": [
+    "Papa",
+    "Leão",
+    "anuncia",
+    "cardeais",
+    "XIV",
+    "primeira"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Papa Leão XIV anuncia primeira nomeação de cardeais de seu pontificado",
+     "tituloMarcado": [
+      [
+       "Papa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Leão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "XIV",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "primeira",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nomeação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cardeais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "seu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pontificado",
+       false
+      ]
+     ],
+     "trecho": "Papa Leão XIV anunciou no domingo a criação de sete novos cardeais, no consistório de 22 de fevereiro, incluindo o arcebispo de Nova York",
+     "link": "https://www.gazetadopovo.com.br/mundo/leao-xiv-anuncia-primeira-nomeacao-de-cardeais-de-seu-pontificado/",
+     "publicadoEm": "2026-12-13T13:35:11.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Papa Leão 14 anuncia nomeação dos sete primeiros cardeais de seu pontificado",
+     "tituloMarcado": [
+      [
+       "Papa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Leão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "14",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nomeação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sete",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "primeiros",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cardeais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "seu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pontificado",
+       false
+      ]
+     ],
+     "trecho": "O papa Leão 14 anunciou neste domingo (13) a nomeação de sete novos membros do Colégio Cardinalício, os primeiros de seu pontificado, em um consistório que acontecerá de 22 a 25 de fevereiro de 2027 no Vaticano.",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/papa-leao-14-anuncia-nomeacao-dos-sete-primeiros-cardeais-de-seu-pontificado.shtml",
+     "publicadoEm": "2026-12-13T14:26:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Papa Leão XIV anuncia a criação de 7 novos cardeais",
+     "tituloMarcado": [
+      [
+       "Papa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Leão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "XIV",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "criação",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "7",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cardeais",
+       false
+      ]
+     ],
+     "trecho": "As primeiras nomeações simbolizam uma nova etapa para a Igreja Católica",
+     "link": "https://www.cartacapital.com.br/mundo/papa-leao-xiv-anuncia-a-criacao-de-7-novos-cardeais/",
+     "publicadoEm": "2026-12-13T16:47:32.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Papa Leão XIV anuncia primeiros cardeais nomeados em seu pontificado; veja lista",
+     "tituloMarcado": [
+      [
+       "Papa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Leão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "XIV",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "primeiros",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cardeais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nomeados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "seu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pontificado;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "veja",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lista",
+       true
+      ]
+     ],
+     "trecho": "Cerimônia para dar posse aos sete novos membros do Colégio Cardinalício será realizada em fevereiro do próximo ano",
+     "link": "https://veja.abril.com.br/mundo/papa-leao-xiv-anuncia-primeiros-cardeais-nomeados-em-seu-pontificado-veja-lista/",
+     "publicadoEm": "2026-12-13T19:26:59.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/brasil/agu-defende-no-stf-regras-da-escala-5x2-e-da-jornada-de-42-horas/",
+   "veiculos": 3,
+   "primeiro": "2026-12-12T17:33:40.000Z",
+   "ultimo": "2026-12-14T03:00:01.000Z",
+   "comuns": [
+    "STF",
+    "escala",
+    "AGU",
+    "regras",
+    "5x2"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "AGU defende no STF regras da escala 5x2 e da jornada de 42 horas",
+     "tituloMarcado": [
+      [
+       "AGU",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "defende",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "regras",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escala",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "5x2",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "jornada",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "42",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "horas",
+       true
+      ]
+     ],
+     "trecho": "A Advocacia-Geral da União (AGU) defendeu, em manifestações encaminhadas ao Supremo Tribunal Federal (STF), a manutenção das regras que reduziram a jornada de trabalho e ampliaram para dois dias o descanso semanal…",
+     "link": "https://www.estadao.com.br/brasil/agu-defende-no-stf-regras-da-escala-5x2-e-da-jornada-de-42-horas/",
+     "publicadoEm": "2026-12-12T17:33:40.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "AGU pede que STF rejeite ação da CNI contra nova escala de trabalho 5×2",
+     "tituloMarcado": [
+      [
+       "AGU",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pede",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rejeite",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ação",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "CNI",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nova",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escala",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trabalho",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "5×2",
+       false
+      ]
+     ],
+     "trecho": "Governo pede ao STF que rejeite ação da indústria e mantenha as regras que dão início à nova escala 5x2.",
+     "link": "https://www.gazetadopovo.com.br/economia/agu-pede-que-stf-rejeite-acao-da-cni-contra-nova-escala-de-trabalho-5x2/",
+     "publicadoEm": "2026-12-12T21:55:25.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "STF retoma julgamento de ações que questionam regras da escala 5x2 nesta segunda",
+     "tituloMarcado": [
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "retoma",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "julgamento",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ações",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "questionam",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "regras",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escala",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "5x2",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nesta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "segunda",
+       true
+      ]
+     ],
+     "trecho": "5x2 Fachin marca julgamento das regras da nova escala para segunda-feira O Supremo Tribunal Federal (STF) retoma nesta segunda-feira (15) o julgamento de quatro ações que discutem as regras para a implementação da…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/14/stf-retoma-julgamento-de-acoes-que-questionam-regras-da-escala-5x2-nesta-segunda.ghtml",
+     "publicadoEm": "2026-12-14T03:00:01.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/morte-por-mpox-no-rj.ghtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-13T21:43:59.000Z",
+   "ultimo": "2026-12-14T01:23:30.000Z",
+   "comuns": [
+    "morte",
+    "mpox",
+    "Magé",
+    "RJ",
+    "vítima",
+    "era"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "RJ registra 3ª morte por mpox; nova vítima era de Magé",
+     "tituloMarcado": [
+      [
+       "RJ",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "registra",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "3ª",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "morte",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mpox;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nova",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vítima",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "era",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Magé",
+       false
+      ]
+     ],
+     "trecho": "Mpox Reprodução O estado do Rio de Janeiro registrou a 3ª morte por mpox. A nova vítima era da cidade de Magé, na Baixada Fluminense, e estava internada na Fundação Oswaldo Cruz (Fiocruz), onde recebia tratamento contra…",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/13/morte-por-mpox-no-rj.ghtml",
+     "publicadoEm": "2026-12-13T21:43:59.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Prefeitura de Magé (RJ) confirma morte por mpox e total de óbitos sobe para três no estado",
+     "tituloMarcado": [
+      [
+       "Prefeitura",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Magé",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "(RJ)",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confirma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "morte",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mpox",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "total",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "óbitos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobe",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "três",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estado",
+       true
+      ]
+     ],
+     "trecho": "A Prefeitura de Magé, na Baixada Fluminense, confirmou neste domingo (13) a morte de um morador diagnosticado com mpox, no sábado (12).",
+     "link": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/prefeitura-de-mage-rj-confirma-morte-por-mpox-e-total-de-obitos-sobe-para-tres-no-estado.shtml",
+     "publicadoEm": "2026-12-14T00:59:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Rio de Janeiro confirma terceira morte por mpox; vítima era de Magé",
+     "tituloMarcado": [
+      [
+       "Rio",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Janeiro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confirma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terceira",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "morte",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mpox;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vítima",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "era",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Magé",
+       false
+      ]
+     ],
+     "trecho": "Vítima era moradora de Magé e estava internada no Instituto Nacional de Infectologia Evandro Chagas (INI/Fiocruz); prefeitura lamenta a morte",
+     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/rio-de-janeiro-confirma-terceira-morte-por-mpox-vitima-era-de-mage/",
+     "publicadoEm": "2026-12-14T01:23:30.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
    "id": "https://g1.globo.com/ba/bahia/noticia/2026/12/13/funcionarios-sobem-em-telhado-da-byd-em-protesto-na-ba.ghtml",
    "veiculos": 3,
    "primeiro": "2026-12-13T20:45:02.000Z",
@@ -4475,814 +6533,26 @@
    ]
   },
   {
-   "id": "https://www1.folha.uol.com.br/cotidiano/2026/12/pm-prende-no-litoral-de-sp-membro-do-pcc-foragido-de-presidio-do-paraguai.shtml",
+   "id": "https://www.cnnbrasil.com.br/internacional/eua-usam-imagem-de-papai-noel-do-ice-para-ameacar-imigrantes-irregulares/",
    "veiculos": 3,
-   "primeiro": "2026-12-13T19:14:00.000Z",
-   "ultimo": "2026-12-13T22:55:09.000Z",
+   "primeiro": "2026-12-13T21:13:57.000Z",
+   "ultimo": "2026-12-13T23:07:24.000Z",
    "comuns": [
-    "PCC",
-    "PM",
-    "litoral",
-    "SP",
-    "foragido",
-    "Paraguai"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "PM prende no litoral de SP membro do PCC foragido de presídio do Paraguai",
-     "tituloMarcado": [
-      [
-       "PM",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prende",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "litoral",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "membro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PCC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "foragido",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presídio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Paraguai",
-       false
-      ]
-     ],
-     "trecho": "Um homem apontado pela polícia como integrante da facção criminosa PCC (Primeiro Comando da Capital) e procurado internacionalmente por tráfico de drogas, foi preso neste domingo (13), segundo a Secretaria da Segurança…",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/pm-prende-no-litoral-de-sp-membro-do-pcc-foragido-de-presidio-do-paraguai.shtml",
-     "publicadoEm": "2026-12-13T19:14:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Foragido do Paraguai suspeito de ligação com o PCC é preso no litoral de SP",
-     "tituloMarcado": [
-      [
-       "Foragido",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Paraguai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "suspeito",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ligação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PCC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "preso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "litoral",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP",
-       false
-      ]
-     ],
-     "trecho": "Homem era procurado por tráfico de drogas e foi abordado pela PM em Caraguatatuba; ele teria fugido da prisão em novembro deste ano",
-     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/foragido-do-paraguai-suspeito-de-ligacao-com-o-pcc-e-preso-no-litoral-de-sp/",
-     "publicadoEm": "2026-12-13T21:02:56.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Sistema de alerta denunciou fugitivo internacional do PCC preso pela PM",
-     "tituloMarcado": [
-      [
-       "Sistema",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "denunciou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fugitivo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "internacional",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PCC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "preso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pela",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PM",
-       false
-      ]
-     ],
-     "trecho": "Homem, de 39 anos, foi detido por PMs em rodovia no litoral norte de SP, após subornar policiais do Paraguai para retornar ao Brasil",
-     "link": "https://www.metropoles.com/sao-paulo/sistema-de-alerta-denunciou-fugitivo-internacional-do-pcc-preso-pela-pm",
-     "publicadoEm": "2026-12-13T22:55:09.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/cotidiano/2026/12/policial-rodoviario-e-atropelado-por-motociclista-bebado-em-blitz-da-lei-seca-no-parana.shtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-13T12:07:00.000Z",
-   "ultimo": "2026-12-13T22:37:39.000Z",
-   "comuns": [
-    "Policial",
-    "atropelado",
-    "motociclista",
-    "bêbado",
-    "Paraná",
-    "criminosa"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "Policial rodoviário é atropelado por motociclista bêbado em blitz da lei seca no Paraná",
-     "tituloMarcado": [
-      [
-       "Policial",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rodoviário",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atropelado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "motociclista",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bêbado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "blitz",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lei",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "seca",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Paraná",
-       false
-      ]
-     ],
-     "trecho": "Um policial rodoviário federal foi atropelado por um motociclista bêbado durante blitz contra embriaguez ao volante na BR-277, em Paranaguá, no litoral do Paraná, na tarde de sábado (12).",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/policial-rodoviario-e-atropelado-por-motociclista-bebado-em-blitz-da-lei-seca-no-parana.shtml",
-     "publicadoEm": "2026-12-13T12:07:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "'Conduta deliberada, violenta e criminosa', diz PRF sobre motociclista bêbado que atropelou policial durante operação de combate à embriaguez ao volante no Paraná",
-     "tituloMarcado": [
-      [
-       "'Conduta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deliberada,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "violenta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "criminosa',",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PRF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "motociclista",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bêbado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atropelou",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "policial",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "durante",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "operação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "combate",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "embriaguez",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "volante",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Paraná",
-       false
-      ]
-     ],
-     "trecho": "Policial rodoviário federal é atropelado durante operação na BR-277 A Polícia Rodoviária Federal (PRF) classificou como \"deliberada, violenta e criminosa\" a ação do motociclista bêbado que atropelou um policial…",
-     "link": "https://g1.globo.com/pr/parana/noticia/2026/12/13/prf-motociclista-bebado-que-atropelou-policial-operacao-parana.ghtml",
-     "publicadoEm": "2026-12-13T18:59:42.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "uol",
-     "titulo": "PRF chama de criminoso atropelamento que deixou policial em estado gravíssimo",
-     "tituloMarcado": [
-      [
-       "PRF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chama",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "criminoso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atropelamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "policial",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gravíssimo",
-       true
-      ]
-     ],
-     "trecho": "A PRF (Polícia Rodoviária Federal) classificou como deliberado, violento e criminoso o atropelamento de um policial por um motociclista com sinais de embriaguez na BR-277, em Paranaguá (PR).",
-     "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/13/prf-chama-de-criminoso-atropelamento-que-deixou-policial-em-estado-gravissimo.ghtm",
-     "publicadoEm": "2026-12-13T22:37:39.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/quem-e-o-socorrista-que-desapareceu-durante-evento-esportivo-no-rj/",
-   "veiculos": 3,
-   "primeiro": "2026-12-13T19:17:40.000Z",
-   "ultimo": "2026-12-13T22:27:26.000Z",
-   "comuns": [
-    "durante",
-    "evento",
-    "esportivo",
-    "Bombeiros",
-    "seguem",
-    "busca"
+    "Papai",
+    "Noel",
+    "ICE",
+    "imigrantes",
+    "ameaçar",
+    "usa"
    ],
    "politica": null,
    "materias": [
     {
      "veiculo": "cnn",
-     "titulo": "Saiba quem é o socorrista que desapareceu durante evento esportivo no RJ",
+     "titulo": "EUA usam imagem de “Papai Noel do ICE” para ameaçar imigrantes irregulares",
      "tituloMarcado": [
       [
-       "Saiba",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quem",
+       "EUA",
        true
       ],
       [
@@ -5290,23 +6560,7 @@
        ""
       ],
       [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "socorrista",
+       "usam",
        true
       ],
       [
@@ -5314,15 +6568,7 @@
        ""
       ],
       [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desapareceu",
+       "imagem",
        true
       ],
       [
@@ -5330,7 +6576,7 @@
        ""
       ],
       [
-       "durante",
+       "de",
        false
       ],
       [
@@ -5338,7 +6584,7 @@
        ""
       ],
       [
-       "evento",
+       "“Papai",
        false
       ],
       [
@@ -5346,7 +6592,7 @@
        ""
       ],
       [
-       "esportivo",
+       "Noel",
        false
       ],
       [
@@ -5354,7 +6600,7 @@
        ""
       ],
       [
-       "no",
+       "do",
        false
       ],
       [
@@ -5362,22 +6608,54 @@
        ""
       ],
       [
-       "RJ",
+       "ICE”",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ameaçar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "imigrantes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "irregulares",
        true
       ]
      ],
-     "trecho": "Bruno Ribeiro, de 38 anos, é instrutor de segurança aquática da empresa contratada pelo festival \"Rei e Rainha do Mar\"; ele desapareceu enquanto prestava apoio aos atletas durante competição",
-     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/quem-e-o-socorrista-que-desapareceu-durante-evento-esportivo-no-rj/",
-     "publicadoEm": "2026-12-13T19:17:40.000Z",
+     "trecho": "Agência fez um chamado direto, afirmando: \"Prezados imigrantes ilegais: entrem na Lista dos Bonzinhos neste Natal. Autodeportem-se AGORA usando o aplicativo CBP HOME\"",
+     "link": "https://www.cnnbrasil.com.br/internacional/eua-usam-imagem-de-papai-noel-do-ice-para-ameacar-imigrantes-irregulares/",
+     "publicadoEm": "2026-12-13T21:13:57.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "uol",
-     "titulo": "Bombeiros seguem em busca de instrutor que sumiu no mar de Copacabana durante evento esportivo",
+     "veiculo": "folha",
+     "titulo": "ICE usa Papai Noel de IA para pressionar imigrantes",
      "tituloMarcado": [
       [
-       "Bombeiros",
+       "ICE",
        false
       ],
       [
@@ -5385,7 +6663,126 @@
        ""
       ],
       [
-       "seguem",
+       "usa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Papai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Noel",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "IA",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pressionar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "imigrantes",
+       false
+      ]
+     ],
+     "trecho": "O governo dos Estados Unidos usou a imagem de um Papai Noel com uniforme do ICE, a polícia de imigração, para pressionar imigrantes em situação irregular a deixar o país voluntariamente.",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/ice-usa-papai-noel-de-ia-para-pressionar-imigrantes.shtml",
+     "publicadoEm": "2026-12-13T22:35:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "ICE usa Papai Noel para ameaçar imigrantes em situação ilegal",
+     "tituloMarcado": [
+      [
+       "ICE",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "usa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Papai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Noel",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ameaçar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "imigrantes",
        false
       ],
       [
@@ -5401,228 +6798,21 @@
        ""
       ],
       [
-       "busca",
-       false
+       "situação",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "instrutor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sumiu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Copacabana",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "durante",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "evento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "esportivo",
-       false
+       "ilegal",
+       true
       ]
      ],
-     "trecho": "O Corpo de Bombeiros do Rio de Janeiro continuou nesse domingo, 13, as buscas pelo instrutor de segurança aquática Bruno Ribeiro, de 38 anos. No sábado, 12, ele sumiu no mar da Praia de Copacabana após cair de sua…",
-     "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/13/bombeiros-seguem-em-busca-de-instrutor-que-sumiu-no-mar-de-copacabana-durante-evento-esportivo.htm",
-     "publicadoEm": "2026-12-13T22:08:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Bombeiros seguem em busca de instrutor que sumiu no mar de Copacabana durante evento esportivo",
-     "tituloMarcado": [
-      [
-       "Bombeiros",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "seguem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "busca",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "instrutor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sumiu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Copacabana",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "durante",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "evento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "esportivo",
-       false
-      ]
-     ],
-     "trecho": "O Corpo de Bombeiros do Rio de Janeiro continuou nesse domingo, 13, as buscas pelo instrutor de segurança aquática Bruno Ribeiro, de 38 anos. No último sábado, 12, ele sumiu no mar da Praia de Copacabana após cair de…",
-     "link": "https://www.estadao.com.br/brasil/bombeiros-seguem-em-busca-de-instrutor-que-sumiu-no-mar-de-copacabana-durante-evento-esportivo/",
-     "publicadoEm": "2026-12-13T22:27:26.000Z",
+     "trecho": "Imagem criada com ajuda de IA mostra personagem com colete da agência e incentiva autodeportação",
+     "link": "https://www.poder360.com.br/poder-internacional/ice-usa-papai-noel-para-ameacar-imigrantes-em-situacao-ilegal/",
+     "publicadoEm": "2026-12-13T23:07:24.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -6027,995 +7217,6 @@
    ]
   },
   {
-   "id": "https://www.estadao.com.br/brasil/rio-tera-controle-de-acesso-as-praias-e-revista-a-partir-deste-domingo-saiba-como-vai-funcionar/",
-   "veiculos": 3,
-   "primeiro": "2026-12-13T08:30:00.000Z",
-   "ultimo": "2026-12-13T21:50:19.000Z",
-   "comuns": [
-    "Rio",
-    "praias"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Rio terá controle de acesso às praias e revista a partir deste domingo; saiba como vai funcionar",
-     "tituloMarcado": [
-      [
-       "Rio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "terá",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "controle",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acesso",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "às",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "praias",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "revista",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "partir",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "domingo;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "saiba",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "funcionar",
-       true
-      ]
-     ],
-     "trecho": "A Prefeitura do Rio de Janeiro começa, neste domingo, 13, uma operação de segurança que prevê a revista de banhistas nas praias da cidade. A ação, batizada de Operação Tolerância Zero contra o Crime no Verão nas Praias…",
-     "link": "https://www.estadao.com.br/brasil/rio-tera-controle-de-acesso-as-praias-e-revista-a-partir-deste-domingo-saiba-como-vai-funcionar/",
-     "publicadoEm": "2026-12-13T08:30:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Operação nas praias do Rio faz abordagens baseadas em atitude suspeita",
-     "tituloMarcado": [
-      [
-       "Operação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "praias",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "faz",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "abordagens",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "baseadas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atitude",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "suspeita",
-       true
-      ]
-     ],
-     "trecho": "A abordagem no acesso às praias do Rio de Janeiro, iniciada neste domingo (13) pela prefeitura, é feita quando os agentes municipais consideram que há atitude suspeita. As ruas próximas à orla têm grades instaladas nas…",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/operacao-nas-praias-do-rio-faz-abordagens-baseadas-em-atitude-suspeita.shtml",
-     "publicadoEm": "2026-12-13T14:10:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Saiba o que passa a ser proibido nas praias do Rio",
-     "tituloMarcado": [
-      [
-       "Saiba",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "passa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ser",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proibido",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "praias",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       false
-      ]
-     ],
-     "trecho": "Operação Tolerância Zero mobilizará 2.000 agentes municipais por fim de semana para reforçar a segurança durante o verão",
-     "link": "https://www.poder360.com.br/poder-seguranca-publica/saiba-o-que-passa-a-ser-proibido-nas-praias-do-rio/",
-     "publicadoEm": "2026-12-13T21:50:19.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/esportes/futebol/italia-e-campea-do-mundial-sub-17-apos-bater-espanha/",
-   "veiculos": 3,
-   "primeiro": "2026-12-13T18:52:25.000Z",
-   "ultimo": "2026-12-13T19:11:23.000Z",
-   "comuns": [
-    "Itália",
-    "Mundial",
-    "Sub-17",
-    "Espanha",
-    "campeã"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Itália é campeã do Mundial Sub-17 após bater Espanha",
-     "tituloMarcado": [
-      [
-       "Itália",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "campeã",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mundial",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sub-17",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bater",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Espanha",
-       false
-      ]
-     ],
-     "trecho": "Seleção da Itália superou a Espanha por 3 a 1 na final disputada neste domingo (13) no Catar, após eliminar o Brasil nas quartas",
-     "link": "https://www.cnnbrasil.com.br/esportes/futebol/italia-e-campea-do-mundial-sub-17-apos-bater-espanha/",
-     "publicadoEm": "2026-12-13T18:52:25.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Itália derrota a Espanha e se sagra campeã mundial sub-17",
-     "tituloMarcado": [
-      [
-       "Itália",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "derrota",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Espanha",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sagra",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "campeã",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mundial",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sub-17",
-       false
-      ]
-     ],
-     "trecho": "Em crise permanente no futebol masculino profissional, a Itália pode olhar para o futuro com otimismo: sua seleção sub-17 sagrou-se campeã mundial ao derrotar a Espanha por 3 a 1 na final, neste domingo (13), em Doha.",
-     "link": "https://www1.folha.uol.com.br/esporte/2026/12/italia-derrota-a-espanha-e-se-sagra-campea-mundial-sub-17.shtml",
-     "publicadoEm": "2026-12-13T18:56:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Esperança? Itália bate a Espanha e conquista o Mundial sub-17 pela primeira vez",
-     "tituloMarcado": [
-      [
-       "Esperança?",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Itália",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bate",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Espanha",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "conquista",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mundial",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sub-17",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pela",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "primeira",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vez",
-       true
-      ]
-     ],
-     "trecho": "Jovens passam a ser vistos como futuro para Azurra voltar aos tempos de glória no profissional",
-     "link": "https://veja.abril.com.br/mundo/esperanca-italia-bate-a-espanha-e-conquista-o-mundial-sub-17-pela-primeira-vez/",
-     "publicadoEm": "2026-12-13T19:11:23.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/mundo/2026/12/novo-chanceler-de-israel-diz-que-situacao-em-gaza-e-tragedia-humana-mas-descarta-estado-palestino.shtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-13T14:27:00.000Z",
-   "ultimo": "2026-12-13T19:05:48.000Z",
-   "comuns": [
-    "Novo",
-    "Israel",
-    "chanceler",
-    "situação",
-    "Gaza",
-    "tragédia"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "Novo chanceler de Israel diz que situação em Gaza é 'tragédia humana', mas descarta Estado palestino",
-     "tituloMarcado": [
-      [
-       "Novo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chanceler",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Israel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "situação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gaza",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'tragédia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "humana',",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "descarta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Estado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "palestino",
-       false
-      ]
-     ],
-     "trecho": "O novo ministro das Relações Exteriores de Israel se comprometeu neste domingo (13) a mudar o rumo do que chamou de gestão \"catastrófica\" da diplomacia do país, classificou a situação dos palestinos em Gaza como uma…",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/novo-chanceler-de-israel-diz-que-situacao-em-gaza-e-tragedia-humana-mas-descarta-estado-palestino.shtml",
-     "publicadoEm": "2026-12-13T14:27:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "‘Tragédia humana’, diz novo chanceler de Israel sobre situação dos palestinos de Gaza",
-     "tituloMarcado": [
-      [
-       "‘Tragédia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "humana’,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chanceler",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Israel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "situação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "palestinos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gaza",
-       false
-      ]
-     ],
-     "trecho": "O novo chefe da diplomacia, no entanto, descartou a criação de um Estado palestino 'nos próximos anos'",
-     "link": "https://www.cartacapital.com.br/mundo/tragedia-humana-diz-novo-chanceler-de-israel-sobre-situacao-dos-palestinos-de-gaza/",
-     "publicadoEm": "2026-12-13T15:27:36.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "União Europeia sinaliza reaproximação diplomática com novo governo de Israel",
-     "tituloMarcado": [
-      [
-       "União",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Europeia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sinaliza",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reaproximação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diplomática",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Israel",
-       false
-      ]
-     ],
-     "trecho": "A União Europeia busca nova fase diplomática com Israel sob o governo Eisenkot. Saiba mais sobre as promessas de proteção à imprensa e a situação em Gaza.",
-     "link": "https://www.gazetadopovo.com.br/mundo/uniao-europeia-sinaliza-reaproximacao-diplomatica-com-novo-governo-de-israel/",
-     "publicadoEm": "2026-12-13T19:05:48.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
    "id": "https://www.gazetadopovo.com.br/mundo/putin-participara-da-cupula-do-g20-por-zoom-diz-trump-kremlin-confirma/",
    "veiculos": 3,
    "primeiro": "2026-12-13T08:41:12.000Z",
@@ -7328,708 +7529,6 @@
      "trecho": "Trump está determinado a aproveitar a cúpula para se concentrar na economia mundial, o que promete ser complicado",
      "link": "https://veja.abril.com.br/mundo/g20-de-trump-tera-a-participacao-de-putin-via-zoom-e-jantar-com-xi/",
      "publicadoEm": "2026-12-13T18:53:09.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula",
-   "veiculos": 3,
-   "primeiro": "2026-12-12T17:04:00.000Z",
-   "ultimo": "2026-12-13T16:10:43.000Z",
-   "comuns": [
-    "posse",
-    "Lula",
-    "Governo"
-   ],
-   "politica": "Lula",
-   "materias": [
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Governo confirma mais 31 atrações musicais para a posse de Lula",
-     "tituloMarcado": [
-      [
-       "Governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "confirma",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "31",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atrações",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "musicais",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "posse",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ]
-     ],
-     "trecho": "O governo federal anunciou, na manhã deste sábado (12), mais 31 atrações musicais que vão se apresentar no dia 5 de janeiro, na posse do quarto mandato do presidente Luiz Inácio Lula da Silva, em Brasília. Com isso…",
-     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/governo-confirma-mais-31-atracoes-musicais-para-posse-de-lula",
-     "publicadoEm": "2026-12-12T17:04:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Como será a posse de Lula: data, horários, cerimônia, subida da rampa e shows",
-     "tituloMarcado": [
-      [
-       "Como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "será",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "posse",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "data,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "horários,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cerimônia,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "subida",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rampa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "shows",
-       true
-      ]
-     ],
-     "trecho": "BRASÍLIA — A posse do presidente Luiz Inácio Lula da Silva (PT) para o quarto mandato será no dia 5 de janeiro de 2027, uma terça-feira. Uma mudança na Constituição garantiu a posse, que antes era realizada no dia 1º de…",
-     "link": "https://www.estadao.com.br/politica/como-sera-a-posse-de-lula-data-horarios-cerimonia-subida-da-rampa-e-shows/",
-     "publicadoEm": "2026-12-13T13:55:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Bad Bunny diz a governo brasileiro que não participará da posse de Lula",
-     "tituloMarcado": [
-      [
-       "Bad",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bunny",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "brasileiro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "participará",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "posse",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ]
-     ],
-     "trecho": "Músico porto-riquenho havia sido sondado para a cerimônia em janeiro; motivo seria \"problemas na agenda\" do cantor",
-     "link": "https://www.cnnbrasil.com.br/politica/bad-bunny-diz-a-governo-brasileiro-que-nao-participara-da-posse-de-lula/",
-     "publicadoEm": "2026-12-13T16:10:43.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
-   "veiculos": 3,
-   "primeiro": "2026-12-12T17:48:00.000Z",
-   "ultimo": "2026-12-13T14:45:31.000Z",
-   "comuns": [
-    "Sérvia",
-    "fábrica",
-    "explosão"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Sérvia decreta luto nacional de três dias após explosão em fábrica",
-     "tituloMarcado": [
-      [
-       "Sérvia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "decreta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "luto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nacional",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "três",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dias",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "explosão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fábrica",
-       false
-      ]
-     ],
-     "trecho": "A Sérvia decretou luto nacional de três dias após violenta explosão, ocorrida na madrugada de hoje (11), numa fábrica de explosivos perto de Belgrado, que deixou pelo menos 11 mortos, anunciou o primeiro-ministro…",
-     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/servia-decreta-luto-nacional-de-tres-dias-apos-explosao-em-fabrica",
-     "publicadoEm": "2026-12-12T17:48:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Drone e satélite mostram impacto da megaexplosão que matou 14 em fábrica de bombas na Sérvia; veja vídeo",
-     "tituloMarcado": [
-      [
-       "Drone",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "satélite",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mostram",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "impacto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "megaexplosão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "matou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "14",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fábrica",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bombas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sérvia;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "veja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vídeo",
-       false
-      ]
-     ],
-     "trecho": "Imagens captadas por drones mostram um pequeno incêndio e fumaça na fábrica de explosivos nos subúrbios de Belgrado, capital da Sérvia, neste domingo (13), após uma série de explosões ocorridas na mádrugada de sábado…",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/video-mostra-impacto-da-megaexplosao-que-matou-ao-menos-13-pessoas-em-fabrica-de-bombas-na-servia-veja.shtml",
-     "publicadoEm": "2026-12-13T11:30:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Papa Leão XIV reza por vítimas de explosões em fábrica na Sérvia",
-     "tituloMarcado": [
-      [
-       "Papa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Leão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "XIV",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reza",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vítimas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "explosões",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fábrica",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sérvia",
-       false
-      ]
-     ],
-     "trecho": "Desastre, que aconteceu no sábado (12) perto de Belgrado, capital do país, matou pelo menos 13 pessoas e deixou mais de 1.700 feridas",
-     "link": "https://www.cnnbrasil.com.br/internacional/papa-leao-xiv-reza-por-vitimas-de-explosoes-em-fabrica-na-servia/",
-     "publicadoEm": "2026-12-13T14:45:31.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -8368,41 +7867,22 @@
    ]
   },
   {
-   "id": "https://www.gazetadopovo.com.br/mundo/governo-milei-elimina-28-mil-normas-burocraticas-em-tres-anos-na-argentina/",
+   "id": "https://www.gazetadopovo.com.br/mundo/disputa-por-petroleo-nas-malvinas-reino-unido-avalia-bloquear-bens-argentinos/",
    "veiculos": 3,
-   "primeiro": "2026-12-12T03:26:46.000Z",
+   "primeiro": "2026-12-12T16:55:08.000Z",
    "ultimo": "2026-12-13T13:00:00.000Z",
    "comuns": [
-    "Milei",
-    "Argentina",
-    "Governo",
-    "três",
-    "anos"
+    "argentinos",
+    "Milei"
    ],
    "politica": null,
    "materias": [
     {
      "veiculo": "gazetadopovo",
-     "titulo": "Governo Milei elimina 2,8 mil normas burocráticas em três anos na Argentina",
+     "titulo": "Disputa por petróleo nas Malvinas: Reino Unido avalia bloquear bens argentinos, diz jornal",
      "tituloMarcado": [
       [
-       "Governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Milei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "elimina",
+       "Disputa",
        true
       ],
       [
@@ -8410,7 +7890,15 @@
        ""
       ],
       [
-       "2,8",
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "petróleo",
        true
       ],
       [
@@ -8418,7 +7906,15 @@
        ""
       ],
       [
-       "mil",
+       "nas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Malvinas:",
        true
       ],
       [
@@ -8426,7 +7922,7 @@
        ""
       ],
       [
-       "normas",
+       "Reino",
        true
       ],
       [
@@ -8434,7 +7930,7 @@
        ""
       ],
       [
-       "burocráticas",
+       "Unido",
        true
       ],
       [
@@ -8442,7 +7938,31 @@
        ""
       ],
       [
-       "em",
+       "avalia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bloquear",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bens",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "argentinos,",
        false
       ],
       [
@@ -8450,7 +7970,7 @@
        ""
       ],
       [
-       "três",
+       "diz",
        false
       ],
       [
@@ -8458,29 +7978,13 @@
        ""
       ],
       [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Argentina",
-       false
+       "jornal",
+       true
       ]
      ],
-     "trecho": "Confira os resultados das reformas de Milei após três anos de governo, com destaque para o mercado de aluguéis e a redução da burocracia na Argentina.",
-     "link": "https://www.gazetadopovo.com.br/mundo/governo-milei-elimina-28-mil-normas-burocraticas-em-tres-anos-na-argentina/",
-     "publicadoEm": "2026-12-12T03:26:46.000Z",
+     "trecho": "Governo de Javier Milei recorre a organismos internacionais para tentar barrar projeto bilionário.",
+     "link": "https://www.gazetadopovo.com.br/mundo/disputa-por-petroleo-nas-malvinas-reino-unido-avalia-bloquear-bens-argentinos/",
+     "publicadoEm": "2026-12-12T16:55:08.000Z",
      "tipo": "noticia",
      "numero": null
     },
@@ -8554,7 +8058,7 @@
       ],
       [
        "três",
-       false
+       true
       ],
       [
        " ",
@@ -8562,7 +8066,7 @@
       ],
       [
        "anos",
-       false
+       true
       ],
       [
        " ",
@@ -8578,7 +8082,7 @@
       ],
       [
        "governo",
-       false
+       true
       ],
       [
        " ",
@@ -8675,658 +8179,6 @@
      "trecho": "A monumental gráfica de dinheiro da Argentina, que por muito tempo produziu avalanches de cédulas para alimentar a inflação vertiginosa do país, está praticamente parada.",
      "link": "https://www1.folha.uol.com.br/mercado/2026/12/javier-milei-esta-transformando-a-economia-da-argentina.shtml",
      "publicadoEm": "2026-12-13T13:00:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
-   "veiculos": 3,
-   "primeiro": "2026-12-12T16:46:00.000Z",
-   "ultimo": "2026-12-12T21:55:25.000Z",
-   "comuns": [
-    "STF",
-    "pede",
-    "rejeição",
-    "jornada",
-    "5X2",
-    "AGU"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Governo pede ao STF rejeição de ações contra jornada 5X2",
-     "tituloMarcado": [
-      [
-       "Governo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rejeição",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ações",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jornada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "5X2",
-       false
-      ]
-     ],
-     "trecho": "A Advocacia-Geral da União (AGU) enviou, neste sábado (12), ao Supremo Tribunal Federal (STF) manifestações do presidente Luiz Inácio Lula da Silva sobre a ação de inconstitucionalidade (nº 8.051) proposta pela…",
-     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
-     "publicadoEm": "2026-12-12T16:46:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "AGU defende no STF regras da escala 5x2 e da jornada de 42 horas",
-     "tituloMarcado": [
-      [
-       "AGU",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "defende",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "regras",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escala",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "5x2",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jornada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "42",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "horas",
-       true
-      ]
-     ],
-     "trecho": "A Advocacia-Geral da União (AGU) defendeu, em manifestações encaminhadas ao Supremo Tribunal Federal (STF), a manutenção das regras que reduziram a jornada de trabalho e ampliaram para dois dias o descanso semanal…",
-     "link": "https://www.estadao.com.br/brasil/agu-defende-no-stf-regras-da-escala-5x2-e-da-jornada-de-42-horas/",
-     "publicadoEm": "2026-12-12T17:33:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "AGU pede que STF rejeite ação da CNI contra nova escala de trabalho 5×2",
-     "tituloMarcado": [
-      [
-       "AGU",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rejeite",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "CNI",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nova",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escala",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "trabalho",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "5×2",
-       false
-      ]
-     ],
-     "trecho": "Governo pede ao STF que rejeite ação da indústria e mantenha as regras que dão início à nova escala 5x2.",
-     "link": "https://www.gazetadopovo.com.br/economia/agu-pede-que-stf-rejeite-acao-da-cni-contra-nova-escala-de-trabalho-5x2/",
-     "publicadoEm": "2026-12-12T21:55:25.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/mundo/noticia/2026/12/12/senado-dos-eua-aprova-financiamento-para-evitar-paralisacao-do-governo.ghtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-12T12:15:10.000Z",
-   "ultimo": "2026-12-12T19:47:00.000Z",
-   "comuns": [
-    "evitar",
-    "paralisação",
-    "governo",
-    "EUA",
-    "Trump",
-    "sanciona"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "Senado dos EUA aprova financiamento para evitar paralisação do governo",
-     "tituloMarcado": [
-      [
-       "Senado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "financiamento",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "evitar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "paralisação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ]
-     ],
-     "trecho": "O presidente dos Estados Unidos, Donald Trump, durante conversa com jornalistas em 20 de outubro de 2026 REUTERS/Kevin Lamarque O Senado dos Estados Unidos aprovou, na noite desta sexta-feira (11), um projeto de lei que…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/12/senado-dos-eua-aprova-financiamento-para-evitar-paralisacao-do-governo.ghtml",
-     "publicadoEm": "2026-12-12T12:15:10.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Trump sanciona verba provisória e evita paralisação do governo americano até 19 de março",
-     "tituloMarcado": [
-      [
-       "Trump",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sanciona",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "verba",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "provisória",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "evita",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "paralisação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "americano",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "até",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "19",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "março",
-       true
-      ]
-     ],
-     "trecho": "Projeto aprovado pelo Senado por 82 votos a 14 mantém abertas as principais agências federais e adia para março as disputas sobre gastos e defesa",
-     "link": "https://www.gazetadopovo.com.br/mundo/trump-sanciona-verba-provisoria-e-evita-paralisacao-do-governo-americano-ate-19-de-marco/",
-     "publicadoEm": "2026-12-12T18:50:08.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Trump sanciona projeto que evita paralisação do governo dos EUA",
-     "tituloMarcado": [
-      [
-       "Trump",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sanciona",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "projeto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "evita",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "paralisação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ]
-     ],
-     "trecho": "O presidente dos Estados Unidos, Donald Trump, sancionou medida para evitar uma paralisação do governo que poderia causar sérios prejuízos, informou a Casa Branca neste sábado (13). O Senado norte-americano aprovou por…",
-     "link": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
-     "publicadoEm": "2026-12-12T19:47:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
