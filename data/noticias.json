@@ -1,23 +1,57 @@
 {
- "geradoEm": "2026-12-14T09:46:10.767Z",
+ "geradoEm": "2026-12-15T06:26:02.593Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-14T09:46:10.767Z",
+   "ultimoSucesso": "2026-12-15T06:26:02.593Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-14T09:46:10.767Z",
+   "ultimoSucesso": "2026-12-15T06:26:02.593Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49050",
+   "tipo": "Notícia institucional",
+   "titulo": "Após conferência em Natal, IBGE fecha agenda anual com eventos no Rio e em Vitória",
+   "resumo": "Após a CONFEST/CONFEGE, realizada no Rio Grande do Norte (8 a 10/12), com recordes de mesas, grupos de trabalho, oficinas, palestrantes e participantes, a última semana de eventos do ano do IBGE terá atividades em duas cidades: Rio de Janeiro e Vitória....",
+   "publicadoEm": "2026-12-14T11:35:26-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49050-apos-conferencia-em-natal-ibge-fecha-agenda-anual-com-eventos-no-rio-brasilia-sao-paulo-e-vitoria.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49037",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE disponibiliza Agenda semanal com programações para os dias 14 a 18 de dezembro ",
+   "resumo": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (14) a Agenda IBGE para a semana de 14 a 18 de dezembro de 2026. A publicação reúne os principais compromissos da...",
+   "publicadoEm": "2026-12-14T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49037-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-14-a-18-de-dezembro.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
@@ -702,40 +736,6 @@
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48839-degurba.html",
    "editorias": "geociencias",
    "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48864",
-   "tipo": "Notícia institucional",
-   "titulo": "Indústria nacional tem variação negativa de -0,2% em outubro e acumula 0,1% em 2026",
-   "resumo": "Setor de metalurgia teve maior impacto negativo na margem - Foto: Gilson Abreu/AEN A produção industrial teve variação negativa de 0,2% na comparação com setembro, permanecendo com o comportamento negativo desde maio deste ano. Os dados são da Pesquisa...",
-   "publicadoEm": "2026-12-03T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48864-industria-nacional-tem-variacao-negativa-de-0-2-em-outubro-e-acumula-0-1-em-2026.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48863",
-   "tipo": "Divulgação de dado oficial",
-   "titulo": "Produção industrial varia -0,2% em outubro",
-   "resumo": "Em outubro de 2026, a produção industrial nacional teve variação negativa de -0,2% frente a setembro, permanecendo com o comportamento predominantemente negativo desde maio de 2026, período em que acumulou perda de 4,5%. Em relação a outubro de 2025, o...",
-   "publicadoEm": "2026-12-03T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48863-producao-industrial-varia-0-2-em-outubro-de2026.html",
-   "editorias": "economicas",
-   "categoria": "dados",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,
