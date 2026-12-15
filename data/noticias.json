@@ -1,23 +1,107 @@
 {
- "geradoEm": "2026-12-15T10:34:55.038Z",
+ "geradoEm": "2026-12-15T15:51:37.598Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-15T10:34:55.038Z",
+   "ultimoSucesso": "2026-12-15T15:51:37.598Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-15T10:34:55.038Z",
+   "ultimoSucesso": "2026-12-15T15:51:37.598Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21360",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC divulga Ata da 283ª reunião do Copom",
+   "resumo": "",
+   "publicadoEm": "2026-12-15T11:01:15Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21360/nota",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49060",
+   "tipo": "Divulgação de dado oficial",
+   "titulo": "IBGE prevê safra de 348,9 milhões de toneladas para 2027, queda de 2,0% frente a 2026",
+   "resumo": "O segundo prognóstico da produção nacional de grãos (cereais, leguminosas e oleaginosas) para 2027 realizado pelo IBGE indica uma safra de 348,9 milhões de toneladas, declínio de 2,0% em relação a 2026 (ou 7,0 milhões de toneladas a menos). Em relação ao...",
+   "publicadoEm": "2026-12-15T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49060-ibge-preve-safra-de-348-9-milhoes-de-toneladas-para-2027-queda-de-2-0-frente-a-2026.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49062",
+   "tipo": "Notícia institucional",
+   "titulo": "Segundo prognóstico indica queda de 2% na safra de 2027, totalizando 348, 9 milhões de toneladas",
+   "resumo": "Nova estimativa representa avanço de 0,6% ante o primeiro prognóstico - Foto: Roberto Kazuhiko/Embrapa A safra nacional de grãos (cereais, leguminosas e oleaginosas) para 2027 deve somar 348,9 milhões de toneladas. O número representa um declínio de 2%...",
+   "publicadoEm": "2026-12-15T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49062-segundo-prognostico-indica-queda-de-2-na-safra-de-2027-totalizando-348-9-milhoes-de-toneladas.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49059",
+   "tipo": "Notícia institucional",
+   "titulo": "Abate de bovinos recua no 3º trimestre, enquanto suínos e frangos atingem recorde da série histórica",
+   "resumo": "No terceiro trimestre de 2026, 9,82 milhões de cabeças de bovinos foram abatidas, queda de 13,4% na base de comparação anual - Foto: Licia Rubinstein/Agência IBGE Notícias No terceiro trimestre de 2026, 9,82 milhões de cabeças de bovinos foram abatidas....",
+   "publicadoEm": "2026-12-15T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49059-abate-de-bovinos-recua-no-3-trimestre-enquanto-suinos-e-frangos-atingem-recorde-da-serie-historica.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49058",
+   "tipo": "Divulgação de dado oficial",
+   "titulo": "Brasil registra queda no abate de bovinos no 3º trimestre e recorde no de suínos e frangos",
+   "resumo": "No 3º trimestre de 2026, foram abatidas 9,82 milhões de cabeças de bovinos, valor que representa queda de 13,4% em relação ao mesmo período em 2025 e de 9,1% na comparação com o 2° trimestre de 2026. O total, abaixo de 10 milhões de cabeças abatidas, não...",
+   "publicadoEm": "2026-12-15T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49058-brasil-registra-queda-no-abate-de-bovinos-no-3-trimestre-e-recorde-no-de-suinos-e-frangos.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
@@ -645,23 +729,6 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48858",
-   "tipo": "Notícia institucional",
-   "titulo": "Taxa de jovens que não estudam nem trabalham é a menor desde 2012; desigualdade de gênero persiste",
-   "resumo": "Uma em cada quatro mulheres jovens (25,0%) estava fora da escola e do mercado de trabalho, quase o dobro dos homens (13,5%) - Foto: Pexels O número de jovens brasileiros que não estudam e não estão ocupados atingiu, em 2025, o menor patamar desde o...",
-   "publicadoEm": "2026-12-04T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48858-taxa-de-jovens-que-nao-estudam-nem-trabalham-e-a-menor-desde-2012-desigualdade-de-genero-persiste.html",
-   "editorias": "sociais",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
    "id": "ibge-48859",
    "tipo": "Notícia institucional",
    "titulo": "Quase 4 em cada 10 trabalhadores com ensino superior exercem ocupações que não exigem essa formação",
@@ -719,73 +786,6 @@
    "publicadoEm": "2026-12-03T18:56:28Z",
    "link": "https://www.bcb.gov.br/detalhenoticia/21341/nota",
    "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48839",
-   "tipo": "Notícia institucional",
-   "titulo": "IBGE lança classificação do Grau de Urbanização (DEGURBA) para comparação internacional urbana e rural",
-   "resumo": "Produto busca contribuir para uma compreensão mais abrangente das diferentes formas de ocupação do território. - Foto: Diogo Moreira/ Governo de São Paulo O Instituto Brasileiro de Geografia e Estatística (IBGE) lançou, nesta quinta-feira (03), o produto...",
-   "publicadoEm": "2026-12-03T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48839-degurba.html",
-   "editorias": "geociencias",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48891",
-   "tipo": "Notícia institucional",
-   "titulo": "IBGE estreia podcast \"Segundo o IBGE\" e lança série sobre pessoas com deficiência",
-   "resumo": "Podcast tem como proposta aproximar a sociedade das informações produzidas pelo Instituto. - Arte: Licia Rubinstein O IBGE estreia nesta quinta-feira (3), Dia Internacional da Pessoa com Deficiência, o \"Segundo o IBGE\", podcast oficial da instituição. O...",
-   "publicadoEm": "2026-12-03T02:43:52-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48891-ibge-estreia-podcast-segundo-o-ibge-e-lanca-serie-sobre-pessoas-com-deficiencia.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48874",
-   "tipo": "Notícia institucional",
-   "titulo": "Cuidoteca gratuita na Confest/Confege 2026 facilita participação de pais e responsáveis",
-   "resumo": "Participar de uma conferência pode ser um desafio para quem tem crianças pequenas sob sua responsabilidade. A necessidade de conciliar horários escolares, disponibilidade de rede de apoio e compromissos profissionais frequentemente impede a presença de...",
-   "publicadoEm": "2026-12-03T01:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48874-confest-confege-2026-tera-cuidadoteca-infantil-gratuita-para-ampliar-participacao-de-responsaveis-por-criancas.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21340",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC divulga Ata da 67ª reunião do Comef",
-   "resumo": "",
-   "publicadoEm": "2026-12-02T11:02:36Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21340/nota",
-   "categoria": "dados",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,
