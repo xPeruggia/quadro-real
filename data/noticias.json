@@ -1,19 +1,19 @@
 {
- "geradoEm": "2026-12-16T19:23:10.583Z",
+ "geradoEm": "2026-12-16T21:31:33.034Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-16T19:23:10.583Z",
+   "ultimoSucesso": "2026-12-16T21:31:33.034Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-16T19:23:10.583Z",
+   "ultimoSucesso": "2026-12-16T21:31:33.034Z",
    "url": null
   }
  ],
@@ -95,6 +95,23 @@
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49093-mulheres-gastaram-12-horas-semanais-a-mais-que-os-homens-com-trabalho-domestico-e-de-cuidado-em-2025.html",
    "editorias": "sociais",
    "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49113",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE encerra coleta da Pesquisa Nacional de Saúde 2026 com mais de 140 mil domicílios visitados no país",
+   "resumo": "O Instituto Brasileiro de Geografia e Estatística (IBGE) encerrou, nesta terça-feira (15), a etapa de entrevistas da Pesquisa Nacional de Saúde (PNS 2026). Realizada em parceria com o Ministério da Saúde, a terceira edição do levantamento mobilizou...",
+   "publicadoEm": "2026-12-16T04:33:14-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49113-ibge-encerra-coleta-da-pesquisa-nacional-de-saude-2026-com-mais-de-140-mil-domicilios-visitados-no-pais.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,
@@ -735,23 +752,6 @@
    "resumo": "Mesa de abertura do Espaço Censos A mesa de abertura terá início às 14h, no dia 8/12, no espaço Censos, no pavilhão Morton e reunirá as seguintes autoridades e técnicos: - Marcio Pochmann, presidente do IBGE- Fernando Souza Damasco, - Coordenador-Geral...",
    "publicadoEm": "2026-12-07T07:54:05-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48935-espaco-censos-da-confest-confege-2026-discutira-os-desafios-e-as-inovacoes-dos-censos-da-proxima-decada-no-brasil.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48930",
-   "tipo": "Notícia institucional",
-   "titulo": "De 8 a 10/12, Natal será o centro do mundo das estatísticas, geociências e dados",
-   "resumo": "Destaques CONFEST/CONFEGE coloca em debate a importância para o IBGE, o Brasil e o mundo, em especial o Sul Global, a reunião de mil especialistas num cenário de grande mudança geopolítica, de inovação e desigualdade na Era Digital. Com representação dos...",
-   "publicadoEm": "2026-12-07T01:27:31-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48930-de-8-a-10-12-natal-sera-o-centro-do-mundo-das-estatisticas-geociencias-e-dados.html",
    "editorias": "ibge",
    "categoria": "institucional",
    "verificacoes": {
