@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-16T04:13:44.973Z",
+ "geradoEm": "2026-12-16T06:20:16.895Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -71,7 +71,7 @@
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 338
+   "materias": 339
   },
   {
    "id": "cartacapital",
@@ -95,8 +95,641 @@
    "materias": 20
   }
  ],
- "totalMaterias": 817,
+ "totalMaterias": 819,
  "comparacoes": [
+  {
+   "id": "https://www1.folha.uol.com.br/poder/2026/12/carmen-vota-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro-stf-tem-7-a-0.shtml",
+   "veiculos": 6,
+   "primeiro": "2026-12-15T20:23:00.000Z",
+   "ultimo": "2026-12-16T04:15:31.000Z",
+   "comuns": [
+    "Dosimetria",
+    "STF",
+    "Lei",
+    "Bolsonaro"
+   ],
+   "politica": "votação",
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "STF conclui julgamento da Lei da Dosimetria e decide validar norma por maioria",
+     "tituloMarcado": [
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "conclui",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "julgamento",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dosimetria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "decide",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "validar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "norma",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "maioria",
+       true
+      ]
+     ],
+     "trecho": "O STF (Supremo Tribunal Federal) concluiu nesta terça-feira (15) o julgamento sobre a validade da Lei da Dosimetria. Por maioria, os ministros decidiram manter integralmente a norma, que permite reduzir as penas de…",
+     "link": "https://www1.folha.uol.com.br/poder/2026/12/carmen-vota-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro-stf-tem-7-a-0.shtml",
+     "publicadoEm": "2026-12-15T20:23:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Com Cármem Lúcia a favor, votação da Dosimetria fica 7 a 0 no STF",
+     "tituloMarcado": [
+      [
+       "Com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Cármem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lúcia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "favor,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "votação",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dosimetria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fica",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "7",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "0",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "STF",
+       false
+      ]
+     ],
+     "trecho": "A ministra Cármen Lúcia, do Supremo Tribunal Federal (STF), acompanhou a maioria da Corte e votou pela constitucionalidade da Lei da Dosimetria (Lei 15.402/2026). O voto da ministra foi depositado nesta terça-feira…",
+     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/com-carmem-lucia-favor-votacao-da-dosimemtria-fica-7-0-no-stf",
+     "publicadoEm": "2026-12-15T22:19:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Dosimetria: o que pode mudar nas penas de Bolsonaro e outros condenados",
+     "tituloMarcado": [
+      [
+       "Dosimetria:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mudar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "penas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "outros",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "condenados",
+       true
+      ]
+     ],
+     "trecho": "STF validou legislação aprovada pelo Congresso ao concluir julgamento nesta terça-feira (15) e abriu caminho para que defesas de condenados pela trama golpista peçam revisão das penas; cada caso ainda será analisado…",
+     "link": "https://www.cnnbrasil.com.br/politica/dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados/",
+     "publicadoEm": "2026-12-16T02:07:34.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "STF valida Lei da Dosimetria, que pode beneficiar Bolsonaro",
+     "tituloMarcado": [
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "valida",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dosimetria,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "beneficiar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ]
+     ],
+     "trecho": "Ministros apresentam divergências sobre a aplicação das novas regras; redução para o ex-presidente não será automática",
+     "link": "https://veja.abril.com.br/politica/por-8-votos-a-2-stf-valida-lei-da-dosimetria-que-pode-beneficiar-bolsonaro/",
+     "publicadoEm": "2026-12-16T02:15:33.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "bbc",
+     "titulo": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+     "tituloMarcado": [
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mantém",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dosimetria,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reduzir",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pena",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ]
+     ],
+     "trecho": "Novas regras podem beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro. STF concluiu julgamento da legislação nesta terça-feira (15/12).",
+     "link": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-16T02:43:14.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "STF valida Lei da Dosimetria e abre caminho para reduzir pena de Bolsonaro",
+     "tituloMarcado": [
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "valida",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dosimetria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "abre",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "caminho",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reduzir",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pena",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ]
+     ],
+     "trecho": "STF conclui julgamento e valida Lei da Dosimetria que pode beneficiar o ex-presidente Jair Bolsonaro.",
+     "link": "https://www.gazetadopovo.com.br/republica/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-pena-de-bolsonaro/",
+     "publicadoEm": "2026-12-16T04:15:31.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
   {
    "id": "https://g1.globo.com/mundo/noticia/2026/12/15/brasil-nao-aparece-em-declaracao-do-g20.ghtml",
    "veiculos": 6,
@@ -740,34 +1373,24 @@
    ]
   },
   {
-   "id": "https://www1.folha.uol.com.br/poder/2026/12/carmen-vota-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro-stf-tem-7-a-0.shtml",
-   "veiculos": 5,
-   "primeiro": "2026-12-15T20:23:00.000Z",
-   "ultimo": "2026-12-16T03:01:42.000Z",
+   "id": "https://g1.globo.com/mundo/noticia/2026/12/15/encontro-trilateral-lula-sheinbaum-carney-g20-contraponto-trump.ghtml",
+   "veiculos": 4,
+   "primeiro": "2026-12-15T13:34:22.000Z",
+   "ultimo": "2026-12-16T05:17:44.000Z",
    "comuns": [
-    "Dosimetria",
-    "STF",
-    "Lei",
-    "Bolsonaro",
-    "validar",
-    "pode"
+    "México",
+    "Canadá",
+    "Não",
+    "Trump"
    ],
-   "politica": "Bolsonaro",
+   "politica": "Lula",
    "materias": [
     {
-     "veiculo": "folha",
-     "titulo": "STF conclui julgamento da Lei da Dosimetria e decide validar norma por maioria",
+     "veiculo": "g1",
+     "titulo": "Encontro entre Lula e líderes do México e do Canadá tem críticas à política de Trump: 'Não estamos apenas chorando'",
      "tituloMarcado": [
       [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "conclui",
+       "Encontro",
        true
       ],
       [
@@ -775,15 +1398,7 @@
        ""
       ],
       [
-       "julgamento",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
+       "entre",
        false
       ],
       [
@@ -791,23 +1406,7 @@
        ""
       ],
       [
-       "Lei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Dosimetria",
+       "Lula",
        false
       ],
       [
@@ -823,7 +1422,7 @@
        ""
       ],
       [
-       "decide",
+       "líderes",
        true
       ],
       [
@@ -831,7 +1430,7 @@
        ""
       ],
       [
-       "validar",
+       "do",
        false
       ],
       [
@@ -839,7 +1438,47 @@
        ""
       ],
       [
-       "norma",
+       "México",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Canadá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "críticas",
        true
       ],
       [
@@ -847,7 +1486,7 @@
        ""
       ],
       [
-       "por",
+       "à",
        false
       ],
       [
@@ -855,70 +1494,7 @@
        ""
       ],
       [
-       "maioria",
-       true
-      ]
-     ],
-     "trecho": "O STF (Supremo Tribunal Federal) concluiu nesta terça-feira (15) o julgamento sobre a validade da Lei da Dosimetria. Por maioria, os ministros decidiram manter integralmente a norma, que permite reduzir as penas de…",
-     "link": "https://www1.folha.uol.com.br/poder/2026/12/carmen-vota-para-validar-lei-de-dosimetria-que-pode-reduzir-pena-de-bolsonaro-stf-tem-7-a-0.shtml",
-     "publicadoEm": "2026-12-15T20:23:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Dosimetria: o que pode mudar nas penas de Bolsonaro e outros condenados",
-     "tituloMarcado": [
-      [
-       "Dosimetria:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pode",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mudar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "penas",
+       "política",
        true
       ],
       [
@@ -934,7 +1510,7 @@
        ""
       ],
       [
-       "Bolsonaro",
+       "Trump:",
        false
       ],
       [
@@ -942,7 +1518,7 @@
        ""
       ],
       [
-       "e",
+       "'Não",
        false
       ],
       [
@@ -950,30 +1526,7 @@
        ""
       ],
       [
-       "outros",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condenados",
-       true
-      ]
-     ],
-     "trecho": "STF validou legislação aprovada pelo Congresso ao concluir julgamento nesta terça-feira (15) e abriu caminho para que defesas de condenados pela trama golpista peçam revisão das penas; cada caso ainda será analisado…",
-     "link": "https://www.cnnbrasil.com.br/politica/dosimetria-o-que-pode-mudar-nas-penas-de-bolsonaro-e-outros-condenados/",
-     "publicadoEm": "2026-12-16T02:07:34.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "STF valida Lei da Dosimetria, que pode beneficiar Bolsonaro",
-     "tituloMarcado": [
-      [
-       "STF",
+       "estamos",
        false
       ],
       [
@@ -981,7 +1534,7 @@
        ""
       ],
       [
-       "valida",
+       "apenas",
        false
       ],
       [
@@ -989,70 +1542,22 @@
        ""
       ],
       [
-       "Lei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Dosimetria,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pode",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "beneficiar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
+       "chorando'",
        false
       ]
      ],
-     "trecho": "Ministros apresentam divergências sobre a aplicação das novas regras; redução para o ex-presidente não será automática",
-     "link": "https://veja.abril.com.br/politica/por-8-votos-a-2-stf-valida-lei-da-dosimetria-que-pode-beneficiar-bolsonaro/",
-     "publicadoEm": "2026-12-16T02:15:33.000Z",
+     "trecho": "Lula em reunião trilateral no G20. Ricardo Stuckert O presidente Lula se reuniu nesta terça-feira (15) com a presidente do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney, em um encontro…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/15/encontro-trilateral-lula-sheinbaum-carney-g20-contraponto-trump.ghtml",
+     "publicadoEm": "2026-12-15T13:34:22.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "bbc",
-     "titulo": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+     "titulo": "Como Lula negocia acordos no G20 com México e Canadá para 'driblar' tarifaço de Trump: 'Não estamos apenas chorando'",
      "tituloMarcado": [
       [
-       "STF",
+       "Como",
        false
       ],
       [
@@ -1060,7 +1565,39 @@
        ""
       ],
       [
-       "mantém",
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "negocia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acordos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "G20",
        true
       ],
       [
@@ -1068,7 +1605,7 @@
        ""
       ],
       [
-       "Lei",
+       "com",
        false
       ],
       [
@@ -1076,110 +1613,7 @@
        ""
       ],
       [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Dosimetria,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pode",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reduzir",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pena",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ]
-     ],
-     "trecho": "Novas regras podem beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro. STF concluiu julgamento da legislação nesta terça-feira (15/12).",
-     "link": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss",
-     "publicadoEm": "2026-12-16T02:43:14.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "STF valida Lei da Dosimetria e abre caminho para reduzir pena de Bolsonaro",
-     "tituloMarcado": [
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "valida",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Dosimetria",
+       "México",
        false
       ],
       [
@@ -1195,16 +1629,8 @@
        ""
       ],
       [
-       "abre",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caminho",
-       true
+       "Canadá",
+       false
       ],
       [
        " ",
@@ -1219,16 +1645,16 @@
        ""
       ],
       [
-       "reduzir",
-       false
+       "'driblar'",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "pena",
-       false
+       "tarifaço",
+       true
       ],
       [
        " ",
@@ -1243,206 +1669,54 @@
        ""
       ],
       [
-       "Bolsonaro",
+       "Trump:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estamos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "apenas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chorando'",
        false
       ]
      ],
-     "trecho": "Por 8 votos a 2, Supremo acompanhou entendimento de Moraes sobre as novas regras de cálculo das penas e de progressão de regime",
-     "link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-valida-lei-da-dosimetria-e-abre-caminho-para-reduzir-penas-de-bolsonaro",
-     "publicadoEm": "2026-12-16T03:01:42.000Z",
-     "tipo": "coluna",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
-   "veiculos": 5,
-   "primeiro": "2026-12-15T03:00:00.000Z",
-   "ultimo": "2026-12-16T02:24:38.000Z",
-   "comuns": [
-    "Mega-Sena",
-    "milhões",
-    "números",
-    "3099",
-    "Aposta",
-    "leva"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "Último sorteio da Mega-Sena antes da Mega da Virada pode pagar R$ 16 milhões nesta terça; g1 transmite ao vivo",
-     "tituloMarcado": [
-      [
-       "Último",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sorteio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mega-Sena",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "antes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mega",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Virada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pode",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pagar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "16",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "milhões",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nesta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "terça;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "g1",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "transmite",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vivo",
-       false
-      ]
-     ],
-     "trecho": "Como funciona a Mega-Sena? O concurso 3.098 da Mega-Sena pode pagar um prêmio de R$ 16 milhões para os apostadores que acertarem as seis dezenas. O sorteio ocorre a partir das 21h desta terça-feira (15), em São Paulo…",
-     "link": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
-     "publicadoEm": "2026-12-15T03:00:00.000Z",
+     "trecho": "Nesta terça-feira (15/12), líderes do Brasil, Canadá e México terão encontro em meio ao G20. Entenda o que isso pode mudar na relação desses países com os EUA de Donald Trump.",
+     "link": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-15T17:03:04.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "veja",
-     "titulo": "Resultado da Mega-Sena: confira os números do concurso 3099",
+     "veiculo": "gazetadopovo",
+     "titulo": "Trump diz que “provavelmente” fechará acordo comercial com México e Canadá, mas afirma não precisar de “nada” deles",
      "tituloMarcado": [
       [
-       "Resultado",
+       "Trump",
        false
       ],
       [
@@ -1450,7 +1724,7 @@
        ""
       ],
       [
-       "da",
+       "diz",
        false
       ],
       [
@@ -1458,7 +1732,7 @@
        ""
       ],
       [
-       "Mega-Sena:",
+       "que",
        false
       ],
       [
@@ -1466,8 +1740,191 @@
        ""
       ],
       [
-       "confira",
+       "“provavelmente”",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fechará",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acordo",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comercial",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "México",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Canadá,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "afirma",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "precisar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“nada”",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deles",
+       true
+      ]
+     ],
+     "trecho": "Presidente dos EUA reagiu ao grupo trilateral anunciado por México, Brasil e Canadá para tratar de comércio e segurança e disse que o acordo, se vier, será \"justo\"",
+     "link": "https://www.gazetadopovo.com.br/mundo/trump-diz-que-provavelmente-fechara-acordo-comercial-com-mexico-e-canada-mas-afirma-nao-precisar-de-nada-deles/",
+     "publicadoEm": "2026-12-15T23:00:42.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Pacto entre Brasil, Canadá e México não afetará os EUA, diz negociador",
+     "tituloMarcado": [
+      [
+       "Pacto",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Brasil,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Canadá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "México",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "afetará",
+       true
       ],
       [
        " ",
@@ -1482,7 +1939,15 @@
        ""
       ],
       [
-       "números",
+       "EUA,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
        false
       ],
       [
@@ -1490,734 +1955,13 @@
        ""
       ],
       [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "concurso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "3099",
+       "negociador",
        false
       ]
      ],
-     "trecho": "Prêmio é de R$ 15 milhões",
-     "link": "https://veja.abril.com.br/brasil/resultado-da-mega-sena-confira-os-numeros-do-concurso-3099/",
-     "publicadoEm": "2026-12-16T00:09:29.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Aposta de Campo Grande leva R$ 15 milhões na Mega-Sena, veja números",
-     "tituloMarcado": [
-      [
-       "Aposta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Campo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Grande",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "leva",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "15",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "milhões",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mega-Sena,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "veja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "números",
-       false
-      ]
-     ],
-     "trecho": "Uma aposta simples feita em Campo Grande (MS), acertou as seis dezenas do Concurso 3.099 da Mega-Sena sorteadas nesta terça-feira (15). O ganhador receberá o prêmio de R$ 15.317.036,35. Os números sorteados são: 28 - 30…",
-     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros",
-     "publicadoEm": "2026-12-16T00:56:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "uol",
-     "titulo": "Aposta simples acerta 6 números e leva R$ 15 milhões na Mega-Sena concurso 3099",
-     "tituloMarcado": [
-      [
-       "Aposta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "simples",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acerta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "6",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "números",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "leva",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "15",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "milhões",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mega-Sena",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "concurso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "3099",
-       false
-      ]
-     ],
-     "trecho": "ma aposta simples feita em Campo Grande (MS), acertou as seis dezenas da Mega-Sena concurso 3099 sorteadas nesta terça-feira (15). O ganhador receberá o prêmio de R$ 15.317.036,35.Os números sorteado...",
-     "link": "https://tnonline.uol.com.br/noticias/cotidiano/aposta-simples-acerta-6-numeros-e-leva-r-15-milhoes-na-mega-sena-concurso-3099-1182625",
-     "publicadoEm": "2026-12-16T01:00:25.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Mega-Sena 3099: aposta única leva R$ 15 milhões. Confira o resultado",
-     "tituloMarcado": [
-      [
-       "Mega-Sena",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "3099:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aposta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "única",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "leva",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "15",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "milhões.",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Confira",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "resultado",
-       false
-      ]
-     ],
-     "trecho": "Além da Mega-Sena, a Caixa Econômica Federal sorteou os números da Lotofácil, Quina, Timemania e Dia de Sorte",
-     "link": "https://www.metropoles.com/brasil/mega-sena-3099-aposta-unica-leva-r-15-milhoes-confira-o-resultado",
-     "publicadoEm": "2026-12-16T02:24:38.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/15/cuba-anuncia-indulto-para-mais-de-700-presos.htm",
-   "veiculos": 4,
-   "primeiro": "2026-12-16T01:36:33.000Z",
-   "ultimo": "2026-12-16T03:06:59.000Z",
-   "comuns": [
-    "Cuba",
-    "anuncia",
-    "presos",
-    "indulto",
-    "709"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "uol",
-     "titulo": "Cuba anuncia indulto para mais de 700 presos",
-     "tituloMarcado": [
-      [
-       "Cuba",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anuncia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "indulto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "700",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presos",
-       false
-      ]
-     ],
-     "trecho": "Cuba anunciou nesta terça-feira (15) um indulto presidencial para mais de 700 presos, como parte de um acordo com o Vaticano, mediador histórico entre a ilha e os Estados Unidos, e em um contexto de forte tensão com o…",
-     "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/15/cuba-anuncia-indulto-para-mais-de-700-presos.htm",
-     "publicadoEm": "2026-12-16T01:36:33.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Cuba anuncia indulto a 709 presos por causa do Natal",
-     "tituloMarcado": [
-      [
-       "Cuba",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anuncia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "indulto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "709",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "causa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ]
-     ],
-     "trecho": "Governo cubano diz que é o terceiro processo de excarcelações do ano e comunicou a decisão ao papa Leão XIV, em meio à maior tensão com os EUA em décadas.",
-     "link": "https://www.gazetadopovo.com.br/mundo/cuba-anuncia-indulto-a-709-presos-por-causa-do-natal/",
-     "publicadoEm": "2026-12-16T02:00:22.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Cuba anuncia indulto de Natal a 709 presos presos em acordo com Vaticano",
-     "tituloMarcado": [
-      [
-       "Cuba",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anuncia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "indulto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "709",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Vaticano",
-       true
-      ]
-     ],
-     "trecho": "Cuba anunciou nesta terça-feira (15) um indulto para mais de 700 presos, como parte de um acordo com o Vaticano, mediador histórico entre a ilha e os Estados Unidos, e em um contexto de forte tensão com o governo…",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/cuba-anuncia-indulto-de-natal-a-709-presos-presos-em-acordo-com-vaticano.shtml",
-     "publicadoEm": "2026-12-16T02:52:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Cuba anuncia perdão presidencial a 709 presos após diálogo com Leão XIV",
-     "tituloMarcado": [
-      [
-       "Cuba",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anuncia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "perdão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presidencial",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "709",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diálogo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Leão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "XIV",
-       true
-      ]
-     ],
-     "trecho": "Após conversas com o papa Leão XIV, governo cubano anunciou a libertação de 709 presos para o Natal, mas não divulgou a lista nem detalhes",
-     "link": "https://www.metropoles.com/mundo/cuba-anuncia-perdao-presidencial-a-709-presos-apos-dialogo-com-leao-xiv",
-     "publicadoEm": "2026-12-16T03:06:59.000Z",
+     "trecho": "Jamieson Greer afirma que não vê acordo comercial e de minerais críticos como ameaça e diz que Washington manterá sua estratégia de defesa dos interesses econômicos",
+     "link": "https://www.cnnbrasil.com.br/internacional/pacto-entre-brasil-canada-e-mexico-nao-afetara-os-eua-diz-negociador/",
+     "publicadoEm": "2026-12-16T05:17:44.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -2674,488 +2418,6 @@
      "trecho": "Invasores tiveram acesso a nomes, telefones, CPFs e outros dados de clientes da companhia aérea",
      "link": "https://www.poder360.com.br/poder-infra/gol-confirma-ataque-hacker-e-vazamento-de-dados-de-clientes/",
      "publicadoEm": "2026-12-16T03:02:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/politica/senado-aprova-punicao-a-bancos-por-discriminacao-de-politicos-mas-exclui-investigados-e-reus/",
-   "veiculos": 4,
-   "primeiro": "2026-12-16T00:16:30.000Z",
-   "ultimo": "2026-12-16T02:41:29.000Z",
-   "comuns": [
-    "Senado",
-    "políticos",
-    "bancos"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Senado aprova punição a bancos por discriminação de políticos, mas exclui investigados e réus",
-     "tituloMarcado": [
-      [
-       "Senado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "punição",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bancos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "discriminação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "políticos,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "exclui",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "investigados",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "réus",
-       true
-      ]
-     ],
-     "trecho": "BRASÍLIA - O Senado aprovou nesta terça-feira, 15, um projeto que prevê punições administrativas a instituições financeiras que se recusarem a abrir ou manter contas ou a conceder empréstimos a clientes pelo simples…",
-     "link": "https://www.estadao.com.br/politica/senado-aprova-punicao-a-bancos-por-discriminacao-de-politicos-mas-exclui-investigados-e-reus/",
-     "publicadoEm": "2026-12-16T00:16:30.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Veja como Senado votou no texto que pune bancos por negar conta a políticos",
-     "tituloMarcado": [
-      [
-       "Veja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Senado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "votou",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "texto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pune",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bancos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "negar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "conta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "políticos",
-       false
-      ]
-     ],
-     "trecho": "Proposta prevê punições a instituições financeiras que negarem abertura de contas ou concessão de crédito a pessoas expostas politicamente",
-     "link": "https://www.cnnbrasil.com.br/politica/veja-como-senado-votou-no-texto-que-pune-bancos-por-negar-conta-a-politicos/",
-     "publicadoEm": "2026-12-16T00:39:13.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Senado aprova punição a bancos que negarem serviços a políticos e pessoas ligadas a eles",
-     "tituloMarcado": [
-      [
-       "Senado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "punição",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bancos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "negarem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "serviços",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "políticos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pessoas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ligadas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "eles",
-       false
-      ]
-     ],
-     "trecho": "Projeto aprovado pelo Senado estabelece regras para bancos que negarem abertura de contas a pessoas politicamente expostas e prevê sanções.",
-     "link": "https://www.gazetadopovo.com.br/republica/senado-aprova-punicao-a-bancos-que-negarem-servicos-a-politicos-e-pessoas-ligadas-a-eles/",
-     "publicadoEm": "2026-12-16T01:22:33.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Saiba como cada senador votou no PL sobre contas bancárias de políticos",
-     "tituloMarcado": [
-      [
-       "Saiba",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "senador",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "votou",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PL",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bancárias",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "políticos",
-       false
-      ]
-     ],
-     "trecho": "Texto pune bancos que negarem abertura de contas ou concessão de crédito a PEPs sem justificativa técnica",
-     "link": "https://www.poder360.com.br/poder-congresso/saiba-como-cada-senador-votou-no-pl-sobre-contas-bancarias-de-politicos/",
-     "publicadoEm": "2026-12-16T02:41:29.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -3681,367 +2943,6 @@
      "trecho": "Acionistas da JBS aprovaram, em assembleia extraordinária nesta terça-feira (15), Wesley Batista Filho como o novo CEO global da companhia, com 99,83% dos votos. Ele assumirá o cargo em janeiro de 2027.",
      "link": "https://c-level.folha.uol.com.br/negocios/2026/12/acionistas-da-jbs-aprovam-wesley-batista-filho-como-novo-ceo-global-veja-quem-ele-e.shtml",
      "publicadoEm": "2026-12-16T02:09:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/politica/fachin-passa-mal-e-vai-ao-hospital-fazer-exames/",
-   "veiculos": 4,
-   "primeiro": "2026-12-15T18:53:59.000Z",
-   "ultimo": "2026-12-16T02:03:11.000Z",
-   "comuns": [
-    "Fachin",
-    "hospital"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Fachin tem mal-estar e vai ao hospital para fazer exames",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mal-estar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "hospital",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fazer",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "exames",
-       false
-      ]
-     ],
-     "trecho": "BRASÍLIA – O presidente do Supremo Tribunal Federal (STF), Edson Fachin, está internado no hospital DF Star, em Brasília, onde deu entrada nesta terça-feira, 15, com quadro de dor abdominal. Boletim médico divulgado à…",
-     "link": "https://www.estadao.com.br/politica/fachin-passa-mal-e-vai-ao-hospital-fazer-exames/",
-     "publicadoEm": "2026-12-15T18:53:59.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Fachin tem mal-estar e vai ao hospital para fazer exames",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mal-estar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "hospital",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fazer",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "exames",
-       false
-      ]
-     ],
-     "trecho": "O presidente do STF, Edson Fachin, sentiu uma indisposição e foi encaminhado ao hospital por recomendação médica.",
-     "link": "https://www.gazetadopovo.com.br/republica/fachin-tem-mal-estar-e-vai-ao-hospital-para-fazer-exames/",
-     "publicadoEm": "2026-12-15T20:02:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Fachin passará a noite no hospital após sentir dores abdominais",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "passará",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "noite",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "hospital",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sentir",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dores",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "abdominais",
-       false
-      ]
-     ],
-     "trecho": "Presidente do STF está clinicamente estável e passa por exames no Hospital DF Star, em Brasília, segundo boletim médico",
-     "link": "https://www.metropoles.com/colunas/manoela-alcantara/fachin-passara-a-noite-no-hospital-apos-sentir-dores-abdominais",
-     "publicadoEm": "2026-12-16T01:24:07.000Z",
-     "tipo": "coluna",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Fachin apresenta quadro estável após sentir dor abdominal, diz boletim",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apresenta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quadro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estável",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sentir",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dor",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "abdominal,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "boletim",
-       true
-      ]
-     ],
-     "trecho": "Presidente do STF tem 68 anos e já foi diagnosticado anteriormente com diverticulite, uma espécie de inflamação de pequenas bolsas que se formam na parede do intestino grosso",
-     "link": "https://www.cnnbrasil.com.br/politica/fachin-apresenta-quadro-estavel-apos-sentir-dor-abdominal-diz-boletim/",
-     "publicadoEm": "2026-12-16T02:03:11.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -5045,6 +3946,1068 @@
      "trecho": "Lula discutiu comércio, minerais críticos e inteligência artificial com Xi Jinping. Encontro ocorreu em meio a divergências com Donald Trump.",
      "link": "https://www.gazetadopovo.com.br/mundo/lula-reforca-lacos-com-xi-jinping-em-encontro-durante-cupula-do-g20/",
      "publicadoEm": "2026-12-15T22:14:30.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://veja.abril.com.br/agenda-verde/previsao-do-tempo-nesta-quarta-16-frente-fria-chega-a-sao-paulo-e-aumenta-o-risco-de-chuva-forte/",
+   "veiculos": 3,
+   "primeiro": "2026-12-15T23:00:47.000Z",
+   "ultimo": "2026-12-16T05:33:07.000Z",
+   "comuns": [
+    "tempo",
+    "chuva",
+    "Previsão",
+    "forte",
+    "pancadas"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "veja",
+     "titulo": "Previsão do tempo nesta quarta, 16: frente fria chega a São Paulo e aumenta o risco de chuva forte",
+     "tituloMarcado": [
+      [
+       "Previsão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tempo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nesta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quarta,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "16:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "frente",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fria",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chega",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "São",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paulo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aumenta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "risco",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chuva",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "forte",
+       false
+      ]
+     ],
+     "trecho": "Capital paulista ainda terá calor acima dos 30°C, mas o tempo deve mudar nos próximos dias",
+     "link": "https://veja.abril.com.br/agenda-verde/previsao-do-tempo-nesta-quarta-16-frente-fria-chega-a-sao-paulo-e-aumenta-o-risco-de-chuva-forte/",
+     "publicadoEm": "2026-12-15T23:00:47.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Após calor de 40°C, Rio tem pancadas de chuva e mudança de tempo",
+     "tituloMarcado": [
+      [
+       "Após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "calor",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "40°C,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pancadas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chuva",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mudança",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tempo",
+       false
+      ]
+     ],
+     "trecho": "Chuva forte também provocou alagamentos em cidades da Baixada Fluminense",
+     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/rj/apos-calor-de-40c-rio-tem-pancadas-de-chuva-e-mudanca-de-tempo/",
+     "publicadoEm": "2026-12-16T01:16:33.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Previsão do tempo hoje para Ouvidor (GO): Sol o dia todo, com muitas nuvens; pancadas de chuva de manhã, à noite, chuva forte",
+     "tituloMarcado": [
+      [
+       "Previsão",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tempo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "hoje",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Ouvidor",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "(GO):",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sol",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "todo,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "muitas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nuvens;",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pancadas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chuva",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "manhã,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "noite,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chuva",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "forte",
+       false
+      ]
+     ],
+     "trecho": "Previsão do tempo hoje em Ouvidor g1 A previsão do tempo para esta quarta-feira (16) para Ouvidor (GO) é de sol o dia todo, com muitas nuvens. Pancadas de chuva de manhã. À noite, chuva forte. As máximas são de 32°C e…",
+     "link": "https://g1.globo.com/go/goias/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-ouvidor-go-sol-o-dia-todo-com-muitas-nuvens-pancadas-de-chuva-de-manha-a-noite-chuva-forte.ghtml",
+     "publicadoEm": "2026-12-16T05:33:07.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/politica/fachin-passa-mal-e-vai-ao-hospital-fazer-exames/",
+   "veiculos": 3,
+   "primeiro": "2026-12-15T18:53:59.000Z",
+   "ultimo": "2026-12-16T05:00:29.000Z",
+   "comuns": [
+    "fazer",
+    "exames",
+    "Fachin",
+    "mal-estar",
+    "hospital"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Fachin tem mal-estar e vai ao hospital para fazer exames",
+     "tituloMarcado": [
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mal-estar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "hospital",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fazer",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "exames",
+       false
+      ]
+     ],
+     "trecho": "BRASÍLIA – O presidente do Supremo Tribunal Federal (STF), Edson Fachin, está internado no hospital DF Star, em Brasília, onde deu entrada nesta terça-feira, 15, com quadro de dor abdominal. Boletim médico divulgado à…",
+     "link": "https://www.estadao.com.br/politica/fachin-passa-mal-e-vai-ao-hospital-fazer-exames/",
+     "publicadoEm": "2026-12-15T18:53:59.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Fachin tem mal-estar e vai ao hospital para fazer exames",
+     "tituloMarcado": [
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mal-estar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "hospital",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fazer",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "exames",
+       false
+      ]
+     ],
+     "trecho": "O presidente do STF, Edson Fachin, sentiu uma indisposição e foi encaminhado ao hospital por recomendação médica.",
+     "link": "https://www.gazetadopovo.com.br/republica/fachin-tem-mal-estar-e-vai-ao-hospital-para-fazer-exames/",
+     "publicadoEm": "2026-12-16T04:23:38.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Quem nunca fumou deve fazer exame para rastrear câncer de pulmão?",
+     "tituloMarcado": [
+      [
+       "Quem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nunca",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fumou",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deve",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fazer",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "exame",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rastrear",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "câncer",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pulmão?",
+       true
+      ]
+     ],
+     "trecho": "Exame é recomendado para grupos específicos de fumantes e ex-fumantes. Histórico familiar e poluição não justificam rastreamento periódico",
+     "link": "https://www.metropoles.com/saude/quem-nunca-fumou-deve-fazer-exame-para-rastrear-cancer-de-pulmao",
+     "publicadoEm": "2026-12-16T05:00:29.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://veja.abril.com.br/mundo/governo-lula-explica-por-que-nao-assinou-declaracao-do-g20-divulgada-pelos-eua/",
+   "veiculos": 3,
+   "primeiro": "2026-12-15T22:18:52.000Z",
+   "ultimo": "2026-12-16T04:26:39.000Z",
+   "comuns": [
+    "Lula",
+    "G20",
+    "EUA",
+    "cúpula"
+   ],
+   "politica": "Lula",
+   "materias": [
+    {
+     "veiculo": "veja",
+     "titulo": "Governo Lula explica por que não assinou declaração do G20 divulgada pelos EUA",
+     "tituloMarcado": [
+      [
+       "Governo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "explica",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "assinou",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "declaração",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "G20",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "divulgada",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pelos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       false
+      ]
+     ],
+     "trecho": "Itamaraty afirma que documento apresentado pela presidência americana não representa uma declaração de líderes do grupo",
+     "link": "https://veja.abril.com.br/mundo/governo-lula-explica-por-que-nao-assinou-declaracao-do-g20-divulgada-pelos-eua/",
+     "publicadoEm": "2026-12-15T22:18:52.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Lula faz balanço após cúpula do G20 nos EUA",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "faz",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "balanço",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cúpula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "G20",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       false
+      ]
+     ],
+     "trecho": "Presidente comentou a relação com Trump, justificou a decisão de não assinar a declaração final do grupo e abordou negociações comerciais",
+     "link": "https://www.cnnbrasil.com.br/internacional/lula-faz-balanco-apos-cupula-do-g20-nos-eua/",
+     "publicadoEm": "2026-12-15T23:43:10.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Lula e Trump acumulam divergências durante cúpula do G20 na Flórida",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trump",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acumulam",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "divergências",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "durante",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cúpula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "G20",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Flórida",
+       true
+      ]
+     ],
+     "trecho": "Lula critica agenda de Trump no G20, falta a jantar e Brasil se torna o único país a não assinar a declaração final. Entenda os pontos de tensão.",
+     "link": "https://www.gazetadopovo.com.br/mundo/lula-e-trump-acumulam-divergencias-durante-cupula-do-g20-na-florida/",
+     "publicadoEm": "2026-12-16T04:26:39.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -6404,737 +6367,6 @@
    ]
   },
   {
-   "id": "https://f5.folha.uol.com.br/televisao/a-fazenda-18/2026/12/a-fazenda-18-ariela-eduarda-maira-e-sergio-estao-na-final-vote-na-enquete.shtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-16T02:59:00.000Z",
-   "ultimo": "2026-12-16T03:22:23.000Z",
-   "comuns": [
-    "Fazenda",
-    "18",
-    "final",
-    "vote",
-    "enquete"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "A Fazenda 18: Ariela, Eduarda, Maíra e Sérgio estão na final; vote na enquete",
-     "tituloMarcado": [
-      [
-       "A",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fazenda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "18:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ariela,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eduarda,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Maíra",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sérgio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "final;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vote",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "enquete",
-       false
-      ]
-     ],
-     "trecho": "Está formada a final de A Fazenda 18 (Record): Ariela Carasso, Eduarda Braum, Maíra Charken e Sérgio Hondjakoff foram os favoritos do público para disputar o prêmio de R$ 2 milhões.",
-     "link": "https://f5.folha.uol.com.br/televisao/a-fazenda-18/2026/12/a-fazenda-18-ariela-eduarda-maira-e-sergio-estao-na-final-vote-na-enquete.shtml",
-     "publicadoEm": "2026-12-16T02:59:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "A Fazenda 18: enquete dispara e garante vitória de peão com folga. Vote!",
-     "tituloMarcado": [
-      [
-       "A",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fazenda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "18:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "enquete",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dispara",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "garante",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vitória",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "peão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "folga.",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Vote!",
-       false
-      ]
-     ],
-     "trecho": "Serginho Hondjakoff, Maíra Charken, Ariela Carasso e Eduarda Braum disputam o prêmio de R$ 2 milhões. Vencedor será anunciado nesta quinta",
-     "link": "https://www.metropoles.com/entretenimento/a-fazenda-18-enquete-dispara-e-garante-vitoria-de-peao-com-folga-vote",
-     "publicadoEm": "2026-12-16T03:06:19.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "A Fazenda 18 define os quatro finalistas; veja quem disputa o prêmio",
-     "tituloMarcado": [
-      [
-       "A",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fazenda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "18",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "define",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quatro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "finalistas;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "veja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "disputa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prêmio",
-       true
-      ]
-     ],
-     "trecho": "Ariela Carasso, Eduarda Braum, Maíra Charken e Sérgio Hondjakoff avançaram à decisão do reality show da Record; vencedor será anunciado na quinta-feira (17)",
-     "link": "https://www.cnnbrasil.com.br/pop/realities/a-fazenda-18-define-os-quatro-finalistas-veja-quem-disputa-o-premio/",
-     "publicadoEm": "2026-12-16T03:22:23.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-15T03:00:00.000Z",
-   "ultimo": "2026-12-16T03:00:12.000Z",
-   "comuns": [
-    "STF",
-    "conclui",
-    "julgamento",
-    "escala",
-    "5x2",
-    "quarta"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "STF conclui julgamento sobre a implementação da escala 5x2; transição para a nova jornada de trabalho começa nesta quarta",
-     "tituloMarcado": [
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "conclui",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "julgamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "implementação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escala",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "5x2;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "transição",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nova",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jornada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "trabalho",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "começa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nesta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quarta",
-       false
-      ]
-     ],
-     "trecho": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) O Supremo Tribunal Federal (STF) concluiu o julgamento de quatro ações que questionavam a regra de transição para o início da nova jornada de…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/15/julgamento-no-stf-sobre-prazo-para-implementacao-da-escala-5x2-termina-nesta-terca-feira-placar-e-de-3x0-por-inicio-na-quarta.ghtml",
-     "publicadoEm": "2026-12-15T03:00:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "STF conclui julgamento e, por maioria, mantém início da 5x2 nesta 4ª (16)",
-     "tituloMarcado": [
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "conclui",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "julgamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "maioria,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mantém",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "início",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "5x2",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nesta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "4ª",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "(16)",
-       false
-      ]
-     ],
-     "trecho": "Seis ministros do STF seguiram integralmente o voto de Dino, que manteve a redução da jornada para 42 horas semanais e dois dias de folga",
-     "link": "https://www.metropoles.com/colunas/manoela-alcantara/stf-placar-a-favor-do-inicio-da-escala-5x2-nesta-quarta-feira",
-     "publicadoEm": "2026-12-16T01:33:58.000Z",
-     "tipo": "coluna",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Por maioria, STF mantém início da escala 5×2 nesta quarta (16)",
-     "tituloMarcado": [
-      [
-       "Por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "maioria,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mantém",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "início",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escala",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "5×2",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nesta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quarta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "(16)",
-       false
-      ]
-     ],
-     "trecho": "Relator votou antecipadamente na véspera da sessão virtual e rejeitou pedidos. Acompanhe o julgamento na Gazeta do Povo.",
-     "link": "https://www.gazetadopovo.com.br/republica/escala-5x2-moraes-acompanha-dino-contra-adiamento-acompanhe-o-placar/",
-     "publicadoEm": "2026-12-16T03:00:12.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
    "id": "https://g1.globo.com/politica/noticia/2026/12/15/senado-aprova-projeto-que-amplia-formas-de-retaliacao-a-paises-que-adotarem-medidas-contra-o-brasil.ghtml",
    "veiculos": 3,
    "primeiro": "2026-12-15T22:47:21.000Z",
@@ -7453,217 +6685,26 @@
    ]
   },
   {
-   "id": "https://www.estadao.com.br/economia/mp-do-desenrola-e-aprovada-na-comissao-mista-e-entra-na-pauta-da-camara-desta-terca-feira/",
+   "id": "https://www.estadao.com.br/politica/senado-aprova-punicao-a-bancos-por-discriminacao-de-politicos-mas-exclui-investigados-e-reus/",
    "veiculos": 3,
-   "primeiro": "2026-12-15T19:02:27.000Z",
-   "ultimo": "2026-12-16T02:21:17.000Z",
+   "primeiro": "2026-12-16T00:16:30.000Z",
+   "ultimo": "2026-12-16T01:22:33.000Z",
    "comuns": [
-    "MP",
-    "Desenrola",
-    "Câmara",
+    "Senado",
+    "bancos",
+    "políticos",
     "aprova",
-    "prorroga",
-    "Gás"
+    "punição",
+    "negar"
    ],
    "politica": null,
    "materias": [
     {
      "veiculo": "estadao",
-     "titulo": "Câmara aprova MP do Desenrola 3, que prorroga Gás do Povo até 2031; texto vai ao Senado",
+     "titulo": "Senado aprova punição a bancos por discriminação de políticos, mas exclui investigados e réus",
      "tituloMarcado": [
-      [
-       "Câmara",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "MP",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Desenrola",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "3,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prorroga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gás",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Povo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "até",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2031;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "texto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
       [
        "Senado",
-       true
-      ]
-     ],
-     "trecho": "BRASÍLIA - A Câmara dos Deputados aprovou nesta terça-feira, 15, por 365 votos a 105, a Medida Provisória que institui o Desenrola 3. Os deputados rejeitaram os destaques apresentados pelo PL e pelo Novo, e o texto vai…",
-     "link": "https://www.estadao.com.br/economia/mp-do-desenrola-e-aprovada-na-comissao-mista-e-entra-na-pauta-da-camara-desta-terca-feira/",
-     "publicadoEm": "2026-12-15T19:02:27.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Com prorrogação do Gás do Povo, Câmara aprova texto-base de MP que cria o Desenrola Brasil 3.0",
-     "tituloMarcado": [
-      [
-       "Com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prorrogação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gás",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Povo,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Câmara",
        false
       ],
       [
@@ -7679,8 +6720,40 @@
        ""
       ],
       [
-       "texto-base",
+       "punição",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bancos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "discriminação",
+       true
       ],
       [
        " ",
@@ -7695,7 +6768,7 @@
        ""
       ],
       [
-       "MP",
+       "políticos,",
        false
       ],
       [
@@ -7703,7 +6776,7 @@
        ""
       ],
       [
-       "que",
+       "mas",
        false
       ],
       [
@@ -7711,7 +6784,7 @@
        ""
       ],
       [
-       "cria",
+       "exclui",
        true
       ],
       [
@@ -7719,23 +6792,7 @@
        ""
       ],
       [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Desenrola",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Brasil",
+       "investigados",
        true
       ],
       [
@@ -7743,22 +6800,30 @@
        ""
       ],
       [
-       "3.0",
+       "e",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "réus",
+       true
       ]
      ],
-     "trecho": "Desenrola Divulgação A Câmara dos Deputados aprovou nesta terça-feira (15) o texto-base da medida provisória que cria o programa Desenrola Brasil 3.0. Os parlamentares ainda analisam os chamados destaques, trechos…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/15/com-prorrogacao-do-gas-do-povo-camara-aprova-mp-que-cria-o-desenrola-brasil-30.ghtml",
-     "publicadoEm": "2026-12-15T23:44:46.000Z",
+     "trecho": "BRASÍLIA - O Senado aprovou nesta terça-feira, 15, um projeto que prevê punições administrativas a instituições financeiras que se recusarem a abrir ou manter contas ou a conceder empréstimos a clientes pelo simples…",
+     "link": "https://www.estadao.com.br/politica/senado-aprova-punicao-a-bancos-por-discriminacao-de-politicos-mas-exclui-investigados-e-reus/",
+     "publicadoEm": "2026-12-16T00:16:30.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "poder360",
-     "titulo": "Saiba como votou cada deputado na MP do Desenrola 3.0",
+     "veiculo": "cnn",
+     "titulo": "Veja como Senado votou no texto que pune bancos por negar conta a políticos",
      "tituloMarcado": [
       [
-       "Saiba",
+       "Veja",
        false
       ],
       [
@@ -7774,6 +6839,14 @@
        ""
       ],
       [
+       "Senado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
        "votou",
        true
       ],
@@ -7782,23 +6855,7 @@
        ""
       ],
       [
-       "cada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deputado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
+       "no",
        false
       ],
       [
@@ -7806,7 +6863,434 @@
        ""
       ],
       [
-       "MP",
+       "texto",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pune",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bancos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "negar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "conta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "políticos",
+       false
+      ]
+     ],
+     "trecho": "Proposta prevê punições a instituições financeiras que negarem abertura de contas ou concessão de crédito a pessoas expostas politicamente",
+     "link": "https://www.cnnbrasil.com.br/politica/veja-como-senado-votou-no-texto-que-pune-bancos-por-negar-conta-a-politicos/",
+     "publicadoEm": "2026-12-16T00:39:13.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Senado aprova punição a bancos que negarem serviços a políticos e pessoas ligadas a eles",
+     "tituloMarcado": [
+      [
+       "Senado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aprova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "punição",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bancos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "negarem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "serviços",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "políticos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pessoas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ligadas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "eles",
+       false
+      ]
+     ],
+     "trecho": "Projeto aprovado pelo Senado estabelece regras para bancos que negarem abertura de contas a pessoas politicamente expostas e prevê sanções.",
+     "link": "https://www.gazetadopovo.com.br/republica/senado-aprova-punicao-a-bancos-que-negarem-servicos-a-politicos-e-pessoas-ligadas-a-eles/",
+     "publicadoEm": "2026-12-16T01:22:33.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-15T03:00:00.000Z",
+   "ultimo": "2026-12-16T00:56:00.000Z",
+   "comuns": [
+    "Mega-Sena",
+    "milhões",
+    "números"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "Último sorteio da Mega-Sena antes da Mega da Virada pode pagar R$ 16 milhões nesta terça; g1 transmite ao vivo",
+     "tituloMarcado": [
+      [
+       "Último",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sorteio",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mega-Sena",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "antes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mega",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Virada",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pagar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "R$",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "16",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "milhões",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nesta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terça;",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "g1",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "transmite",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vivo",
+       false
+      ]
+     ],
+     "trecho": "Como funciona a Mega-Sena? O concurso 3.098 da Mega-Sena pode pagar um prêmio de R$ 16 milhões para os apostadores que acertarem as seis dezenas. O sorteio ocorre a partir das 21h desta terça-feira (15), em São Paulo…",
+     "link": "https://g1.globo.com/loterias/noticia/2026/12/15/ultimo-sorteio-da-mega-sena-antes-da-mega-da-virada-pode-pagar-r-16-milhoes-nesta-terca-g1-transmite-ao-vivo.ghtml",
+     "publicadoEm": "2026-12-15T03:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Resultado da Mega-Sena: confira os números do concurso 3099",
+     "tituloMarcado": [
+      [
+       "Resultado",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mega-Sena:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confira",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "números",
        false
       ],
       [
@@ -7822,7 +7306,38 @@
        ""
       ],
       [
-       "Desenrola",
+       "concurso",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "3099",
+       true
+      ]
+     ],
+     "trecho": "Prêmio é de R$ 15 milhões",
+     "link": "https://veja.abril.com.br/brasil/resultado-da-mega-sena-confira-os-numeros-do-concurso-3099/",
+     "publicadoEm": "2026-12-16T00:09:29.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Aposta de Campo Grande leva R$ 15 milhões na Mega-Sena, veja números",
+     "tituloMarcado": [
+      [
+       "Aposta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
       ],
       [
@@ -7830,13 +7345,85 @@
        ""
       ],
       [
-       "3.0",
+       "Campo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Grande",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "leva",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "R$",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "15",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "milhões",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mega-Sena,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "veja",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "números",
        false
       ]
      ],
-     "trecho": "Medida que inclui os microempreendedores individuais no programa de refinanciamento de dívidas foi aprovada com 365 votos",
-     "link": "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-deputado-na-mp-do-desenrola-3-0/",
-     "publicadoEm": "2026-12-16T02:21:17.000Z",
+     "trecho": "Uma aposta simples feita em Campo Grande (MS), acertou as seis dezenas do Concurso 3.099 da Mega-Sena sorteadas nesta terça-feira (15). O ganhador receberá o prêmio de R$ 15.317.036,35. Os números sorteados são: 28 - 30…",
+     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aposta-de-campo-grande-leva-r-15-milhoes-na-mega-sena-veja-numeros",
+     "publicadoEm": "2026-12-16T00:56:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -8184,330 +7771,6 @@
      "trecho": "Terceirizada recebeu prazo de 48 horas da BYD para resolver pendências trabalhistas e cumprir obrigações legais; funcionários seguiram para a sede do sindicato, onde aguardaram encaminhamentos para as reivindicações",
      "link": "https://www.cnnbrasil.com.br/nacional/nordeste/ba/chineses-protestam-novamente-por-salario-na-byd-que-rompe-com-terceirizada/",
      "publicadoEm": "2026-12-16T00:24:26.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/mundo/enquanto-lula-provoca-esnoba-trump-g20-milei-assina-parcerias-eua/",
-   "veiculos": 3,
-   "primeiro": "2026-12-15T13:28:14.000Z",
-   "ultimo": "2026-12-15T23:43:10.000Z",
-   "comuns": [
-    "Lula",
-    "G20",
-    "EUA",
-    "assina"
-   ],
-   "politica": "Lula",
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Enquanto Lula provoca e esnoba Trump no G20, Milei assina parcerias com os EUA",
-     "tituloMarcado": [
-      [
-       "Enquanto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "provoca",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "esnoba",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Trump",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "G20,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Milei",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "assina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "parcerias",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ]
-     ],
-     "trecho": "A cúpula dos líderes do G20 está explicitando as diferenças entre Lula e Milei nas relações e na abordagem com o anfitrião Donald Trump",
-     "link": "https://www.gazetadopovo.com.br/mundo/enquanto-lula-provoca-esnoba-trump-g20-milei-assina-parcerias-eua/",
-     "publicadoEm": "2026-12-15T13:28:14.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Governo Lula explica por que não assinou declaração do G20 divulgada pelos EUA",
-     "tituloMarcado": [
-      [
-       "Governo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "explica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "assinou",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "declaração",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "G20",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "divulgada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ]
-     ],
-     "trecho": "Itamaraty afirma que documento apresentado pela presidência americana não representa uma declaração de líderes do grupo",
-     "link": "https://veja.abril.com.br/mundo/governo-lula-explica-por-que-nao-assinou-declaracao-do-g20-divulgada-pelos-eua/",
-     "publicadoEm": "2026-12-15T22:18:52.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Lula faz balanço após cúpula do G20 nos EUA",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "faz",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "balanço",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cúpula",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "G20",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ]
-     ],
-     "trecho": "Presidente comentou a relação com Trump, justificou a decisão de não assinar a declaração final do grupo e abordou negociações comerciais",
-     "link": "https://www.cnnbrasil.com.br/internacional/lula-faz-balanco-apos-cupula-do-g20-nos-eua/",
-     "publicadoEm": "2026-12-15T23:43:10.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -9254,500 +8517,6 @@
      "trecho": "A reunião da executiva nacional do PT realizada nesta terça-feira (15) decidiu, com 17 votos favoráveis, 4 contrários e 2 abstenções, abrir um processo na comissão de ética da legenda contra o vice-presidente da sigla e…",
      "link": "https://www1.folha.uol.com.br/poder/2026/12/reuniao-do-pt-tem-reves-a-quaqua-e-criticas-a-possiveis-nomeacoes-de-lula.shtml",
      "publicadoEm": "2026-12-15T23:05:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/mundo/noticia/2026/12/15/encontro-trilateral-lula-sheinbaum-carney-g20-contraponto-trump.ghtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-15T13:34:22.000Z",
-   "ultimo": "2026-12-15T23:00:42.000Z",
-   "comuns": [
-    "México",
-    "Canadá",
-    "Trump",
-    "Não",
-    "Lula",
-    "estamos"
-   ],
-   "politica": "Lula",
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "Encontro entre Lula e líderes do México e do Canadá tem críticas à política de Trump: 'Não estamos apenas chorando'",
-     "tituloMarcado": [
-      [
-       "Encontro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "líderes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "México",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Canadá",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "críticas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "política",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Trump:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'Não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estamos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apenas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chorando'",
-       false
-      ]
-     ],
-     "trecho": "Lula em reunião trilateral no G20. Ricardo Stuckert O presidente Lula se reuniu nesta terça-feira (15) com a presidente do México, Claudia Sheinbaum, e o primeiro-ministro do Canadá, Mark Carney, em um encontro…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/15/encontro-trilateral-lula-sheinbaum-carney-g20-contraponto-trump.ghtml",
-     "publicadoEm": "2026-12-15T13:34:22.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "bbc",
-     "titulo": "Como Lula negocia acordos no G20 com México e Canadá para 'driblar' tarifaço de Trump: 'Não estamos apenas chorando'",
-     "tituloMarcado": [
-      [
-       "Como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "negocia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "G20",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "México",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Canadá",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'driblar'",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tarifaço",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Trump:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'Não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estamos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apenas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chorando'",
-       false
-      ]
-     ],
-     "trecho": "Nesta terça-feira (15/12), líderes do Brasil, Canadá e México terão encontro em meio ao G20. Entenda o que isso pode mudar na relação desses países com os EUA de Donald Trump.",
-     "link": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro?at_medium=RSS&at_campaign=rss",
-     "publicadoEm": "2026-12-15T17:03:04.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Trump diz que “provavelmente” fechará acordo comercial com México e Canadá, mas afirma não precisar de “nada” deles",
-     "tituloMarcado": [
-      [
-       "Trump",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“provavelmente”",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fechará",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comercial",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "México",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Canadá,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "afirma",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "precisar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“nada”",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deles",
-       true
-      ]
-     ],
-     "trecho": "Presidente dos EUA reagiu ao grupo trilateral anunciado por México, Brasil e Canadá para tratar de comércio e segurança e disse que o acordo, se vier, será \"justo\"",
-     "link": "https://www.gazetadopovo.com.br/mundo/trump-diz-que-provavelmente-fechara-acordo-comercial-com-mexico-e-canada-mas-afirma-nao-precisar-de-nada-deles/",
-     "publicadoEm": "2026-12-15T23:00:42.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -10852,348 +9621,6 @@
      "trecho": "Ministério da Fazenda descarta federalização do banco pelo BRB pela Caixa Econômica Federal após dados assustarem técnicos; apuração de Larissa Rodrigues para o Bastidores CNN",
      "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-estima-que-rombo-no-brb-chega-a-quase-r-30-bilhoes/",
      "publicadoEm": "2026-12-15T21:44:43.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/economia/noticia/2026/12/15/banco-central-aponta-crescimento-nas-estimativas-de-inflacao-e-volta-a-pregar-firmeza-para-conter-as-pressoes.ghtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-15T11:08:32.000Z",
-   "ultimo": "2026-12-15T20:52:14.000Z",
-   "comuns": [
-    "inflação",
-    "juros"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "BC aponta crescimento nas estimativas de inflação e percepção de desaceleração mais rápida da atividade",
-     "tituloMarcado": [
-      [
-       "BC",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aponta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "crescimento",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estimativas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "inflação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "percepção",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desaceleração",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rápida",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atividade",
-       true
-      ]
-     ],
-     "trecho": "O Banco Central informou nesta terça-feira (15) que as expectativas de inflação elevaram-se e permaneceram acima da meta de inflação nos horizontes mais longos (próximos anos) e voltou a pregar perseverança, firmeza e…",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/15/banco-central-aponta-crescimento-nas-estimativas-de-inflacao-e-volta-a-pregar-firmeza-para-conter-as-pressoes.ghtml",
-     "publicadoEm": "2026-12-15T11:08:32.000Z",
-     "tipo": "noticia",
-     "numero": {
-      "ok": null,
-      "descricao": "PIB do 2º trimestre de 2027",
-      "nota": "O dado oficial correspondente (PIB do 2º trimestre de 2027) ainda não está na base do site."
-     }
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Banco Central sinaliza juros altos por mais tempo diante da inflação elevada",
-     "tituloMarcado": [
-      [
-       "Banco",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Central",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sinaliza",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "juros",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "altos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tempo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diante",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "inflação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "elevada",
-       true
-      ]
-     ],
-     "trecho": "Ata do Copom aponta expectativas de inflação acima da meta, desaceleração da economia e preocupação com gastos públicos.",
-     "link": "https://www.gazetadopovo.com.br/economia/banco-central-sinaliza-juros-altos-mais-tempo-diante-inflacao-elevada/",
-     "publicadoEm": "2026-12-15T14:17:03.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Juros futuros recuam com ata do Copom e queda dos Treasuries",
-     "tituloMarcado": [
-      [
-       "Juros",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "futuros",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recuam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ata",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Copom",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "queda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Treasuries",
-       true
-      ]
-     ],
-     "trecho": "Taxas de longo prazo acompanham movimento externo, enquanto ata do Banco Central aponta desaceleração da atividade econômica e preocupação com expectativas de inflação",
-     "link": "https://www.cnnbrasil.com.br/economia/money/mercado/juros-futuros-recuam-com-ata-do-copom-e-queda-dos-treasuries/",
-     "publicadoEm": "2026-12-15T20:52:14.000Z",
      "tipo": "noticia",
      "numero": null
     }
