@@ -1,23 +1,123 @@
 {
- "geradoEm": "2026-12-16T09:39:58.025Z",
+ "geradoEm": "2026-12-16T19:23:10.583Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-16T09:39:58.025Z",
+   "ultimoSucesso": "2026-12-16T19:23:10.583Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-16T09:39:58.025Z",
+   "ultimoSucesso": "2026-12-16T19:23:10.583Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21361",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC divulga Fluxo cambial mensal e IBCR de outubro",
+   "resumo": "",
+   "publicadoEm": "2026-12-16T17:32:19Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21361/nota",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21362",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC comunica ocorrência em entidade pública",
+   "resumo": "",
+   "publicadoEm": "2026-12-16T14:02:46Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21362/nota",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49069",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE publica nova versão da Base Cartográfica Contínua do Estado do Rio de Janeiro ",
+   "resumo": "Visão aproximada da BC25_RJ para a região compreendida entre os municípios do Rio de Janeiro e Niterói   O Instituto Brasileiro de Geografia e Estatística (IBGE) publica nesta quarta-feira (16) a versão 2026 da Base Cartográfica Vetorial Contínua do...",
+   "publicadoEm": "2026-12-16T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49069-ibge-publica-nova-versao-da-base-cartografica-continua-do-estado-do-rio-de-janeiro.html",
+   "editorias": "geociencias",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49089",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE passa a divulgar dados de calçadas, iluminação e arborização por trecho de rua",
+   "resumo": "Recorte da área urbana de município com as faces de quadra em azul com rampa para cadeirante - CD2022 - Foto: Divulgação IBGE Calçadas, iluminação pública, arborização, pavimentação e outros seis itens da infraestrutura urbana do entorno dos domicílios...",
+   "publicadoEm": "2026-12-16T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49089-ibge-passa-a-divulgar-dados-de-calcadas-iluminacao-e-arborizacao-por-trecho-de-rua.html",
+   "editorias": "censo2020",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49093",
+   "tipo": "Notícia institucional",
+   "titulo": "Mulheres gastaram 12 horas semanais a mais que os homens com trabalho doméstico e de cuidado em 2025",
+   "resumo": "Mulheres pretas apresentaram a maior taxa de realização de trabalho doméstico não remunerado - Foto: Gabriel Frank/Pexels Em 2025, cerca de oito em cada dez pessoas de 14 anos ou mais de idade (80,5%) realizaram trabalho doméstico ou de cuidado não...",
+   "publicadoEm": "2026-12-16T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49093-mulheres-gastaram-12-horas-semanais-a-mais-que-os-homens-com-trabalho-domestico-e-de-cuidado-em-2025.html",
+   "editorias": "sociais",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49092",
+   "tipo": "Notícia institucional",
+   "titulo": "Portal do IBGE e do MPO reúne dados de 2,6 mil municípios das Rotas de Integração Sul-Americana",
+   "resumo": "Tela inicial do portal Rotas de Integração Sul-Americana, que reúne dados do IBGE sobre os municípios das cinco rotas - Foto: Imagem: Reprodução/IBGE O IBGE e o Ministério do Planejamento e Orçamento (MPO) lançam nesta quarta-feira (16) o portal Rotas de...",
+   "publicadoEm": "2026-12-16T03:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49092-portal-do-ibge-e-do-mpo-reune-dados-de-2-6-mil-municipios-das-rotas-de-integracao-sul-americana.html",
+   "editorias": "geociencias",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
@@ -107,7 +207,7 @@
    "fonteNome": "Agência de Notícias do IBGE",
    "id": "ibge-49050",
    "tipo": "Notícia institucional",
-   "titulo": "Após conferência em Natal, IBGE fecha agenda anual com eventos no Rio e em Vitória",
+   "titulo": "Após conferência em Natal, IBGE fecha agenda anual com eventos no Rio, Brasília e em Vitória",
    "resumo": "Após a CONFEST/CONFEGE, realizada no Rio Grande do Norte (8 a 10/12), com recordes de mesas, grupos de trabalho, oficinas, palestrantes e participantes, a última semana de eventos do ano do IBGE terá atividades em duas cidades: Rio de Janeiro e Vitória....",
    "publicadoEm": "2026-12-14T11:35:26-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49050-apos-conferencia-em-natal-ibge-fecha-agenda-anual-com-eventos-no-rio-brasilia-sao-paulo-e-vitoria.html",
@@ -187,6 +287,31 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49020",
+   "tipo": "Notícia institucional",
+   "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
+   "resumo": "Tomate (43,36%) registra maior impacto individual no IPCA de novembro (0,16 p.p.) e acumula alta de 172,04% em 2026 - Foto: Winfredor/Wikimedia commons O Índice de Preços ao Consumido Amplo (IPCA) acelerou de 0,14% em outubro para 0,36% em novembro, um...",
+   "publicadoEm": "2026-12-11T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": {
+     "ok": true,
+     "descricao": "IPCA de nov/2026",
+     "serie": "ipcaMes",
+     "periodo": "2026-11",
+     "valorNoticia": 0.36,
+     "valorSerie": 0.36,
+     "nota": "0,36% confere com a série oficial (IPCA de nov/2026)."
+    }
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
    "id": "ibge-49019",
    "tipo": "Divulgação de dado oficial",
    "titulo": "IPCA fica em 0,36% em novembro",
@@ -224,31 +349,6 @@
     "fonteOficial": true,
     "semConteudoPolitico": true,
     "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-49020",
-   "tipo": "Notícia institucional",
-   "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
-   "resumo": "Tomate (43,36%) registra maior impacto individual no IPCA de novembro (0,16 p.p.) e acumula alta de 172,04% em 2026 - Foto: Winfredor/Wikimedia commons O Índice de Preços ao Consumido Amplo (IPCA) acelerou de 0,14% em outubro para 0,36% em novembro, um...",
-   "publicadoEm": "2026-12-11T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": {
-     "ok": true,
-     "descricao": "IPCA de nov/2026",
-     "serie": "ipcaMes",
-     "periodo": "2026-11",
-     "valorNoticia": 0.36,
-     "valorSerie": 0.36,
-     "nota": "0,36% confere com a série oficial (IPCA de nov/2026)."
-    }
    }
   },
   {
@@ -443,14 +543,14 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48973",
+   "id": "ibge-48949",
    "tipo": "Notícia institucional",
-   "titulo": "IBGE lança Base Cartográfica Contínua do Rio Grande do Norte na escala 1:100.000",
-   "resumo": "O IBGE lança hoje a Base Cartográfica Vetorial Contínua do Estado do Rio Grande do Norte (BC100_RN), na escala 1:100.000. O produto integra o Projeto BC100, iniciativa que tem como objetivo produzir bases cartográficas contínuas nessa escala para as 27...",
+   "titulo": "Número de nascimentos aumenta em 2025 após seis anos de queda",
+   "resumo": "O número de registros em cartórios aumentou 3,0%, o equivalente a 70.793 nascimentos em 2025, na comparação com o ano anterior - Foto: Pxhere O País registrou 2.447.694 nascimentos ocorridos em 2025, interrompendo uma sequência de seis anos de queda. Em...",
    "publicadoEm": "2026-12-09T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48973-ibge-lanca-base-cartografica-continua-do-rio-grande-do-norte-na-escala-1-100-000.html",
-   "editorias": "geociencias",
-   "categoria": "institucional",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48949-numero-de-nascimentos-aumenta-em-2025-apos-seis-anos-de-queda.html",
+   "editorias": "sociais",
+   "categoria": "dados",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,
@@ -460,14 +560,14 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48949",
+   "id": "ibge-48973",
    "tipo": "Notícia institucional",
-   "titulo": "Número de nascimentos aumenta em 2025 após seis anos de queda",
-   "resumo": "O número de registros em cartórios aumentou 3,0%, o equivalente a 70.793 nascimentos em 2025, na comparação com o ano anterior - Foto: Pxhere O País registrou 2.447.694 nascimentos ocorridos em 2025, interrompendo uma sequência de seis anos de queda. Em...",
+   "titulo": "IBGE lança Base Cartográfica Contínua do Rio Grande do Norte na escala 1:100.000",
+   "resumo": "O IBGE lança hoje a Base Cartográfica Vetorial Contínua do Estado do Rio Grande do Norte (BC100_RN), na escala 1:100.000. O produto integra o Projeto BC100, iniciativa que tem como objetivo produzir bases cartográficas contínuas nessa escala para as 27...",
    "publicadoEm": "2026-12-09T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48949-numero-de-nascimentos-aumenta-em-2025-apos-seis-anos-de-queda.html",
-   "editorias": "sociais",
-   "categoria": "dados",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48973-ibge-lanca-base-cartografica-continua-do-rio-grande-do-norte-na-escala-1-100-000.html",
+   "editorias": "geociencias",
+   "categoria": "institucional",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,
@@ -528,12 +628,12 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48933",
-   "tipo": "Notícia institucional",
-   "titulo": "Comércio varia 0,1% em outubro e marca três meses de estabilidade",
-   "resumo": "Apenas a atividade de hipermercados e supermercados apresentou alta na passagem de setembro para outubro - Foto: Acervo IBGE O volume de vendas do comércio varejista brasileiro registrou variação de 0,1% em outubro na comparação com setembro de 2026, na...",
+   "id": "ibge-48932",
+   "tipo": "Divulgação de dado oficial",
+   "titulo": "Em outubro, comércio varejista registra variação de 0,1%",
+   "resumo": "É o terceiro mês consecutivo de variações positivas próximas de zero (+0,2% em agosto e +0,1% em setembro). No trimestre encerrado em outubro, o comércio variou 0,1%, após o recuo de 0,2% no trimestre encerrado em setembro de 2026. Período Varejo Varejo...",
    "publicadoEm": "2026-12-08T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48932-em-outubro-comercio-varejista-registra-variacao-de-0-1.html",
    "editorias": "economicas",
    "categoria": "dados",
    "verificacoes": {
@@ -545,12 +645,12 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48932",
-   "tipo": "Divulgação de dado oficial",
-   "titulo": "Em outubro, comércio varejista registra variação de 0,1%",
-   "resumo": "É o terceiro mês consecutivo de variações positivas próximas de zero (+0,2% em agosto e +0,1% em setembro). No trimestre encerrado em outubro, o comércio variou 0,1%, após o recuo de 0,2% no trimestre encerrado em setembro de 2026. Período Varejo Varejo...",
+   "id": "ibge-48933",
+   "tipo": "Notícia institucional",
+   "titulo": "Comércio varia 0,1% em outubro e marca três meses de estabilidade",
+   "resumo": "Apenas a atividade de hipermercados e supermercados apresentou alta na passagem de setembro para outubro - Foto: Acervo IBGE O volume de vendas do comércio varejista brasileiro registrou variação de 0,1% em outubro na comparação com setembro de 2026, na...",
    "publicadoEm": "2026-12-08T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48932-em-outubro-comercio-varejista-registra-variacao-de-0-1.html",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48933-comercio-varia-0-1-em-outubro-e-marca-tres-meses-de-estabilidade.html",
    "editorias": "economicas",
    "categoria": "dados",
    "verificacoes": {
@@ -629,40 +729,6 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48890",
-   "tipo": "Notícia institucional",
-   "titulo": " Censo Demográfico aponta que 72,76% das lideranças indígenas têm entre 30 e 59 anos de idade",
-   "resumo": "Divulgação traz dados inéditos sobre lideranças e localidades indígenas do país. - Foto: Marcelo Camargo/ Agência Brasil O IBGE divulgou, nesta segunda-feira (07), dados do Censo Demográfico 2022: Localidades indígenas: Principais características...",
-   "publicadoEm": "2026-12-07T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48890-censo2022indigena.html",
-   "editorias": "censo2020",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48904",
-   "tipo": "Notícia institucional",
-   "titulo": "IBGE disponibiliza Agenda semanal com programações para os dias 7 a 11 de dezembro",
-   "resumo": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (7) a Agenda IBGE para a semana de 7 a 11 de dezembro de 2026. A publicação reúne os principais compromissos da...",
-   "publicadoEm": "2026-12-07T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48904-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-7-a-11-de-dezembro.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
    "id": "ibge-48935",
    "tipo": "Notícia institucional",
    "titulo": "Espaço Censos da CONFEST/CONFEGE 2026 discutirá os desafios e as inovações dos censos da próxima década",
@@ -719,72 +785,6 @@
    "resumo": "",
    "publicadoEm": "2026-12-04T11:17:38Z",
    "link": "https://www.bcb.gov.br/detalhenoticia/21344/nota",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48859",
-   "tipo": "Notícia institucional",
-   "titulo": "Quase 4 em cada 10 trabalhadores com ensino superior exercem ocupações que não exigem essa formação",
-   "resumo": "A sobreeducação ocorre quando uma pessoa possui ensino superior completo, mas trabalha em ocupações para as quais esse nível de escolaridade não costuma ser requerido - Foto: Pexels A expansão da escolaridade da população brasileira nas últimas décadas...",
-   "publicadoEm": "2026-12-04T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48859-quase-4-em-cada-10-trabalhadores-com-ensino-superior-exercem-ocupacoes-que-nao-exigem-essa-formacao.html",
-   "editorias": "sociais",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48865",
-   "tipo": "Notícia institucional",
-   "titulo": "Brasil tira 3,4 milhões de pessoas da pobreza em 2025; taxa cai para 24,8%",
-   "resumo": "Na hipótese de não existirem benefícios de programas sociais, a taxa de extrema pobreza teria sido de 11% e de pobreza seria de 30,1% em 2025. - Foto: Pexels De acordo com a atualização das linhas de pobreza e extrema pobreza definidas pelo Banco...",
-   "publicadoEm": "2026-12-04T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48865-brasil-tira-3-4-milhoes-de-pessoas-da-pobreza-em-2025-taxa-cai-para-24-8.html",
-   "editorias": "sociais",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21342",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC aprova aperfeiçoamentos nas regras do Sistema de Pagamentos Brasileiro",
-   "resumo": "",
-   "publicadoEm": "2026-12-03T21:04:32Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21342/nota",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21341",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC publica Pesquisa de Estabilidade Financeira (PEF)",
-   "resumo": "",
-   "publicadoEm": "2026-12-03T18:56:28Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21341/nota",
    "categoria": "institucional",
    "verificacoes": {
     "fonteOficial": true,
