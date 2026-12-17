@@ -1,7 +1,7 @@
 {
- "inicio": "2026-12-16T21:31:33.034Z",
- "fim": "2026-12-16T21:40:04.253Z",
- "segundos": 511,
+ "inicio": "2026-12-17T01:58:53.104Z",
+ "fim": "2026-12-17T02:05:10.220Z",
+ "segundos": 377,
  "partes": [
   "series",
   "orcamento",
@@ -12,203 +12,175 @@
   "tributos",
   "seguranca"
  ],
- "chamadas": 271,
- "falhas": 20,
- "repeticoes": 5,
+ "chamadas": 256,
+ "falhas": 0,
+ "repeticoes": 1,
  "status": {
-  "sem-conferencia": 2,
-  "confere": 1,
-  "falha": 6,
-  "fonte-unica": 3
+  "confere": 6,
+  "fonte-unica": 6
  },
- "avisos": [
-  {
-   "parte": "series",
-   "mensagem": "ipca12m: segunda fonte indisponível (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html )"
-  },
-  {
-   "parte": "series",
-   "mensagem": "selic: coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ). Mantido o último dado válido."
-  },
-  {
-   "parte": "series",
-   "mensagem": "dolar: coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ). Mantido o último dado válido."
-  },
-  {
-   "parte": "series",
-   "mensagem": "desemprego: segunda fonte indisponível (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html )"
-  },
-  {
-   "parte": "series",
-   "mensagem": "dbgg: coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ). Mantido o último dado válido."
-  },
-  {
-   "parte": "series",
-   "mensagem": "dbggReais: coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ). Mantido o último dado válido."
-  },
-  {
-   "parte": "series",
-   "mensagem": "dlsp: coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ). Mantido o último dado válido."
-  },
-  {
-   "parte": "series",
-   "mensagem": "primario: coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ). Mantido o último dado válido."
-  },
-  {
-   "parte": "series",
-   "mensagem": "pib12m (auxiliar): coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html )."
-  }
- ],
+ "avisos": [],
  "fontes": [
   {
    "host": "apisidra.ibge.gov.br",
    "chamadas": 8,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 21782
+   "ms": 6504
   },
   {
    "host": "api.bcb.gov.br",
-   "chamadas": 45,
-   "falhas": 34,
+   "chamadas": 33,
+   "falhas": 0,
    "repeticoes": 0,
-   "ms": 16323
+   "ms": 19805
   },
   {
    "host": "olinda.bcb.gov.br",
-   "chamadas": 14,
+   "chamadas": 11,
    "falhas": 0,
-   "repeticoes": 4,
-   "ms": 5828
+   "repeticoes": 0,
+   "ms": 8191
   },
   {
    "host": "apidatalake.tesouro.gov.br",
    "chamadas": 33,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 32161
+   "ms": 48883
   },
   {
    "host": "dadosabertos.camara.leg.br",
    "chamadas": 149,
    "falhas": 0,
    "repeticoes": 1,
-   "ms": 92035
+   "ms": 130542
   },
   {
    "host": "servicodados.ibge.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 273
+   "ms": 1432
   },
   {
    "host": "www.bcb.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 896
+   "ms": 1422
   },
   {
    "host": "g1.globo.com",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1913
+   "ms": 2055
   },
   {
    "host": "feeds.folha.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1293
+   "ms": 1256
   },
   {
    "host": "www.estadao.com.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 318
+   "ms": 448
   },
   {
    "host": "www.cnnbrasil.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 273
+   "ms": 874
   },
   {
    "host": "feeds.bbci.co.uk",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 298
+   "ms": 402
   },
   {
    "host": "feeds.elpais.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 63
+   "ms": 142
   },
   {
    "host": "agenciabrasil.ebc.com.br",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 469
+   "ms": 863
   },
   {
    "host": "www.poder360.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 147
+   "ms": 214
   },
   {
    "host": "rss.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 547
+   "ms": 365
   },
   {
    "host": "www.gazetadopovo.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 212
+   "ms": 293
   },
   {
    "host": "www.cartacapital.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 155
+   "ms": 282
   },
   {
    "host": "veja.abril.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 178
+   "ms": 2688
   },
   {
    "host": "www.metropoles.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 197
+   "ms": 306
   },
   {
    "host": "www.gov.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 52859
+   "ms": 78835
   }
  ],
  "historico": [
+  {
+   "inicio": "2026-12-17T01:58:53.104Z",
+   "segundos": 377,
+   "chamadas": 256,
+   "falhas": 0,
+   "status": {
+    "confere": 6,
+    "fonte-unica": 6
+   },
+   "avisos": 0
+  },
   {
    "inicio": "2026-12-16T21:31:33.034Z",
    "segundos": 511,
@@ -861,17 +833,6 @@
   {
    "inicio": "2026-11-26T22:08:07.627Z",
    "segundos": 445,
-   "chamadas": 264,
-   "falhas": 3,
-   "status": {
-    "confere": 6,
-    "fonte-unica": 6
-   },
-   "avisos": 3
-  },
-  {
-   "inicio": "2026-11-26T18:55:18.403Z",
-   "segundos": 473,
    "chamadas": 264,
    "falhas": 3,
    "status": {
