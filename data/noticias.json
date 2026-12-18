@@ -1,23 +1,39 @@
 {
- "geradoEm": "2026-12-17T18:13:10.847Z",
+ "geradoEm": "2026-12-18T01:05:14.091Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-17T18:13:10.847Z",
+   "ultimoSucesso": "2026-12-18T01:05:14.091Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-17T18:13:10.847Z",
+   "ultimoSucesso": "2026-12-18T01:05:14.091Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21366",
+   "tipo": "Nota à imprensa",
+   "titulo": "CMN aprova aperfeiçoamentos nas regras de autorização para instituições do Sistema Financeiro Nacional",
+   "resumo": "",
+   "publicadoEm": "2026-12-17T21:19:24Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21366/nota",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
@@ -93,6 +109,23 @@
    "resumo": "Entre as novidades, estão os gráficos interativos com o número diário de observações GNSS - Foto: Arte sobre FreePik O Instituto Brasileiro de Geografia e Estatística (IBGE) disponibiliza, nesta quinta-feira (17), novas funcionalidades na página da Rede...",
    "publicadoEm": "2026-12-17T10:00:00-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49110-ibge-lanca-novas-funcionalidades-na-pagina-da-rede-brasileira-de-monitoramento-continuo.html",
+   "editorias": "geociencias",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49115",
+   "tipo": "Notícia institucional",
+   "titulo": "Lei da Mata Atlântica ganha mapa com detalhamento 20 vezes maior",
+   "resumo": "Mangue na Barra do Rio, em Extremoz/RN, ecossistema associado abrangido pela Lei da Mata Atlântica - Foto: Liane Barreto Alves Pinheiro/IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulga hoje (17), em parceria com o Ministério do Meio...",
+   "publicadoEm": "2026-12-17T04:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49115-lei-da-mata-atlantica-ganha-mapa-com-detalhamento-20-vezes-maior.html",
    "editorias": "geociencias",
    "categoria": "institucional",
    "verificacoes": {
@@ -752,39 +785,6 @@
    "publicadoEm": "2026-12-08T02:00:00-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48951-ibge-lanca-nova-edicao-do-atlas-nacional-milton-santos-e-amplia-acesso-ao-conhecimento-sobre-o-territorio-brasileiro.html",
    "editorias": "geociencias",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48956",
-   "tipo": "Notícia institucional",
-   "titulo": "Com Centro de Convenções lotado, IBGE inicia Confest/Confege 2026 em Natal, no Rio Grande do Norte",
-   "resumo": "Autoridades e técnicos abriram a convenção, que contou também com apresentações artísticas. Foto: Hiago Martins O IBGE iniciou nesta terça-feira (8) a Conferência Nacional dos Agentes Produtores e Usuários de Dados (Confest/Confege) 2026 com solenidade...",
-   "publicadoEm": "2026-12-08T01:32:10-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48956-ibge-inicia-confest-confege-2026-em-natal-no-rio-grande-do-norte.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21345",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC anuncia leilões de swap cambial tradicional para fins de rolagem dos contratos vincendos em 1º de fevereiro de 2027",
-   "resumo": "",
-   "publicadoEm": "2026-12-07T21:30:10Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21345/nota",
    "categoria": "institucional",
    "verificacoes": {
     "fonteOficial": true,
