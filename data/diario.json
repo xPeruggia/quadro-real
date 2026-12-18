@@ -1,6 +1,13 @@
 {
- "atualizadoEm": "2026-12-18T01:05:14.091Z",
+ "atualizadoEm": "2026-12-18T15:40:51.829Z",
  "entradas": [
+  {
+   "em": "2026-12-18",
+   "tipo": "novo",
+   "serie": "sinesp",
+   "periodo": "2026-11",
+   "valor": null
+  },
   {
    "em": "2026-12-17",
    "tipo": "revisao",

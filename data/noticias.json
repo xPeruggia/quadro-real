@@ -1,23 +1,107 @@
 {
- "geradoEm": "2026-12-18T01:05:14.091Z",
+ "geradoEm": "2026-12-18T15:40:51.829Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-18T01:05:14.091Z",
+   "ultimoSucesso": "2026-12-18T15:40:51.829Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-18T01:05:14.091Z",
+   "ultimoSucesso": "2026-12-18T15:40:51.829Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21367",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC divulga Estatísticas do Setor Externo à imprensa",
+   "resumo": "",
+   "publicadoEm": "2026-12-18T11:33:05Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21367/nota",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49140",
+   "tipo": "Notícia institucional",
+   "titulo": "Entre homens, há percepção mais favorável de saúde física e mental",
+   "resumo": "A PNDS entrevistou mulheres de 15 a 49 anos e homens de 15 a 59 anos sobre atenção e avaliação de saúde. - Foto: Fernando Frazão/Agência Brasil Homens de 15 a 59 anos apresentaram percentuais mais elevados de avaliação positiva da saúde física e mental...",
+   "publicadoEm": "2026-12-18T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49140-entre-homens-ha-percepcao-mais-favoravel-de-saude-fisica-e-mental.html",
+   "editorias": "sociais",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49141",
+   "tipo": "Notícia institucional",
+   "titulo": "Mais da metade das mulheres de 15 a 49 anos e de homens de 15 a 59 anos viviam em união conjugal no país",
+   "resumo": "Em 2023, 53,7% das mulheres de 15 a 49 anos viviam em união conjugal no país; entre os homens de 15 a 59 anos percentual foi de 56,2%. - Foto: Willian Santos/Pexels Nesta sexta-feira (18), o IBGE apresentou os primeiros resultados da Pesquisa Nacional de...",
+   "publicadoEm": "2026-12-18T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49141-em-2023-53-7-das-mulheres-e-56-2-dos-homens-de-15-a-49-anos-viviam-em-uniao-conjugal-no-pais.html",
+   "editorias": "sociais",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49129",
+   "tipo": "Notícia institucional",
+   "titulo": "Jovens e pessoas sem religião ganham espaço, aponta Pesquisa Nacional de Demografia e Saúde",
+   "resumo": "Embora o catolicismo permaneça como o maior grupo religioso, já representa menos da metade da população de homens e mulheres nas faixas etárias específicas da PNDS - Foto: Pexels A religião continua sendo um dos principais elementos da vida social dos...",
+   "publicadoEm": "2026-12-18T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49129-jovens-e-pessoas-sem-religiao-ganham-espaco-aponta-pesquisa-nacional-de-demografia-e-saude.html",
+   "editorias": "sociais",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49127",
+   "tipo": "Notícia institucional",
+   "titulo": "Pelo menos quatro milhões de mulheres sofreram a primeira violência sexual até os 9 anos de idade",
+   "resumo": "Pelo menos 6,7 milhões de mulheres de 15 a 49 anos sofreram a primeira violência sexual antes de completarem 14 anos de idade - Foto: Pexels No Brasil, pelo menos 6,7 milhões de mulheres de 15 a 49 anos sofreram a primeira violência sexual antes de...",
+   "publicadoEm": "2026-12-18T10:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49127-pelo-menos-quatro-milhoes-de-mulheres-sofreram-a-primeira-violencia-sexual-ate-os-9-anos-de-idade.html",
+   "editorias": "sociais",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
@@ -699,91 +783,6 @@
    "resumo": "O IBGE lança hoje a Base Cartográfica Vetorial Contínua do Estado do Rio Grande do Norte (BC100_RN), na escala 1:100.000. O produto integra o Projeto BC100, iniciativa que tem como objetivo produzir bases cartográficas contínuas nessa escala para as 27...",
    "publicadoEm": "2026-12-09T10:00:00-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48973-ibge-lanca-base-cartografica-continua-do-rio-grande-do-norte-na-escala-1-100-000.html",
-   "editorias": "geociencias",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48968",
-   "tipo": "Divulgação de dado oficial",
-   "titulo": "Em outubro, indústria recua em 9 dos 15 locais pesquisados",
-   "resumo": "Com a queda de 0,2% na produção industrial em outubro de 2026, na série com ajuste sazonal, 9 dos 15 locais pesquisados pelo IBGE acompanharam esse movimento negativo. Ceará (-6,8%), Pernambuco (-6,5%) e Rio Grande do Sul (-4,4%) apresentaram os recuos...",
-   "publicadoEm": "2026-12-09T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48968-em-outubro-industria-recua-em-9-dos-15-locais-pesquisados.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48969",
-   "tipo": "Notícia institucional",
-   "titulo": "Produção industrial recua em 9 dos 15 locais pesquisados em outubro",
-   "resumo": "O Ceará teve a queda mais intensa da produção industrial em outubro, frente a setembro - Foto: Foto: Helene Santos/Governo do Ceará A produção industrial apresentou taxas negativas em 9 dos 15 locais pesquisados pelo IBGE em outubro, na comparação com...",
-   "publicadoEm": "2026-12-09T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48969-producao-industrial-recua-em-9-dos-15-locais-pesquisados-em-outubro.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48996",
-   "tipo": "Notícia institucional",
-   "titulo": "IBGE abre consulta pública para discutir conteúdo dos questionários do 14º Censo Demográfico Domiciliar",
-   "resumo": "Página oficial da consulta. - Foto: Divulgação O Instituto Brasileiro de Geografia e Estatística (IBGE) lança, nesta quarta-feira (9), uma consulta pública temática para reunir contribuições da sociedade sobre o conteúdo do 14º Censo Demográfico...",
-   "publicadoEm": "2026-12-09T05:21:33-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48996-ibge-abre-consulta-publica-para-discutir-conteudo-dos-questionarios-do-14-censo-demografico-domiciliar.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48967",
-   "tipo": "Notícia institucional",
-   "titulo": "CONFEST/CONFEGE 2026 conta com palestras silenciosas na abertura da conferência em Natal (RN)",
-   "resumo": "A CONFEST/CONFEGE 2026 começou nesta terça-feira (8), em Natal (RN), trazendo para o público um modelo já adotado em grandes eventos internacionais: as palestras silenciosas. Com o uso de fones de ouvido conectados a diferentes canais de áudio,...",
-   "publicadoEm": "2026-12-08T04:29:50-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48967-confest-confege-2026-conta-com-palestras-silenciosas-na-abertura-da-conferencia-em-natal-rn-saiba-como-participar.html",
-   "editorias": "ibge",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48951",
-   "tipo": "Notícia institucional",
-   "titulo": "IBGE lança nova edição do Atlas Nacional Milton Santos na Confest/Confege 2026",
-   "resumo": "A publicação reúne mapas acompanhados de análises geográficas. - Foto: Divulgação O Instituto Brasileiro de Geografia e Estatística (IBGE) lança hoje, 8 de dezembro, o Atlas Nacional do Brasil Milton Santos 2026, nova edição de uma das mais importantes...",
-   "publicadoEm": "2026-12-08T02:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48951-ibge-lanca-nova-edicao-do-atlas-nacional-milton-santos-e-amplia-acesso-ao-conhecimento-sobre-o-territorio-brasileiro.html",
    "editorias": "geociencias",
    "categoria": "institucional",
    "verificacoes": {
