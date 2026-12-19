@@ -1,7 +1,7 @@
 {
- "inicio": "2026-12-18T17:58:47.120Z",
- "fim": "2026-12-18T18:05:13.165Z",
- "segundos": 386,
+ "inicio": "2026-12-19T00:58:08.019Z",
+ "fim": "2026-12-19T01:08:08.557Z",
+ "segundos": 601,
  "partes": [
   "series",
   "orcamento",
@@ -13,163 +13,253 @@
   "seguranca"
  ],
  "chamadas": 258,
- "falhas": 0,
- "repeticoes": 3,
+ "falhas": 29,
+ "repeticoes": 1,
  "status": {
-  "confere": 6,
-  "fonte-unica": 6
+  "sem-conferencia": 3,
+  "falha": 6,
+  "fonte-unica": 3
  },
- "avisos": [],
+ "avisos": [
+  {
+   "parte": "series",
+   "mensagem": "ipca12m: segunda fonte indisponível (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html )"
+  },
+  {
+   "parte": "series",
+   "mensagem": "ipcaMes: segunda fonte indisponível (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html )"
+  },
+  {
+   "parte": "series",
+   "mensagem": "selic: coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ). Mantido o último dado válido."
+  },
+  {
+   "parte": "series",
+   "mensagem": "dolar: coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ). Mantido o último dado válido."
+  },
+  {
+   "parte": "series",
+   "mensagem": "desemprego: segunda fonte indisponível (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html )"
+  },
+  {
+   "parte": "series",
+   "mensagem": "dbgg: coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ). Mantido o último dado válido."
+  },
+  {
+   "parte": "series",
+   "mensagem": "dbggReais: coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ). Mantido o último dado válido."
+  },
+  {
+   "parte": "series",
+   "mensagem": "dlsp: coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ). Mantido o último dado válido."
+  },
+  {
+   "parte": "series",
+   "mensagem": "primario: coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ). Mantido o último dado válido."
+  },
+  {
+   "parte": "series",
+   "mensagem": "pib12m (auxiliar): coleta falhou (resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html )."
+  },
+  {
+   "parte": "focus",
+   "mensagem": "Focus indisponível (resposta não é JSON: <html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 79031)."
+  },
+  {
+   "parte": "noticias",
+   "mensagem": "IBGE: HTTP 522. Mantidas as notícias anteriores dessa fonte."
+  },
+  {
+   "parte": "noticias",
+   "mensagem": "BCB: resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html . Mantidas as notícias anteriores dessa fonte."
+  },
+  {
+   "parte": "cambio",
+   "mensagem": "PTAX USD: resposta não é JSON: <html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 79031. Mantida a série anterior."
+  },
+  {
+   "parte": "cambio",
+   "mensagem": "PTAX EUR: resposta não é JSON: <html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 79031. Mantida a série anterior."
+  },
+  {
+   "parte": "cambio",
+   "mensagem": "PTAX GBP: resposta não é JSON: <html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 79031. Mantida a série anterior."
+  },
+  {
+   "parte": "cambio",
+   "mensagem": "PTAX JPY: resposta não é JSON: <html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 79031. Mantida a série anterior."
+  },
+  {
+   "parte": "cambio",
+   "mensagem": "PTAX CHF: resposta não é JSON: <html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 79031. Mantida a série anterior."
+  },
+  {
+   "parte": "cambio",
+   "mensagem": "PTAX CAD: resposta não é JSON: <html><head><title>Request Rejected</title></head><body>The requested URL was rejected. Please consult with your administrator.<br><br>Your support ID is: 79031. Mantida a série anterior."
+  }
+ ],
  "fontes": [
   {
    "host": "apisidra.ibge.gov.br",
    "chamadas": 8,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 4509
+   "ms": 7207
   },
   {
    "host": "api.bcb.gov.br",
-   "chamadas": 34,
-   "falhas": 0,
-   "repeticoes": 1,
-   "ms": 74699
+   "chamadas": 26,
+   "falhas": 26,
+   "repeticoes": 0,
+   "ms": 11940
   },
   {
    "host": "olinda.bcb.gov.br",
-   "chamadas": 11,
-   "falhas": 0,
+   "chamadas": 15,
+   "falhas": 15,
    "repeticoes": 0,
-   "ms": 5872
+   "ms": 9121
   },
   {
    "host": "apidatalake.tesouro.gov.br",
    "chamadas": 33,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 39358
+   "ms": 15498
   },
   {
    "host": "dadosabertos.camara.leg.br",
-   "chamadas": 150,
+   "chamadas": 149,
    "falhas": 0,
-   "repeticoes": 2,
-   "ms": 102299
+   "repeticoes": 1,
+   "ms": 101933
   },
   {
    "host": "servicodados.ibge.gov.br",
-   "chamadas": 1,
-   "falhas": 0,
+   "chamadas": 2,
+   "falhas": 2,
    "repeticoes": 0,
-   "ms": 280
+   "ms": 39209
   },
   {
    "host": "www.bcb.gov.br",
-   "chamadas": 1,
-   "falhas": 0,
+   "chamadas": 5,
+   "falhas": 5,
    "repeticoes": 0,
-   "ms": 1132
+   "ms": 1460
   },
   {
    "host": "g1.globo.com",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 2475
+   "ms": 6215
   },
   {
    "host": "feeds.folha.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1404
+   "ms": 1399
   },
   {
    "host": "www.estadao.com.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 150
+   "ms": 640
   },
   {
    "host": "www.cnnbrasil.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 616
+   "ms": 232
   },
   {
    "host": "feeds.bbci.co.uk",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 234
+   "ms": 354
   },
   {
    "host": "feeds.elpais.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1047
+   "ms": 111
   },
   {
    "host": "agenciabrasil.ebc.com.br",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1948
+   "ms": 1046
   },
   {
    "host": "www.poder360.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 238
+   "ms": 73
   },
   {
    "host": "rss.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 264
+   "ms": 255
   },
   {
    "host": "www.gazetadopovo.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 209
+   "ms": 100
   },
   {
    "host": "www.cartacapital.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 278
+   "ms": 126
   },
   {
    "host": "veja.abril.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 974
+   "ms": 2159
   },
   {
    "host": "www.metropoles.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 562
+   "ms": 319
   },
   {
    "host": "www.gov.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 78846
+   "ms": 91450
   }
  ],
  "historico": [
+  {
+   "inicio": "2026-12-19T00:58:08.019Z",
+   "segundos": 601,
+   "chamadas": 258,
+   "falhas": 29,
+   "status": {
+    "sem-conferencia": 3,
+    "falha": 6,
+    "fonte-unica": 3
+   },
+   "avisos": 19
+  },
   {
    "inicio": "2026-12-18T17:58:47.120Z",
    "segundos": 386,
@@ -830,17 +920,6 @@
     "fonte-unica": 6
    },
    "avisos": 3
-  },
-  {
-   "inicio": "2026-11-28T17:27:39.648Z",
-   "segundos": 541,
-   "chamadas": 194,
-   "falhas": 4,
-   "status": {
-    "confere": 6,
-    "fonte-unica": 6
-   },
-   "avisos": 4
   }
  ]
 }
