@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-20T00:17:46.473Z",
+ "geradoEm": "2026-12-20T15:10:11.398Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -8,7 +8,7 @@
    "nome": "g1",
    "idioma": "pt",
    "ok": true,
-   "materias": 136
+   "materias": 133
   },
   {
    "id": "folha",
@@ -22,7 +22,7 @@
    "nome": "Estadão",
    "idioma": "pt",
    "ok": true,
-   "materias": 56
+   "materias": 54
   },
   {
    "id": "cnn",
@@ -36,7 +36,7 @@
    "nome": "BBC News Brasil",
    "idioma": "pt",
    "ok": true,
-   "materias": 14
+   "materias": 12
   },
   {
    "id": "elpais",
@@ -64,14 +64,14 @@
    "nome": "UOL",
    "idioma": "pt",
    "ok": true,
-   "materias": 15
+   "materias": 14
   },
   {
    "id": "gazetadopovo",
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 228
+   "materias": 181
   },
   {
    "id": "cartacapital",
@@ -95,13 +95,13 @@
    "materias": 20
   }
  ],
- "totalMaterias": 698,
+ "totalMaterias": 638,
  "comparacoes": [
   {
    "id": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
-   "veiculos": 7,
+   "veiculos": 6,
    "primeiro": "2026-12-19T18:35:06.000Z",
-   "ultimo": "2026-12-19T21:17:13.000Z",
+   "ultimo": "2026-12-19T23:51:46.000Z",
    "comuns": [
     "Reforma",
     "tributária",
@@ -263,109 +263,6 @@
      "numero": null
     },
     {
-     "veiculo": "folha",
-     "titulo": "Governo fecha acordo para adiar por 2 meses começo da reforma tributária",
-     "tituloMarcado": [
-      [
-       "Governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fecha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "adiar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meses",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "começo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reforma",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tributária",
-       false
-      ]
-     ],
-     "trecho": "O Ministério da Fazenda fechou uma proposta para adiar o início da reforma tributária por dois meses. O acordo deve ser levado ao STF (Supremo Tribunal Federal) na segunda-feira (21).",
-     "link": "https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
-     "publicadoEm": "2026-12-19T18:38:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
      "veiculo": "estadao",
      "titulo": "Ministério da Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março",
      "tituloMarcado": [
@@ -403,7 +300,7 @@
       ],
       [
        "acordo",
-       false
+       true
       ],
       [
        " ",
@@ -505,125 +402,6 @@
      "trecho": "BRASÍLIA - O Ministério da Fazenda afirmou na tarde deste sábado, 19, que aceita proposta de acordo feita por entidades empresariais para adiar por dois meses o início da reforma tributária. A decisão caberá ao Supremo…",
      "link": "https://www.estadao.com.br/economia/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
      "publicadoEm": "2026-12-19T18:50:03.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Governo propõe acordo para adiar início de novos impostos da reforma tributária para março",
-     "tituloMarcado": [
-      [
-       "Governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "propõe",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "adiar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "início",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "impostos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reforma",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tributária",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "março",
-       false
-      ]
-     ],
-     "trecho": "Fazenda propõe ao STF prorrogar período de testes até 1º de março; mudança ainda depende de homologação da Corte, e calendário atual segue válido até decisão",
-     "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/governo-propoe-acordo-para-adiar-inicio-de-novos-impostos-da-reforma-tributaria-para-marco/",
-     "publicadoEm": "2026-12-19T19:11:47.000Z",
      "tipo": "noticia",
      "numero": null
     },
@@ -847,7 +625,7 @@
       ],
       [
        "novos",
-       false
+       true
       ],
       [
        " ",
@@ -887,19 +665,1686 @@
      "publicadoEm": "2026-12-19T21:17:13.000Z",
      "tipo": "noticia",
      "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
+     "tituloMarcado": [
+      [
+       "Adiamento",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reforma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tributária",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ajudar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "organizar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "transição,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tributarista",
+       false
+      ]
+     ],
+     "trecho": "Proposta de acordo entre Fazenda e empresários estende período de testes sem comprometer a arrecadação do governo",
+     "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
+     "publicadoEm": "2026-12-19T23:51:46.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://f5.folha.uol.com.br/celebridades/2026/12/morre-milton-peracio-fundador-da-escola-de-samba-academicos-do-grande-rio.shtml",
+   "veiculos": 5,
+   "primeiro": "2026-12-20T07:24:00.000Z",
+   "ultimo": "2026-12-20T15:01:16.000Z",
+   "comuns": [
+    "Morre",
+    "Perácio",
+    "fundador",
+    "Grande",
+    "Rio",
+    "Milton"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Morre Milton Perácio, fundador da escola de samba Acadêmicos do Grande Rio",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Milton",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Perácio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundador",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escola",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "samba",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Acadêmicos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Grande",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio",
+       false
+      ]
+     ],
+     "trecho": "O fundador e presidente da Acadêmicos do Grande Rio, Milton Abreu do Nascimento, conhecido como Perácio, morreu neste sábado (19) aos 77 anos, após enfrentar problemas de saúde não detalhados pela escola de samba.",
+     "link": "https://f5.folha.uol.com.br/celebridades/2026/12/morre-milton-peracio-fundador-da-escola-de-samba-academicos-do-grande-rio.shtml",
+     "publicadoEm": "2026-12-20T07:24:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Morre Milton Perácio, presidente e fundador da escola de samba Grande Rio",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Milton",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Perácio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "presidente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundador",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escola",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "samba",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Grande",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio",
+       false
+      ]
+     ],
+     "trecho": "Morreu neste sábado, 19, Milton Abreu do Nascimento, conhecido como Perácio, presidente e fundador da escola de samba Acadêmicos do Grande Rio. A informação foi confirmada pela escola por uma nota compartilhada nas…",
+     "link": "https://www.estadao.com.br/brasil/morre-milton-peracio-presidente-e-fundador-da-escola-de-samba-grande-rio/",
+     "publicadoEm": "2026-12-20T11:06:51.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Morre Milton Perácio, fundador da Acadêmicos do Grande Rio, aos 77 anos",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Milton",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Perácio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundador",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Acadêmicos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Grande",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "77",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       true
+      ]
+     ],
+     "trecho": "Informação foi divulgada pela agremiação em publicação nas redes sociais na noite de sábado (19); causa da morte não foi divulgada",
+     "link": "https://www.cnnbrasil.com.br/pop/carnaval/morre-milton-peracio-fundador-da-academicos-do-grande-rio-aos-77-anos/",
+     "publicadoEm": "2026-12-20T11:19:01.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Morre Milton Perácio, fundador e presidente da Acadêmicos do Grande Rio",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Milton",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Perácio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundador",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "presidente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Acadêmicos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Grande",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio",
+       false
+      ]
+     ],
+     "trecho": "O velório do carnavalesco será realizado neste domingo 20, na quadra da escola",
+     "link": "https://www.cartacapital.com.br/cartaexpressa/morre-milton-peracio-fundador-e-presidente-da-academicos-do-grande-rio/",
+     "publicadoEm": "2026-12-20T14:50:07.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Morre Perácio, fundador da Grande Rio; Anitta homenageia dirigente: ‘Nosso Carnaval será pra você’",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Perácio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundador",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Grande",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Anitta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "homenageia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dirigente:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘Nosso",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Carnaval",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "será",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pra",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "você’",
+       true
+      ]
+     ],
+     "trecho": "Fundador e presidente da Acadêmicos do Grande Rio morreu no sábado, 19; ele também foi um dos responsáveis pela criação da escola de samba de Duque de Caxias",
+     "link": "https://veja.abril.com.br/cultura/morre-peracio-fundador-da-grande-rio-anitta-homenageia-dirigente-nosso-carnaval-sera-pra-voce/",
+     "publicadoEm": "2026-12-20T15:01:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
+   "veiculos": 5,
+   "primeiro": "2026-12-19T22:47:00.000Z",
+   "ultimo": "2026-12-20T14:06:49.000Z",
+   "comuns": [
+    "protestos",
+    "violência",
+    "não",
+    "cederá",
+    "Israel"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
+     "tituloMarcado": [
+      [
+       "Netanyahu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "volta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "defender",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "queda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Eisenkot",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "protestos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terminam",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "violência",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Tel",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Aviv",
+       false
+      ]
+     ],
+     "trecho": "Manifestantes entraram em confronto com a polícia neste sábado (19) em Tel Aviv, Israel, durante atos contra o novo governo do país. Milhares de pessoas participaram dos protestos incentivados pelo ex-primeiro-ministro…",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
+     "publicadoEm": "2026-12-19T22:47:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Eisenkot condena violência em protestos e diz que não cederá; 43 policiais ficaram feridos em Tel Aviv",
+     "tituloMarcado": [
+      [
+       "Eisenkot",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "condena",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "violência",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "protestos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cederá;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "43",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "policiais",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ficaram",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "feridos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Tel",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Aviv",
+       false
+      ]
+     ],
+     "trecho": "Premiê israelense falou na reunião semanal do gabinete. Ministro Yair Golán acusa Netanyahu de incitar contra a polícia. Eisenkot se reúne com Trump na terça-feira.",
+     "link": "https://www.gazetadopovo.com.br/mundo/eisenkot-condena-violencia-em-protestos-e-diz-que-nao-cedera-43-policiais-ficaram-feridos-em-tel-aviv/",
+     "publicadoEm": "2026-12-20T09:15:33.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Premiê de Israel promete não ceder após protestos violentos",
+     "tituloMarcado": [
+      [
+       "Premiê",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Israel",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promete",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ceder",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "protestos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "violentos",
+       false
+      ]
+     ],
+     "trecho": "A declaração de Gadi Eisenkot ocorre em meio a protestos contra seu governo organizados por apoiadores do ex-primeiro-ministro Benjamin Netanyahu",
+     "link": "https://www.cartacapital.com.br/mundo/premie-de-israel-promete-nao-ceder-apos-protestos-violentos/",
+     "publicadoEm": "2026-12-20T12:58:20.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Israel: Netanyahu pede que protestos continuem \"até derrubarmos o governo\"",
+     "tituloMarcado": [
+      [
+       "Israel:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Netanyahu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pede",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "protestos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "continuem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "\"até",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "derrubarmos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo\"",
+       true
+      ]
+     ],
+     "trecho": "Netahyanu elevou a temperatura política no país, transformando a mobilização em uma campanha aberta pela destituição do premiê Eisenkot",
+     "link": "https://www.metropoles.com/mundo/israel-netanyahu-pede-que-protestos-continuem-ate-derrubarmos-o-governo",
+     "publicadoEm": "2026-12-20T13:48:53.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Premiê de Israel diz que não cederá à violência após protestos",
+     "tituloMarcado": [
+      [
+       "Premiê",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Israel",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cederá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "violência",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "protestos",
+       false
+      ]
+     ],
+     "trecho": "Gadi Eisenkot pediu responsabilidade à oposição depois de manifestações de apoiadores do ex-primeiro-ministro Netanyahu",
+     "link": "https://www.poder360.com.br/poder-internacional/premie-de-israel-diz-que-nao-cedera-a-violencia-apos-protestos/",
+     "publicadoEm": "2026-12-20T14:06:49.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/df/noticia/2026/12/19/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos.ghtml",
+   "veiculos": 5,
+   "primeiro": "2026-12-19T22:46:10.000Z",
+   "ultimo": "2026-12-20T13:51:16.000Z",
+   "comuns": [
+    "Morre",
+    "Eliseu",
+    "Alves",
+    "Embrapa",
+    "95",
+    "anos"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Eliseu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Alves,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "um",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundadores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Embrapa,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "95",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ]
+     ],
+     "trecho": "O economista agrícola Eliseu Alves, um dos fundadores da Embrapa Reprodução/Embrapa O economista agrícola Eliseu Alves, um dos fundadores da Empresa Brasileira de Pesquisa Agropecuária (Embrapa), morreu neste sábado…",
+     "link": "https://g1.globo.com/df/noticia/2026/12/19/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos.ghtml",
+     "publicadoEm": "2026-12-19T22:46:10.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Morre Eliseu Alves, criador da Embrapa, aos 95 anos",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Eliseu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Alves,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "criador",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Embrapa,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "95",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ]
+     ],
+     "trecho": "Morreu neste sábado (19), aos 95 anos, o engenheiro agrônomo Eliseu Alves, um dos fundadores da Embrapa (Empresa Brasileira de Pesquisa Agropecuária) e um dos responsáveis por idealizar o modelo de pesquisa que ajudou a…",
+     "link": "https://c-level.folha.uol.com.br/agro/2026/12/morre-eliseu-alves-criador-da-embrapa-aos-95-anos.shtml",
+     "publicadoEm": "2026-12-19T22:54:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Fundador e ex-presidente da Embrapa, economista Eliseu Alves morre aos 95 anos",
+     "tituloMarcado": [
+      [
+       "Fundador",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ex-presidente",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Embrapa,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "economista",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Eliseu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Alves",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "95",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ]
+     ],
+     "trecho": "Economista agrícola se consolidou como referência na pesquisa agrícola tropical",
+     "link": "https://www.cnnbrasil.com.br/economia/fundador-e-ex-presidente-da-embrapa-eliseu-alves-morre-aos-95-anos/",
+     "publicadoEm": "2026-12-20T01:49:26.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Eliseu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Alves,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "um",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundadores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Embrapa,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "95",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ]
+     ],
+     "trecho": "Eliseu Roberto de Andrade Alves, um dos fundadores da Empresa Brasileira de Pesquisa Agropecuária (Embrapa) e presidente da Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba (Codevasf), morreu neste…",
+     "link": "https://www.estadao.com.br/brasil/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos-npr/",
+     "publicadoEm": "2026-12-20T03:45:37.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Eliseu Alves, um dos fundadores da Embrapa, morre aos 95 anos",
+     "tituloMarcado": [
+      [
+       "Eliseu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Alves,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "um",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundadores",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Embrapa,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "95",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ]
+     ],
+     "trecho": "Economista agrícola presidiu a estatal e teve papel central na estruturação da pesquisa agropecuária no Brasil",
+     "link": "https://www.poder360.com.br/poder-agro/eliseu-alves-um-dos-fundadores-da-embrapa-morre-aos-95-anos/",
+     "publicadoEm": "2026-12-20T13:51:16.000Z",
+     "tipo": "noticia",
+     "numero": null
     }
    ]
   },
   {
    "id": "https://www.gazetadopovo.com.br/republica/fux-homologa-acordo-para-socorrer-brb-que-preve-linha-de-credito-de-r-3-bilhoes/",
-   "veiculos": 6,
+   "veiculos": 5,
    "primeiro": "2026-12-18T21:37:40.000Z",
    "ultimo": "2026-12-19T23:48:23.000Z",
    "comuns": [
     "BRB",
-    "Lula",
     "acordo",
-    "publica"
+    "socorrer",
+    "Governo",
+    "Lula"
    ],
    "politica": "Lula",
    "materias": [
@@ -917,7 +2362,7 @@
       ],
       [
        "homologa",
-       false
+       true
       ],
       [
        " ",
@@ -989,7 +2434,7 @@
       ],
       [
        "crédito",
-       false
+       true
       ],
       [
        " ",
@@ -1257,11 +2702,11 @@
      }
     },
     {
-     "veiculo": "poder360",
-     "titulo": "Lula publica MP que autoriza crédito de R$ 3 bilhões ao BRB",
+     "veiculo": "cnn",
+     "titulo": "Fux flexibiliza regras para empréstimo ao governo do DF em acordo de socorro ao BRB",
      "tituloMarcado": [
       [
-       "Lula",
+       "Fux",
        false
       ],
       [
@@ -1269,31 +2714,7 @@
        ""
       ],
       [
-       "publica",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "MP",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "autoriza",
+       "flexibiliza",
        true
       ],
       [
@@ -1301,7 +2722,71 @@
        ""
       ],
       [
-       "crédito",
+       "regras",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "empréstimo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "DF",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acordo",
        false
       ],
       [
@@ -1317,23 +2802,7 @@
        ""
       ],
       [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "3",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bilhões",
+       "socorro",
        false
       ],
       [
@@ -1353,128 +2822,9 @@
        false
       ]
      ],
-     "trecho": "Medida estabelece regras para transferência de depósitos judiciais e execução do acordo homologado por Luiz Fux no STF",
-     "link": "https://www.poder360.com.br/poder-governo/lula-publica-mp-que-autoriza-credito-de-r-3-bilhoes-ao-brb/",
-     "publicadoEm": "2026-12-19T22:23:30.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Governo Lula publica MP após acordo do BRB ser homologado por Fux no STF",
-     "tituloMarcado": [
-      [
-       "Governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "publica",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "MP",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "BRB",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ser",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "homologado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fux",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       true
-      ]
-     ],
-     "trecho": "Medida prevê que o DF constitua uma empresa pública não financeira para assumir as obrigações da instituição",
-     "link": "https://www.cnnbrasil.com.br/politica/governo-lula-publica-mp-apos-acordo-do-brb-ser-homologado-por-fux-no-stf/",
-     "publicadoEm": "2026-12-19T22:23:31.000Z",
+     "trecho": "Ministro do STF homologou aditivo que dispensa o cumprimento de requisitos legais e a verificação pelo Tesouro Nacional de eventual financiamento com a Caixa",
+     "link": "https://www.cnnbrasil.com.br/politica/fux-flexibiliza-regras-para-emprestimo-ao-governo-do-df-em-acordo-de-socorro-ao-brb/",
+     "publicadoEm": "2026-12-19T23:46:03.000Z",
      "tipo": "noticia",
      "numero": null
     },
@@ -1508,7 +2858,7 @@
       ],
       [
        "MP",
-       false
+       true
       ],
       [
        " ",
@@ -1608,26 +2958,22 @@
    ]
   },
   {
-   "id": "https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml",
-   "veiculos": 6,
-   "primeiro": "2026-12-19T13:12:00.000Z",
-   "ultimo": "2026-12-19T20:04:36.000Z",
+   "id": "https://www.cartacapital.com.br/esporte/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-em-pipeline/",
+   "veiculos": 4,
+   "primeiro": "2026-12-19T19:08:36.000Z",
+   "ultimo": "2026-12-20T14:48:38.000Z",
    "comuns": [
-    "condena",
-    "ex-assessor",
-    "Moraes",
-    "11",
-    "anos",
-    "STF"
+    "Medina",
+    "tetracampeonato"
    ],
-   "politica": "TSE",
+   "politica": null,
    "materias": [
     {
-     "veiculo": "folha",
-     "titulo": "STF condena ex-assessor de Moraes no TSE a 11 anos e 4 meses de prisão",
+     "veiculo": "cartacapital",
+     "titulo": "Gabriel Medina conquista tetracampeonato mundial de surfe em Pipeline",
      "tituloMarcado": [
       [
-       "STF",
+       "Gabriel",
        false
       ],
       [
@@ -1635,7 +2981,7 @@
        ""
       ],
       [
-       "condena",
+       "Medina",
        false
       ],
       [
@@ -1643,166 +2989,7 @@
        ""
       ],
       [
-       "ex-assessor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "TSE",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "11",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "4",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meses",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prisão",
-       false
-      ]
-     ],
-     "trecho": "A Primeira Turma do STF (Supremo Tribunal Federal) condenou o ex-assessor do TSE (Tribunal Superior Eleitoral) Eduardo Tagliaferro a 11 anos e quatro meses de prisão por vazamento de mensagens de integrantes do gabinete…",
-     "link": "https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml",
-     "publicadoEm": "2026-12-19T13:12:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE a 11 anos e 4 meses",
-     "tituloMarcado": [
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condena",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ex-assessor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vazou",
+       "conquista",
        true
       ],
       [
@@ -1810,8 +2997,16 @@
        ""
       ],
       [
-       "informações",
+       "tetracampeonato",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mundial",
+       true
       ],
       [
        " ",
@@ -1826,7 +3021,7 @@
        ""
       ],
       [
-       "gabinete",
+       "surfe",
        true
       ],
       [
@@ -1834,7 +3029,7 @@
        ""
       ],
       [
-       "do",
+       "em",
        false
       ],
       [
@@ -1842,419 +3037,22 @@
        ""
       ],
       [
-       "TSE",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "11",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "4",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meses",
-       false
-      ]
-     ],
-     "trecho": "A Primeira Turma do Supremo Tribunal Federal (STF) condenou nesta sexta-feira, 18, o ex-assessor do Tribunal Superior Eleitoral (TSE) Eduardo Tagliaferro a 11 anos e 4 meses de prisão. O caso envolve o vazamento à…",
-     "link": "https://www.estadao.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
-     "publicadoEm": "2026-12-19T15:49:06.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Eduardo Tagliaferro, ex-assessor de Moraes, é condenado a 11 anos de prisão",
-     "tituloMarcado": [
-      [
-       "Eduardo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Tagliaferro,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ex-assessor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Moraes,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condenado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "11",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prisão",
-       false
-      ]
-     ],
-     "trecho": "Maior parte da pena de Tagliaferro foi por crime de suposta abolição violenta do Estado Democrático de Direito.",
-     "link": "https://www.gazetadopovo.com.br/republica/eduardo-tagliaferro-ex-assessor-de-moraes-e-condenado-a-11-anos-de-prisao/",
-     "publicadoEm": "2026-12-19T16:07:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Primeira Turma do STF condena ex-assessor de Moraes a mais de 11 anos de prisão por vazar informações sigilosas",
-     "tituloMarcado": [
-      [
-       "Primeira",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Turma",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condena",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ex-assessor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "11",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prisão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vazar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "informações",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sigilosas",
+       "Pipeline",
        true
       ]
      ],
-     "trecho": "Com a condenação, Eduardo Tagliaferro, que está na Itália, passa a ser considerado foragido; ele foi assessor de Alexandre de Moraes no Tribunal Superior Eleitoral",
-     "link": "https://www.cnnbrasil.com.br/politica/primeira-turma-do-stf-condena-ex-assessor-de-moraes-a-mais-de-11-anos-de-prisao-por-vazar-informacoes-sigilosas/",
-     "publicadoEm": "2026-12-19T16:27:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "STF condena ex-assessor de Moraes a 11 anos de prisão",
-     "tituloMarcado": [
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condena",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ex-assessor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "11",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prisão",
-       false
-      ]
-     ],
-     "trecho": "A Primeira Turma do Supremo Tribunal Federal (STF) decidiu condenar Eduardo Tagliaferro, ex-assessor do Tribunal Superior Eleitoral (TSE), a 11 anos e 4 meses de prisão, no processo que apura o vazamento de informações…",
-     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-condena-ex-assessor-de-moraes-11-anos-de-prisao",
-     "publicadoEm": "2026-12-19T17:51:00.000Z",
+     "trecho": "Brasileiro garantiu o título de 2026 ao vencer o australiano Ethan Ewing nas quartas de final da etapa disputada no Havaí",
+     "link": "https://www.cartacapital.com.br/esporte/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-em-pipeline/",
+     "publicadoEm": "2026-12-19T19:08:36.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "veja",
-     "titulo": "STF condena ex-assessor de Alexandre de Moraes a 11 anos e 4 meses de prisão",
+     "titulo": "O incômodo da esposa de Medina com ‘falta de respeito’ durante comemoração do tetra",
      "tituloMarcado": [
       [
-       "STF",
+       "O",
        false
       ],
       [
@@ -2262,180 +3060,7 @@
        ""
       ],
       [
-       "condena",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ex-assessor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Alexandre",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "11",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "4",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meses",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prisão",
-       false
-      ]
-     ],
-     "trecho": "Eduardo Tagliaferro foi condenado por quatro crimes em processo sobre o vazamento de mensagens sigilosas e a interferência em investigações",
-     "link": "https://veja.abril.com.br/brasil/stf-condena-ex-assessor-de-alexandre-de-moraes-a-11-anos-e-4-meses-de-prisao/",
-     "publicadoEm": "2026-12-19T20:04:36.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/economia/stf-forma-maioria-para-manter-cronograma-da-reforma-tributaria/",
-   "veiculos": 5,
-   "primeiro": "2026-12-18T03:20:16.000Z",
-   "ultimo": "2026-12-19T23:51:46.000Z",
-   "comuns": [
-    "reforma",
-    "tributária",
-    "Adiamento"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "STF forma maioria para manter cronograma da reforma tributária",
-     "tituloMarcado": [
-      [
-       "STF",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "forma",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "maioria",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "manter",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cronograma",
+       "incômodo",
        true
       ],
       [
@@ -2451,7 +3076,7 @@
        ""
       ],
       [
-       "reforma",
+       "esposa",
        false
       ],
       [
@@ -2459,22 +3084,94 @@
        ""
       ],
       [
-       "tributária",
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Medina",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘falta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "respeito’",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "durante",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comemoração",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tetra",
        false
       ]
      ],
-     "trecho": "Maioria dos ministros do STF acompanhou voto de Toffoli para manter transição da reforma tributária prevista para 2027.",
-     "link": "https://www.gazetadopovo.com.br/economia/stf-forma-maioria-para-manter-cronograma-da-reforma-tributaria/",
-     "publicadoEm": "2026-12-18T03:20:16.000Z",
+     "trecho": "Detalhe em meio às celebrações em Pipeline provocou crítica de Isabella Arantes",
+     "link": "https://veja.abril.com.br/esporte/o-incomodo-da-esposa-de-medina-com-falta-de-respeito-durante-comemoracao-do-tetra/",
+     "publicadoEm": "2026-12-20T12:41:12.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "g1",
-     "titulo": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
+     "veiculo": "cnn",
+     "titulo": "Com tetra de Medina, Brasil celebra ano histórico e terá desafios inéditos na WSL em 2027",
      "tituloMarcado": [
       [
-       "Reforma",
+       "Com",
        false
       ],
       [
@@ -2482,7 +3179,7 @@
        ""
       ],
       [
-       "tributária:",
+       "tetra",
        false
       ],
       [
@@ -2490,7 +3187,7 @@
        ""
       ],
       [
-       "entenda",
+       "de",
        false
       ],
       [
@@ -2498,7 +3195,7 @@
        ""
       ],
       [
-       "o",
+       "Medina,",
        false
       ],
       [
@@ -2506,15 +3203,7 @@
        ""
       ],
       [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "são",
+       "Brasil",
        true
       ],
       [
@@ -2522,7 +3211,7 @@
        ""
       ],
       [
-       "CBS",
+       "celebra",
        true
       ],
       [
@@ -2530,15 +3219,15 @@
        ""
       ],
       [
-       "e",
-       false
+       "ano",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "IBS",
+       "histórico",
        true
       ],
       [
@@ -2554,7 +3243,31 @@
        ""
       ],
       [
-       "o",
+       "terá",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desafios",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "inéditos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
        false
       ],
       [
@@ -2562,15 +3275,7 @@
        ""
       ],
       [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "muda",
+       "WSL",
        true
       ],
       [
@@ -2590,12 +3295,137 @@
        true
       ]
      ],
-     "trecho": "Empresas começam 2026 com o desafio de se adaptarem às novas regras da reforma tributária Jornal Nacional/ Reprodução O Ministério da Fazenda anunciou neste sábado (19) que o governo federal e representantes dos estados…",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
-     "publicadoEm": "2026-12-19T19:44:15.000Z",
+     "trecho": "País celebra tetra de Medina, quatro no top 6 masculino e Luana Silva em destaque; WSL terá duas etapas em 2027",
+     "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/com-tetra-de-medina-brasil-celebra-ano-historico-e-tera-desafios-ineditos-na-wsl-em-2027/",
+     "publicadoEm": "2026-12-20T13:40:49.000Z",
      "tipo": "noticia",
      "numero": null
     },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Esposa de Gabriel Medina detona fã que deu bandeira do Galo após título",
+     "tituloMarcado": [
+      [
+       "Esposa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Gabriel",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Medina",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "detona",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fã",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deu",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bandeira",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Galo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "título",
+       true
+      ]
+     ],
+     "trecho": "Medina faturou o tetracampeonato da WSL no último sábado (19/12). Na comemoração, o surfista se confundiu e levantou uma bandeira do Galo",
+     "link": "https://www.metropoles.com/esportes/esposa-de-gabriel-medina-detona-fa-que-deu-bandeira-do-galo-apos-titulo",
+     "publicadoEm": "2026-12-20T14:48:38.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/",
+   "veiculos": 4,
+   "primeiro": "2026-12-19T21:12:22.000Z",
+   "ultimo": "2026-12-20T13:35:43.000Z",
+   "comuns": [
+    "Adiamento",
+    "reforma",
+    "tributária"
+   ],
+   "politica": null,
+   "materias": [
     {
      "veiculo": "estadao",
      "titulo": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
@@ -2642,7 +3472,7 @@
       ],
       [
        "empresas,",
-       true
+       false
       ],
       [
        " ",
@@ -2705,7 +3535,7 @@
      "tituloMarcado": [
       [
        "Setor",
-       true
+       false
       ],
       [
        " ",
@@ -2713,7 +3543,7 @@
       ],
       [
        "produtivo",
-       true
+       false
       ],
       [
        " ",
@@ -2779,8 +3609,8 @@
      "numero": null
     },
     {
-     "veiculo": "cnn",
-     "titulo": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
+     "veiculo": "g1",
+     "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
      "tituloMarcado": [
       [
        "Adiamento",
@@ -2815,15 +3645,7 @@
        ""
       ],
       [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajudar",
+       "ajuda",
        true
       ],
       [
@@ -2831,95 +3653,8 @@
        ""
       ],
       [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "organizar",
+       "pequenas",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "transição,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tributarista",
-       false
-      ]
-     ],
-     "trecho": "Proposta de acordo entre Fazenda e empresários estende período de testes sem comprometer a arrecadação do governo",
-     "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
-     "publicadoEm": "2026-12-19T23:51:46.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/esporte/2026/12/medina-e-tetracampeao-mundial-e-sobe-mais-um-degrau-no-olimpo-do-surfe.shtml",
-   "veiculos": 5,
-   "primeiro": "2026-12-19T18:38:00.000Z",
-   "ultimo": "2026-12-19T20:44:40.000Z",
-   "comuns": [
-    "Medina",
-    "tetracampeão",
-    "mundial",
-    "Gabriel",
-    "surfe"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "Medina é tetracampeão mundial e sobe mais um degrau no olimpo do surfe",
-     "tituloMarcado": [
-      [
-       "Medina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tetracampeão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mundial",
-       false
       ],
       [
        " ",
@@ -2934,7 +3669,7 @@
        ""
       ],
       [
-       "sobe",
+       "médias",
        true
       ],
       [
@@ -2942,7 +3677,7 @@
        ""
       ],
       [
-       "mais",
+       "empresas",
        false
       ],
       [
@@ -2950,7 +3685,7 @@
        ""
       ],
       [
-       "um",
+       "a",
        false
       ],
       [
@@ -2958,7 +3693,15 @@
        ""
       ],
       [
-       "degrau",
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "adaptar,",
        true
       ],
       [
@@ -2966,7 +3709,31 @@
        ""
       ],
       [
-       "no",
+       "apontam",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "principais",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entidades",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "empresariais",
        false
       ],
       [
@@ -2974,7 +3741,38 @@
        ""
       ],
       [
-       "olimpo",
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "país",
+       true
+      ]
+     ],
+     "trecho": "As principais entidades empresariais do país apoiaram a decisão do governo federal de aceitar adiar o início da reforma tributária. A avaliação é que a medida ajuda pequenas e médias empresas a se adaptar às novas…",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
+     "publicadoEm": "2026-12-20T03:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "A reação do setor produtivo ao acordo por adiamento da reforma tributária",
+     "tituloMarcado": [
+      [
+       "A",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reação",
        true
       ],
       [
@@ -2990,22 +3788,7 @@
        ""
       ],
       [
-       "surfe",
-       false
-      ]
-     ],
-     "trecho": "Gabriel Medina, 32, estava, até o início do mês passado, sem uma vitória em qualquer etapa da elite do surfe havia três anos e meio. Agora, é tetracampeão mundial.",
-     "link": "https://www1.folha.uol.com.br/esporte/2026/12/medina-e-tetracampeao-mundial-e-sobe-mais-um-degrau-no-olimpo-do-surfe.shtml",
-     "publicadoEm": "2026-12-19T18:38:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Gabriel Medina vence Ewing nas quartas e é tetracampeão mundial da WSL",
-     "tituloMarcado": [
-      [
-       "Gabriel",
+       "setor",
        false
       ],
       [
@@ -3013,7 +3796,7 @@
        ""
       ],
       [
-       "Medina",
+       "produtivo",
        false
       ],
       [
@@ -3021,7 +3804,15 @@
        ""
       ],
       [
-       "vence",
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acordo",
        true
       ],
       [
@@ -3029,15 +3820,7 @@
        ""
       ],
       [
-       "Ewing",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nas",
+       "por",
        false
       ],
       [
@@ -3045,39 +3828,7 @@
        ""
       ],
       [
-       "quartas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tetracampeão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mundial",
+       "adiamento",
        false
       ],
       [
@@ -3093,323 +3844,47 @@
        ""
       ],
       [
-       "WSL",
-       true
+       "reforma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tributária",
+       false
       ]
      ],
-     "trecho": "Surfista brasileiro de 32 anos conquistou mais um título em Pipeline, no Havaí, neste sábado (19)",
-     "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/gabriel-medina-vence-ewing-nas-quartas-e-e-tetracampeao-mundial-da-wsl/",
-     "publicadoEm": "2026-12-19T18:38:36.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Gabriel Medina conquista tetracampeonato mundial de surfe em Pipeline",
-     "tituloMarcado": [
-      [
-       "Gabriel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Medina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "conquista",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tetracampeonato",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mundial",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "surfe",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Pipeline",
-       true
-      ]
-     ],
-     "trecho": "Brasileiro garantiu o título de 2026 ao vencer o australiano Ethan Ewing nas quartas de final da etapa disputada no Havaí",
-     "link": "https://www.cartacapital.com.br/esporte/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-em-pipeline/",
-     "publicadoEm": "2026-12-19T19:08:36.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí",
-     "tituloMarcado": [
-      [
-       "Gabriel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Medina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "conquista",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tetracampeonato",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mundial",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "surfe",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Havaí",
-       true
-      ]
-     ],
-     "trecho": "Pela nona vez nas últimas 12 temporadas, o Brasil está no topo do surfe mundial. Na tarde deste sábado (19), Gabriel Medina garantiu matematicamente o quarto título mundial da carreira no Havaí, nos Estados Unidos. O…",
-     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai",
-     "publicadoEm": "2026-12-19T19:49:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Amigos de infância de Gabriel Medina celebram tetracampeonato mundial: 'Ele é um fenômeno, orgulho nacional'",
-     "tituloMarcado": [
-      [
-       "Amigos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "infância",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gabriel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Medina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "celebram",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tetracampeonato",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mundial:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'Ele",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "um",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fenômeno,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "orgulho",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nacional'",
-       true
-      ]
-     ],
-     "trecho": "Gabriel Medina ganha 4º título mundial de surfe com ida à semifinal em Pipeline A conquista do quarto título mundial de surfe de Gabriel Medina foi motivo de muita comemoração entre amigos que acompanham a trajetória do…",
-     "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/19/amigos-de-infancia-de-gabriel-medina-celebram-tetracampeonato-mundial-ele-e-um-fenomeno-orgulho-nacional.ghtml",
-     "publicadoEm": "2026-12-19T20:44:40.000Z",
+     "trecho": "Governo Lula aceitou adiar mudanças para março do ano que vem e aguarda resposta do STF",
+     "link": "https://veja.abril.com.br/economia/a-reacao-do-setor-produtivo-ao-acordo-por-adiamento-da-reforma-tributaria/",
+     "publicadoEm": "2026-12-20T13:35:43.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://www.estadao.com.br/politica/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas/",
-   "veiculos": 5,
-   "primeiro": "2026-12-19T16:24:35.000Z",
-   "ultimo": "2026-12-19T18:53:00.000Z",
+   "id": "https://g1.globo.com/pop-arte/games/noticia/2026/12/20/ira-proibe-vendas-de-gta-vi-por-conteudo-de-violencia-e-nudez.ghtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-20T11:16:21.000Z",
+   "ultimo": "2026-12-20T15:00:00.000Z",
    "comuns": [
-    "Moraes",
-    "condenados",
-    "40",
-    "atos",
-    "Janeiro"
+    "Irã",
+    "proíbe",
+    "vendas",
+    "GTA",
+    "VI",
+    "violência"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "estadao",
-     "titulo": "Moraes aplica a Lei da Dosimetria para mais 40 condenados por atos golpistas",
+     "veiculo": "g1",
+     "titulo": "Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez",
      "tituloMarcado": [
       [
-       "Moraes",
+       "Irã",
        false
       ],
       [
@@ -3417,15 +3892,7 @@
        ""
       ],
       [
-       "aplica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
+       "proíbe",
        false
       ],
       [
@@ -3433,15 +3900,7 @@
        ""
       ],
       [
-       "Lei",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
+       "vendas",
        false
       ],
       [
@@ -3449,7 +3908,7 @@
        ""
       ],
       [
-       "Dosimetria",
+       "de",
        false
       ],
       [
@@ -3457,7 +3916,7 @@
        ""
       ],
       [
-       "para",
+       "'GTA",
        false
       ],
       [
@@ -3465,23 +3924,7 @@
        ""
       ],
       [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "40",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condenados",
+       "VI'",
        false
       ],
       [
@@ -3497,55 +3940,8 @@
        ""
       ],
       [
-       "atos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "golpistas",
-       false
-      ]
-     ],
-     "trecho": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu, neste sábado, 19, as penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023. Com isso, chega a 107 o número de condenações…",
-     "link": "https://www.estadao.com.br/politica/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas/",
-     "publicadoEm": "2026-12-19T16:24:35.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Dosimetria: Moraes reduz pena de mais 40 condenados pelo 8 de Janeiro; total chega a 107",
-     "tituloMarcado": [
-      [
-       "Dosimetria:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reduz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pena",
-       false
+       "conteúdo",
+       true
       ],
       [
        " ",
@@ -3560,7 +3956,7 @@
        ""
       ],
       [
-       "mais",
+       "violência",
        false
       ],
       [
@@ -3568,7 +3964,7 @@
        ""
       ],
       [
-       "40",
+       "e",
        false
       ],
       [
@@ -3576,8 +3972,39 @@
        ""
       ],
       [
-       "condenados",
+       "nudez",
        false
+      ]
+     ],
+     "trecho": "'GTA VI' estará disponível no Brasil a partir desta quinta-feira (19) de novembro Reuters Autoridades judiciais do Irã proibiram as vendas e a distribuição do jogo \"Grand Theft Auto VI\" (GTA VI). A decisão foi motivada…",
+     "link": "https://g1.globo.com/pop-arte/games/noticia/2026/12/20/ira-proibe-vendas-de-gta-vi-por-conteudo-de-violencia-e-nudez.ghtml",
+     "publicadoEm": "2026-12-20T11:16:21.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Os motivos citados pelo Irã ao proibir a venda de GTA VI no país",
+     "tituloMarcado": [
+      [
+       "Os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "motivos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "citados",
+       true
       ],
       [
        " ",
@@ -3592,7 +4019,39 @@
        ""
       ],
       [
-       "8",
+       "Irã",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proibir",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "venda",
        false
       ],
       [
@@ -3608,7 +4067,7 @@
        ""
       ],
       [
-       "Janeiro;",
+       "GTA",
        false
       ],
       [
@@ -3616,23 +4075,7 @@
        ""
       ],
       [
-       "total",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chega",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
+       "VI",
        false
       ],
       [
@@ -3640,22 +4083,180 @@
        ""
       ],
       [
-       "107",
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "país",
        false
       ]
      ],
-     "trecho": "Ministro tem priorizado a revisão das penas de pessoas que estão presas e de condenados a punições menores, segundo o Supremo Tribunal Federal",
-     "link": "https://www.cnnbrasil.com.br/politica/dosimetria-moraes-reduz-pena-de-mais-40-condenados-pelo-8-de-janeiro-total-chega-a-107/",
-     "publicadoEm": "2026-12-19T17:29:30.000Z",
+     "trecho": "Autoridades iranianas afirmam que o conteúdo do jogo é inadequado para crianças e adolescentes",
+     "link": "https://veja.abril.com.br/mundo/os-motivos-citados-pelo-ira-ao-proibir-a-venda-de-gta-vi-no-pais/",
+     "publicadoEm": "2026-12-20T13:32:26.000Z",
      "tipo": "noticia",
      "numero": null
     },
+    {
+     "veiculo": "folha",
+     "titulo": "Irã proíbe venda de 'GTA 6' no país por violência, nudez e relações 'fora dos padrões'",
+     "tituloMarcado": [
+      [
+       "Irã",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proíbe",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "venda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'GTA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "6'",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "país",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "violência,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nudez",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relações",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'fora",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "padrões'",
+       true
+      ]
+     ],
+     "trecho": "As autoridades judiciais iranianas proibiram o lançamento e a distribuição do mais recente título da franquia \"Grand Theft Auto\", \"GTA 6\", devido a conteúdos que incluem violência e nudez, informou o órgão regulador de…",
+     "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/ira-proibe-venda-de-gta-6-no-pais-por-violencia-nudez-e-relacoes-fora-dos-padroes.shtml",
+     "publicadoEm": "2026-12-20T15:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.gazetadopovo.com.br/mundo/ponte-da-crimeia-e-alvo-de-mais-de-200-drones-e-misseis-paz-fica-no-ar-e-drone-resgata-homem/",
+   "veiculos": 3,
+   "primeiro": "2026-12-20T12:32:13.000Z",
+   "ultimo": "2026-12-20T14:50:00.000Z",
+   "comuns": [
+    "Ponte",
+    "Crimeia",
+    "Ucrânia",
+    "ataca"
+   ],
+   "politica": null,
+   "materias": [
     {
      "veiculo": "gazetadopovo",
-     "titulo": "Moraes já recalculou a pena de 107 condenados pelos atos de 8 de janeiro de 2023",
+     "titulo": "Ponte da Crimeia é alvo de mais de 200 drones e mísseis, paz fica “no ar” e drone resgata homem",
      "tituloMarcado": [
       [
-       "Moraes",
+       "Ponte",
        false
       ],
       [
@@ -3663,167 +4264,32 @@
        ""
       ],
       [
-       "já",
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Crimeia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alvo",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recalculou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pena",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "107",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condenados",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "8",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "janeiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2023",
-       true
-      ]
-     ],
-     "trecho": "Decisões sobre a aplicação da Lei da Dosimetria começaram a ser tomadas na quinta-feira (17).",
-     "link": "https://www.gazetadopovo.com.br/republica/moraes-recalculou-pena-107-condenados-atos-8-de-janeiro/",
-     "publicadoEm": "2026-12-19T17:42:09.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Moraes assina redução de penas de mais 40 condenados por atos golpistas neste sábado",
-     "tituloMarcado": [
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "assina",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "redução",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "penas",
-       false
       ],
       [
        " ",
@@ -3846,93 +4312,6 @@
        ""
       ],
       [
-       "40",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condenados",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "golpistas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "neste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sábado",
-       true
-      ]
-     ],
-     "trecho": "Com base na Lei da Dosimetria, ministro do STF já revisou 107 condenações desde quinta-feira, quando começou a recalcular as punições",
-     "link": "https://www.cartacapital.com.br/justica/moraes-assina-reducao-de-penas-de-mais-40-condenados-por-atos-golpistas-neste-sabado/",
-     "publicadoEm": "2026-12-19T18:40:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Moraes reduz penas de Fátima de Tubarão e mais de 40 condenados pelo 8 de Janeiro no STF",
-     "tituloMarcado": [
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reduz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "penas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
        "de",
        false
       ],
@@ -3941,7 +4320,7 @@
        ""
       ],
       [
-       "Fátima",
+       "200",
        true
       ],
       [
@@ -3949,15 +4328,7 @@
        ""
       ],
       [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Tubarão",
+       "drones",
        true
       ],
       [
@@ -3973,7 +4344,31 @@
        ""
       ],
       [
-       "mais",
+       "mísseis,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "paz",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fica",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“no",
        false
       ],
       [
@@ -3981,7 +4376,15 @@
        ""
       ],
       [
-       "de",
+       "ar”",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
        false
       ],
       [
@@ -3989,95 +4392,38 @@
        ""
       ],
       [
-       "40",
-       false
+       "drone",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "condenados",
-       false
+       "resgata",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "pelo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "8",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Janeiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
+       "homem",
        true
       ]
      ],
-     "trecho": "O ministro Alexandre de Moraes, do STF (Supremo Tribunal Federal), revisou mais 40 penas, referentes às mudanças da Lei da Dosimetria, impostas aos condenados do 8 de Janeiro por crimes contra o Estado democrático de…",
-     "link": "https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-penas-de-fatima-de-tubarao-e-mais-de-40-condenados-pelo-8-de-janeiro-no-stf.shtml",
-     "publicadoEm": "2026-12-19T18:53:00.000Z",
+     "trecho": "Líder da Crimeia diz que Ucrânia lançou mais de 200 drones e mísseis contra a ponte, e trens foram suspensos. Chefe da inteligência militar russa cita a Otan como obstáculo.",
+     "link": "https://www.gazetadopovo.com.br/mundo/ponte-da-crimeia-e-alvo-de-mais-de-200-drones-e-misseis-paz-fica-no-ar-e-drone-resgata-homem/",
+     "publicadoEm": "2026-12-20T12:32:13.000Z",
      "tipo": "noticia",
      "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/df/noticia/2026/12/19/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos.ghtml",
-   "veiculos": 4,
-   "primeiro": "2026-12-19T22:46:10.000Z",
-   "ultimo": "2026-12-19T23:59:36.000Z",
-   "comuns": [
-    "Morre",
-    "Eliseu",
-    "Alves",
-    "Embrapa",
-    "95",
-    "anos"
-   ],
-   "politica": null,
-   "materias": [
+    },
     {
      "veiculo": "g1",
-     "titulo": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
+     "titulo": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
      "tituloMarcado": [
       [
-       "Morre",
+       "Ucrânia",
        false
       ],
       [
@@ -4085,7 +4431,7 @@
        ""
       ],
       [
-       "Eliseu",
+       "ataca",
        false
       ],
       [
@@ -4093,31 +4439,7 @@
        ""
       ],
       [
-       "Alves,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "um",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fundadores",
+       "ponte",
        false
       ],
       [
@@ -4133,7 +4455,7 @@
        ""
       ],
       [
-       "Embrapa,",
+       "Crimeia",
        false
       ],
       [
@@ -4141,7 +4463,7 @@
        ""
       ],
       [
-       "aos",
+       "de",
        false
       ],
       [
@@ -4149,7 +4471,15 @@
        ""
       ],
       [
-       "95",
+       "novo,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
        false
       ],
       [
@@ -4157,22 +4487,30 @@
        ""
       ],
       [
-       "anos",
-       false
+       "autoridade",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "russa",
+       true
       ]
      ],
-     "trecho": "O economista agrícola Eliseu Alves, um dos fundadores da Embrapa Reprodução/Embrapa O economista agrícola Eliseu Alves, um dos fundadores da Empresa Brasileira de Pesquisa Agropecuária (Embrapa), morreu neste sábado…",
-     "link": "https://g1.globo.com/df/noticia/2026/12/19/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos.ghtml",
-     "publicadoEm": "2026-12-19T22:46:10.000Z",
+     "trecho": "Imagem de satélite feita em 16 de novembro de 2026 mostra dois pontos de impacto na Ponte de Kerch após um ataque ucraniano. A estrutura liga a Rússia à Crimeia, anexada ilegalmente por Moscou em 2014. A imagem foi…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml",
+     "publicadoEm": "2026-12-20T13:50:40.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "folha",
-     "titulo": "Morre Eliseu Alves, criador da Embrapa, aos 95 anos",
+     "titulo": "Ucrânia volta a atacar ponte da Crimeia às vésperas de cessar-fogo com a Rússia",
      "tituloMarcado": [
       [
-       "Morre",
+       "Ucrânia",
        false
       ],
       [
@@ -4180,23 +4518,7 @@
        ""
       ],
       [
-       "Eliseu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Alves,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "criador",
+       "volta",
        true
       ],
       [
@@ -4204,7 +4526,7 @@
        ""
       ],
       [
-       "da",
+       "a",
        false
       ],
       [
@@ -4212,7 +4534,7 @@
        ""
       ],
       [
-       "Embrapa,",
+       "atacar",
        false
       ],
       [
@@ -4220,78 +4542,7 @@
        ""
       ],
       [
-       "aos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "95",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ]
-     ],
-     "trecho": "Morreu neste sábado (19), aos 95 anos, o engenheiro agrônomo Eliseu Alves, um dos fundadores da Embrapa (Empresa Brasileira de Pesquisa Agropecuária) e um dos responsáveis por idealizar o modelo de pesquisa que ajudou a…",
-     "link": "https://c-level.folha.uol.com.br/agro/2026/12/morre-eliseu-alves-criador-da-embrapa-aos-95-anos.shtml",
-     "publicadoEm": "2026-12-19T22:54:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
-     "tituloMarcado": [
-      [
-       "Morre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eliseu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Alves,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "um",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fundadores",
+       "ponte",
        false
       ],
       [
@@ -4307,7 +4558,7 @@
        ""
       ],
       [
-       "Embrapa,",
+       "Crimeia",
        false
       ],
       [
@@ -4315,7 +4566,7 @@
        ""
       ],
       [
-       "aos",
+       "às",
        false
       ],
       [
@@ -4323,7 +4574,15 @@
        ""
       ],
       [
-       "95",
+       "vésperas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
       ],
       [
@@ -4331,133 +4590,63 @@
        ""
       ],
       [
-       "anos",
+       "cessar-fogo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rússia",
+       true
       ]
      ],
-     "trecho": "Economista e engenheiro agrônomo, Eliseu dedicou quase 70 anos à pesquisa agropecuária e é considerado uma das maiores lideranças do setor",
-     "link": "https://www.metropoles.com/distrito-federal/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos",
-     "publicadoEm": "2026-12-19T23:36:08.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
-     "tituloMarcado": [
-      [
-       "Morre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eliseu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Alves,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "um",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fundadores",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Embrapa,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "95",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ]
-     ],
-     "trecho": "Economista agrícola liderou a estruturação da estatal, impulsionou a formação de pesquisadores e atuou na expansão da irrigação no país",
-     "link": "https://veja.abril.com.br/economia/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos/",
-     "publicadoEm": "2026-12-19T23:59:36.000Z",
+     "trecho": "A Ucrânia realizou, neste domingo (20), um novo ataque à ponte simbólica que liga a Crimeia ao território russo. O episódio ocorreu no momento em que o líder de uma importante cidade ucraniana, situada na linha de…",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/ucrania-volta-a-atacar-ponte-da-crimeia-as-vesperas-de-cessar-fogo-com-a-russia.shtml",
+     "publicadoEm": "2026-12-20T14:50:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://veja.abril.com.br/mundo/presidente-de-cuba-promete-inferno-na-terra-em-caso-de-invasao-de-trump/",
-   "veiculos": 4,
-   "primeiro": "2026-12-19T20:03:14.000Z",
-   "ultimo": "2026-12-19T22:33:49.000Z",
+   "id": "https://g1.globo.com/mundo/noticia/2026/12/20/trump-diz-que-relatorio-sobre-fraude-e-interferencia-eleitoral-foi-entregue-e-esta-sob-sigilo.ghtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-20T12:33:30.000Z",
+   "ultimo": "2026-12-20T14:36:04.000Z",
    "comuns": [
-    "Cuba",
-    "Presidente",
-    "inferno",
-    "terra",
-    "invasão"
+    "Trump",
+    "relatório",
+    "fraude",
+    "eleitoral",
+    "interferência",
+    "sigilo"
    ],
-   "politica": null,
+   "politica": "eleitoral",
    "materias": [
     {
-     "veiculo": "veja",
-     "titulo": "Presidente de Cuba promete ‘inferno na terra’ em caso de invasão de Trump",
+     "veiculo": "g1",
+     "titulo": "Trump diz que relatório sobre fraude e interferência eleitoral foi entregue e está sob sigilo",
      "tituloMarcado": [
       [
-       "Presidente",
+       "Trump",
        false
       ],
       [
@@ -4465,7 +4654,7 @@
        ""
       ],
       [
-       "de",
+       "diz",
        false
       ],
       [
@@ -4473,7 +4662,7 @@
        ""
       ],
       [
-       "Cuba",
+       "que",
        false
       ],
       [
@@ -4481,7 +4670,7 @@
        ""
       ],
       [
-       "promete",
+       "relatório",
        false
       ],
       [
@@ -4489,7 +4678,7 @@
        ""
       ],
       [
-       "‘inferno",
+       "sobre",
        false
       ],
       [
@@ -4497,7 +4686,7 @@
        ""
       ],
       [
-       "na",
+       "fraude",
        false
       ],
       [
@@ -4505,7 +4694,7 @@
        ""
       ],
       [
-       "terra’",
+       "e",
        false
       ],
       [
@@ -4513,7 +4702,7 @@
        ""
       ],
       [
-       "em",
+       "interferência",
        false
       ],
       [
@@ -4521,7 +4710,23 @@
        ""
       ],
       [
-       "caso",
+       "eleitoral",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "foi",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entregue",
        true
       ],
       [
@@ -4529,7 +4734,7 @@
        ""
       ],
       [
-       "de",
+       "e",
        false
       ],
       [
@@ -4537,7 +4742,7 @@
        ""
       ],
       [
-       "invasão",
+       "está",
        false
       ],
       [
@@ -4545,8 +4750,150 @@
        ""
       ],
       [
-       "de",
+       "sob",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sigilo",
+       false
+      ]
+     ],
+     "trecho": "Trump durante o segundo dia da cúpula do G20 Reuters O presidente dos Estados Unidos, Donald Trump, afirmou neste domingo (20) que um relatório sobre fraude eleitoral e interferência estrangeira nas eleições…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/20/trump-diz-que-relatorio-sobre-fraude-e-interferencia-eleitoral-foi-entregue-e-esta-sob-sigilo.ghtml",
+     "publicadoEm": "2026-12-20T12:33:30.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Trump diz que relatório sobre ‘fraude eleitoral’ está pronto, mas mantém documento sob sigilo",
+     "tituloMarcado": [
+      [
+       "Trump",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relatório",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘fraude",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "eleitoral’",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "está",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pronto,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mantém",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "documento",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sob",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sigilo",
+       false
+      ]
+     ],
+     "trecho": "Presidente dos EUA afirma que levantamento foi entregue dentro do prazo e será divulgado posteriormente, sem apresentar provas das supostas irregularidades",
+     "link": "https://veja.abril.com.br/mundo/trump-diz-que-relatorio-sobre-fraude-eleitoral-e-interferencia-estrangeira-esta-pronto-mas-mantem-documento-sob-sigilo/",
+     "publicadoEm": "2026-12-20T14:25:36.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Análise: Trump anuncia um relatório sobre fraude eleitoral e interferência estrangeira em eleições",
+     "tituloMarcado": [
+      [
+       "Análise:",
+       true
       ],
       [
        " ",
@@ -4554,22 +4901,436 @@
       ],
       [
        "Trump",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "um",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relatório",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fraude",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "eleitoral",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "interferência",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estrangeira",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "eleições",
        true
       ]
      ],
-     "trecho": "Declaração veio depois que o republicano ameaçou intervir na ilha caribenha",
-     "link": "https://veja.abril.com.br/mundo/presidente-de-cuba-promete-inferno-na-terra-em-caso-de-invasao-de-trump/",
-     "publicadoEm": "2026-12-19T20:03:14.000Z",
+     "trecho": "Presidente afirma que documento abrangente elaborado por força-tarefa da Casa Branca terá sigilo retirado no momento apropriado",
+     "link": "https://www.cnnbrasil.com.br/internacional/analise-trump-anuncia-um-relatorio-sobre-fraude-eleitoral-e-interferencia-estrangeira-em-eleicoes/",
+     "publicadoEm": "2026-12-20T14:36:04.000Z",
+     "tipo": "analise",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/mundo/2026/12/jordania-executara-tres-homens-condenados-por-ataque-a-tiros-em-igreja.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-19T22:05:00.000Z",
+   "ultimo": "2026-12-20T14:08:55.000Z",
+   "comuns": [
+    "Jordânia",
+    "executará",
+    "condenados",
+    "ataque",
+    "igreja"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Jordânia executará três homens condenados por ataque a tiros em igreja",
+     "tituloMarcado": [
+      [
+       "Jordânia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "executará",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "três",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "homens",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "condenados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ataque",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tiros",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "igreja",
+       false
+      ]
+     ],
+     "trecho": "A Jordânia executará neste sábado (19) três homens condenados à morte pelo ataque a tiros contra uma igreja em outubro, que deixou nove mortos e 34 feridos, informou a imprensa estatal.",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/jordania-executara-tres-homens-condenados-por-ataque-a-tiros-em-igreja.shtml",
+     "publicadoEm": "2026-12-19T22:05:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "folha",
-     "titulo": "Presidente de Cuba diz que transformará país em 'inferno na Terra' para eventuais invasores",
+     "veiculo": "g1",
+     "titulo": "Jordânia executa 9 condenados, incluindo autores de ataque a funeral em igreja",
      "tituloMarcado": [
       [
-       "Presidente",
+       "Jordânia",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "executa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "9",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "condenados,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "incluindo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "autores",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ataque",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "funeral",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "igreja",
+       false
+      ]
+     ],
+     "trecho": "Marcas de tiros em um banco dentro de uma igreja greco-ortodoxa na vila de Hammoud, na província de Karak, no sul da Jordânia, em 24 de outubro de 2026, um dia após o ataque que deixou nove mortos e dezenas de feridos…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/20/jordania-executa-9-condenados-incluindo-autores-de-ataque-a-igreja.ghtml",
+     "publicadoEm": "2026-12-20T12:21:24.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Jordânia executa nove pessoas condenadas por terrorismo e ataque à igreja",
+     "tituloMarcado": [
+      [
+       "Jordânia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "executa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nove",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pessoas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "condenadas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terrorismo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ataque",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "igreja",
+       false
+      ]
+     ],
+     "trecho": "Entre os executados estão três homens condenados à pena de morte pelo ataque a uma igreja grega ortodoxa em 23 de outubro, em Karak, no sul do país",
+     "link": "https://www.cartacapital.com.br/mundo/jordania-executa-nove-pessoas-condenadas-por-terrorismo-e-ataque-a-igreja/",
+     "publicadoEm": "2026-12-20T14:08:55.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/mundo/2026/12/presidente-de-cuba-diz-que-transformara-pais-em-inferno-na-terra-para-eventuais-invasores.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-19T20:16:00.000Z",
+   "ultimo": "2026-12-20T14:00:08.000Z",
+   "comuns": [
+    "Cuba",
+    "inferno",
+    "Terra",
+    "invasores",
+    "EUA",
+    "presidente"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Dirigente de Cuba diz que transformará país em 'inferno na Terra' para eventuais invasores",
+     "tituloMarcado": [
+      [
+       "Dirigente",
+       true
       ],
       [
        " ",
@@ -4676,136 +5437,9 @@
        false
       ]
      ],
-     "trecho": "O presidente de Cuba, Miguel Díaz-Canel, prometeu neste sábado (19) transformar a ilha em um \"inferno na Terra\" para qualquer eventual agressor. A declaração foi feita um dia depois de novas ameaças de seu homólogo…",
+     "trecho": "O dirigente de Cuba, Miguel Díaz-Canel, prometeu neste sábado (19) transformar a ilha em um \"inferno na Terra\" para qualquer eventual agressor. A declaração foi feita um dia depois de novas ameaças de seu homólogo…",
      "link": "https://www1.folha.uol.com.br/mundo/2026/12/presidente-de-cuba-diz-que-transformara-pais-em-inferno-na-terra-para-eventuais-invasores.shtml",
      "publicadoEm": "2026-12-19T20:16:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Díaz-Canel diz que EUA não têm “fundamento” para invadir Cuba; China promete reagir a sanções",
-     "tituloMarcado": [
-      [
-       "Díaz-Canel",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "têm",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“fundamento”",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "invadir",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Cuba;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "China",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promete",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reagir",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sanções",
-       true
-      ]
-     ],
-     "trecho": "Presidente cubano afirmou, no encerramento da Assembleia Nacional, que a ilha não é ameaça e que invasão seria \"crime de lesa-humanidade\". Embaixador chinês criticou sanções americanas.",
-     "link": "https://www.gazetadopovo.com.br/mundo/diaz-canel-diz-que-eua-nao-tem-fundamento-para-invadir-cuba-china-promete-reagir-a-sancoes/",
-     "publicadoEm": "2026-12-19T21:00:42.000Z",
      "tipo": "noticia",
      "numero": null
     },
@@ -4871,7 +5505,7 @@
       ],
       [
        "Ilha",
-       true
+       false
       ],
       [
        " ",
@@ -4927,28 +5561,157 @@
      "publicadoEm": "2026-12-19T22:33:49.000Z",
      "tipo": "noticia",
      "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Presidente de Cuba promete “inferno na Terra” se os EUA invadirem a ilha",
+     "tituloMarcado": [
+      [
+       "Presidente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Cuba",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promete",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“inferno",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Terra”",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "invadirem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ilha",
+       false
+      ]
+     ],
+     "trecho": "Miguel Díaz-Canel diz que o país está preparado para resistir a uma intervenção militar, mas defende diálogo com Washington",
+     "link": "https://www.poder360.com.br/poder-internacional/presidente-de-cuba-promete-inferno-na-terra-se-os-eua-invadirem-a-ilha/",
+     "publicadoEm": "2026-12-20T14:00:08.000Z",
+     "tipo": "noticia",
+     "numero": null
     }
    ]
   },
   {
-   "id": "https://www.estadao.com.br/politica/sarney-tem-quadro-estavel-e-permanece-em-uti-em-sp-para-tratar-pneumonia-e-infeccao-urinaria-nprp/",
-   "veiculos": 4,
-   "primeiro": "2026-12-18T22:57:57.000Z",
-   "ultimo": "2026-12-19T22:11:04.000Z",
+   "id": "https://f5.folha.uol.com.br/voceviu/2026/12/reporter-do-sbt-tem-celular-furtado-durante-entrada-ao-vivo-no-rio-de-janeiro.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-19T21:18:00.000Z",
+   "ultimo": "2026-12-20T13:16:58.000Z",
    "comuns": [
-    "Sarney",
-    "UTI",
-    "estável",
-    "permanece"
+    "Repórter",
+    "SBT",
+    "durante",
+    "entrada",
+    "furtado",
+    "Rio"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "estadao",
-     "titulo": "Sarney tem quadro estável e permanece em UTI em SP para tratar pneumonia e infecção urinária",
+     "veiculo": "folha",
+     "titulo": "Repórter do SBT tem celular furtado durante entrada ao vivo no Rio de Janeiro",
      "tituloMarcado": [
       [
-       "Sarney",
+       "Repórter",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SBT",
        false
       ],
       [
@@ -4964,63 +5727,7 @@
        ""
       ],
       [
-       "quadro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estável",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "permanece",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "UTI",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP",
+       "celular",
        true
       ],
       [
@@ -5028,7 +5735,7 @@
        ""
       ],
       [
-       "para",
+       "furtado",
        false
       ],
       [
@@ -5036,23 +5743,7 @@
        ""
       ],
       [
-       "tratar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pneumonia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
+       "durante",
        false
       ],
       [
@@ -5060,30 +5751,7 @@
        ""
       ],
       [
-       "infecção",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "urinária",
-       true
-      ]
-     ],
-     "trecho": "O ex-presidente José Sarney, de 96 anos, está internado na Unidade de Terapia Intensiva (UTI) do Hospital Sírio-Libanês, em São Paulo. Ele foi transferido de São Luís (MA) em uma UTI aérea e, segundo boletim médico…",
-     "link": "https://www.estadao.com.br/politica/sarney-tem-quadro-estavel-e-permanece-em-uti-em-sp-para-tratar-pneumonia-e-infeccao-urinaria-nprp/",
-     "publicadoEm": "2026-12-18T22:57:57.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Sarney permanece na UTI e está clinicamente estável, diz boletim",
-     "tituloMarcado": [
-      [
-       "Sarney",
+       "entrada",
        false
       ],
       [
@@ -5091,7 +5759,7 @@
        ""
       ],
       [
-       "permanece",
+       "ao",
        false
       ],
       [
@@ -5099,740 +5767,7 @@
        ""
       ],
       [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "UTI",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "está",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "clinicamente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estável,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "boletim",
-       true
-      ]
-     ],
-     "trecho": "Ex-presidente foi internado aos 96 na última quinta-feira (17) com insuficiência cardíaca e pneumonia; quadro clínico segue estável desde então",
-     "link": "https://www.cnnbrasil.com.br/politica/sarney-permanece-na-uti-e-esta-clinicamente-estavel-diz-boletim/",
-     "publicadoEm": "2026-12-19T20:30:58.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Equipe médica atualiza estado de saúde de José Sarney, internado na UTI",
-     "tituloMarcado": [
-      [
-       "Equipe",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "médica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atualiza",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "saúde",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "José",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sarney,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "internado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "UTI",
-       false
-      ]
-     ],
-     "trecho": "Aos 96 anos, ex-presidente trata um quadro infeccioso no Hospital Sírio-Libanês, em São Paulo",
-     "link": "https://veja.abril.com.br/politica/equipe-medica-atualiza-estado-de-saude-de-jose-sarney-internado-na-uti/",
-     "publicadoEm": "2026-12-19T21:21:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Sarney permanece na UTI, mas quadro é considerado estável",
-     "tituloMarcado": [
-      [
-       "Sarney",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "permanece",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "UTI,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quadro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "considerado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estável",
-       false
-      ]
-     ],
-     "trecho": "Novo boletim do Sírio-Libanês informa que Sarney permanece estável na UTI, em tratamento de pneumonia e infecção urinária.",
-     "link": "https://www.gazetadopovo.com.br/republica/sarney-boletim-medico-19-12-2026/",
-     "publicadoEm": "2026-12-19T22:11:04.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/mercado/2026/12/cnj-regulamenta-mecanismo-que-permite-suspender-pagamento-de-precatorios.shtml",
-   "veiculos": 4,
-   "primeiro": "2026-12-19T15:12:00.000Z",
-   "ultimo": "2026-12-19T20:54:00.000Z",
-   "comuns": [
-    "precatórios",
-    "CNJ"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "CNJ regulamenta mecanismo que permite suspender pagamento de precatórios",
-     "tituloMarcado": [
-      [
-       "CNJ",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "regulamenta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mecanismo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "permite",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "suspender",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pagamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "precatórios",
-       false
-      ]
-     ],
-     "trecho": "O CNJ (Conselho Nacional de Justiça) regulamentou um mecanismo que permite à União, aos estados e ao Distrito Federal questionar a regularidade de precatórios e suspender temporariamente o pagamento dos créditos.",
-     "link": "https://www1.folha.uol.com.br/mercado/2026/12/cnj-regulamenta-mecanismo-que-permite-suspender-pagamento-de-precatorios.shtml",
-     "publicadoEm": "2026-12-19T15:12:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Fachin cria órgão dentro do CNJ para análise de possíveis irregularidades em precatórios",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "órgão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dentro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "CNJ",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "análise",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "possíveis",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "irregularidades",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "precatórios",
-       false
-      ]
-     ],
-     "trecho": "\"Câmara de Conformidade de Precatórios\" será composta pelo próprio ministro e por representantes da Justiça e do Executivo; grupo fará o julgamento de pagamentos judiciais com denúncias de fraude",
-     "link": "https://www.cnnbrasil.com.br/politica/fachin-cria-orgao-dentro-do-cnj-para-analise-de-possiveis-irregularidades-em-precatorios/",
-     "publicadoEm": "2026-12-19T16:09:27.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "CNJ institui Câmara de Precatórios com novas regras para minar irregularidades",
-     "tituloMarcado": [
-      [
-       "CNJ",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "institui",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Câmara",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Precatórios",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "regras",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "minar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "irregularidades",
-       false
-      ]
-     ],
-     "trecho": "Órgão foi implementado em meio a operação que visa aumentar a transparência das contas públicas",
-     "link": "https://veja.abril.com.br/economia/cnj-institui-camara-de-precatorios-com-novas-regras-para-minar-irregularidades/",
-     "publicadoEm": "2026-12-19T20:43:53.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Fachin cria colegiado com poder de suspender pagamento de precatórios",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "colegiado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "poder",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "suspender",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pagamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "precatórios",
-       false
-      ]
-     ],
-     "trecho": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, criou nesta sexta-feira (18) a Câmara de Conformidade de Precatórios, novo órgão que resolverá controvérsias…",
-     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
-     "publicadoEm": "2026-12-19T20:54:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/republica/avanco-de-petroleiros-russos-clandestinos-gera-alerta-apos-manchas-de-oleo-no-nordeste/",
-   "veiculos": 3,
-   "primeiro": "2026-12-19T04:04:32.000Z",
-   "ultimo": "2026-12-20T00:16:34.000Z",
-   "comuns": [
-    "manchas",
-    "óleo",
-    "Nordeste",
-    "praias"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Avanço de petroleiros russos clandestinos gera alerta após manchas de óleo no Nordeste",
-     "tituloMarcado": [
-      [
-       "Avanço",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "petroleiros",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "russos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "clandestinos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gera",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "manchas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "óleo",
+       "vivo",
        false
       ],
       [
@@ -5848,22 +5783,38 @@
        ""
       ],
       [
-       "Nordeste",
+       "Rio",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Janeiro",
+       true
       ]
      ],
-     "trecho": "Entenda como a frota fantasma de navios russos atua no Brasil e a possível ligação com manchas de óleo no litoral do Nordeste. Confira a análise completa.",
-     "link": "https://www.gazetadopovo.com.br/republica/avanco-de-petroleiros-russos-clandestinos-gera-alerta-apos-manchas-de-oleo-no-nordeste/",
-     "publicadoEm": "2026-12-19T04:04:32.000Z",
+     "trecho": "A repórter Bruna Carvalho, do SBT, teve o celular furtado por um motociclista no centro do Rio de Janeiro no início da tarde deste sábado (19). Ela participava ao vivo do telejornal SBT Notícias, que chegou a exibir…",
+     "link": "https://f5.folha.uol.com.br/voceviu/2026/12/reporter-do-sbt-tem-celular-furtado-durante-entrada-ao-vivo-no-rio-de-janeiro.shtml",
+     "publicadoEm": "2026-12-19T21:18:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "g1",
-     "titulo": "Manchas de óleo atingem 11 praias de Pernambuco, Rio Grande do Norte e Paraíba",
+     "titulo": "Repórter do SBT furtada durante entrada ao vivo estava na calçada do MP e OAB-RJ",
      "tituloMarcado": [
       [
-       "Manchas",
+       "Repórter",
        false
       ],
       [
@@ -5871,7 +5822,7 @@
        ""
       ],
       [
-       "de",
+       "do",
        false
       ],
       [
@@ -5879,7 +5830,7 @@
        ""
       ],
       [
-       "óleo",
+       "SBT",
        false
       ],
       [
@@ -5887,7 +5838,47 @@
        ""
       ],
       [
-       "atingem",
+       "furtada",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "durante",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entrada",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vivo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estava",
        true
       ],
       [
@@ -5895,15 +5886,7 @@
        ""
       ],
       [
-       "11",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "praias",
+       "na",
        false
       ],
       [
@@ -5911,31 +5894,7 @@
        ""
       ],
       [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Pernambuco,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Grande",
+       "calçada",
        true
       ],
       [
@@ -5951,7 +5910,7 @@
        ""
       ],
       [
-       "Norte",
+       "MP",
        true
       ],
       [
@@ -5967,102 +5926,22 @@
        ""
       ],
       [
-       "Paraíba",
+       "OAB-RJ",
        true
       ]
      ],
-     "trecho": "Manchas de óleo atingem onze praias de Pernambuco, Rio Grande do Norte e Paraíba Manchas de óleo atingem 11 praias de Pernambuco, Rio Grande do Norte e Paraíba, onde a situação é pior. O governo do estado recomendou que…",
-     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/19/manchas-de-oleo-atingem-11-praias-de-pernambuco-rio-grande-do-norte-e-paraiba.ghtml",
-     "publicadoEm": "2026-12-20T00:15:04.000Z",
+     "trecho": "Repórter do SBT tem celular furtado no Centro do RJ durante entrada ao vivo O local onde a repórter Bruna Carvalho foi furtada neste sábado (19) por um motociclista enquanto fazia uma transmissão ao vivo para o programa…",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/20/reporter-do-sbt-furtada-durante-entrada-ao-vivo-perto-mp-e-oab-rj.ghtml",
+     "publicadoEm": "2026-12-20T11:44:48.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "metropoles",
-     "titulo": "Governo diz não ter registrado novas manchas de óleo em praias do Nordeste",
+     "veiculo": "estadao",
+     "titulo": "Repórter do SBT é roubada durante entrada ao vivo no Rio; veja vídeo",
      "tituloMarcado": [
       [
-       "Governo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ter",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "registrado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "manchas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "óleo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "praias",
+       "Repórter",
        false
       ],
       [
@@ -6078,39 +5957,7 @@
        ""
       ],
       [
-       "Nordeste",
-       false
-      ]
-     ],
-     "trecho": "Monitoramento feito até este sábado (19/12) não encontrou novos registros de resíduos no litoral do Nordeste",
-     "link": "https://www.metropoles.com/brasil/governo-diz-nao-ter-registrado-novas-manchas-de-oleo-em-praias-do-nordeste",
-     "publicadoEm": "2026-12-20T00:16:34.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.metropoles.com/esportes/cbf-divulga-tabela-basica-do-campeonato-brasileiro-de-2027-confira",
-   "veiculos": 3,
-   "primeiro": "2026-12-19T22:01:04.000Z",
-   "ultimo": "2026-12-19T23:27:33.000Z",
-   "comuns": [
-    "CBF",
-    "divulga",
-    "tabela",
-    "Brasileiro",
-    "2027",
-    "Campeonato"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "metropoles",
-     "titulo": "CBF divulga tabela básica do Campeonato Brasileiro de 2027; confira",
-     "tituloMarcado": [
-      [
-       "CBF",
+       "SBT",
        false
       ],
       [
@@ -6118,7 +5965,7 @@
        ""
       ],
       [
-       "divulga",
+       "é",
        false
       ],
       [
@@ -6126,15 +5973,7 @@
        ""
       ],
       [
-       "tabela",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "básica",
+       "roubada",
        true
       ],
       [
@@ -6142,7 +5981,7 @@
        ""
       ],
       [
-       "do",
+       "durante",
        false
       ],
       [
@@ -6150,7 +5989,7 @@
        ""
       ],
       [
-       "Campeonato",
+       "entrada",
        false
       ],
       [
@@ -6158,7 +5997,7 @@
        ""
       ],
       [
-       "Brasileiro",
+       "ao",
        false
       ],
       [
@@ -6166,7 +6005,7 @@
        ""
       ],
       [
-       "de",
+       "vivo",
        false
       ],
       [
@@ -6174,7 +6013,7 @@
        ""
       ],
       [
-       "2027;",
+       "no",
        false
       ],
       [
@@ -6182,133 +6021,7 @@
        ""
       ],
       [
-       "confira",
-       true
-      ]
-     ],
-     "trecho": "A entidade divulgou as datas dos jogos da primeira rodada do Campeonato Brasileiro de 2027, que começa no dia 27 de janeiro",
-     "link": "https://www.metropoles.com/esportes/cbf-divulga-tabela-basica-do-campeonato-brasileiro-de-2027-confira",
-     "publicadoEm": "2026-12-19T22:01:04.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "CBF divulga tabela do Brasileirão 2027",
-     "tituloMarcado": [
-      [
-       "CBF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "divulga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tabela",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Brasileirão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2027",
-       false
-      ]
-     ],
-     "trecho": "Competição começa em janeiro e uma alteração nas regras promete movimentar o planejamento dos clubes",
-     "link": "https://www.cartacapital.com.br/esporte/cbf-divulga-tabela-do-brasileirao-2027/",
-     "publicadoEm": "2026-12-19T22:05:43.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "CBF divulga tabela do Campeonato Brasileiro de 2027; veja todos os jogos e as rodadas",
-     "tituloMarcado": [
-      [
-       "CBF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "divulga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tabela",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Campeonato",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Brasileiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2027;",
+       "Rio;",
        false
       ],
       [
@@ -6324,53 +6037,13 @@
        ""
       ],
       [
-       "todos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
+       "vídeo",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jogos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "as",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rodadas",
-       true
       ]
      ],
-     "trecho": "Confederação Brasileira de Futebol (CBF) divulgou neste sábado (19) a tabela completa da elite do futebol nacional em 2027, com datas-base e também confrontos",
-     "link": "https://www.cnnbrasil.com.br/esportes/brasileirao/cbf-divulga-tabela-do-campeonato-brasileiro-de-2027-veja-todos-os-jogos-e-as-rodadas/",
-     "publicadoEm": "2026-12-19T23:27:33.000Z",
+     "trecho": "A repórter Bruna Carvalho, do SBT, foi furtada durante uma entrada ao vivo para o programa SBT Notícias neste sábado, 19, no Rio de Janeiro. No vídeo registrado pela emissora (assista acima), um motociclista se aproxima…",
+     "link": "https://www.estadao.com.br/brasil/reporter-do-sbt-e-roubada-durante-entrada-ao-vivo-no-rio-veja-video-npr/",
+     "publicadoEm": "2026-12-20T13:16:58.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -6380,12 +6053,14 @@
    "id": "https://www.estadao.com.br/brasil/aeronave-de-propaganda-cai-proximo-ao-forte-de-copacabana/",
    "veiculos": 3,
    "primeiro": "2026-12-19T17:07:41.000Z",
-   "ultimo": "2026-12-19T23:16:16.000Z",
+   "ultimo": "2026-12-20T00:02:28.000Z",
    "comuns": [
     "propaganda",
     "cai",
-    "Copacabana",
-    "Avião"
+    "Avião",
+    "monomotor",
+    "mar",
+    "piloto"
    ],
    "politica": null,
    "materias": [
@@ -6459,7 +6134,7 @@
       ],
       [
        "Copacabana",
-       false
+       true
       ]
      ],
      "trecho": "O Corpo de Bombeiros do Rio de Janeiro resgatou neste sábado, 19, o piloto de uma aeronave que caiu no mar perto do Forte de Copacabana, no Rio de Janeiro. O homem não se feriu. De acordo com o jornal O Globo, a…",
@@ -6482,7 +6157,7 @@
       ],
       [
        "monomotor",
-       true
+       false
       ],
       [
        " ",
@@ -6522,7 +6197,7 @@
       ],
       [
        "mar",
-       true
+       false
       ],
       [
        " ",
@@ -6538,7 +6213,7 @@
       ],
       [
        "piloto",
-       true
+       false
       ],
       [
        " ",
@@ -6554,7 +6229,7 @@
       ],
       [
        "salva",
-       true
+       false
       ],
       [
        " ",
@@ -6570,7 +6245,7 @@
       ],
       [
        "Rio",
-       true
+       false
       ]
      ],
      "trecho": "Um avião monomotor caiu no mar no início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul do Rio de Janeiro. A aeronave voava na região com anúncios publicitários direcionados aos banhistas e…",
@@ -6580,8 +6255,8 @@
      "numero": null
     },
     {
-     "veiculo": "poder360",
-     "titulo": "Avião de propaganda cai em Copacabana; assista",
+     "veiculo": "cnn",
+     "titulo": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
      "tituloMarcado": [
       [
        "Avião",
@@ -6592,7 +6267,15 @@
        ""
       ],
       [
-       "de",
+       "monomotor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
        false
       ],
       [
@@ -6616,7 +6299,7 @@
        ""
       ],
       [
-       "em",
+       "no",
        false
       ],
       [
@@ -6624,326 +6307,8 @@
        ""
       ],
       [
-       "Copacabana;",
+       "mar",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "assista",
-       true
-      ]
-     ],
-     "trecho": "Piloto de 28 anos estava sozinho no avião, nadou até perto do Forte de Copacabana e foi liberado no local pelos bombeiros",
-     "link": "https://www.poder360.com.br/poder-brasil/aviao-de-propaganda-cai-em-copacabana-assista/",
-     "publicadoEm": "2026-12-19T23:16:16.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/mundo/ministro-israelense-pede-freio-a-violencia-contra-arabes-antes-de-ato-da-direita-em-tel-aviv/",
-   "veiculos": 3,
-   "primeiro": "2026-12-19T17:31:04.000Z",
-   "ultimo": "2026-12-19T22:47:00.000Z",
-   "comuns": [
-    "israelense",
-    "violência",
-    "ato",
-    "Tel",
-    "Aviv",
-    "Netanyahu"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Ministro israelense pede freio à violência contra árabes antes de ato da direita em Tel Aviv",
-     "tituloMarcado": [
-      [
-       "Ministro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "israelense",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "freio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "violência",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "árabes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "antes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ato",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "direita",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Tel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Aviv",
-       false
-      ]
-     ],
-     "trecho": "Yair Golán fala em \"linchamento\" e diz que ataques de multidões a civis árabes não são protesto. Manifestação contra o governo de Gadi Eisenkot deve reunir dezenas de milhares neste sábado.",
-     "link": "https://www.gazetadopovo.com.br/mundo/ministro-israelense-pede-freio-a-violencia-contra-arabes-antes-de-ato-da-direita-em-tel-aviv/",
-     "publicadoEm": "2026-12-19T17:31:04.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Netanyahu diz que Israel está em perigo durante ato contra governo",
-     "tituloMarcado": [
-      [
-       "Netanyahu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Israel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "está",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "perigo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "durante",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ato",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       true
-      ]
-     ],
-     "trecho": "Ex-premiê discursou por vídeo a manifestantes em Tel Aviv e defendeu a continuidade dos protestos contra Gadi Eisenkot",
-     "link": "https://www.poder360.com.br/poder-internacional/netanyahu-diz-que-israel-esta-em-perigo-durante-ato-contra-governo/",
-     "publicadoEm": "2026-12-19T22:01:46.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
-     "tituloMarcado": [
-      [
-       "Netanyahu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "volta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "defender",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "queda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eisenkot",
-       true
       ],
       [
        " ",
@@ -6958,23 +6323,7 @@
        ""
       ],
       [
-       "protestos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "terminam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
+       "piloto",
        false
       ],
       [
@@ -6982,7 +6331,7 @@
        ""
       ],
       [
-       "violência",
+       "se",
        false
       ],
       [
@@ -6990,7 +6339,7 @@
        ""
       ],
       [
-       "em",
+       "salva",
        false
       ],
       [
@@ -6998,7 +6347,7 @@
        ""
       ],
       [
-       "Tel",
+       "no",
        false
       ],
       [
@@ -7006,36 +6355,35 @@
        ""
       ],
       [
-       "Aviv",
+       "Rio",
        false
       ]
      ],
-     "trecho": "Manifestantes entraram em confronto com a polícia neste sábado (19) em Tel Aviv, Israel, durante atos contra o novo governo do país. Milhares de pessoas participaram dos protestos incentivados pelo ex-primeiro-ministro…",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
-     "publicadoEm": "2026-12-19T22:47:00.000Z",
+     "trecho": "Aeronave não tinha passageiros a bordo; piloto foi liberado sem ferimentos",
+     "link": "https://www.cnnbrasil.com.br/nacional/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio/",
+     "publicadoEm": "2026-12-20T00:02:28.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://www.gazetadopovo.com.br/vida-e-cidadania/moraes-reduz-pena-debora-do-batom-com-base-lei-dosimetria/",
+   "id": "https://www.estadao.com.br/politica/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas/",
    "veiculos": 3,
-   "primeiro": "2026-12-18T18:04:59.000Z",
-   "ultimo": "2026-12-19T22:36:05.000Z",
+   "primeiro": "2026-12-19T16:24:35.000Z",
+   "ultimo": "2026-12-19T18:40:40.000Z",
    "comuns": [
     "Moraes",
-    "reduz",
-    "pena",
-    "Dosimetria",
-    "Fátima",
-    "Tubarão"
+    "condenados",
+    "atos",
+    "40",
+    "golpistas"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "gazetadopovo",
-     "titulo": "Moraes reduz pena de Débora do Batom com base na Lei da Dosimetria",
+     "veiculo": "estadao",
+     "titulo": "Moraes aplica a Lei da Dosimetria para mais 40 condenados por atos golpistas",
      "tituloMarcado": [
       [
        "Moraes",
@@ -7046,31 +6394,7 @@
        ""
       ],
       [
-       "reduz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pena",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Débora",
+       "aplica",
        true
       ],
       [
@@ -7078,39 +6402,7 @@
        ""
       ],
       [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Batom",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "base",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
+       "a",
        false
       ],
       [
@@ -7135,102 +6427,7 @@
       ],
       [
        "Dosimetria",
-       false
-      ]
-     ],
-     "trecho": "Ministro do STF reduziu pena de 14 para 9 anos e 6 meses com base na Lei da Dosimetria.",
-     "link": "https://www.gazetadopovo.com.br/vida-e-cidadania/moraes-reduz-pena-debora-do-batom-com-base-lei-dosimetria/",
-     "publicadoEm": "2026-12-18T18:04:59.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Dosimetria: Moraes reduz pena de Fátima de Tubarão de 17 anos para 11 anos e 6 meses",
-     "tituloMarcado": [
-      [
-       "Dosimetria:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reduz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pena",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fátima",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Tubarão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "17",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
+       true
       ],
       [
        " ",
@@ -7245,7 +6442,7 @@
        ""
       ],
       [
-       "11",
+       "mais",
        false
       ],
       [
@@ -7253,7 +6450,7 @@
        ""
       ],
       [
-       "anos",
+       "40",
        false
       ],
       [
@@ -7261,7 +6458,7 @@
        ""
       ],
       [
-       "e",
+       "condenados",
        false
       ],
       [
@@ -7269,7 +6466,7 @@
        ""
       ],
       [
-       "6",
+       "por",
        false
       ],
       [
@@ -7277,19 +6474,27 @@
        ""
       ],
       [
-       "meses",
+       "atos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "golpistas",
        false
       ]
      ],
-     "trecho": "Condenada pelos atos golpistas de 8 de Janeiro, Maria de Fátima Jacinto, de 71 anos, cumpre prisão domiciliar e ficou conhecida após aparecer em um vídeo em que afirmava ter defecado no banheiro do STF",
-     "link": "https://www.cnnbrasil.com.br/politica/dosimetria-moraes-reduz-pena-de-fatima-de-tubarao-de-17-anos-para-11-anos-e-6-meses/",
-     "publicadoEm": "2026-12-19T18:24:49.000Z",
+     "trecho": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu, neste sábado, 19, as penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023. Com isso, chega a 107 o número de condenações…",
+     "link": "https://www.estadao.com.br/politica/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas/",
+     "publicadoEm": "2026-12-19T16:24:35.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "poder360",
-     "titulo": "Moraes reduz de 17 para 11 anos e 6 meses a pena de Fátima de Tubarão",
+     "veiculo": "gazetadopovo",
+     "titulo": "Moraes já recalculou a pena de 107 condenados pelos atos de 8 de janeiro de 2023",
      "tituloMarcado": [
       [
        "Moraes",
@@ -7300,72 +6505,16 @@
        ""
       ],
       [
-       "reduz",
-       false
+       "já",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "17",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "11",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "6",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meses",
-       false
+       "recalculou",
+       true
       ],
       [
        " ",
@@ -7381,6 +6530,46 @@
       ],
       [
        "pena",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "107",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "condenados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pelos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atos",
        false
       ],
       [
@@ -7396,7 +6585,7 @@
        ""
       ],
       [
-       "Fátima",
+       "8",
        false
       ],
       [
@@ -7412,1365 +6601,46 @@
        ""
       ],
       [
-       "Tubarão",
+       "janeiro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "2023",
+       true
       ]
      ],
-     "trecho": "Condenada pelo 8 de Janeiro, idosa de 71 anos cumpre prisão domiciliar; ministro aplicou a redução mínima prevista na Lei da Dosimetria",
-     "link": "https://www.poder360.com.br/poder-justica/moraes-reduz-de-17-para-11-anos-e-6-meses-a-pena-de-fatima-de-tubarao/",
-     "publicadoEm": "2026-12-19T22:36:05.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/mundo/noticia/2026/12/19/aos-194-anos-tartaruga-mais-velha-do-mundo-entra-para-a-galeria-de-icones-do-guinness.ghtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-19T20:34:34.000Z",
-   "ultimo": "2026-12-19T21:51:01.000Z",
-   "comuns": [
-    "194",
-    "anos",
-    "tartaruga",
-    "mundo",
-    "velha",
-    "entra"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "Aos 194 anos, tartaruga mais velha do mundo entra para a galeria de ícones do Guinness",
-     "tituloMarcado": [
-      [
-       "Aos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "194",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tartaruga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "velha",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mundo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "galeria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ícones",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Guinness",
-       false
-      ]
-     ],
-     "trecho": "Tartaruga Jonathan em frente a Plantation House Reprodução Jonathan, a tartaruga mais velha de que se tem registro, entrou para a galeria de ícones do Guinness World Records, o livro dos recordes, em 2026. Com…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/19/aos-194-anos-tartaruga-mais-velha-do-mundo-entra-para-a-galeria-de-icones-do-guinness.ghtml",
-     "publicadoEm": "2026-12-19T20:34:34.000Z",
+     "trecho": "Decisões sobre a aplicação da Lei da Dosimetria começaram a ser tomadas na quinta-feira (17).",
+     "link": "https://www.gazetadopovo.com.br/republica/moraes-recalculou-pena-107-condenados-atos-8-de-janeiro/",
+     "publicadoEm": "2026-12-19T17:42:09.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "metropoles",
-     "titulo": "Animal mais velho do mundo, tartaruga faz 194 anos e ganha homenagem",
-     "tituloMarcado": [
-      [
-       "Animal",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "velho",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mundo,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tartaruga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "faz",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "194",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ganha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "homenagem",
-       true
-      ]
-     ],
-     "trecho": "A tartaruga-gigante-das-Seychelles Jonathan completou 194 anos e recebeu uma homenagem do Guinness Book, o livro dos recordes",
-     "link": "https://www.metropoles.com/colunas/e-o-bicho/animal-mais-velho-do-mundo-tartaruga-faz-194-anos-e-ganha-homenagem",
-     "publicadoEm": "2026-12-19T21:24:29.000Z",
-     "tipo": "coluna",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Aos 194 anos, tartaruga mais velha do mundo entra para galeria de ícones do Guinness",
-     "tituloMarcado": [
-      [
-       "Aos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "194",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tartaruga",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "velha",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mundo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "galeria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ícones",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Guinness",
-       false
-      ]
-     ],
-     "trecho": "Com nascimento estimado em 1832, o réptil chamado Jonathan vive na ilha de Santa Helena, mantém boa saúde e desperta o interesse de cientistas",
-     "link": "https://veja.abril.com.br/ciencia/aos-194-anos-tartaruga-mais-velha-do-mundo-entra-para-galeria-de-icones-do-guinness/",
-     "publicadoEm": "2026-12-19T21:51:01.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/defesa-civil-emite-alerta-para-fortes-chuvas-em-sao-paulo/",
-   "veiculos": 3,
-   "primeiro": "2026-12-19T17:41:58.000Z",
-   "ultimo": "2026-12-19T21:13:19.000Z",
-   "comuns": [
-    "Defesa",
-    "Civil",
-    "alerta",
-    "emite",
-    "fortes",
-    "chuvas"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Defesa Civil emite alerta para fortes chuvas em São Paulo",
-     "tituloMarcado": [
-      [
-       "Defesa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Civil",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "emite",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fortes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chuvas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "São",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Paulo",
-       true
-      ]
-     ],
-     "trecho": "Comunicado prevê raios, rajadas de vento, condições para granizo e alagamentos nas zonas Sul e Oeste da capital paulista, podendo se espalhar para outros municípios",
-     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/defesa-civil-emite-alerta-para-fortes-chuvas-em-sao-paulo/",
-     "publicadoEm": "2026-12-19T17:41:58.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Defesa Civil do Rio alerta para possível chuva forte na capital",
-     "tituloMarcado": [
-      [
-       "Defesa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Civil",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "possível",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chuva",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "forte",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "capital",
-       true
-      ]
-     ],
-     "trecho": "A Defesa Civil da cidade do Rio de Janeiro enviou na tarde deste sábado (19) um alerta severo, via SMS, aos cidadãos, sobre a previsão de chuva moderada a forte com raios na capital fluminense. A recomendação também…",
-     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defesa-civil-do-rio-alerta-para-possivel-chuva-forte-na-capital",
-     "publicadoEm": "2026-12-19T20:05:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "BH: Defesa Civil emite novo alerta de risco alto para onda de calor",
-     "tituloMarcado": [
-      [
-       "BH:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Defesa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Civil",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "emite",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "risco",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "onda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "calor",
-       true
-      ]
-     ],
-     "trecho": "Defesa Civil alerta para calor intenso até sábado (26/12). Em Minas Gerais, as temperaturas podem chegar a 38°C nos próximos dias",
-     "link": "https://www.metropoles.com/minas-gerais/bh-defesa-civil-emite-novo-alerta-de-risco-alto-para-onda-de-calor",
-     "publicadoEm": "2026-12-19T21:13:19.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/republica/apos-cobranca-de-dino-tre-pr-explica-diplomacao-de-deltan/",
-   "veiculos": 3,
-   "primeiro": "2026-12-19T00:19:00.000Z",
-   "ultimo": "2026-12-19T19:13:48.000Z",
-   "comuns": [
-    "TRE-PR",
-    "diplomação",
-    "Deltan",
-    "Após"
-   ],
-   "politica": "TRE",
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Após cobrança de Dino, presidente do TRE-PR explica diplomação de Deltan",
-     "tituloMarcado": [
-      [
-       "Após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cobrança",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Dino,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presidente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "TRE-PR",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "explica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diplomação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Deltan",
-       false
-      ]
-     ],
-     "trecho": "Em resposta a Dino, presidente do TRE-PR afirmou que decisão do Supremo contra Deltan chegou após a diplomação.",
-     "link": "https://www.gazetadopovo.com.br/republica/apos-cobranca-de-dino-tre-pr-explica-diplomacao-de-deltan/",
-     "publicadoEm": "2026-12-19T00:19:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "TRE-PR diz que só foi notificado sobre Deltan após início da diplomação do senador eleito",
-     "tituloMarcado": [
-      [
-       "TRE-PR",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "só",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "foi",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "notificado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Deltan",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "início",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diplomação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "senador",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "eleito",
-       true
-      ]
-     ],
-     "trecho": "O Tribunal Regional Eleitoral do Paraná (TRE-PR) explicou ao ministro Flávio Dino, do Supremo Tribunal Federal (STF), o porquê diplomou o senador eleito Deltan Dallagnol (Novo) mesmo após uma decisão em contrário da…",
-     "link": "https://www.estadao.com.br/politica/tre-pr-diz-que-so-foi-notificado-sobre-deltan-apos-inicio-da-diplomacao-do-senador-eleito/",
-     "publicadoEm": "2026-12-19T14:03:22.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "TRE-PR diz que diplomou Deltan antes de receber comunicado sobre decisão da Primeira Turma do STF",
-     "tituloMarcado": [
-      [
-       "TRE-PR",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diplomou",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Deltan",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "antes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "receber",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comunicado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "decisão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Primeira",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Turma",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       true
-      ]
-     ],
-     "trecho": "Em resposta ao ministro Flávio Dino, presidente do tribunal eleitoral afirmou que a cerimônia já estava em andamento quando recebeu a comunicação do Supremo e que cumpriu determinação de Luiz Fux",
-     "link": "https://www.cnnbrasil.com.br/politica/tre-pr-diz-que-diplomou-deltan-antes-de-receber-comunicado-sobre-decisao-da-primeira-turma-do-stf/",
-     "publicadoEm": "2026-12-19T19:13:48.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/politica/bolsonaro-pede-ceia-natal-parentes-michelle-jair-renan-carlos-nao-estara-presente-nprp/",
-   "veiculos": 3,
-   "primeiro": "2026-12-18T18:38:34.000Z",
-   "ultimo": "2026-12-19T18:37:57.000Z",
-   "comuns": [
-    "Bolsonaro",
-    "autorização",
-    "Natal",
-    "pede",
-    "ceia",
-    "Jair"
-   ],
-   "politica": "Bolsonaro",
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Bolsonaro pede autorização para ceia de Natal sem Carlos e com Jair Renan e parentes de Michelle",
-     "tituloMarcado": [
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "autorização",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ceia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Carlos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Jair",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Renan",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "parentes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Michelle",
-       false
-      ]
-     ],
-     "trecho": "O ex-presidente Jair Bolsonaro (PL) pediu ao ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorização para receber familiares para a ceia de Natal em sua casa em Brasília, onde cumpre prisão…",
-     "link": "https://www.estadao.com.br/politica/bolsonaro-pede-ceia-natal-parentes-michelle-jair-renan-carlos-nao-estara-presente-nprp/",
-     "publicadoEm": "2026-12-18T18:38:34.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Bolsonaro pede autorização para ceia de Natal com Jair Renan e parentes de Michelle",
-     "tituloMarcado": [
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "autorização",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ceia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Jair",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Renan",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "parentes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Michelle",
-       false
-      ]
-     ],
-     "trecho": "Lista apresentada pela defesa de Bolsonaro inclui Jair Renan e familiares de Michelle, mas não cita Carlos Bolsonaro.",
-     "link": "https://www.gazetadopovo.com.br/republica/bolsonaro-pede-autorizacao-para-ceia-de-natal-com-jair-renan-e-parentes-de-michelle/",
-     "publicadoEm": "2026-12-18T22:43:24.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Moraes autoriza Bolsonaro a receber familiares em casa na véspera de Natal",
+     "veiculo": "cartacapital",
+     "titulo": "Moraes assina redução de penas de mais 40 condenados por atos golpistas neste sábado",
      "tituloMarcado": [
       [
        "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "assina",
        true
       ],
       [
@@ -8778,71 +6648,7 @@
        ""
       ],
       [
-       "autoriza",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "receber",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "familiares",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "véspera",
+       "redução",
        true
       ],
       [
@@ -8858,13 +6664,85 @@
        ""
       ],
       [
-       "Natal",
+       "penas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "40",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "condenados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "golpistas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sábado",
+       true
       ]
      ],
-     "trecho": "Ministro do STF autorizou a visita de nove familiares na noite do dia 24 de dezembro, entre eles Jair Renan e os pais de Michelle Bolsonaro",
-     "link": "https://www.cnnbrasil.com.br/politica/moraes-autoriza-bolsonaro-a-receber-familiares-em-casa-na-vespera-de-natal/",
-     "publicadoEm": "2026-12-19T18:37:57.000Z",
+     "trecho": "Com base na Lei da Dosimetria, ministro do STF já revisou 107 condenações desde quinta-feira, quando começou a recalcular as punições",
+     "link": "https://www.cartacapital.com.br/justica/moraes-assina-reducao-de-penas-de-mais-40-condenados-por-atos-golpistas-neste-sabado/",
+     "publicadoEm": "2026-12-19T18:40:40.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -9285,26 +7163,41 @@
    ]
   },
   {
-   "id": "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml",
+   "id": "https://www.gazetadopovo.com.br/republica/stf-aprova-regra-proibe-pautas-bomba-congresso-sem-previsao-orcamentaria/",
    "veiculos": 3,
-   "primeiro": "2026-12-19T14:55:32.000Z",
-   "ultimo": "2026-12-19T17:21:23.000Z",
+   "primeiro": "2026-12-19T01:45:03.000Z",
+   "ultimo": "2026-12-19T14:50:18.000Z",
    "comuns": [
-    "turistas",
-    "estrangeiros",
-    "Brasil",
-    "recorde",
-    "bilhões",
-    "gastaram"
+    "aprova",
+    "Congresso",
+    "STF",
+    "pautas-bomba",
+    "barra"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "g1",
-     "titulo": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
+     "veiculo": "gazetadopovo",
+     "titulo": "STF aprova regra que proíbe “pautas-bomba” no Congresso sem previsão orçamentária",
      "tituloMarcado": [
       [
-       "Gastos",
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aprova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "regra",
        true
       ],
       [
@@ -9312,7 +7205,7 @@
        ""
       ],
       [
-       "de",
+       "que",
        false
       ],
       [
@@ -9320,15 +7213,15 @@
        ""
       ],
       [
-       "turistas",
-       false
+       "proíbe",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "estrangeiros",
+       "“pautas-bomba”",
        false
       ],
       [
@@ -9344,7 +7237,7 @@
        ""
       ],
       [
-       "Brasil",
+       "Congresso",
        false
       ],
       [
@@ -9352,15 +7245,7 @@
        ""
       ],
       [
-       "chegam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
+       "sem",
        false
       ],
       [
@@ -9368,7 +7253,7 @@
        ""
       ],
       [
-       "US$",
+       "previsão",
        true
       ],
       [
@@ -9376,15 +7261,22 @@
        ""
       ],
       [
-       "10,1",
+       "orçamentária",
        true
-      ],
+      ]
+     ],
+     "trecho": "Decisão barra projetos que aumentem despesas ou reduzam receitas públicas sem medidas de compensação.",
+     "link": "https://www.gazetadopovo.com.br/republica/stf-aprova-regra-proibe-pautas-bomba-congresso-sem-previsao-orcamentaria/",
+     "publicadoEm": "2026-12-19T01:45:03.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+     "tituloMarcado": [
       [
-       " ",
-       ""
-      ],
-      [
-       "bilhões",
+       "Congresso",
        false
       ],
       [
@@ -9392,7 +7284,7 @@
        ""
       ],
       [
-       "entre",
+       "dos",
        false
       ],
       [
@@ -9400,7 +7292,7 @@
        ""
       ],
       [
-       "janeiro",
+       "EUA",
        true
       ],
       [
@@ -9408,7 +7300,7 @@
        ""
       ],
       [
-       "e",
+       "aprova",
        false
       ],
       [
@@ -9416,7 +7308,7 @@
        ""
       ],
       [
-       "novembro",
+       "lei",
        true
       ],
       [
@@ -9424,7 +7316,7 @@
        ""
       ],
       [
-       "e",
+       "que",
        false
       ],
       [
@@ -9432,7 +7324,15 @@
        ""
       ],
       [
-       "bate",
+       "barra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "carros",
        true
       ],
       [
@@ -9440,7 +7340,78 @@
        ""
       ],
       [
-       "recorde",
+       "chineses",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "2042",
+       true
+      ]
+     ],
+     "trecho": "BYD celebra a produção de 1 milhão de unidades do Dolphin na China. Divulgação / BYD A Câmara dos Representantes dos Estados Unidos deu na quinta-feira (17) a aprovação final a uma legislação que proíbe a importação de…",
+     "link": "https://g1.globo.com/carros/noticia/2026/12/19/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042.ghtml",
+     "publicadoEm": "2026-12-19T06:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "STF aprova proposta que barra ‘pautas-bomba’ do Congresso",
+     "tituloMarcado": [
+      [
+       "STF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aprova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proposta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "barra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘pautas-bomba’",
        false
       ],
       [
@@ -9456,219 +7427,13 @@
        ""
       ],
       [
-       "período",
-       true
-      ]
-     ],
-     "trecho": "Os turistas estrangeiros movimentaram US$ 10,1 bilhões na economia brasileira entre janeiro e novembro de 2026, segundo dados do Banco Central compilados pelo Ministério do Turismo. Segundo o ministério, o valor é o…",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml",
-     "publicadoEm": "2026-12-19T14:55:32.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Turistas estrangeiros gastaram recorde de R$ 55,5 bi no Brasil em 2026",
-     "tituloMarcado": [
-      [
-       "Turistas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estrangeiros",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gastaram",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recorde",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "55,5",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bi",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Brasil",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2026",
+       "Congresso",
        false
       ]
      ],
-     "trecho": "Os gastos de turistas internacionais no Brasil injetaram R$ 55,5 bilhões (US$ 10,1 bilhões) na economia brasileira entre janeiro e novembro de 2026, segundo dados divulgados pelo Ministério do Turismo neste sábado (19)…",
-     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
-     "publicadoEm": "2026-12-19T15:05:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Turistas estrangeiros gastam recorde de R$ 55 bilhões no Brasil em 2026",
-     "tituloMarcado": [
-      [
-       "Turistas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estrangeiros",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gastam",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recorde",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "55",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bilhões",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Brasil",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2026",
-       false
-      ]
-     ],
-     "trecho": "Valor acumulado até novembro supera as metas de receita do Plano Nacional de Turismo previstas para este ano e 2027",
-     "link": "https://www.cartacapital.com.br/economia/turistas-estrangeiros-gastam-recorde-de-r-55-bilhoes-no-brasil-em-2026/",
-     "publicadoEm": "2026-12-19T17:21:23.000Z",
+     "trecho": "O Supremo Tribunal Federal (STF) aprovou nesta sexta-feira, 18, por unanimidade, uma proposta de súmula vinculante para barrar as chamadas “pautas-bomba”, como são chamadas as medidas aprovadas pelo Congresso que criam…",
+     "link": "https://www.estadao.com.br/economia/stf-aprova-proposta-que-barra-pautas-bomba-do-congresso-npr/",
+     "publicadoEm": "2026-12-19T14:50:18.000Z",
      "tipo": "noticia",
      "numero": null
     }
