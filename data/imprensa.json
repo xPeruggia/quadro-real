@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-20T15:10:11.398Z",
+ "geradoEm": "2026-12-20T17:37:00.358Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -8,7 +8,7 @@
    "nome": "g1",
    "idioma": "pt",
    "ok": true,
-   "materias": 133
+   "materias": 130
   },
   {
    "id": "folha",
@@ -22,7 +22,7 @@
    "nome": "Estadão",
    "idioma": "pt",
    "ok": true,
-   "materias": 54
+   "materias": 52
   },
   {
    "id": "cnn",
@@ -36,7 +36,7 @@
    "nome": "BBC News Brasil",
    "idioma": "pt",
    "ok": true,
-   "materias": 12
+   "materias": 13
   },
   {
    "id": "elpais",
@@ -50,7 +50,7 @@
    "nome": "Agência Brasil",
    "idioma": "pt",
    "ok": true,
-   "materias": 17
+   "materias": 20
   },
   {
    "id": "poder360",
@@ -71,7 +71,7 @@
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 181
+   "materias": 175
   },
   {
    "id": "cartacapital",
@@ -95,19 +95,2973 @@
    "materias": 20
   }
  ],
- "totalMaterias": 638,
+ "totalMaterias": 636,
  "comparacoes": [
   {
+   "id": "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml",
+   "veiculos": 9,
+   "primeiro": "2026-12-20T15:19:24.000Z",
+   "ultimo": "2026-12-20T17:07:33.000Z",
+   "comuns": [
+    "Lula",
+    "ministros"
+   ],
+   "politica": "Lula",
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho, Margareth Menezes na Cultura e Audo Faleiro no Itamaraty",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confirma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Esther",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dweck",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Gestão,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Luiz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Marinho",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trabalho,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Margareth",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Menezes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Cultura",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Audo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Faleiro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Itamaraty",
+       false
+      ]
+     ],
+     "trecho": "Lula anuncia Audo Faleiro para o Itamaraty; outros ministros seguem no cargo O presidente Luiz Inácio Lula da Silva (PT) confirmou neste domingo (20) que Esther Dweck continuará no Ministério da Gestão e da Inovação…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml",
+     "publicadoEm": "2026-12-20T15:19:24.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Lula confirma permanência de Esther Dweck, Margareth Menezes e Luiz Marinho no 4º mandato e anuncia Audo Faleiro no Itamaraty",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confirma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "permanência",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Esther",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dweck,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Margareth",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Menezes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Luiz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Marinho",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "4º",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mandato",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Audo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Faleiro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Itamaraty",
+       false
+      ]
+     ],
+     "trecho": "Com as novas definições deste domingo (30), oito integrantes do próximo governo já foram confirmados",
+     "link": "https://www.cnnbrasil.com.br/politica/lula-confirma-permanencia-de-esther-dweck-margareth-menezes-e-luiz-marinho-no-4o-mandato-e-anuncia-audo-faleiro-no-itamaraty/",
+     "publicadoEm": "2026-12-20T15:29:56.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Lula confirma troca no Itamaraty e permanência de mais 3 ministros",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confirma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "troca",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Itamaraty",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "permanência",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "3",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ministros",
+       false
+      ]
+     ],
+     "trecho": "O presidente Lula (PT) confirmou neste domingo (20) a substituição do chanceler Mauro Vieira no Ministério das Relações Exteriores pelo diplomata Audo Faleiro, um dos principais formuladores de política externa do…",
+     "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml",
+     "publicadoEm": "2026-12-20T15:30:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Lula decide manter Margareth Menezes, Esther Dweck e Luiz Marinho na equipe ministerial",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "decide",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "manter",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Margareth",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Menezes,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Esther",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dweck",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Luiz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Marinho",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "equipe",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ministerial",
+       false
+      ]
+     ],
+     "trecho": "O presidente Luiz Inácio Lula da Silva disse durante live com o deputado federal André Janones (REDE-MG) neste domingo, 20, que Esther Dweck, Luiz Marinho e Margareth Menezes continuam em seus respectivos ministérios…",
+     "link": "https://www.estadao.com.br/politica/lula-decide-manter-margareth-menezes-esther-dweck-e-luiz-marinho-na-equipe-ministerial/",
+     "publicadoEm": "2026-12-20T15:31:06.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Lula anuncia permanência de mais três ministros no governo",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "permanência",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "três",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ministros",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       true
+      ]
+     ],
+     "trecho": "Em live, presidente confirmou Audo Faleiro no Itamaraty e manutenção de Esther Dweck, Luiz Marinho e Margareth Menezes",
+     "link": "https://veja.abril.com.br/politica/lula-anuncia-permanencia-de-mais-tres-ministros-no-governo/",
+     "publicadoEm": "2026-12-20T15:53:39.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Lula tem 8 ministros confirmados; saiba como está a Esplanada",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "8",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ministros",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confirmados;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "saiba",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "como",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "está",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Esplanada",
+       true
+      ]
+     ],
+     "trecho": "Petista anuncia Audo Faleiro para o Itamaraty e confirma a permanência de Margareth Menezes, Esther Dweck e Luiz Marinho",
+     "link": "https://www.poder360.com.br/poder-governo/lula-tem-8-ministros-confirmados-saiba-como-esta-a-esplanada/",
+     "publicadoEm": "2026-12-20T16:10:57.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "uol",
+     "titulo": "Lula anuncia Audo Faleiro como chanceler",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Audo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Faleiro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "como",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chanceler",
+       true
+      ]
+     ],
+     "trecho": "O presidente Luiz Inácio Lula da Silva anunciou neste domingo (20) Audo Faleiro como ministro das Relações Exteriores de seu próximo governo.",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/20/lula-anuncia-audo-faleiro-como-chanceler.htm",
+     "publicadoEm": "2026-12-20T16:28:53.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Lula anuncia Audo Faleiro no MRE e permanência de mais três ministros",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Audo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Faleiro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "MRE",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "permanência",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "três",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ministros",
+       false
+      ]
+     ],
+     "trecho": "O presidente Luiz Inácio Lula da Silva anunciou neste domingo (20) os nomes de mais quatro integrantes da equipe de governo para o próximo mandato, que começa em 5 de janeiro de 2027. Os atuais ministros Esther Dweck…",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-audo-faleiro-no-mre-e-permanencia-de-mais-tres-ministros",
+     "publicadoEm": "2026-12-20T16:36:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Margareth Menezes, Esther Dweck e Luiz Marinho permanecem como ministros no Lula 4",
+     "tituloMarcado": [
+      [
+       "Margareth",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Menezes,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Esther",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dweck",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Luiz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Marinho",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "permanecem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "como",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ministros",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "4",
+       false
+      ]
+     ],
+     "trecho": "Lula mantém três ministros no quarto mandato, anuncia mudanças em outras pastas e recebe pressão de artistas pela volta de Marina Silva.",
+     "link": "https://www.gazetadopovo.com.br/republica/margareth-menezes-esther-dweck-luiz-marinho-permanecem-lula-4/",
+     "publicadoEm": "2026-12-20T17:07:33.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/politica/noticia/2026/12/20/janja-anuncia-novas-atracoes-para-posse-de-lula-veja-o-que-se-sabe.ghtml",
+   "veiculos": 7,
+   "primeiro": "2026-12-20T15:40:54.000Z",
+   "ultimo": "2026-12-20T16:40:55.000Z",
+   "comuns": [
+    "posse",
+    "Lula",
+    "Pabllo",
+    "Vittar"
+   ],
+   "politica": "Lula",
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "Ney Matogrosso, Pabllo Vittar e Alceu Valença: governo divulga lista completa de artistas da posse de Lula",
+     "tituloMarcado": [
+      [
+       "Ney",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Matogrosso,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Pabllo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Vittar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Alceu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Valença:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "divulga",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "completa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "artistas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "posse",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ]
+     ],
+     "trecho": "A primeira-dama Janja Lula da Silva anunciou neste domingo (20) novos nomes que participarão do Festival do Brasil, evento previsto para a posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro, na…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/20/janja-anuncia-novas-atracoes-para-posse-de-lula-veja-o-que-se-sabe.ghtml",
+     "publicadoEm": "2026-12-20T15:40:54.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Festival na posse de Lula terá Ney Matogrosso, Pabllo Vittar, Alceu Valença e Baiana System",
+     "tituloMarcado": [
+      [
+       "Festival",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "posse",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Ney",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Matogrosso,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Pabllo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Vittar,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Alceu",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Valença",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Baiana",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "System",
+       true
+      ]
+     ],
+     "trecho": "A primeira-dama Rosângela da Silva, a Janja, anunciou neste domingo (20) que a posse de Lula (PT), no dia 5 de janeiro, terá shows de Ney Matogrosso, Marina Lima, Pabllo Vittar e Alceu Valença, entre outros artistas.",
+     "link": "https://www1.folha.uol.com.br/poder/2026/12/festival-na-posse-de-lula-tera-ney-matogrosso-pabllo-vittar-alceu-valenca-e-baiana-system.shtml",
+     "publicadoEm": "2026-12-20T15:56:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Janja anuncia Ney Matogrosso, Pabllo Vittar e mais nomes na posse de Lula",
+     "tituloMarcado": [
+      [
+       "Janja",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Ney",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Matogrosso,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Pabllo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Vittar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nomes",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "posse",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ]
+     ],
+     "trecho": "Marcada para 5 de janeiro, a posse de Lula deve reunir entre 500 mil e 1 milhão de pessoas na Esplanada dos Ministérios",
+     "link": "https://www.metropoles.com/brasil/janja-anuncia-ney-matogrosso-pabllo-vittar-e-mais-nomes-na-posse-de-lula",
+     "publicadoEm": "2026-12-20T15:58:46.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Planalto anuncia lista de artistas que se apresentarão na posse de Lula; saiba quais",
+     "tituloMarcado": [
+      [
+       "Planalto",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "artistas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "apresentarão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "posse",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "saiba",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quais",
+       true
+      ]
+     ],
+     "trecho": "Primeira-dama Janja da Silva, que comanda a organização do evento, confirmou novas atrações musicais e disse que line-up está concluído com mais de 70 nomes; entre as novidades, estão Seu Jorge, Nando Reis, Pablo Vittar…",
+     "link": "https://www.cnnbrasil.com.br/politica/planalto-anuncia-lista-final-de-artistas-que-se-apresentarao-na-posse-de-lula-saiba-quais/",
+     "publicadoEm": "2026-12-20T16:15:19.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Posse de Lula terá shows de 70 artistas: Ney Matogrosso e Pabllo Vittar estão na lista; veja",
+     "tituloMarcado": [
+      [
+       "Posse",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "shows",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "70",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "artistas:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Ney",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Matogrosso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Pabllo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Vittar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lista;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "veja",
+       false
+      ]
+     ],
+     "trecho": "A primeira-dama Janja Lula da Silva confirmou neste domingo, 20, que nomes como Ney Matogrosso, Pabllo Vittar e Alceu Valença farão shows durante a posse do presidente Luiz Inácio Lula da Silva (PT) no próximo dia 5…",
+     "link": "https://www.estadao.com.br/politica/posse-de-lula-tera-shows-de-70-artistas-ney-matogrosso-e-pabllo-vittar-estao-na-lista-veja-npr/",
+     "publicadoEm": "2026-12-20T16:16:30.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Pabllo Vittar, Zeca Baleiro, Manu Chao: a lista de artistas que estarão na posse de Lula",
+     "tituloMarcado": [
+      [
+       "Pabllo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Vittar,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Zeca",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Baleiro,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Manu",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Chao:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "artistas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estarão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "posse",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ]
+     ],
+     "trecho": "Ao todo, serão mais de 70 artistas que se apresentarão em oito grandes shows na Esplanada dos Ministérios",
+     "link": "https://www.cartacapital.com.br/cartaexpressa/pablo-vittar-zeca-baleiro-manu-chao-a-lista-de-artistas-que-estarao-na-posse-de-lula/",
+     "publicadoEm": "2026-12-20T16:23:36.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "De Pabllo Vittar a Nando Reis: saiba quem fará shows na posse de Lula",
+     "tituloMarcado": [
+      [
+       "De",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Pabllo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Vittar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Nando",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Reis:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "saiba",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fará",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "shows",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "posse",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ]
+     ],
+     "trecho": "Planalto anunciou mais 39 atrações neste domingo (20.dez.2026) para o festival de 5 de janeiro, em Brasília",
+     "link": "https://www.poder360.com.br/poder-governo/posse-de-lula-em-2027-tera-mais-de-70-artistas-em-festival/",
+     "publicadoEm": "2026-12-20T16:40:55.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
+   "veiculos": 5,
+   "primeiro": "2026-12-19T19:44:15.000Z",
+   "ultimo": "2026-12-20T16:16:00.000Z",
+   "comuns": [
+    "Reforma",
+    "tributária",
+    "Adiamento"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
+     "tituloMarcado": [
+      [
+       "Reforma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tributária:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entenda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "são",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "CBS",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "IBS",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "muda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "2027",
+       true
+      ]
+     ],
+     "trecho": "Empresas começam 2026 com o desafio de se adaptarem às novas regras da reforma tributária Jornal Nacional/ Reprodução O Ministério da Fazenda anunciou neste sábado (19) que o governo federal e representantes dos estados…",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
+     "publicadoEm": "2026-12-19T19:44:15.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
+     "tituloMarcado": [
+      [
+       "Adiamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reforma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tributária",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alivia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "empresas,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "gera",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dúvidas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "constitucionais,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tributarista",
+       false
+      ]
+     ],
+     "trecho": "SÃO PAULO - A possibilidade de adiamento por dois meses do início da cobrança dos novos tributos da reforma tributária traz alívio às empresas, mas levanta questionamentos sobre a legalidade da manutenção de PIS e…",
+     "link": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/",
+     "publicadoEm": "2026-12-19T21:12:22.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
+     "tituloMarcado": [
+      [
+       "Setor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "produtivo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "elogia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "adiamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reforma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tributária",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pelo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       true
+      ]
+     ],
+     "trecho": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que…",
+     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+     "publicadoEm": "2026-12-19T21:20:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "A reação do setor produtivo ao acordo por adiamento da reforma tributária",
+     "tituloMarcado": [
+      [
+       "A",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reação",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "setor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "produtivo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acordo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "adiamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reforma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tributária",
+       false
+      ]
+     ],
+     "trecho": "Governo Lula aceitou adiar mudanças para março do ano que vem e aguarda resposta do STF",
+     "link": "https://veja.abril.com.br/economia/a-reacao-do-setor-produtivo-ao-acordo-por-adiamento-da-reforma-tributaria/",
+     "publicadoEm": "2026-12-20T13:35:43.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "O que se sabe sobre o possível adiamento da reforma tributária",
+     "tituloMarcado": [
+      [
+       "O",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sabe",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "possível",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "adiamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reforma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tributária",
+       false
+      ]
+     ],
+     "trecho": "Após defender a cobrança imediata no STF, governo Lula muda de posição e negocia o adiamento da reforma tributária para março.",
+     "link": "https://www.gazetadopovo.com.br/republica/o-que-se-sabe-sobre-o-possivel-adiamento-da-reforma-tributaria/",
+     "publicadoEm": "2026-12-20T16:16:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://f5.folha.uol.com.br/celebridades/2026/12/morre-milton-peracio-fundador-da-escola-de-samba-academicos-do-grande-rio.shtml",
+   "veiculos": 5,
+   "primeiro": "2026-12-20T07:24:00.000Z",
+   "ultimo": "2026-12-20T15:01:16.000Z",
+   "comuns": [
+    "Morre",
+    "Perácio",
+    "fundador",
+    "Grande",
+    "Rio",
+    "Milton"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Morre Milton Perácio, fundador da escola de samba Acadêmicos do Grande Rio",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Milton",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Perácio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundador",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escola",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "samba",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Acadêmicos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Grande",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio",
+       false
+      ]
+     ],
+     "trecho": "O fundador e presidente da Acadêmicos do Grande Rio, Milton Abreu do Nascimento, conhecido como Perácio, morreu neste sábado (19) aos 77 anos, após enfrentar problemas de saúde não detalhados pela escola de samba.",
+     "link": "https://f5.folha.uol.com.br/celebridades/2026/12/morre-milton-peracio-fundador-da-escola-de-samba-academicos-do-grande-rio.shtml",
+     "publicadoEm": "2026-12-20T07:24:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Morre Milton Perácio, presidente e fundador da escola de samba Grande Rio",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Milton",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Perácio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "presidente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundador",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escola",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "samba",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Grande",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio",
+       false
+      ]
+     ],
+     "trecho": "Morreu neste sábado, 19, Milton Abreu do Nascimento, conhecido como Perácio, presidente e fundador da escola de samba Acadêmicos do Grande Rio. A informação foi confirmada pela escola por uma nota compartilhada nas…",
+     "link": "https://www.estadao.com.br/brasil/morre-milton-peracio-presidente-e-fundador-da-escola-de-samba-grande-rio/",
+     "publicadoEm": "2026-12-20T11:06:51.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Morre Milton Perácio, fundador da Acadêmicos do Grande Rio, aos 77 anos",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Milton",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Perácio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundador",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Acadêmicos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Grande",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "77",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       true
+      ]
+     ],
+     "trecho": "Informação foi divulgada pela agremiação em publicação nas redes sociais na noite de sábado (19); causa da morte não foi divulgada",
+     "link": "https://www.cnnbrasil.com.br/pop/carnaval/morre-milton-peracio-fundador-da-academicos-do-grande-rio-aos-77-anos/",
+     "publicadoEm": "2026-12-20T11:19:01.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Morre Milton Perácio, fundador e presidente da Acadêmicos do Grande Rio",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Milton",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Perácio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundador",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "presidente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Acadêmicos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Grande",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio",
+       false
+      ]
+     ],
+     "trecho": "O velório do carnavalesco será realizado neste domingo 20, na quadra da escola",
+     "link": "https://www.cartacapital.com.br/cartaexpressa/morre-milton-peracio-fundador-e-presidente-da-academicos-do-grande-rio/",
+     "publicadoEm": "2026-12-20T14:50:07.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Morre Perácio, fundador da Grande Rio; Anitta homenageia dirigente: ‘Nosso Carnaval será pra você’",
+     "tituloMarcado": [
+      [
+       "Morre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Perácio,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fundador",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Grande",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Anitta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "homenageia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dirigente:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘Nosso",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Carnaval",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "será",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pra",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "você’",
+       true
+      ]
+     ],
+     "trecho": "Fundador e presidente da Acadêmicos do Grande Rio morreu no sábado, 19; ele também foi um dos responsáveis pela criação da escola de samba de Duque de Caxias",
+     "link": "https://veja.abril.com.br/cultura/morre-peracio-fundador-da-grande-rio-anitta-homenageia-dirigente-nosso-carnaval-sera-pra-voce/",
+     "publicadoEm": "2026-12-20T15:01:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
    "id": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
-   "veiculos": 6,
+   "veiculos": 5,
    "primeiro": "2026-12-19T18:35:06.000Z",
-   "ultimo": "2026-12-19T23:51:46.000Z",
+   "ultimo": "2026-12-19T21:17:13.000Z",
    "comuns": [
     "Reforma",
     "tributária",
     "governo",
     "adiar",
-    "março"
+    "março",
+    "propõem"
    ],
    "politica": null,
    "materias": [
@@ -665,125 +3619,29 @@
      "publicadoEm": "2026-12-19T21:17:13.000Z",
      "tipo": "noticia",
      "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Adiamento da reforma tributária vai ajudar a organizar transição, diz tributarista",
-     "tituloMarcado": [
-      [
-       "Adiamento",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reforma",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tributária",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajudar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "organizar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "transição,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tributarista",
-       false
-      ]
-     ],
-     "trecho": "Proposta de acordo entre Fazenda e empresários estende período de testes sem comprometer a arrecadação do governo",
-     "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/adiamento-da-reforma-tributaria-vai-ajudar-a-organizar-transicao-diz-tributarista/",
-     "publicadoEm": "2026-12-19T23:51:46.000Z",
-     "tipo": "noticia",
-     "numero": null
     }
    ]
   },
   {
-   "id": "https://f5.folha.uol.com.br/celebridades/2026/12/morre-milton-peracio-fundador-da-escola-de-samba-academicos-do-grande-rio.shtml",
-   "veiculos": 5,
-   "primeiro": "2026-12-20T07:24:00.000Z",
-   "ultimo": "2026-12-20T15:01:16.000Z",
+   "id": "https://www1.folha.uol.com.br/esporte/2026/12/lucas-pinheiro-braathen-alcanca-sexta-vitoria-na-copa-do-mundo-de-esqui-alpino.shtml",
+   "veiculos": 4,
+   "primeiro": "2026-12-20T15:00:00.000Z",
+   "ultimo": "2026-12-20T16:39:00.000Z",
    "comuns": [
-    "Morre",
-    "Perácio",
-    "fundador",
-    "Grande",
-    "Rio",
-    "Milton"
+    "Lucas",
+    "Pinheiro",
+    "Copa",
+    "Mundo",
+    "esqui"
    ],
    "politica": null,
    "materias": [
     {
      "veiculo": "folha",
-     "titulo": "Morre Milton Perácio, fundador da escola de samba Acadêmicos do Grande Rio",
+     "titulo": "Lucas Pinheiro Braathen alcança sexta vitória na Copa do Mundo de esqui alpino",
      "tituloMarcado": [
       [
-       "Morre",
+       "Lucas",
        false
       ],
       [
@@ -791,7 +3649,7 @@
        ""
       ],
       [
-       "Milton",
+       "Pinheiro",
        false
       ],
       [
@@ -799,7 +3657,7 @@
        ""
       ],
       [
-       "Perácio,",
+       "Braathen",
        false
       ],
       [
@@ -807,7 +3665,31 @@
        ""
       ],
       [
-       "fundador",
+       "alcança",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sexta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vitória",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
        false
       ],
       [
@@ -815,39 +3697,7 @@
        ""
       ],
       [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escola",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "samba",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Acadêmicos",
+       "Copa",
        false
       ],
       [
@@ -863,86 +3713,7 @@
        ""
       ],
       [
-       "Grande",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       false
-      ]
-     ],
-     "trecho": "O fundador e presidente da Acadêmicos do Grande Rio, Milton Abreu do Nascimento, conhecido como Perácio, morreu neste sábado (19) aos 77 anos, após enfrentar problemas de saúde não detalhados pela escola de samba.",
-     "link": "https://f5.folha.uol.com.br/celebridades/2026/12/morre-milton-peracio-fundador-da-escola-de-samba-academicos-do-grande-rio.shtml",
-     "publicadoEm": "2026-12-20T07:24:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Morre Milton Perácio, presidente e fundador da escola de samba Grande Rio",
-     "tituloMarcado": [
-      [
-       "Morre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Milton",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Perácio,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presidente",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fundador",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escola",
+       "Mundo",
        false
       ],
       [
@@ -958,7 +3729,7 @@
        ""
       ],
       [
-       "samba",
+       "esqui",
        false
       ],
       [
@@ -966,30 +3737,22 @@
        ""
       ],
       [
-       "Grande",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       false
+       "alpino",
+       true
       ]
      ],
-     "trecho": "Morreu neste sábado, 19, Milton Abreu do Nascimento, conhecido como Perácio, presidente e fundador da escola de samba Acadêmicos do Grande Rio. A informação foi confirmada pela escola por uma nota compartilhada nas…",
-     "link": "https://www.estadao.com.br/brasil/morre-milton-peracio-presidente-e-fundador-da-escola-de-samba-grande-rio/",
-     "publicadoEm": "2026-12-20T11:06:51.000Z",
+     "trecho": "Lucas Pinheiro Braathen consolidou sua liderança na classificação geral da Copa do Mundo ao conquistar, neste domingo (20), sua sexta vitória na temporada de inverno, vencendo a prova de slalom gigante em Alta Badia, na…",
+     "link": "https://www1.folha.uol.com.br/esporte/2026/12/lucas-pinheiro-braathen-alcanca-sexta-vitoria-na-copa-do-mundo-de-esqui-alpino.shtml",
+     "publicadoEm": "2026-12-20T15:00:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "cnn",
-     "titulo": "Morre Milton Perácio, fundador da Acadêmicos do Grande Rio, aos 77 anos",
+     "titulo": "Lucas Pinheiro mantém boa fase e é ouro no slalom gigante na Copa do Mundo de Esqui",
      "tituloMarcado": [
       [
-       "Morre",
+       "Lucas",
        false
       ],
       [
@@ -997,7 +3760,7 @@
        ""
       ],
       [
-       "Milton",
+       "Pinheiro",
        false
       ],
       [
@@ -1005,7 +3768,31 @@
        ""
       ],
       [
-       "Perácio,",
+       "mantém",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "boa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fase",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
        false
       ],
       [
@@ -1013,7 +3800,7 @@
        ""
       ],
       [
-       "fundador",
+       "é",
        false
       ],
       [
@@ -1021,7 +3808,7 @@
        ""
       ],
       [
-       "da",
+       "ouro",
        false
       ],
       [
@@ -1029,7 +3816,39 @@
        ""
       ],
       [
-       "Acadêmicos",
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "slalom",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "gigante",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Copa",
        false
       ],
       [
@@ -1045,554 +3864,7 @@
        ""
       ],
       [
-       "Grande",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "77",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       true
-      ]
-     ],
-     "trecho": "Informação foi divulgada pela agremiação em publicação nas redes sociais na noite de sábado (19); causa da morte não foi divulgada",
-     "link": "https://www.cnnbrasil.com.br/pop/carnaval/morre-milton-peracio-fundador-da-academicos-do-grande-rio-aos-77-anos/",
-     "publicadoEm": "2026-12-20T11:19:01.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Morre Milton Perácio, fundador e presidente da Acadêmicos do Grande Rio",
-     "tituloMarcado": [
-      [
-       "Morre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Milton",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Perácio,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fundador",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presidente",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Acadêmicos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Grande",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       false
-      ]
-     ],
-     "trecho": "O velório do carnavalesco será realizado neste domingo 20, na quadra da escola",
-     "link": "https://www.cartacapital.com.br/cartaexpressa/morre-milton-peracio-fundador-e-presidente-da-academicos-do-grande-rio/",
-     "publicadoEm": "2026-12-20T14:50:07.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Morre Perácio, fundador da Grande Rio; Anitta homenageia dirigente: ‘Nosso Carnaval será pra você’",
-     "tituloMarcado": [
-      [
-       "Morre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Perácio,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fundador",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Grande",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Anitta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "homenageia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dirigente:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "‘Nosso",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Carnaval",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "será",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pra",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "você’",
-       true
-      ]
-     ],
-     "trecho": "Fundador e presidente da Acadêmicos do Grande Rio morreu no sábado, 19; ele também foi um dos responsáveis pela criação da escola de samba de Duque de Caxias",
-     "link": "https://veja.abril.com.br/cultura/morre-peracio-fundador-da-grande-rio-anitta-homenageia-dirigente-nosso-carnaval-sera-pra-voce/",
-     "publicadoEm": "2026-12-20T15:01:16.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
-   "veiculos": 5,
-   "primeiro": "2026-12-19T22:47:00.000Z",
-   "ultimo": "2026-12-20T14:06:49.000Z",
-   "comuns": [
-    "protestos",
-    "violência",
-    "não",
-    "cederá",
-    "Israel"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
-     "tituloMarcado": [
-      [
-       "Netanyahu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "volta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "defender",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "queda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Eisenkot",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "protestos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "terminam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "violência",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Tel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Aviv",
-       false
-      ]
-     ],
-     "trecho": "Manifestantes entraram em confronto com a polícia neste sábado (19) em Tel Aviv, Israel, durante atos contra o novo governo do país. Milhares de pessoas participaram dos protestos incentivados pelo ex-primeiro-ministro…",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
-     "publicadoEm": "2026-12-19T22:47:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Eisenkot condena violência em protestos e diz que não cederá; 43 policiais ficaram feridos em Tel Aviv",
-     "tituloMarcado": [
-      [
-       "Eisenkot",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condena",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "violência",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "protestos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cederá;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "43",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "policiais",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ficaram",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "feridos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Tel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Aviv",
-       false
-      ]
-     ],
-     "trecho": "Premiê israelense falou na reunião semanal do gabinete. Ministro Yair Golán acusa Netanyahu de incitar contra a polícia. Eisenkot se reúne com Trump na terça-feira.",
-     "link": "https://www.gazetadopovo.com.br/mundo/eisenkot-condena-violencia-em-protestos-e-diz-que-nao-cedera-43-policiais-ficaram-feridos-em-tel-aviv/",
-     "publicadoEm": "2026-12-20T09:15:33.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Premiê de Israel promete não ceder após protestos violentos",
-     "tituloMarcado": [
-      [
-       "Premiê",
+       "Mundo",
        false
       ],
       [
@@ -1608,70 +3880,22 @@
        ""
       ],
       [
-       "Israel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promete",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ceder",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "protestos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "violentos",
+       "Esqui",
        false
       ]
      ],
-     "trecho": "A declaração de Gadi Eisenkot ocorre em meio a protestos contra seu governo organizados por apoiadores do ex-primeiro-ministro Benjamin Netanyahu",
-     "link": "https://www.cartacapital.com.br/mundo/premie-de-israel-promete-nao-ceder-apos-protestos-violentos/",
-     "publicadoEm": "2026-12-20T12:58:20.000Z",
+     "trecho": "Com a vitória em Alta Badia, na Itália, Lucas Pinheiro alcança o quarto triunfo na modalidade em cinco provas e amplia liderança geral",
+     "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/lucas-pinheiro-mantem-boa-fase-e-e-ouro-no-slalom-gigante-na-copa-do-mundo-de-esqui/",
+     "publicadoEm": "2026-12-20T15:00:57.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "metropoles",
-     "titulo": "Israel: Netanyahu pede que protestos continuem \"até derrubarmos o governo\"",
+     "titulo": "Lucas Pinheiro brilha e leva a medalha de ouro na Copa do Mundo de Esqui",
      "tituloMarcado": [
       [
-       "Israel:",
+       "Lucas",
        false
       ],
       [
@@ -1679,7 +3903,7 @@
        ""
       ],
       [
-       "Netanyahu",
+       "Pinheiro",
        false
       ],
       [
@@ -1687,7 +3911,7 @@
        ""
       ],
       [
-       "pede",
+       "brilha",
        true
       ],
       [
@@ -1695,7 +3919,7 @@
        ""
       ],
       [
-       "que",
+       "e",
        false
       ],
       [
@@ -1703,7 +3927,15 @@
        ""
       ],
       [
-       "protestos",
+       "leva",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
        false
       ],
       [
@@ -1711,7 +3943,7 @@
        ""
       ],
       [
-       "continuem",
+       "medalha",
        true
       ],
       [
@@ -1719,23 +3951,7 @@
        ""
       ],
       [
-       "\"até",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "derrubarmos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
+       "de",
        false
       ],
       [
@@ -1743,22 +3959,39 @@
        ""
       ],
       [
-       "governo\"",
-       true
-      ]
-     ],
-     "trecho": "Netahyanu elevou a temperatura política no país, transformando a mobilização em uma campanha aberta pela destituição do premiê Eisenkot",
-     "link": "https://www.metropoles.com/mundo/israel-netanyahu-pede-que-protestos-continuem-ate-derrubarmos-o-governo",
-     "publicadoEm": "2026-12-20T13:48:53.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Premiê de Israel diz que não cederá à violência após protestos",
-     "tituloMarcado": [
+       "ouro",
+       false
+      ],
       [
-       "Premiê",
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Copa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mundo",
        false
       ],
       [
@@ -1774,7 +4007,156 @@
        ""
       ],
       [
-       "Israel",
+       "Esqui",
+       false
+      ]
+     ],
+     "trecho": "O brasileiro venceu a prova em Alta Badia, na Itália, pela Copa do Mundo de Esqui, e se isola como líder do ranking mundial",
+     "link": "https://www.metropoles.com/esportes/lucas-pinheiro-brilha-e-leva-a-medalha-de-ouro-na-copa-do-mundo-de-esqui",
+     "publicadoEm": "2026-12-20T16:09:18.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Lucas Pinheiro Braathen é campeão no slalom gigante em Alta Badia",
+     "tituloMarcado": [
+      [
+       "Lucas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Pinheiro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Braathen",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "campeão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "slalom",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "gigante",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Alta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Badia",
+       true
+      ]
+     ],
+     "trecho": "Neste domingo (20), o brasileiro Lucas Pinheiro Braathen mostrou mais uma vez que é o nome a ser batido no esqui alpino mundial. Na etapa de Alta Badia, na Itália, da Copa do Mundo da modalidade, ele levou o ouro no…",
+     "link": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/lucas-pinheiro-braathen-e-campeao-no-slalom-gigante-em-alta-badia",
+     "publicadoEm": "2026-12-20T16:39:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
+   "veiculos": 4,
+   "primeiro": "2026-12-20T14:48:38.000Z",
+   "ultimo": "2026-12-20T15:28:35.000Z",
+   "comuns": [
+    "Lula",
+    "levantou",
+    "Trump",
+    "Não"
+   ],
+   "politica": "Lula",
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
+     "tituloMarcado": [
+      [
+       "'Não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "gosto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lambeção',",
        false
       ],
       [
@@ -1783,6 +4165,38 @@
       ],
       [
        "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "explicar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
        false
       ],
       [
@@ -1806,7 +4220,7 @@
        ""
       ],
       [
-       "cederá",
+       "se",
        false
       ],
       [
@@ -1814,7 +4228,7 @@
        ""
       ],
       [
-       "à",
+       "levantou",
        false
       ],
       [
@@ -1822,7 +4236,7 @@
        ""
       ],
       [
-       "violência",
+       "para",
        false
       ],
       [
@@ -1830,21 +4244,418 @@
        ""
       ],
       [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "protestos",
+       "Trump",
        false
       ]
      ],
-     "trecho": "Gadi Eisenkot pediu responsabilidade à oposição depois de manifestações de apoiadores do ex-primeiro-ministro Netanyahu",
-     "link": "https://www.poder360.com.br/poder-internacional/premie-de-israel-diz-que-nao-cedera-a-violencia-apos-protestos/",
-     "publicadoEm": "2026-12-20T14:06:49.000Z",
+     "trecho": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo (20) que não tem nada contra o presidente dos Estados Unidos, Donald Trump, mas criticou o que chamou de \"lambeção\" entre chefes de Estado. Durante uma…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
+     "publicadoEm": "2026-12-20T14:48:38.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "“Não preciso levantar para ninguém, ali somos um bando de iguais”, diz Lula sobre ignorar chegada de Trump no G20",
+     "tituloMarcado": [
+      [
+       "“Não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "preciso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "levantar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ninguém,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ali",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "somos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "um",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bando",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "iguais”,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ignorar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chegada",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trump",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "G20",
+       true
+      ]
+     ],
+     "trecho": "Presidente afirmou durante live neste domingo (20) que não gosta de \"lambeção\" e que prefere as pessoas \"como elas são\"",
+     "link": "https://www.cnnbrasil.com.br/politica/nao-preciso-levantar-para-ninguem-ali-somos-um-bando-de-iguais-diz-lula-sobre-ignorar-chegada-de-trump-no-g20/",
+     "publicadoEm": "2026-12-20T15:01:08.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Somos um bando de iguais, não gosto de lambeção, diz Lula sobre não ter levantado para cumprimentar Trump",
+     "tituloMarcado": [
+      [
+       "Somos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "um",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bando",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "iguais,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "gosto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lambeção,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ter",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "levantado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cumprimentar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trump",
+       false
+      ]
+     ],
+     "trecho": "O presidente Lula (PT) disse neste domingo (20) que não se levantou para cumprimentar Donald Trump na reunião do G20 porque \"ninguém precisa levantar para ninguém\".",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/somos-um-bando-de-iguais-nao-gosto-de-lambecao-diz-lula-sobre-nao-ter-levantado-para-cumprimentar-trump.shtml",
+     "publicadoEm": "2026-12-20T15:13:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Ninguém precisa se levantar para ninguém, diz Lula sobre Trump",
+     "tituloMarcado": [
+      [
+       "Ninguém",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "precisa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "levantar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ninguém,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trump",
+       false
+      ]
+     ],
+     "trecho": "Presidente defende tratamento igualitário entre chefes de Estado; petista havia dito que não viu a chegada do republicano",
+     "link": "https://www.poder360.com.br/poder-governo/ninguem-precisa-se-levantar-para-ninguem-diz-lula-sobre-trump/",
+     "publicadoEm": "2026-12-20T15:28:35.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -1852,9 +4663,9 @@
   },
   {
    "id": "https://g1.globo.com/df/noticia/2026/12/19/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos.ghtml",
-   "veiculos": 5,
+   "veiculos": 4,
    "primeiro": "2026-12-19T22:46:10.000Z",
-   "ultimo": "2026-12-20T13:51:16.000Z",
+   "ultimo": "2026-12-20T03:45:37.000Z",
    "comuns": [
     "Morre",
     "Eliseu",
@@ -2236,13 +5047,30 @@
      "publicadoEm": "2026-12-20T03:45:37.000Z",
      "tipo": "noticia",
      "numero": null
-    },
+    }
+   ]
+  },
+  {
+   "id": "https://www.bbc.com/portuguese/articles/cwq6eezny8yvo?at_medium=RSS&at_campaign=rss",
+   "veiculos": 3,
+   "primeiro": "2026-12-20T12:59:01.000Z",
+   "ultimo": "2026-12-20T17:14:00.000Z",
+   "comuns": [
+    "tecnologia",
+    "permite",
+    "ver",
+    "através",
+    "paredes",
+    "usando"
+   ],
+   "politica": null,
+   "materias": [
     {
-     "veiculo": "poder360",
-     "titulo": "Eliseu Alves, um dos fundadores da Embrapa, morre aos 95 anos",
+     "veiculo": "bbc",
+     "titulo": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
      "tituloMarcado": [
       [
-       "Eliseu",
+       "A",
        false
       ],
       [
@@ -2250,7 +5078,71 @@
        ""
       ],
       [
-       "Alves,",
+       "tecnologia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "permite",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ver",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "através",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "das",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "paredes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "(usando",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "apenas",
        false
       ],
       [
@@ -2266,7 +5158,7 @@
        ""
       ],
       [
-       "dos",
+       "roteador",
        false
       ],
       [
@@ -2274,308 +5166,22 @@
        ""
       ],
       [
-       "fundadores",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Embrapa,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "morre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "95",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
+       "wi-fi)",
        false
       ]
      ],
-     "trecho": "Economista agrícola presidiu a estatal e teve papel central na estruturação da pesquisa agropecuária no Brasil",
-     "link": "https://www.poder360.com.br/poder-agro/eliseu-alves-um-dos-fundadores-da-embrapa-morre-aos-95-anos/",
-     "publicadoEm": "2026-12-20T13:51:16.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/republica/fux-homologa-acordo-para-socorrer-brb-que-preve-linha-de-credito-de-r-3-bilhoes/",
-   "veiculos": 5,
-   "primeiro": "2026-12-18T21:37:40.000Z",
-   "ultimo": "2026-12-19T23:48:23.000Z",
-   "comuns": [
-    "BRB",
-    "acordo",
-    "socorrer",
-    "Governo",
-    "Lula"
-   ],
-   "politica": "Lula",
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Fux homologa acordo para socorrer BRB que prevê linha de crédito de R$ 3 bilhões",
-     "tituloMarcado": [
-      [
-       "Fux",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "homologa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "socorrer",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "BRB",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prevê",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "linha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "crédito",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "3",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bilhões",
-       false
-      ]
-     ],
-     "trecho": "Acordo prevê reestruturação de ativos ligados ao Banco Master, criação de estatal e medidas para preservar os depósitos judiciais no BRB.",
-     "link": "https://www.gazetadopovo.com.br/republica/fux-homologa-acordo-para-socorrer-brb-que-preve-linha-de-credito-de-r-3-bilhoes/",
-     "publicadoEm": "2026-12-18T21:37:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Governo Lula publica medida provisória que regulamenta acordo para socorrer BRB",
-     "tituloMarcado": [
-      [
-       "Governo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "publica",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "medida",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "provisória",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "regulamenta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "socorrer",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "BRB",
-       false
-      ]
-     ],
-     "trecho": "O governo de Luiz Inácio Lula da Silva (PT) publicou neste sábado (19) uma medida provisória instituindo o regime jurídico para executar o acordo entre a União e o governo do Distrito Federal para salvar o BRB (Banco de…",
-     "link": "https://c-level.folha.uol.com.br/financas/2026/12/governo-lula-publica-medida-provisoria-que-regulamenta-acordo-para-socorrer-brb.shtml",
-     "publicadoEm": "2026-12-19T21:06:00.000Z",
+     "trecho": "A inteligência artificial (IA), combinada com um humilde roteador de wi-fi, vem ajudando os cientistas a rastrear os movimentos das pessoas através de paredes.",
+     "link": "https://www.bbc.com/portuguese/articles/cwq6eezny8yvo?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-20T12:59:01.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "g1",
-     "titulo": "Lula assina Medida Provisória que dá garantias jurídicas para acordo que busca salvar BRB",
+     "titulo": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
      "tituloMarcado": [
       [
-       "Lula",
+       "A",
        false
       ],
       [
@@ -2583,23 +5189,7 @@
        ""
       ],
       [
-       "assina",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Medida",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Provisória",
+       "tecnologia",
        false
       ],
       [
@@ -2615,7 +5205,7 @@
        ""
       ],
       [
-       "dá",
+       "permite",
        false
       ],
       [
@@ -2623,23 +5213,7 @@
        ""
       ],
       [
-       "garantias",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jurídicas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
+       "ver",
        false
       ],
       [
@@ -2647,7 +5221,7 @@
        ""
       ],
       [
-       "acordo",
+       "através",
        false
       ],
       [
@@ -2655,7 +5229,7 @@
        ""
       ],
       [
-       "que",
+       "das",
        false
       ],
       [
@@ -2663,50 +5237,7 @@
        ""
       ],
       [
-       "busca",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "salvar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "BRB",
-       false
-      ]
-     ],
-     "trecho": "O presidente Luiz Inácio Lula da Silva assinou neste sábado (19) uma Medida Provisória que dá as garantias jurídicas para o acordo que busca salvar o Banco de Brasília (BRB) do rombo aberto pelas negociações…",
-     "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml",
-     "publicadoEm": "2026-12-19T21:10:21.000Z",
-     "tipo": "coluna",
-     "numero": {
-      "ok": false,
-      "descricao": "meta Selic vigente na semana da nota",
-      "valorNoticia": 75,
-      "candidatos": [
-       {
-        "serie": "selic",
-        "periodo": "2026-12-19",
-        "valor": 13.75
-       }
-      ],
-      "nota": "O número citado não foi encontrado na série oficial (meta Selic vigente na semana da nota). Pode se referir a outro recorte; recomendamos ler a fonte."
-     }
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Fux flexibiliza regras para empréstimo ao governo do DF em acordo de socorro ao BRB",
-     "tituloMarcado": [
-      [
-       "Fux",
+       "paredes",
        false
       ],
       [
@@ -2714,23 +5245,7 @@
        ""
       ],
       [
-       "flexibiliza",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "regras",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
+       "(usando",
        false
       ],
       [
@@ -2738,15 +5253,7 @@
        ""
       ],
       [
-       "empréstimo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
+       "apenas",
        false
       ],
       [
@@ -2754,7 +5261,7 @@
        ""
       ],
       [
-       "governo",
+       "um",
        false
       ],
       [
@@ -2762,7 +5269,7 @@
        ""
       ],
       [
-       "do",
+       "roteador",
        false
       ],
       [
@@ -2770,70 +5277,22 @@
        ""
       ],
       [
-       "DF",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "socorro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "BRB",
+       "wi-fi)",
        false
       ]
      ],
-     "trecho": "Ministro do STF homologou aditivo que dispensa o cumprimento de requisitos legais e a verificação pelo Tesouro Nacional de eventual financiamento com a Caixa",
-     "link": "https://www.cnnbrasil.com.br/politica/fux-flexibiliza-regras-para-emprestimo-ao-governo-do-df-em-acordo-de-socorro-ao-brb/",
-     "publicadoEm": "2026-12-19T23:46:03.000Z",
+     "trecho": "Experimento do MIT mostra como sinais de rádio e inteligência artificial permitem reproduzir os movimentos de uma pessoa mesmo quando ela está atrás de uma parede Reprodução/MIT Após a devastadora avalanche ocorrida no…",
+     "link": "https://g1.globo.com/tecnologia/noticia/2026/12/20/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-roteador-wi-fi.ghtml",
+     "publicadoEm": "2026-12-20T13:42:41.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "estadao",
-     "titulo": "Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB",
+     "veiculo": "folha",
+     "titulo": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
      "tituloMarcado": [
       [
-       "Governo",
+       "A",
        false
       ],
       [
@@ -2841,7 +5300,7 @@
        ""
       ],
       [
-       "Lula",
+       "tecnologia",
        false
       ],
       [
@@ -2849,7 +5308,7 @@
        ""
       ],
       [
-       "publica",
+       "que",
        false
       ],
       [
@@ -2857,15 +5316,7 @@
        ""
       ],
       [
-       "MP",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
+       "permite",
        false
       ],
       [
@@ -2873,15 +5324,7 @@
        ""
       ],
       [
-       "viabilizar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "socorro",
+       "ver",
        false
       ],
       [
@@ -2889,7 +5332,7 @@
        ""
       ],
       [
-       "de",
+       "através",
        false
       ],
       [
@@ -2897,7 +5340,7 @@
        ""
       ],
       [
-       "R$",
+       "das",
        false
       ],
       [
@@ -2905,7 +5348,7 @@
        ""
       ],
       [
-       "3",
+       "paredes",
        false
       ],
       [
@@ -2913,7 +5356,7 @@
        ""
       ],
       [
-       "bilhões",
+       "(usando",
        false
       ],
       [
@@ -2921,7 +5364,7 @@
        ""
       ],
       [
-       "da",
+       "apenas",
        false
       ],
       [
@@ -2929,15 +5372,7 @@
        ""
       ],
       [
-       "Caixa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
+       "um",
        false
       ],
       [
@@ -2945,35 +5380,47 @@
        ""
       ],
       [
-       "BRB",
+       "roteador",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "wi-fi)",
        false
       ]
      ],
-     "trecho": "BRASÍLIA – O presidente Luiz Inácio Lula da Silva assinou, neste sábado, 19, a medida provisória (MP) que cria um regime jurídico transitório para executar o acordo homologado pelo Supremo Tribunal Federal (STF) entre o…",
-     "link": "https://www.estadao.com.br/economia/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/",
-     "publicadoEm": "2026-12-19T23:48:23.000Z",
+     "trecho": "Após a devastadora avalanche ocorrida no Nepal em 2026, acreditava-se que houvesse centenas de sobreviventes presos no subsolo.",
+     "link": "https://www1.folha.uol.com.br/tec/2026/12/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-roteador-wi-fi.shtml",
+     "publicadoEm": "2026-12-20T17:14:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://www.cartacapital.com.br/esporte/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-em-pipeline/",
-   "veiculos": 4,
-   "primeiro": "2026-12-19T19:08:36.000Z",
-   "ultimo": "2026-12-20T14:48:38.000Z",
+   "id": "https://www.gazetadopovo.com.br/republica/lula-defende-escolha-de-trabuco-para-fazenda-e-elogia-banqueiro/",
+   "veiculos": 3,
+   "primeiro": "2026-12-18T19:03:25.000Z",
+   "ultimo": "2026-12-20T16:54:02.000Z",
    "comuns": [
-    "Medina",
-    "tetracampeonato"
+    "Lula",
+    "Trabuco",
+    "banqueiro",
+    "brasileiro",
+    "confia",
+    "num"
    ],
-   "politica": null,
+   "politica": "Lula",
    "materias": [
     {
-     "veiculo": "cartacapital",
-     "titulo": "Gabriel Medina conquista tetracampeonato mundial de surfe em Pipeline",
+     "veiculo": "gazetadopovo",
+     "titulo": "Lula defende escolha de Trabuco para Fazenda e elogia banqueiro",
      "tituloMarcado": [
       [
-       "Gabriel",
+       "Lula",
        false
       ],
       [
@@ -2981,15 +5428,7 @@
        ""
       ],
       [
-       "Medina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "conquista",
+       "defende",
        true
       ],
       [
@@ -2997,15 +5436,7 @@
        ""
       ],
       [
-       "tetracampeonato",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mundial",
+       "escolha",
        true
       ],
       [
@@ -3021,15 +5452,7 @@
        ""
       ],
       [
-       "surfe",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
+       "Trabuco",
        false
       ],
       [
@@ -3037,22 +5460,7 @@
        ""
       ],
       [
-       "Pipeline",
-       true
-      ]
-     ],
-     "trecho": "Brasileiro garantiu o título de 2026 ao vencer o australiano Ethan Ewing nas quartas de final da etapa disputada no Havaí",
-     "link": "https://www.cartacapital.com.br/esporte/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-em-pipeline/",
-     "publicadoEm": "2026-12-19T19:08:36.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "O incômodo da esposa de Medina com ‘falta de respeito’ durante comemoração do tetra",
-     "tituloMarcado": [
-      [
-       "O",
+       "para",
        false
       ],
       [
@@ -3060,174 +5468,7 @@
        ""
       ],
       [
-       "incômodo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "esposa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Medina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "‘falta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "respeito’",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "durante",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comemoração",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tetra",
-       false
-      ]
-     ],
-     "trecho": "Detalhe em meio às celebrações em Pipeline provocou crítica de Isabella Arantes",
-     "link": "https://veja.abril.com.br/esporte/o-incomodo-da-esposa-de-medina-com-falta-de-respeito-durante-comemoracao-do-tetra/",
-     "publicadoEm": "2026-12-20T12:41:12.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Com tetra de Medina, Brasil celebra ano histórico e terá desafios inéditos na WSL em 2027",
-     "tituloMarcado": [
-      [
-       "Com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tetra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Medina,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Brasil",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "celebra",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ano",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "histórico",
+       "Fazenda",
        true
       ],
       [
@@ -3236,313 +5477,6 @@
       ],
       [
        "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "terá",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desafios",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "inéditos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "WSL",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2027",
-       true
-      ]
-     ],
-     "trecho": "País celebra tetra de Medina, quatro no top 6 masculino e Luana Silva em destaque; WSL terá duas etapas em 2027",
-     "link": "https://www.cnnbrasil.com.br/esportes/outros-esportes/com-tetra-de-medina-brasil-celebra-ano-historico-e-tera-desafios-ineditos-na-wsl-em-2027/",
-     "publicadoEm": "2026-12-20T13:40:49.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Esposa de Gabriel Medina detona fã que deu bandeira do Galo após título",
-     "tituloMarcado": [
-      [
-       "Esposa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gabriel",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Medina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "detona",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fã",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deu",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bandeira",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Galo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "título",
-       true
-      ]
-     ],
-     "trecho": "Medina faturou o tetracampeonato da WSL no último sábado (19/12). Na comemoração, o surfista se confundiu e levantou uma bandeira do Galo",
-     "link": "https://www.metropoles.com/esportes/esposa-de-gabriel-medina-detona-fa-que-deu-bandeira-do-galo-apos-titulo",
-     "publicadoEm": "2026-12-20T14:48:38.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/",
-   "veiculos": 4,
-   "primeiro": "2026-12-19T21:12:22.000Z",
-   "ultimo": "2026-12-20T13:35:43.000Z",
-   "comuns": [
-    "Adiamento",
-    "reforma",
-    "tributária"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
-     "tituloMarcado": [
-      [
-       "Adiamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reforma",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tributária",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alivia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "empresas,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gera",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dúvidas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "constitucionais,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tributarista",
-       false
-      ]
-     ],
-     "trecho": "SÃO PAULO - A possibilidade de adiamento por dois meses do início da cobrança dos novos tributos da reforma tributária traz alívio às empresas, mas levanta questionamentos sobre a legalidade da manutenção de PIS e…",
-     "link": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/",
-     "publicadoEm": "2026-12-19T21:12:22.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-     "tituloMarcado": [
-      [
-       "Setor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "produtivo",
        false
       ],
       [
@@ -3558,62 +5492,22 @@
        ""
       ],
       [
-       "adiamento",
+       "banqueiro",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reforma",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tributária",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       true
       ]
      ],
-     "trecho": "As entidades representativas dos principais setores da economia elogiaram o governo neste sábado (19) por aceitar o adiamento da implementação da reforma tributária. Mais cedo, o Ministério da Fazenda informou que…",
-     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-     "publicadoEm": "2026-12-19T21:20:00.000Z",
+     "trecho": "Lula também justificou a escolha com a necessidade de aproximar sua experiência política da trajetória de Trabuco no setor financeiro.",
+     "link": "https://www.gazetadopovo.com.br/republica/lula-defende-escolha-de-trabuco-para-fazenda-e-elogia-banqueiro/",
+     "publicadoEm": "2026-12-18T19:03:25.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "g1",
-     "titulo": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
+     "veiculo": "estadao",
+     "titulo": "‘Se o povo brasileiro confia num banqueiro, por que não posso confiar?’, diz Lula sobre Trabuco",
      "tituloMarcado": [
       [
-       "Adiamento",
+       "‘Se",
        false
       ],
       [
@@ -3621,7 +5515,7 @@
        ""
       ],
       [
-       "da",
+       "o",
        false
       ],
       [
@@ -3629,23 +5523,7 @@
        ""
       ],
       [
-       "reforma",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tributária",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuda",
+       "povo",
        true
       ],
       [
@@ -3653,15 +5531,7 @@
        ""
       ],
       [
-       "pequenas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
+       "brasileiro",
        false
       ],
       [
@@ -3669,15 +5539,7 @@
        ""
       ],
       [
-       "médias",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "empresas",
+       "confia",
        false
       ],
       [
@@ -3685,7 +5547,7 @@
        ""
       ],
       [
-       "a",
+       "num",
        false
       ],
       [
@@ -3693,127 +5555,8 @@
        ""
       ],
       [
-       "se",
+       "banqueiro,",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "adaptar,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apontam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "principais",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entidades",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "empresariais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "país",
-       true
-      ]
-     ],
-     "trecho": "As principais entidades empresariais do país apoiaram a decisão do governo federal de aceitar adiar o início da reforma tributária. A avaliação é que a medida ajuda pequenas e médias empresas a se adaptar às novas…",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
-     "publicadoEm": "2026-12-20T03:00:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "A reação do setor produtivo ao acordo por adiamento da reforma tributária",
-     "tituloMarcado": [
-      [
-       "A",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "setor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "produtivo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordo",
-       true
       ],
       [
        " ",
@@ -3828,7 +5571,7 @@
        ""
       ],
       [
-       "adiamento",
+       "que",
        false
       ],
       [
@@ -3836,7 +5579,15 @@
        ""
       ],
       [
-       "da",
+       "não",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "posso",
        false
       ],
       [
@@ -3844,7 +5595,7 @@
        ""
       ],
       [
-       "reforma",
+       "confiar?’,",
        false
       ],
       [
@@ -3852,572 +5603,182 @@
        ""
       ],
       [
-       "tributária",
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trabuco",
        false
       ]
      ],
-     "trecho": "Governo Lula aceitou adiar mudanças para março do ano que vem e aguarda resposta do STF",
-     "link": "https://veja.abril.com.br/economia/a-reacao-do-setor-produtivo-ao-acordo-por-adiamento-da-reforma-tributaria/",
-     "publicadoEm": "2026-12-20T13:35:43.000Z",
+     "trecho": "O presidente Luiz Inácio Lula da Silva disse neste domingo, 20, que Luiz Carlos Trabuco, o ex-presidente do Bradesco, será uma “surpresa extraordinária” e deverá contribuir para ampliar os recursos destinados a…",
+     "link": "https://www.estadao.com.br/economia/se-o-povo-brasileiro-confia-num-banqueiro-por-que-nao-posso-confiar-diz-lula-sobre-trabuco/",
+     "publicadoEm": "2026-12-20T15:14:06.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "‘Se o Brasil confiou num torneiro, eu posso confiar num banqueiro’, diz Lula sobre Trabuco",
+     "tituloMarcado": [
+      [
+       "‘Se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Brasil",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confiou",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "num",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "torneiro,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "eu",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "posso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confiar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "num",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "banqueiro’,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trabuco",
+       false
+      ]
+     ],
+     "trecho": "Em live com Janones, Lula voltou a defender ajuste nas contas para aumentar a capacidade de investimentos do Estado",
+     "link": "https://veja.abril.com.br/economia/se-o-brasil-confiou-num-torneiro-eu-posso-confiar-num-banqueiro-diz-lula-sobre-trabuco/",
+     "publicadoEm": "2026-12-20T16:54:02.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://g1.globo.com/pop-arte/games/noticia/2026/12/20/ira-proibe-vendas-de-gta-vi-por-conteudo-de-violencia-e-nudez.ghtml",
+   "id": "https://g1.globo.com/mundo/noticia/2026/12/20/ucrania-ataca-ponte-da-crimeia-de-novo-diz-autoridade-russa.ghtml",
    "veiculos": 3,
-   "primeiro": "2026-12-20T11:16:21.000Z",
-   "ultimo": "2026-12-20T15:00:00.000Z",
+   "primeiro": "2026-12-20T13:50:40.000Z",
+   "ultimo": "2026-12-20T16:33:02.000Z",
    "comuns": [
-    "Irã",
-    "proíbe",
-    "vendas",
-    "GTA",
-    "VI",
-    "violência"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "Irã proíbe vendas de 'GTA VI' por conteúdo de violência e nudez",
-     "tituloMarcado": [
-      [
-       "Irã",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proíbe",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vendas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'GTA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "VI'",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "conteúdo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "violência",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nudez",
-       false
-      ]
-     ],
-     "trecho": "'GTA VI' estará disponível no Brasil a partir desta quinta-feira (19) de novembro Reuters Autoridades judiciais do Irã proibiram as vendas e a distribuição do jogo \"Grand Theft Auto VI\" (GTA VI). A decisão foi motivada…",
-     "link": "https://g1.globo.com/pop-arte/games/noticia/2026/12/20/ira-proibe-vendas-de-gta-vi-por-conteudo-de-violencia-e-nudez.ghtml",
-     "publicadoEm": "2026-12-20T11:16:21.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Os motivos citados pelo Irã ao proibir a venda de GTA VI no país",
-     "tituloMarcado": [
-      [
-       "Os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "motivos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "citados",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Irã",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proibir",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "venda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "GTA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "VI",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "país",
-       false
-      ]
-     ],
-     "trecho": "Autoridades iranianas afirmam que o conteúdo do jogo é inadequado para crianças e adolescentes",
-     "link": "https://veja.abril.com.br/mundo/os-motivos-citados-pelo-ira-ao-proibir-a-venda-de-gta-vi-no-pais/",
-     "publicadoEm": "2026-12-20T13:32:26.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Irã proíbe venda de 'GTA 6' no país por violência, nudez e relações 'fora dos padrões'",
-     "tituloMarcado": [
-      [
-       "Irã",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proíbe",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "venda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'GTA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "6'",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "país",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "violência,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nudez",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "relações",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'fora",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "padrões'",
-       true
-      ]
-     ],
-     "trecho": "As autoridades judiciais iranianas proibiram o lançamento e a distribuição do mais recente título da franquia \"Grand Theft Auto\", \"GTA 6\", devido a conteúdos que incluem violência e nudez, informou o órgão regulador de…",
-     "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/ira-proibe-venda-de-gta-6-no-pais-por-violencia-nudez-e-relacoes-fora-dos-padroes.shtml",
-     "publicadoEm": "2026-12-20T15:00:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/mundo/ponte-da-crimeia-e-alvo-de-mais-de-200-drones-e-misseis-paz-fica-no-ar-e-drone-resgata-homem/",
-   "veiculos": 3,
-   "primeiro": "2026-12-20T12:32:13.000Z",
-   "ultimo": "2026-12-20T14:50:00.000Z",
-   "comuns": [
-    "Ponte",
-    "Crimeia",
     "Ucrânia",
+    "ponte",
+    "Crimeia",
     "ataca"
    ],
    "politica": null,
    "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Ponte da Crimeia é alvo de mais de 200 drones e mísseis, paz fica “no ar” e drone resgata homem",
-     "tituloMarcado": [
-      [
-       "Ponte",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Crimeia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alvo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "200",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "drones",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mísseis,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "paz",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ar”",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "drone",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "resgata",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "homem",
-       true
-      ]
-     ],
-     "trecho": "Líder da Crimeia diz que Ucrânia lançou mais de 200 drones e mísseis contra a ponte, e trens foram suspensos. Chefe da inteligência militar russa cita a Otan como obstáculo.",
-     "link": "https://www.gazetadopovo.com.br/mundo/ponte-da-crimeia-e-alvo-de-mais-de-200-drones-e-misseis-paz-fica-no-ar-e-drone-resgata-homem/",
-     "publicadoEm": "2026-12-20T12:32:13.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
     {
      "veiculo": "g1",
      "titulo": "Ucrânia ataca ponte da Crimeia de novo, diz autoridade russa",
@@ -4623,30 +5984,13 @@
      "publicadoEm": "2026-12-20T14:50:00.000Z",
      "tipo": "noticia",
      "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/mundo/noticia/2026/12/20/trump-diz-que-relatorio-sobre-fraude-e-interferencia-eleitoral-foi-entregue-e-esta-sob-sigilo.ghtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-20T12:33:30.000Z",
-   "ultimo": "2026-12-20T14:36:04.000Z",
-   "comuns": [
-    "Trump",
-    "relatório",
-    "fraude",
-    "eleitoral",
-    "interferência",
-    "sigilo"
-   ],
-   "politica": "eleitoral",
-   "materias": [
+    },
     {
-     "veiculo": "g1",
-     "titulo": "Trump diz que relatório sobre fraude e interferência eleitoral foi entregue e está sob sigilo",
+     "veiculo": "gazetadopovo",
+     "titulo": "Ucrânia lança ofensiva massiva contra ponte da Crimeia e suspende trens",
      "tituloMarcado": [
       [
-       "Trump",
+       "Ucrânia",
        false
       ],
       [
@@ -4654,7 +5998,127 @@
        ""
       ],
       [
-       "diz",
+       "lança",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ofensiva",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "massiva",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ponte",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Crimeia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "suspende",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trens",
+       true
+      ]
+     ],
+     "trecho": "Ucrânia ataca ponte da Crimeia com 200 drones e mísseis. Entenda os impactos no transporte, o impasse com a Otan e o resgate inédito feito por um drone.",
+     "link": "https://www.gazetadopovo.com.br/mundo/ucrania-lanca-ofensiva-massiva-contra-ponte-da-crimeia-e-suspende-trens/",
+     "publicadoEm": "2026-12-20T16:33:02.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/politica/noticia/2026/12/20/lula-critica-empresarios-que-recorreram-ao-stf-contra-inicio-da-escala-5x2-tentaram-atrapalhar.ghtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-20T14:09:26.000Z",
+   "ultimo": "2026-12-20T16:07:18.000Z",
+   "comuns": [
+    "Lula",
+    "escala",
+    "empresários",
+    "tentaram",
+    "5x2",
+    "comemora"
+   ],
+   "politica": "Lula",
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "Lula critica empresários que tentaram adiar escala 5x2 no STF: 'Tentaram atrapalhar'",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "critica",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "empresários",
        false
       ],
       [
@@ -4670,7 +6134,7 @@
        ""
       ],
       [
-       "relatório",
+       "tentaram",
        false
       ],
       [
@@ -4678,55 +6142,7 @@
        ""
       ],
       [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fraude",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "interferência",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "eleitoral",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "foi",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entregue",
+       "adiar",
        true
       ],
       [
@@ -4734,6 +6150,101 @@
        ""
       ],
       [
+       "escala",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "5x2",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "STF:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Tentaram",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atrapalhar'",
+       true
+      ]
+     ],
+     "trecho": "Lula participa de live com Janones Reprodução/Youtube O presidente Luiz Inácio Lula da Silva (PT) criticou neste domingo (20) a iniciativa de entidades empresariais que recorreram ao Supremo Tribunal Federal (STF) para…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-critica-empresarios-que-recorreram-ao-stf-contra-inicio-da-escala-5x2-tentaram-atrapalhar.ghtml",
+     "publicadoEm": "2026-12-20T14:09:26.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Lula comemora nova escala 5x2 e admite possíveis dificuldades pontuais",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comemora",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nova",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escala",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "5x2",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
        "e",
        false
       ],
@@ -4742,32 +6253,772 @@
        ""
       ],
       [
-       "está",
-       false
+       "admite",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "sob",
-       false
+       "possíveis",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "sigilo",
-       false
+       "dificuldades",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pontuais",
+       true
       ]
      ],
-     "trecho": "Trump durante o segundo dia da cúpula do G20 Reuters O presidente dos Estados Unidos, Donald Trump, afirmou neste domingo (20) que um relatório sobre fraude eleitoral e interferência estrangeira nas eleições…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/20/trump-diz-que-relatorio-sobre-fraude-e-interferencia-eleitoral-foi-entregue-e-esta-sob-sigilo.ghtml",
-     "publicadoEm": "2026-12-20T12:33:30.000Z",
+     "trecho": "O presidente Luiz Inácio Lula da Silva comemorou neste domingo (20) a entrada em vigor da escala 5x2, que substitui o antigo modelo de seis dias de trabalho semanais por um de folga, e admitiu que a mudança pode…",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-comemora-nova-escala-5x2-e-admite-possiveis-dificuldades-pontuais",
+     "publicadoEm": "2026-12-20T14:48:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Lula comemora escala 5×2 e lamenta tentativa de empresários de retardar a mudança",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comemora",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "escala",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "5×2",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lamenta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tentativa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "empresários",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "retardar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mudança",
+       true
+      ]
+     ],
+     "trecho": "Mudança garante dois dias de descanso semanal sem reduzir salários",
+     "link": "https://www.cartacapital.com.br/politica/lula-comemora-escala-5x2-e-lamenta-tentativa-de-empresarios-de-retardar-a-mudanca/",
+     "publicadoEm": "2026-12-20T16:07:18.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.cartacapital.com.br/esporte/gremio-acerta-contratacao-para-o-setor-ofensivo-apos-saida-de-pavon/",
+   "veiculos": 3,
+   "primeiro": "2026-12-19T22:56:26.000Z",
+   "ultimo": "2026-12-20T15:42:57.000Z",
+   "comuns": [
+    "Grêmio",
+    "contratação",
+    "após",
+    "saída",
+    "Bruno",
+    "Rodrigues"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Grêmio acerta contratação para o setor ofensivo após saída de Pavon",
+     "tituloMarcado": [
+      [
+       "Grêmio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acerta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contratação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "setor",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ofensivo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "saída",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Pavon",
+       true
+      ]
+     ],
+     "trecho": "Atacante estava emprestado ao Cruzeiro e não chegou a um acordo para continuar em Belo Horizonte",
+     "link": "https://www.cartacapital.com.br/esporte/gremio-acerta-contratacao-para-o-setor-ofensivo-apos-saida-de-pavon/",
+     "publicadoEm": "2026-12-19T22:56:26.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Grêmio contrata Bruno Rodrigues, ex-Cruzeiro, até 2029",
+     "tituloMarcado": [
+      [
+       "Grêmio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contrata",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bruno",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rodrigues,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ex-Cruzeiro,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "2029",
+       true
+      ]
+     ],
+     "trecho": "Atacante de 29 anos chega em definitivo ao Tricolor Gaúcho após empréstimo ao Cruzeiro junto ao Palmeiras",
+     "link": "https://www.cnnbrasil.com.br/esportes/futebol/gremio/gremio-contrata-bruno-rodrigues-ex-cruzeiro-ate-2029/",
+     "publicadoEm": "2026-12-20T15:41:58.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Grêmio anuncia contratação de Bruno Rodrigues após saída de Carlos Vinícius",
+     "tituloMarcado": [
+      [
+       "Grêmio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contratação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bruno",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rodrigues",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "saída",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Carlos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Vinícius",
+       true
+      ]
+     ],
+     "trecho": "Atacante estava no Cruzeiro e chega ao Grêmio para tentar repor a saída de Carlos Vinícius, que será anunciado pelo Vasco nos próximos dias",
+     "link": "https://www.metropoles.com/esportes/gremio-anuncia-contratacao-de-bruno-rodrigues-apos-saida-de-carlos-vinicius",
+     "publicadoEm": "2026-12-20T15:42:57.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/ilustrada/2026/12/ira-proibe-venda-de-gta-6-no-pais-por-violencia-nudez-e-relacoes-fora-dos-padroes.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-20T15:00:00.000Z",
+   "ultimo": "2026-12-20T15:38:40.000Z",
+   "comuns": [
+    "Irã",
+    "proíbe",
+    "venda",
+    "GTA",
+    "país",
+    "violência"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Irã proíbe venda de 'GTA 6' no país por violência, nudez e relações 'fora dos padrões'",
+     "tituloMarcado": [
+      [
+       "Irã",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proíbe",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "venda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'GTA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "6'",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "país",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "violência,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nudez",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relações",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'fora",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "padrões'",
+       true
+      ]
+     ],
+     "trecho": "As autoridades judiciais iranianas proibiram o lançamento e a distribuição do mais recente título da franquia \"Grand Theft Auto\", \"GTA 6\", devido a conteúdos que incluem violência e nudez, informou o órgão regulador de…",
+     "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/ira-proibe-venda-de-gta-6-no-pais-por-violencia-nudez-e-relacoes-fora-dos-padroes.shtml",
+     "publicadoEm": "2026-12-20T15:00:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Irã proíbe venda e distribuição do jogo GTA VI no país",
+     "tituloMarcado": [
+      [
+       "Irã",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proíbe",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "venda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "distribuição",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "jogo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "GTA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "VI",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "país",
+       false
+      ]
+     ],
+     "trecho": "Governo cita preocupações com violência intensa conteúdos adultos e incitação a atividades criminosas como motivos para veto",
+     "link": "https://www.cnnbrasil.com.br/internacional/ira-proibe-venda-e-distribuicao-do-jogo-gta-vi-no-pais/",
+     "publicadoEm": "2026-12-20T15:16:33.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Irã proíbe venda de “GTA 6” por violência e nudez",
+     "tituloMarcado": [
+      [
+       "Irã",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "proíbe",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "venda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“GTA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "6”",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "violência",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nudez",
+       false
+      ]
+     ],
+     "trecho": "Governo também cita drogas e “relacionamentos não convencionais”; veto vale para lojas físicas e plataformas digitais do país",
+     "link": "https://www.poder360.com.br/poder-internacional/ira-proibe-venda-de-gta-6-por-violencia-e-nudez/",
+     "publicadoEm": "2026-12-20T15:38:40.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://veja.abril.com.br/mundo/trump-diz-que-relatorio-sobre-fraude-eleitoral-e-interferencia-estrangeira-esta-pronto-mas-mantem-documento-sob-sigilo/",
+   "veiculos": 3,
+   "primeiro": "2026-12-20T14:25:36.000Z",
+   "ultimo": "2026-12-20T15:36:28.000Z",
+   "comuns": [
+    "Trump",
+    "relatório",
+    "fraude",
+    "eleitoral",
+    "sigilo",
+    "anuncia"
+   ],
+   "politica": "eleitoral",
+   "materias": [
     {
      "veiculo": "veja",
      "titulo": "Trump diz que relatório sobre ‘fraude eleitoral’ está pronto, mas mantém documento sob sigilo",
@@ -4909,7 +7160,7 @@
       ],
       [
        "anuncia",
-       true
+       false
       ],
       [
        " ",
@@ -4965,7 +7216,7 @@
       ],
       [
        "interferência",
-       false
+       true
       ],
       [
        " ",
@@ -4997,45 +7248,109 @@
      "publicadoEm": "2026-12-20T14:36:04.000Z",
      "tipo": "analise",
      "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Trump anuncia relatório sigiloso sobre fraude eleitoral nos EUA",
+     "tituloMarcado": [
+      [
+       "Trump",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relatório",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sigiloso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fraude",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "eleitoral",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       true
+      ]
+     ],
+     "trecho": "Relatório ainda não teve o conteúdo divulgado, mas foi classificado por Trump como “abrangente e altamente preciso”",
+     "link": "https://www.metropoles.com/mundo/trump-anuncia-relatorio-sigiloso-sobre-fraude-eleitoral-nos-eua",
+     "publicadoEm": "2026-12-20T15:36:28.000Z",
+     "tipo": "noticia",
+     "numero": null
     }
    ]
   },
   {
-   "id": "https://www1.folha.uol.com.br/mundo/2026/12/jordania-executara-tres-homens-condenados-por-ataque-a-tiros-em-igreja.shtml",
+   "id": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
    "veiculos": 3,
-   "primeiro": "2026-12-19T22:05:00.000Z",
-   "ultimo": "2026-12-20T14:08:55.000Z",
+   "primeiro": "2026-12-19T22:47:00.000Z",
+   "ultimo": "2026-12-20T12:58:20.000Z",
    "comuns": [
-    "Jordânia",
-    "executará",
-    "condenados",
-    "ataque",
-    "igreja"
+    "protestos",
+    "violência",
+    "Eisenkot",
+    "Tel",
+    "Aviv",
+    "não"
    ],
    "politica": null,
    "materias": [
     {
      "veiculo": "folha",
-     "titulo": "Jordânia executará três homens condenados por ataque a tiros em igreja",
+     "titulo": "Netanyahu volta a defender queda de Eisenkot e protestos terminam em violência em Tel Aviv",
      "tituloMarcado": [
       [
-       "Jordânia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "executará",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "três",
+       "Netanyahu",
        true
       ],
       [
@@ -5043,32 +7358,8 @@
        ""
       ],
       [
-       "homens",
+       "volta",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condenados",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ataque",
-       false
       ],
       [
        " ",
@@ -5083,7 +7374,7 @@
        ""
       ],
       [
-       "tiros",
+       "defender",
        true
       ],
       [
@@ -5091,70 +7382,7 @@
        ""
       ],
       [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "igreja",
-       false
-      ]
-     ],
-     "trecho": "A Jordânia executará neste sábado (19) três homens condenados à morte pelo ataque a tiros contra uma igreja em outubro, que deixou nove mortos e 34 feridos, informou a imprensa estatal.",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/jordania-executara-tres-homens-condenados-por-ataque-a-tiros-em-igreja.shtml",
-     "publicadoEm": "2026-12-19T22:05:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Jordânia executa 9 condenados, incluindo autores de ataque a funeral em igreja",
-     "tituloMarcado": [
-      [
-       "Jordânia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "executa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "9",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condenados,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "incluindo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "autores",
+       "queda",
        true
       ],
       [
@@ -5170,103 +7398,8 @@
        ""
       ],
       [
-       "ataque",
+       "Eisenkot",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "funeral",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "igreja",
-       false
-      ]
-     ],
-     "trecho": "Marcas de tiros em um banco dentro de uma igreja greco-ortodoxa na vila de Hammoud, na província de Karak, no sul da Jordânia, em 24 de outubro de 2026, um dia após o ataque que deixou nove mortos e dezenas de feridos…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/20/jordania-executa-9-condenados-incluindo-autores-de-ataque-a-igreja.ghtml",
-     "publicadoEm": "2026-12-20T12:21:24.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Jordânia executa nove pessoas condenadas por terrorismo e ataque à igreja",
-     "tituloMarcado": [
-      [
-       "Jordânia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "executa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nove",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pessoas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condenadas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "terrorismo",
-       true
       ],
       [
        " ",
@@ -5281,7 +7414,7 @@
        ""
       ],
       [
-       "ataque",
+       "protestos",
        false
       ],
       [
@@ -5289,47 +7422,7 @@
        ""
       ],
       [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "igreja",
-       false
-      ]
-     ],
-     "trecho": "Entre os executados estão três homens condenados à pena de morte pelo ataque a uma igreja grega ortodoxa em 23 de outubro, em Karak, no sul do país",
-     "link": "https://www.cartacapital.com.br/mundo/jordania-executa-nove-pessoas-condenadas-por-terrorismo-e-ataque-a-igreja/",
-     "publicadoEm": "2026-12-20T14:08:55.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/mundo/2026/12/presidente-de-cuba-diz-que-transformara-pais-em-inferno-na-terra-para-eventuais-invasores.shtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-19T20:16:00.000Z",
-   "ultimo": "2026-12-20T14:00:08.000Z",
-   "comuns": [
-    "Cuba",
-    "inferno",
-    "Terra",
-    "invasores",
-    "EUA",
-    "presidente"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "Dirigente de Cuba diz que transformará país em 'inferno na Terra' para eventuais invasores",
-     "tituloMarcado": [
-      [
-       "Dirigente",
+       "terminam",
        true
       ],
       [
@@ -5337,7 +7430,7 @@
        ""
       ],
       [
-       "de",
+       "em",
        false
       ],
       [
@@ -5345,7 +7438,86 @@
        ""
       ],
       [
-       "Cuba",
+       "violência",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Tel",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Aviv",
+       false
+      ]
+     ],
+     "trecho": "Manifestantes entraram em confronto com a polícia neste sábado (19) em Tel Aviv, Israel, durante atos contra o novo governo do país. Milhares de pessoas participaram dos protestos incentivados pelo ex-primeiro-ministro…",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/netanyahu-volta-a-defender-queda-de-eisenkot-e-protestos-terminam-em-violencia-em-tel-aviv.shtml",
+     "publicadoEm": "2026-12-19T22:47:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Eisenkot condena violência em protestos e diz que não cederá; 43 policiais ficaram feridos em Tel Aviv",
+     "tituloMarcado": [
+      [
+       "Eisenkot",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "condena",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "violência",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "protestos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
        false
       ],
       [
@@ -5369,7 +7541,23 @@
        ""
       ],
       [
-       "transformará",
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cederá;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "43",
        true
       ],
       [
@@ -5377,7 +7565,23 @@
        ""
       ],
       [
-       "país",
+       "policiais",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ficaram",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "feridos",
        true
       ],
       [
@@ -5393,7 +7597,7 @@
        ""
       ],
       [
-       "'inferno",
+       "Tel",
        false
       ],
       [
@@ -5401,79 +7605,23 @@
        ""
       ],
       [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Terra'",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "eventuais",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "invasores",
+       "Aviv",
        false
       ]
      ],
-     "trecho": "O dirigente de Cuba, Miguel Díaz-Canel, prometeu neste sábado (19) transformar a ilha em um \"inferno na Terra\" para qualquer eventual agressor. A declaração foi feita um dia depois de novas ameaças de seu homólogo…",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/presidente-de-cuba-diz-que-transformara-pais-em-inferno-na-terra-para-eventuais-invasores.shtml",
-     "publicadoEm": "2026-12-19T20:16:00.000Z",
+     "trecho": "Premiê israelense falou na reunião semanal do gabinete. Ministro Yair Golán acusa Netanyahu de incitar contra a polícia. Eisenkot se reúne com Trump na terça-feira.",
+     "link": "https://www.gazetadopovo.com.br/mundo/eisenkot-condena-violencia-em-protestos-e-diz-que-nao-cedera-43-policiais-ficaram-feridos-em-tel-aviv/",
+     "publicadoEm": "2026-12-20T09:15:33.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "cnn",
-     "titulo": "Pressionado pelos EUA, presidente de Cuba ameaça: Ilha será “inferno na terra” para invasores",
+     "veiculo": "cartacapital",
+     "titulo": "Premiê de Israel promete não ceder após protestos violentos",
      "tituloMarcado": [
       [
-       "Pressionado",
+       "Premiê",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presidente",
-       false
       ],
       [
        " ",
@@ -5488,103 +7636,8 @@
        ""
       ],
       [
-       "Cuba",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ameaça:",
+       "Israel",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ilha",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "será",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“inferno",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "terra”",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "invasores",
-       false
-      ]
-     ],
-     "trecho": "Miguel Díaz-Canel afirmou que não busca confronto e acredita no diálogo, mas que leva ameaças a sério enquanto o governo Donald Trump aumenta a pressão sobre Havana",
-     "link": "https://www.cnnbrasil.com.br/internacional/pressionado-pelos-eua-presidente-de-cuba-ameaca-ilha-sera-inferno-na-terra-para-invasores/",
-     "publicadoEm": "2026-12-19T22:33:49.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Presidente de Cuba promete “inferno na Terra” se os EUA invadirem a ilha",
-     "tituloMarcado": [
-      [
-       "Presidente",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Cuba",
-       false
       ],
       [
        " ",
@@ -5599,7 +7652,7 @@
        ""
       ],
       [
-       "“inferno",
+       "não",
        false
       ],
       [
@@ -5607,7 +7660,7 @@
        ""
       ],
       [
-       "na",
+       "ceder",
        false
       ],
       [
@@ -5615,39 +7668,7 @@
        ""
       ],
       [
-       "Terra”",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "invadirem",
+       "após",
        true
       ],
       [
@@ -5655,7 +7676,7 @@
        ""
       ],
       [
-       "a",
+       "protestos",
        false
       ],
       [
@@ -5663,71 +7684,38 @@
        ""
       ],
       [
-       "ilha",
+       "violentos",
        false
       ]
      ],
-     "trecho": "Miguel Díaz-Canel diz que o país está preparado para resistir a uma intervenção militar, mas defende diálogo com Washington",
-     "link": "https://www.poder360.com.br/poder-internacional/presidente-de-cuba-promete-inferno-na-terra-se-os-eua-invadirem-a-ilha/",
-     "publicadoEm": "2026-12-20T14:00:08.000Z",
+     "trecho": "A declaração de Gadi Eisenkot ocorre em meio a protestos contra seu governo organizados por apoiadores do ex-primeiro-ministro Benjamin Netanyahu",
+     "link": "https://www.cartacapital.com.br/mundo/premie-de-israel-promete-nao-ceder-apos-protestos-violentos/",
+     "publicadoEm": "2026-12-20T12:58:20.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://f5.folha.uol.com.br/voceviu/2026/12/reporter-do-sbt-tem-celular-furtado-durante-entrada-ao-vivo-no-rio-de-janeiro.shtml",
+   "id": "https://www.gazetadopovo.com.br/republica/fux-homologa-acordo-para-socorrer-brb-que-preve-linha-de-credito-de-r-3-bilhoes/",
    "veiculos": 3,
-   "primeiro": "2026-12-19T21:18:00.000Z",
-   "ultimo": "2026-12-20T13:16:58.000Z",
+   "primeiro": "2026-12-18T21:37:40.000Z",
+   "ultimo": "2026-12-19T23:48:23.000Z",
    "comuns": [
-    "Repórter",
-    "SBT",
-    "durante",
-    "entrada",
-    "furtado",
-    "Rio"
+    "BRB",
+    "acordo",
+    "socorrer",
+    "bilhões",
+    "Lula"
    ],
-   "politica": null,
+   "politica": "Lula",
    "materias": [
     {
-     "veiculo": "folha",
-     "titulo": "Repórter do SBT tem celular furtado durante entrada ao vivo no Rio de Janeiro",
+     "veiculo": "gazetadopovo",
+     "titulo": "Fux homologa acordo para socorrer BRB que prevê linha de crédito de R$ 3 bilhões",
      "tituloMarcado": [
       [
-       "Repórter",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SBT",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "celular",
+       "Fux",
        true
       ],
       [
@@ -5735,150 +7723,7 @@
        ""
       ],
       [
-       "furtado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "durante",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entrada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vivo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Janeiro",
-       true
-      ]
-     ],
-     "trecho": "A repórter Bruna Carvalho, do SBT, teve o celular furtado por um motociclista no centro do Rio de Janeiro no início da tarde deste sábado (19). Ela participava ao vivo do telejornal SBT Notícias, que chegou a exibir…",
-     "link": "https://f5.folha.uol.com.br/voceviu/2026/12/reporter-do-sbt-tem-celular-furtado-durante-entrada-ao-vivo-no-rio-de-janeiro.shtml",
-     "publicadoEm": "2026-12-19T21:18:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Repórter do SBT furtada durante entrada ao vivo estava na calçada do MP e OAB-RJ",
-     "tituloMarcado": [
-      [
-       "Repórter",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SBT",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "furtada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "durante",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entrada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vivo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estava",
+       "homologa",
        true
       ],
       [
@@ -5886,548 +7731,8 @@
        ""
       ],
       [
-       "na",
+       "acordo",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "calçada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "MP",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "OAB-RJ",
-       true
-      ]
-     ],
-     "trecho": "Repórter do SBT tem celular furtado no Centro do RJ durante entrada ao vivo O local onde a repórter Bruna Carvalho foi furtada neste sábado (19) por um motociclista enquanto fazia uma transmissão ao vivo para o programa…",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/20/reporter-do-sbt-furtada-durante-entrada-ao-vivo-perto-mp-e-oab-rj.ghtml",
-     "publicadoEm": "2026-12-20T11:44:48.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Repórter do SBT é roubada durante entrada ao vivo no Rio; veja vídeo",
-     "tituloMarcado": [
-      [
-       "Repórter",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SBT",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "roubada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "durante",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entrada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vivo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "veja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vídeo",
-       false
-      ]
-     ],
-     "trecho": "A repórter Bruna Carvalho, do SBT, foi furtada durante uma entrada ao vivo para o programa SBT Notícias neste sábado, 19, no Rio de Janeiro. No vídeo registrado pela emissora (assista acima), um motociclista se aproxima…",
-     "link": "https://www.estadao.com.br/brasil/reporter-do-sbt-e-roubada-durante-entrada-ao-vivo-no-rio-veja-video-npr/",
-     "publicadoEm": "2026-12-20T13:16:58.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/brasil/aeronave-de-propaganda-cai-proximo-ao-forte-de-copacabana/",
-   "veiculos": 3,
-   "primeiro": "2026-12-19T17:07:41.000Z",
-   "ultimo": "2026-12-20T00:02:28.000Z",
-   "comuns": [
-    "propaganda",
-    "cai",
-    "Avião",
-    "monomotor",
-    "mar",
-    "piloto"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Aeronave de propaganda cai próximo ao Forte de Copacabana",
-     "tituloMarcado": [
-      [
-       "Aeronave",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "propaganda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "próximo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Forte",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Copacabana",
-       true
-      ]
-     ],
-     "trecho": "O Corpo de Bombeiros do Rio de Janeiro resgatou neste sábado, 19, o piloto de uma aeronave que caiu no mar perto do Forte de Copacabana, no Rio de Janeiro. O homem não se feriu. De acordo com o jornal O Globo, a…",
-     "link": "https://www.estadao.com.br/brasil/aeronave-de-propaganda-cai-proximo-ao-forte-de-copacabana/",
-     "publicadoEm": "2026-12-19T17:07:41.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
-     "tituloMarcado": [
-      [
-       "Avião",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "monomotor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "propaganda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "piloto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "salva",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       false
-      ]
-     ],
-     "trecho": "Um avião monomotor caiu no mar no início da tarde deste sábado (19) perto do Forte de Copacabana, na orla da zona sul do Rio de Janeiro. A aeronave voava na região com anúncios publicitários direcionados aos banhistas e…",
-     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio",
-     "publicadoEm": "2026-12-19T21:06:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Avião monomotor com propaganda cai no mar e piloto se salva no Rio",
-     "tituloMarcado": [
-      [
-       "Avião",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "monomotor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "propaganda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "piloto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "salva",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       false
-      ]
-     ],
-     "trecho": "Aeronave não tinha passageiros a bordo; piloto foi liberado sem ferimentos",
-     "link": "https://www.cnnbrasil.com.br/nacional/aviao-monomotor-com-propaganda-cai-no-mar-e-piloto-se-salva-no-rio/",
-     "publicadoEm": "2026-12-20T00:02:28.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/politica/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas/",
-   "veiculos": 3,
-   "primeiro": "2026-12-19T16:24:35.000Z",
-   "ultimo": "2026-12-19T18:40:40.000Z",
-   "comuns": [
-    "Moraes",
-    "condenados",
-    "atos",
-    "40",
-    "golpistas"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Moraes aplica a Lei da Dosimetria para mais 40 condenados por atos golpistas",
-     "tituloMarcado": [
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aplica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lei",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Dosimetria",
-       true
       ],
       [
        " ",
@@ -6442,7 +7747,7 @@
        ""
       ],
       [
-       "mais",
+       "socorrer",
        false
       ],
       [
@@ -6450,7 +7755,7 @@
        ""
       ],
       [
-       "40",
+       "BRB",
        false
       ],
       [
@@ -6458,7 +7763,7 @@
        ""
       ],
       [
-       "condenados",
+       "que",
        false
       ],
       [
@@ -6466,46 +7771,7 @@
        ""
       ],
       [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "golpistas",
-       false
-      ]
-     ],
-     "trecho": "O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu, neste sábado, 19, as penas de mais 40 condenados pelos atos golpistas de 8 de janeiro de 2023. Com isso, chega a 107 o número de condenações…",
-     "link": "https://www.estadao.com.br/politica/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas/",
-     "publicadoEm": "2026-12-19T16:24:35.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Moraes já recalculou a pena de 107 condenados pelos atos de 8 de janeiro de 2023",
-     "tituloMarcado": [
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "já",
+       "prevê",
        true
       ],
       [
@@ -6513,23 +7779,7 @@
        ""
       ],
       [
-       "recalculou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pena",
+       "linha",
        true
       ],
       [
@@ -6545,63 +7795,7 @@
        ""
       ],
       [
-       "107",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condenados",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "8",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "janeiro",
+       "crédito",
        true
       ],
       [
@@ -6610,181 +7804,6 @@
       ],
       [
        "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2023",
-       true
-      ]
-     ],
-     "trecho": "Decisões sobre a aplicação da Lei da Dosimetria começaram a ser tomadas na quinta-feira (17).",
-     "link": "https://www.gazetadopovo.com.br/republica/moraes-recalculou-pena-107-condenados-atos-8-de-janeiro/",
-     "publicadoEm": "2026-12-19T17:42:09.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Moraes assina redução de penas de mais 40 condenados por atos golpistas neste sábado",
-     "tituloMarcado": [
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "assina",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "redução",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "penas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "40",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "condenados",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "golpistas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "neste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sábado",
-       true
-      ]
-     ],
-     "trecho": "Com base na Lei da Dosimetria, ministro do STF já revisou 107 condenações desde quinta-feira, quando começou a recalcular as punições",
-     "link": "https://www.cartacapital.com.br/justica/moraes-assina-reducao-de-penas-de-mais-40-condenados-por-atos-golpistas-neste-sabado/",
-     "publicadoEm": "2026-12-19T18:40:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/economia/resolucao-do-bc-limita-uso-de-recursos-recebidos-a-noite-e-aos-finais-de-semana-para-evitar-fraudes/",
-   "veiculos": 3,
-   "primeiro": "2026-12-18T22:23:42.000Z",
-   "ultimo": "2026-12-19T18:14:11.000Z",
-   "comuns": [
-    "BC",
-    "limita",
-    "noite",
-    "fins",
-    "semana",
-    "transferências"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "BC limita a R$ 7 mil transferências feitas à noite, em feriados e fins de semana para evitar fraudes",
-     "tituloMarcado": [
-      [
-       "BC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "limita",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
        false
       ],
       [
@@ -6800,7 +7819,7 @@
        ""
       ],
       [
-       "7",
+       "3",
        false
       ],
       [
@@ -6808,7 +7827,30 @@
        ""
       ],
       [
-       "mil",
+       "bilhões",
+       false
+      ]
+     ],
+     "trecho": "Acordo prevê reestruturação de ativos ligados ao Banco Master, criação de estatal e medidas para preservar os depósitos judiciais no BRB.",
+     "link": "https://www.gazetadopovo.com.br/republica/fux-homologa-acordo-para-socorrer-brb-que-preve-linha-de-credito-de-r-3-bilhoes/",
+     "publicadoEm": "2026-12-18T21:37:40.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Lula assina Medida Provisória que dá garantias jurídicas para acordo que busca salvar BRB",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "assina",
        true
       ],
       [
@@ -6816,15 +7858,7 @@
        ""
       ],
       [
-       "transferências",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "feitas",
+       "Medida",
        true
       ],
       [
@@ -6832,31 +7866,7 @@
        ""
       ],
       [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "noite,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "feriados",
+       "Provisória",
        true
       ],
       [
@@ -6864,7 +7874,7 @@
        ""
       ],
       [
-       "e",
+       "que",
        false
       ],
       [
@@ -6872,7 +7882,7 @@
        ""
       ],
       [
-       "fins",
+       "dá",
        false
       ],
       [
@@ -6880,16 +7890,16 @@
        ""
       ],
       [
-       "de",
-       false
+       "garantias",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "semana",
-       false
+       "jurídicas",
+       true
       ],
       [
        " ",
@@ -6904,301 +7914,8 @@
        ""
       ],
       [
-       "evitar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fraudes",
-       true
-      ]
-     ],
-     "trecho": "BRASÍLIA - O Banco Central (BC) aprovou na sexta-feira, 18, novas regras para dificultar fraudes e limitar a movimentação de dinheiro recebido à noite, nos fins de semana e feriados. De acordo com a resolução, pessoas…",
-     "link": "https://www.estadao.com.br/economia/resolucao-do-bc-limita-uso-de-recursos-recebidos-a-noite-e-aos-finais-de-semana-para-evitar-fraudes/",
-     "publicadoEm": "2026-12-18T22:23:42.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "BC limita repasses de dinheiro à noite e nos fins de semana",
-     "tituloMarcado": [
-      [
-       "BC",
+       "acordo",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "limita",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "repasses",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dinheiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "noite",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fins",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "semana",
-       false
-      ]
-     ],
-     "trecho": "A partir de março, a movimentação de dinheiro durante o período noturno, nos fins de semana e nos feriados terá restrições para prevenir fraudes em transações de pagamento no Brasil. O Banco Central (BC) aprovou…",
-     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-limita-repasses-de-dinheiro-noite-e-nos-fins-de-semana",
-     "publicadoEm": "2026-12-18T22:46:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "BC vai limitar transferências e pagamentos com dinheiro recebido à noite e nos fins de semana",
-     "tituloMarcado": [
-      [
-       "BC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "limitar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "transferências",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pagamentos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dinheiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recebido",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "noite",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fins",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "semana",
-       false
-      ]
-     ],
-     "trecho": "Medida busca coibir fraudes em transações financeiras e será obrigatória a partir de março de 2027, segundo anunciou o BC",
-     "link": "https://www.gazetadopovo.com.br/economia/bc-limite-transferencia-noite-fim-de-semana-feriados/",
-     "publicadoEm": "2026-12-19T18:14:11.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/republica/stf-aprova-regra-proibe-pautas-bomba-congresso-sem-previsao-orcamentaria/",
-   "veiculos": 3,
-   "primeiro": "2026-12-19T01:45:03.000Z",
-   "ultimo": "2026-12-19T14:50:18.000Z",
-   "comuns": [
-    "aprova",
-    "Congresso",
-    "STF",
-    "pautas-bomba",
-    "barra"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "STF aprova regra que proíbe “pautas-bomba” no Congresso sem previsão orçamentária",
-     "tituloMarcado": [
-      [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "regra",
-       true
       ],
       [
        " ",
@@ -7213,7 +7930,7 @@
        ""
       ],
       [
-       "proíbe",
+       "busca",
        true
       ],
       [
@@ -7221,39 +7938,7 @@
        ""
       ],
       [
-       "“pautas-bomba”",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "previsão",
+       "salvar",
        true
       ],
       [
@@ -7261,133 +7946,34 @@
        ""
       ],
       [
-       "orçamentária",
-       true
+       "BRB",
+       false
       ]
      ],
-     "trecho": "Decisão barra projetos que aumentem despesas ou reduzam receitas públicas sem medidas de compensação.",
-     "link": "https://www.gazetadopovo.com.br/republica/stf-aprova-regra-proibe-pautas-bomba-congresso-sem-previsao-orcamentaria/",
-     "publicadoEm": "2026-12-19T01:45:03.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
-     "tituloMarcado": [
-      [
-       "Congresso",
-       false
+     "trecho": "O presidente Luiz Inácio Lula da Silva assinou neste sábado (19) uma Medida Provisória que dá as garantias jurídicas para o acordo que busca salvar o Banco de Brasília (BRB) do rombo aberto pelas negociações…",
+     "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/19/lula-assina-medida-provisoria-que-da-garantias-juridicas-para-acordo-que-busca-salvar-brb.ghtml",
+     "publicadoEm": "2026-12-19T21:10:21.000Z",
+     "tipo": "coluna",
+     "numero": {
+      "ok": false,
+      "descricao": "meta Selic vigente na semana da nota",
+      "valorNoticia": 75,
+      "candidatos": [
+       {
+        "serie": "selic",
+        "periodo": "2026-12-19",
+        "valor": 13.75
+       }
       ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lei",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "barra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "carros",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chineses",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "até",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2042",
-       true
-      ]
-     ],
-     "trecho": "BYD celebra a produção de 1 milhão de unidades do Dolphin na China. Divulgação / BYD A Câmara dos Representantes dos Estados Unidos deu na quinta-feira (17) a aprovação final a uma legislação que proíbe a importação de…",
-     "link": "https://g1.globo.com/carros/noticia/2026/12/19/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042.ghtml",
-     "publicadoEm": "2026-12-19T06:00:00.000Z",
-     "tipo": "noticia",
-     "numero": null
+      "nota": "O número citado não foi encontrado na série oficial (meta Selic vigente na semana da nota). Pode se referir a outro recorte; recomendamos ler a fonte."
+     }
     },
     {
      "veiculo": "estadao",
-     "titulo": "STF aprova proposta que barra ‘pautas-bomba’ do Congresso",
+     "titulo": "Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB",
      "tituloMarcado": [
       [
-       "STF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aprova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "proposta",
+       "Governo",
        true
       ],
       [
@@ -7395,7 +7981,7 @@
        ""
       ],
       [
-       "que",
+       "Lula",
        false
       ],
       [
@@ -7403,7 +7989,23 @@
        ""
       ],
       [
-       "barra",
+       "publica",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "MP",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
        false
       ],
       [
@@ -7411,7 +8013,15 @@
        ""
       ],
       [
-       "‘pautas-bomba’",
+       "viabilizar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "socorro",
        false
       ],
       [
@@ -7419,7 +8029,7 @@
        ""
       ],
       [
-       "do",
+       "de",
        false
       ],
       [
@@ -7427,13 +8037,61 @@
        ""
       ],
       [
-       "Congresso",
+       "R$",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "3",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bilhões",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Caixa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "BRB",
        false
       ]
      ],
-     "trecho": "O Supremo Tribunal Federal (STF) aprovou nesta sexta-feira, 18, por unanimidade, uma proposta de súmula vinculante para barrar as chamadas “pautas-bomba”, como são chamadas as medidas aprovadas pelo Congresso que criam…",
-     "link": "https://www.estadao.com.br/economia/stf-aprova-proposta-que-barra-pautas-bomba-do-congresso-npr/",
-     "publicadoEm": "2026-12-19T14:50:18.000Z",
+     "trecho": "BRASÍLIA – O presidente Luiz Inácio Lula da Silva assinou, neste sábado, 19, a medida provisória (MP) que cria um regime jurídico transitório para executar o acordo homologado pelo Supremo Tribunal Federal (STF) entre o…",
+     "link": "https://www.estadao.com.br/economia/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/",
+     "publicadoEm": "2026-12-19T23:48:23.000Z",
      "tipo": "noticia",
      "numero": null
     }
