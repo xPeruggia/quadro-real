@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-20T17:37:00.358Z",
+ "geradoEm": "2026-12-21T00:51:06.882Z",
  "temas": [
   {
    "id": "precos",
@@ -70,7 +70,7 @@
     "maiorDiferenca": 0,
     "defasagem": null
    },
-   "status": "confere",
+   "status": "falha",
    "ultimo": {
     "periodo": "2026-11",
     "valor": 4.82
@@ -245,7 +245,12 @@
     ["2026-09",4.58],
     ["2026-10",4.63],
     ["2026-11",4.82]
-   ]
+   ],
+   "falha": {
+    "em": "2026-12-21T00:51:06.882Z",
+    "erro": "HTTP 403",
+    "statusAnterior": "confere"
+   }
   },
   "ipcaMes": {
    "id": "ipcaMes",
@@ -287,7 +292,7 @@
     "maiorDiferenca": 0,
     "defasagem": null
    },
-   "status": "confere",
+   "status": "falha",
    "ultimo": {
     "periodo": "2026-11",
     "valor": 0.36
@@ -462,7 +467,12 @@
     ["2026-09",0.82],
     ["2026-10",0.14],
     ["2026-11",0.36]
-   ]
+   ],
+   "falha": {
+    "em": "2026-12-21T00:51:06.882Z",
+    "erro": "HTTP 403",
+    "statusAnterior": "confere"
+   }
   },
   "selic": {
    "id": "selic",
@@ -482,7 +492,7 @@
     "codigo": 432,
     "referencia": "Série 432 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-20T17:37:00.358Z"
+    "consultadoEm": "2026-12-21T00:51:06.882Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
@@ -766,7 +776,7 @@
     "codigo": 1,
     "referencia": "Série 1 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-20T17:37:00.358Z"
+    "consultadoEm": "2026-12-21T00:51:06.882Z"
    },
    "conferencia": {
     "tipo": "ptax",
@@ -1071,7 +1081,7 @@
     "consultadoEm": "2026-12-20T17:37:00.358Z"
    },
    "conferencia": null,
-   "status": "fonte-unica",
+   "status": "falha",
    "ultimo": {
     "periodo": "2026-09",
     "valor": -0.4
@@ -1141,7 +1151,12 @@
     ["2026-03",1],
     ["2026-06",0.3],
     ["2026-09",-0.4]
-   ]
+   ],
+   "falha": {
+    "em": "2026-12-21T00:51:06.882Z",
+    "erro": "HTTP 403",
+    "statusAnterior": "fonte-unica"
+   }
   },
   "pib4tri": {
    "id": "pib4tri",
@@ -1166,7 +1181,7 @@
     "consultadoEm": "2026-12-20T17:37:00.358Z"
    },
    "conferencia": null,
-   "status": "fonte-unica",
+   "status": "falha",
    "ultimo": {
     "periodo": "2026-09",
     "valor": 1.9
@@ -1236,7 +1251,12 @@
     ["2026-03",2.4],
     ["2026-06",2.4],
     ["2026-09",1.9]
-   ]
+   ],
+   "falha": {
+    "em": "2026-12-21T00:51:06.882Z",
+    "erro": "HTTP 403",
+    "statusAnterior": "fonte-unica"
+   }
   },
   "desemprego": {
    "id": "desemprego",
@@ -1278,7 +1298,7 @@
     "maiorDiferenca": 0,
     "defasagem": null
    },
-   "status": "confere",
+   "status": "falha",
    "ultimo": {
     "periodo": "2026-10",
     "valor": 5.1
@@ -1452,7 +1472,12 @@
     ["2026-08",5.3],
     ["2026-09",5.2],
     ["2026-10",5.1]
-   ]
+   ],
+   "falha": {
+    "em": "2026-12-21T00:51:06.882Z",
+    "erro": "HTTP 403",
+    "statusAnterior": "confere"
+   }
   },
   "rendimento": {
    "id": "rendimento",
@@ -1477,7 +1502,7 @@
     "consultadoEm": "2026-12-20T17:37:00.358Z"
    },
    "conferencia": null,
-   "status": "fonte-unica",
+   "status": "falha",
    "ultimo": {
     "periodo": "2026-10",
     "valor": 3812
@@ -1642,7 +1667,12 @@
     ["2026-08",3792],
     ["2026-09",3798],
     ["2026-10",3812]
-   ]
+   ],
+   "falha": {
+    "em": "2026-12-21T00:51:06.882Z",
+    "erro": "HTTP 403",
+    "statusAnterior": "fonte-unica"
+   }
   },
   "dbgg": {
    "id": "dbgg",
@@ -1661,7 +1691,7 @@
     "codigo": 13762,
     "referencia": "Série 13762 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-20T17:37:00.358Z"
+    "consultadoEm": "2026-12-21T00:51:06.882Z"
    },
    "conferencia": {
     "tipo": "razao",
@@ -1866,7 +1896,7 @@
     "codigo": 13761,
     "referencia": "Série 13761 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13761/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-20T17:37:00.358Z"
+    "consultadoEm": "2026-12-21T00:51:06.882Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
@@ -2053,7 +2083,7 @@
     "codigo": 4513,
     "referencia": "Série 4513 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-20T17:37:00.358Z"
+    "consultadoEm": "2026-12-21T00:51:06.882Z"
    },
    "conferencia": {
     "tipo": "razao",
@@ -2260,7 +2290,7 @@
     "codigo": 5793,
     "referencia": "Série 5793 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-20T17:37:00.358Z"
+    "consultadoEm": "2026-12-21T00:51:06.882Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
