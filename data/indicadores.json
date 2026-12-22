@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-22T16:35:51.717Z",
+ "geradoEm": "2026-12-22T19:49:03.272Z",
  "temas": [
   {
    "id": "precos",
@@ -50,7 +50,7 @@
     "nomeOficial": "IPCA - Variação acumulada em 12 meses",
     "unidadeOficial": null,
     "url": "https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/2265/p/last%2012",
-    "consultadoEm": "2026-12-22T02:56:56.869Z"
+    "consultadoEm": "2026-12-22T19:49:03.272Z"
    },
    "conferencia": {
     "tipo": "sgs",
@@ -70,7 +70,7 @@
     "maiorDiferenca": 0,
     "defasagem": null
    },
-   "status": "falha",
+   "status": "confere",
    "ultimo": {
     "periodo": "2026-11",
     "valor": 4.82
@@ -245,12 +245,7 @@
     ["2026-09",4.58],
     ["2026-10",4.63],
     ["2026-11",4.82]
-   ],
-   "falha": {
-    "em": "2026-12-22T16:35:51.717Z",
-    "erro": "HTTP 403",
-    "statusAnterior": "confere"
-   }
+   ]
   },
   "ipcaMes": {
    "id": "ipcaMes",
@@ -272,7 +267,7 @@
     "nomeOficial": "IPCA - Variação mensal",
     "unidadeOficial": null,
     "url": "https://apisidra.ibge.gov.br/values/t/1737/n1/all/v/63/p/last%2012",
-    "consultadoEm": "2026-12-22T02:56:56.869Z"
+    "consultadoEm": "2026-12-22T19:49:03.272Z"
    },
    "conferencia": {
     "tipo": "sgs",
@@ -292,7 +287,7 @@
     "maiorDiferenca": 0,
     "defasagem": null
    },
-   "status": "falha",
+   "status": "confere",
    "ultimo": {
     "periodo": "2026-11",
     "valor": 0.36
@@ -467,12 +462,7 @@
     ["2026-09",0.82],
     ["2026-10",0.14],
     ["2026-11",0.36]
-   ],
-   "falha": {
-    "em": "2026-12-22T16:35:51.717Z",
-    "erro": "HTTP 403",
-    "statusAnterior": "confere"
-   }
+   ]
   },
   "selic": {
    "id": "selic",
@@ -492,7 +482,7 @@
     "codigo": 432,
     "referencia": "Série 432 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-22T16:35:51.717Z"
+    "consultadoEm": "2026-12-22T19:49:03.272Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
@@ -776,7 +766,7 @@
     "codigo": 1,
     "referencia": "Série 1 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-22T16:35:51.717Z"
+    "consultadoEm": "2026-12-22T19:49:03.272Z"
    },
    "conferencia": {
     "tipo": "ptax",
@@ -1078,10 +1068,10 @@
     "nomeOficial": "Taxa trimestre contra trimestre imediatamente anterior",
     "unidadeOficial": null,
     "url": "https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6564/p/last%2012/c11255/90707",
-    "consultadoEm": "2026-12-22T02:56:56.869Z"
+    "consultadoEm": "2026-12-22T19:49:03.272Z"
    },
    "conferencia": null,
-   "status": "falha",
+   "status": "fonte-unica",
    "ultimo": {
     "periodo": "2026-09",
     "valor": -0.4
@@ -1151,12 +1141,7 @@
     ["2026-03",1],
     ["2026-06",0.3],
     ["2026-09",-0.4]
-   ],
-   "falha": {
-    "em": "2026-12-22T16:35:51.717Z",
-    "erro": "HTTP 403",
-    "statusAnterior": "fonte-unica"
-   }
+   ]
   },
   "pib4tri": {
    "id": "pib4tri",
@@ -1178,10 +1163,10 @@
     "nomeOficial": "Taxa acumulada ao longo do ano (em relação ao mesmo período do ano anterior)",
     "unidadeOficial": "%",
     "url": "https://apisidra.ibge.gov.br/values/t/5932/n1/all/v/6563/p/last%2012/c11255/90707",
-    "consultadoEm": "2026-12-22T02:56:56.869Z"
+    "consultadoEm": "2026-12-22T19:49:03.272Z"
    },
    "conferencia": null,
-   "status": "falha",
+   "status": "fonte-unica",
    "ultimo": {
     "periodo": "2026-09",
     "valor": 1.9
@@ -1251,12 +1236,7 @@
     ["2026-03",2.4],
     ["2026-06",2.4],
     ["2026-09",1.9]
-   ],
-   "falha": {
-    "em": "2026-12-22T16:35:51.717Z",
-    "erro": "HTTP 403",
-    "statusAnterior": "fonte-unica"
-   }
+   ]
   },
   "desemprego": {
    "id": "desemprego",
@@ -1278,7 +1258,7 @@
     "nomeOficial": "Taxa de desocupação, na semana de referência, das pessoas de 14 anos ou mais de idade",
     "unidadeOficial": "%",
     "url": "https://apisidra.ibge.gov.br/values/t/6381/n1/all/v/4099/p/last%2012",
-    "consultadoEm": "2026-12-22T02:56:56.869Z"
+    "consultadoEm": "2026-12-22T19:49:03.272Z"
    },
    "conferencia": {
     "tipo": "sgs",
@@ -1298,7 +1278,7 @@
     "maiorDiferenca": 0,
     "defasagem": null
    },
-   "status": "falha",
+   "status": "confere",
    "ultimo": {
     "periodo": "2026-10",
     "valor": 5.1
@@ -1472,12 +1452,7 @@
     ["2026-08",5.3],
     ["2026-09",5.2],
     ["2026-10",5.1]
-   ],
-   "falha": {
-    "em": "2026-12-22T16:35:51.717Z",
-    "erro": "HTTP 403",
-    "statusAnterior": "confere"
-   }
+   ]
   },
   "rendimento": {
    "id": "rendimento",
@@ -1499,10 +1474,10 @@
     "nomeOficial": "Rendimento médio mensal real das pessoas de 14 anos ou mais de idade ocupadas na semana de referência com rendimento de trabalho, habitualmente recebido em todos os trabalhos",
     "unidadeOficial": "Reais",
     "url": "https://apisidra.ibge.gov.br/values/t/6390/n1/all/v/5933/p/last%2012",
-    "consultadoEm": "2026-12-22T02:56:56.869Z"
+    "consultadoEm": "2026-12-22T19:49:03.272Z"
    },
    "conferencia": null,
-   "status": "falha",
+   "status": "fonte-unica",
    "ultimo": {
     "periodo": "2026-10",
     "valor": 3812
@@ -1667,12 +1642,7 @@
     ["2026-08",3792],
     ["2026-09",3798],
     ["2026-10",3812]
-   ],
-   "falha": {
-    "em": "2026-12-22T16:35:51.717Z",
-    "erro": "HTTP 403",
-    "statusAnterior": "fonte-unica"
-   }
+   ]
   },
   "dbgg": {
    "id": "dbgg",
@@ -1691,7 +1661,7 @@
     "codigo": 13762,
     "referencia": "Série 13762 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-22T16:35:51.717Z"
+    "consultadoEm": "2026-12-22T19:49:03.272Z"
    },
    "conferencia": {
     "tipo": "razao",
@@ -1896,7 +1866,7 @@
     "codigo": 13761,
     "referencia": "Série 13761 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13761/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-22T16:35:51.717Z"
+    "consultadoEm": "2026-12-22T19:49:03.272Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
@@ -2083,7 +2053,7 @@
     "codigo": 4513,
     "referencia": "Série 4513 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-22T16:35:51.717Z"
+    "consultadoEm": "2026-12-22T19:49:03.272Z"
    },
    "conferencia": {
     "tipo": "razao",
@@ -2290,7 +2260,7 @@
     "codigo": 5793,
     "referencia": "Série 5793 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-22T16:35:51.717Z"
+    "consultadoEm": "2026-12-22T19:49:03.272Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
