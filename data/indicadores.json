@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-22T02:56:56.869Z",
+ "geradoEm": "2026-12-22T16:35:51.717Z",
  "temas": [
   {
    "id": "precos",
@@ -70,7 +70,7 @@
     "maiorDiferenca": 0,
     "defasagem": null
    },
-   "status": "confere",
+   "status": "falha",
    "ultimo": {
     "periodo": "2026-11",
     "valor": 4.82
@@ -245,7 +245,12 @@
     ["2026-09",4.58],
     ["2026-10",4.63],
     ["2026-11",4.82]
-   ]
+   ],
+   "falha": {
+    "em": "2026-12-22T16:35:51.717Z",
+    "erro": "HTTP 403",
+    "statusAnterior": "confere"
+   }
   },
   "ipcaMes": {
    "id": "ipcaMes",
@@ -287,7 +292,7 @@
     "maiorDiferenca": 0,
     "defasagem": null
    },
-   "status": "confere",
+   "status": "falha",
    "ultimo": {
     "periodo": "2026-11",
     "valor": 0.36
@@ -462,7 +467,12 @@
     ["2026-09",0.82],
     ["2026-10",0.14],
     ["2026-11",0.36]
-   ]
+   ],
+   "falha": {
+    "em": "2026-12-22T16:35:51.717Z",
+    "erro": "HTTP 403",
+    "statusAnterior": "confere"
+   }
   },
   "selic": {
    "id": "selic",
@@ -482,7 +492,7 @@
     "codigo": 432,
     "referencia": "Série 432 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-22T02:56:56.869Z"
+    "consultadoEm": "2026-12-22T16:35:51.717Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
@@ -495,11 +505,10 @@
     "valor": 13.75
    },
    "ultimoDiario": {
-    "data": "2026-12-21",
+    "data": "2026-12-22",
     "valor": 13.75
    },
    "ultimosDiarios": [
-    ["2026-09-23",13.75],
     ["2026-09-24",13.75],
     ["2026-09-25",13.75],
     ["2026-09-26",13.75],
@@ -588,15 +597,16 @@
     ["2026-12-18",13.75],
     ["2026-12-19",13.75],
     ["2026-12-20",13.75],
-    ["2026-12-21",13.75]
+    ["2026-12-21",13.75],
+    ["2026-12-22",13.75]
    ],
    "noNavegador": [
     {
      "tipo": "sgs",
      "orgao": "Banco Central do Brasil",
      "rotulo": "SGS 432",
-     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=21/12/2026&dataFinal=21/12/2026",
-     "periodo": "2026-12-21",
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados?formato=json&dataInicial=22/12/2026&dataFinal=22/12/2026",
+     "periodo": "2026-12-22",
      "valorEsperado": 13.75,
      "inverterSinal": false
     }
@@ -766,7 +776,7 @@
     "codigo": 1,
     "referencia": "Série 1 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-22T02:56:56.869Z"
+    "consultadoEm": "2026-12-22T16:35:51.717Z"
    },
    "conferencia": {
     "tipo": "ptax",
@@ -774,12 +784,12 @@
     "sistema": "PTAX",
     "referencia": "Serviço PTAX (Olinda)",
     "descricao": "Consultamos a cotação do mesmo dia no serviço PTAX do Banco Central, um sistema separado do SGS.",
-    "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao='12-21-2026'&$format=json",
+    "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarDia(dataCotacao=@dataCotacao)?@dataCotacao='12-22-2026'&$format=json",
     "tolerancia": 0.00005,
     "status": "confere",
-    "periodo": "2026-12-21",
-    "valorPrimaria": 5.6759,
-    "valorConferencia": 5.6759,
+    "periodo": "2026-12-22",
+    "valorPrimaria": 5.6635,
+    "valorConferencia": 5.6635,
     "diferenca": 0,
     "comparados": 1,
     "conferidos": 1,
@@ -788,18 +798,17 @@
    "status": "confere",
    "ultimo": {
     "periodo": "2026-12",
-    "valor": 5.698
+    "valor": 5.6958
    },
    "anterior": {
     "periodo": "2026-11",
     "valor": 5.6645
    },
    "ultimoDiario": {
-    "data": "2026-12-21",
-    "valor": 5.6759
+    "data": "2026-12-22",
+    "valor": 5.6635
    },
    "ultimosDiarios": [
-    ["2026-08-12",5.1639],
     ["2026-08-13",5.1859],
     ["2026-08-14",5.2236],
     ["2026-08-17",5.2014],
@@ -888,16 +897,17 @@
     ["2026-12-16",5.7691],
     ["2026-12-17",5.7256],
     ["2026-12-18",5.6807],
-    ["2026-12-21",5.6759]
+    ["2026-12-21",5.6759],
+    ["2026-12-22",5.6635]
    ],
    "noNavegador": [
     {
      "tipo": "sgs",
      "orgao": "Banco Central do Brasil",
      "rotulo": "SGS 1",
-     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=21/12/2026&dataFinal=21/12/2026",
-     "periodo": "2026-12-21",
-     "valorEsperado": 5.6759,
+     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados?formato=json&dataInicial=22/12/2026&dataFinal=22/12/2026",
+     "periodo": "2026-12-22",
+     "valorEsperado": 5.6635,
      "inverterSinal": false
     }
    ],
@@ -1045,7 +1055,7 @@
     ["2026-09",5.1447],
     ["2026-10",5.1294],
     ["2026-11",5.6645],
-    ["2026-12",5.698]
+    ["2026-12",5.6958]
    ]
   },
   "pibTri": {
@@ -1071,7 +1081,7 @@
     "consultadoEm": "2026-12-22T02:56:56.869Z"
    },
    "conferencia": null,
-   "status": "fonte-unica",
+   "status": "falha",
    "ultimo": {
     "periodo": "2026-09",
     "valor": -0.4
@@ -1141,7 +1151,12 @@
     ["2026-03",1],
     ["2026-06",0.3],
     ["2026-09",-0.4]
-   ]
+   ],
+   "falha": {
+    "em": "2026-12-22T16:35:51.717Z",
+    "erro": "HTTP 403",
+    "statusAnterior": "fonte-unica"
+   }
   },
   "pib4tri": {
    "id": "pib4tri",
@@ -1166,7 +1181,7 @@
     "consultadoEm": "2026-12-22T02:56:56.869Z"
    },
    "conferencia": null,
-   "status": "fonte-unica",
+   "status": "falha",
    "ultimo": {
     "periodo": "2026-09",
     "valor": 1.9
@@ -1236,7 +1251,12 @@
     ["2026-03",2.4],
     ["2026-06",2.4],
     ["2026-09",1.9]
-   ]
+   ],
+   "falha": {
+    "em": "2026-12-22T16:35:51.717Z",
+    "erro": "HTTP 403",
+    "statusAnterior": "fonte-unica"
+   }
   },
   "desemprego": {
    "id": "desemprego",
@@ -1278,7 +1298,7 @@
     "maiorDiferenca": 0,
     "defasagem": null
    },
-   "status": "confere",
+   "status": "falha",
    "ultimo": {
     "periodo": "2026-10",
     "valor": 5.1
@@ -1452,7 +1472,12 @@
     ["2026-08",5.3],
     ["2026-09",5.2],
     ["2026-10",5.1]
-   ]
+   ],
+   "falha": {
+    "em": "2026-12-22T16:35:51.717Z",
+    "erro": "HTTP 403",
+    "statusAnterior": "confere"
+   }
   },
   "rendimento": {
    "id": "rendimento",
@@ -1477,7 +1502,7 @@
     "consultadoEm": "2026-12-22T02:56:56.869Z"
    },
    "conferencia": null,
-   "status": "fonte-unica",
+   "status": "falha",
    "ultimo": {
     "periodo": "2026-10",
     "valor": 3812
@@ -1642,7 +1667,12 @@
     ["2026-08",3792],
     ["2026-09",3798],
     ["2026-10",3812]
-   ]
+   ],
+   "falha": {
+    "em": "2026-12-22T16:35:51.717Z",
+    "erro": "HTTP 403",
+    "statusAnterior": "fonte-unica"
+   }
   },
   "dbgg": {
    "id": "dbgg",
@@ -1661,7 +1691,7 @@
     "codigo": 13762,
     "referencia": "Série 13762 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13762/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-22T02:56:56.869Z"
+    "consultadoEm": "2026-12-22T16:35:51.717Z"
    },
    "conferencia": {
     "tipo": "razao",
@@ -1866,7 +1896,7 @@
     "codigo": 13761,
     "referencia": "Série 13761 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.13761/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-22T02:56:56.869Z"
+    "consultadoEm": "2026-12-22T16:35:51.717Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
@@ -2053,7 +2083,7 @@
     "codigo": 4513,
     "referencia": "Série 4513 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4513/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-22T02:56:56.869Z"
+    "consultadoEm": "2026-12-22T16:35:51.717Z"
    },
    "conferencia": {
     "tipo": "razao",
@@ -2260,7 +2290,7 @@
     "codigo": 5793,
     "referencia": "Série 5793 do SGS",
     "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.5793/dados/ultimos/12?formato=json",
-    "consultadoEm": "2026-12-22T02:56:56.869Z"
+    "consultadoEm": "2026-12-22T16:35:51.717Z"
    },
    "conferencia": null,
    "status": "fonte-unica",
