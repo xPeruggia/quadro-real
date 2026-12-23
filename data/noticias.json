@@ -1,23 +1,57 @@
 {
- "geradoEm": "2026-12-23T01:52:18.685Z",
+ "geradoEm": "2026-12-23T16:26:29.120Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-23T01:52:18.685Z",
+   "ultimoSucesso": "2026-12-23T16:26:29.120Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-23T01:52:18.685Z",
+   "ultimoSucesso": "2026-12-23T16:26:29.120Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49166",
+   "tipo": "Divulgação de dado oficial",
+   "titulo": "O IPCA-15 é de 0,67% em dezembro",
+   "resumo": "O Índice Nacional de Preços ao Consumidor Amplo 15 (IPCA-15) foi de 0,67% em dezembro, ficando 0,45 ponto percentual (p.p.) acima da taxa de novembro (0,22%). Com este resultado, o IPCA-15 fechou o ano de 2026 com 5,08% de variação. O IPCA-E, que se...",
+   "publicadoEm": "2026-12-23T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49166-o-ipca-15-e-de-0-67-em-dezembro.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49167",
+   "tipo": "Notícia institucional",
+   "titulo": "Prévia da inflação foi de 0,67% em dezembro",
+   "resumo": "Alimentação no domicílio registrou variação de 1,43% em dezembro, com destaque para o aumento do tomate (16,52%) - Foto: Helena Pontes/Agência IBGE Notícias A prévia da inflação de dezembro foi de 0,67% e ficou 0,45 ponto percentual (p.p.) acima da taxa...",
+   "publicadoEm": "2026-12-23T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49167-previa-da-inflacao-foi-de-0-67-em-dezembro.html",
+   "editorias": "economicas",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
@@ -719,23 +753,6 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48995",
-   "tipo": "Notícia institucional",
-   "titulo": "Serviços recuam 0,3% em outubro, puxados pelo setor de Informação e Comunicação ",
-   "resumo": "Serviços de Informação e comunicação recuaram 1,2% em outubro. Foto: Joédson Alves/ Agência Brasil Em outubro de 2026, o volume das atividades de serviços no país recuou 0,3% frente a setembro, na série com ajuste sazonal. Nesta comparação, três das...",
-   "publicadoEm": "2026-12-10T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48995-servicos-recuam-0-3-em-outubro-puxados-pelo-setor-de-informacao-e-comunicacao.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
    "id": "ibge-48989",
    "tipo": "Divulgação de dado oficial",
    "titulo": "Volume dos Serviços varia -0,3% em outubro",
@@ -765,30 +782,6 @@
     "fonteOficial": true,
     "semConteudoPolitico": true,
     "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21352",
-   "tipo": "Nota à imprensa",
-   "titulo": "Copom mantém a taxa Selic em 13,75% a.a.",
-   "resumo": "",
-   "publicadoEm": "2026-12-09T21:44:17Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21352/nota",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": {
-     "ok": true,
-     "descricao": "meta Selic vigente na semana da nota",
-     "serie": "selic",
-     "periodo": "2026-12-09",
-     "valorNoticia": 13.75,
-     "valorSerie": 13.75,
-     "nota": "13,75% confere com a série oficial (meta Selic vigente na semana da nota)."
-    }
    }
   }
  ],
