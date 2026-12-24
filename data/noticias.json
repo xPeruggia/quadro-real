@@ -1,23 +1,40 @@
 {
- "geradoEm": "2026-12-24T16:16:41.246Z",
+ "geradoEm": "2026-12-24T19:24:41.137Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-24T16:16:41.246Z",
+   "ultimoSucesso": "2026-12-24T19:24:41.137Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-24T16:16:41.246Z",
+   "ultimoSucesso": "2026-12-24T19:24:41.137Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49182",
+   "tipo": "Notícia institucional",
+   "titulo": "\"Segundo o IBGE\" discute desafios da participação e da gestão para pessoas com deficiência",
+   "resumo": "O podcast \"Segundo o IBGE\" lança, nesta quinta-feira (24/12), o quarto episódio da série especial baseada na 2ª edição do informativo Pessoas com Deficiência e as Desigualdades Sociais no Brasil. Desta vez, a conversa trata do tema Participação e Gestão,...",
+   "publicadoEm": "2026-12-24T02:29:46-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49182-podcast-segundo-o-ibge-discute-desafios-de-mobilidade-moradia-e-deslocamento-das-pessoas-com-deficiencia-2.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
@@ -743,23 +760,6 @@
    "publicadoEm": "2026-12-10T10:00:00-03:00",
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48977-moradores-de-um-em-cada-cinco-domicilios-do-brasil-viajaram-em-2025.html",
    "editorias": "sociais",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48989",
-   "tipo": "Divulgação de dado oficial",
-   "titulo": "Volume dos Serviços varia -0,3% em outubro",
-   "resumo": "Período Variação (%) Volume Receita Nominal Outubro 26 / Setembro 26* -0,3 -0,2 Outubro 26 / Outubro 25 -1,3 4,9 Acumulada Janeiro-Outubro 1,2 7,0 Acumulada em 12 Meses 1,5 7,1 * série com ajuste sazonal Em outubro de 2026, o volume de serviços no Brasil...",
-   "publicadoEm": "2026-12-10T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/48989-volume-dos-servicos-varia-0-3-em-outubro.html",
-   "editorias": "economicas",
    "categoria": "dados",
    "verificacoes": {
     "fonteOficial": true,
