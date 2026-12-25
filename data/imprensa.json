@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-25T16:24:24.511Z",
+ "geradoEm": "2026-12-25T19:12:16.424Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -8,7 +8,7 @@
    "nome": "g1",
    "idioma": "pt",
    "ok": true,
-   "materias": 119
+   "materias": 117
   },
   {
    "id": "folha",
@@ -22,7 +22,7 @@
    "nome": "Estadão",
    "idioma": "pt",
    "ok": true,
-   "materias": 53
+   "materias": 54
   },
   {
    "id": "cnn",
@@ -36,7 +36,7 @@
    "nome": "BBC News Brasil",
    "idioma": "pt",
    "ok": true,
-   "materias": 13
+   "materias": 12
   },
   {
    "id": "elpais",
@@ -71,7 +71,7 @@
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 214
+   "materias": 195
   },
   {
    "id": "cartacapital",
@@ -95,19 +95,20 @@
    "materias": 20
   }
  ],
- "totalMaterias": 659,
+ "totalMaterias": 636,
  "comparacoes": [
   {
    "id": "https://www.gazetadopovo.com.br/republica/gonet-fachin-retire-novamente-mendonca-relatoria-caso-master/",
-   "veiculos": 8,
+   "veiculos": 7,
    "primeiro": "2026-12-24T18:08:10.000Z",
-   "ultimo": "2026-12-25T16:20:34.000Z",
+   "ultimo": "2026-12-25T17:13:54.000Z",
    "comuns": [
-    "caso",
-    "Master",
     "Fachin",
-    "Pedido",
-    "PGR"
+    "Master",
+    "PGR",
+    "caso",
+    "analisa",
+    "pedido"
    ],
    "politica": null,
    "materias": [
@@ -117,7 +118,7 @@
      "tituloMarcado": [
       [
        "Gonet",
-       false
+       true
       ],
       [
        " ",
@@ -125,7 +126,7 @@
       ],
       [
        "pede",
-       false
+       true
       ],
       [
        " ",
@@ -216,427 +217,7 @@
     },
     {
      "veiculo": "estadao",
-     "titulo": "Pedido de Gonet para Mendonça deixar caso Master é inédito; entenda os próximos passos",
-     "tituloMarcado": [
-      [
-       "Pedido",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gonet",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mendonça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "inédito;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entenda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "próximos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "passos",
-       true
-      ]
-     ],
-     "trecho": "O pedido da Procuradoria-Geral da República (PGR) para retirar imediatamente o ministro André Mendonça da relatoria do caso Banco Master é inédito no Supremo Tribunal Federal (STF). Pela primeira vez, o chefe do…",
-     "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pedido-de-gonet-para-mendonca-deixar-caso-master-e-inedito-entenda-os-proximos-passos/",
-     "publicadoEm": "2026-12-24T20:13:37.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "PGR pede que Fachin reassuma relatoria do caso Master",
-     "tituloMarcado": [
-      [
-       "PGR",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reassuma",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "relatoria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ]
-     ],
-     "trecho": "O procurador-geral da República, Paulo Gonet, pediu ao presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, que reassuma a supervisão de todas as investigações relacionadas ao caso Master. Gonet…",
-     "link": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
-     "publicadoEm": "2026-12-24T20:50:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "PGR propõe excluir quatro ministros de eventual sorteio para novo relator do caso Master",
-     "tituloMarcado": [
-      [
-       "PGR",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "propõe",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "excluir",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quatro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ministros",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "eventual",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sorteio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "relator",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ]
-     ],
-     "trecho": "Paulo Gonet diz que permanência de Mendonça na relatoria do caso Master coloca processo sob risco de nulidade e defende que investigação seja redistribuída",
-     "link": "https://www.cnnbrasil.com.br/politica/pgr-propoe-excluir-quatro-ministros-de-eventual-sorteio-para-novo-relator-do-caso-master/",
-     "publicadoEm": "2026-12-25T06:40:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Caso Master: Fachin diz que analisará pedido da PGR com \"rigor jurídico\"",
-     "tituloMarcado": [
-      [
-       "Caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "analisará",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pedido",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PGR",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "\"rigor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jurídico\"",
-       false
-      ]
-     ],
-     "trecho": "Paulo Gonet solicitou que relatoria das investigações envolvendo o Master saia das mãos do ministro André Mendonça e volte para Fachin",
-     "link": "https://www.metropoles.com/brasil/caso-master-fachin-diz-que-analisara-pedido-da-pgr-com-rigor-juridico",
-     "publicadoEm": "2026-12-25T15:27:43.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
+     "titulo": "Fachin diz que analisa pedido da PGR para tirar Mendonça do caso Master com ‘rigor jurídico’",
      "tituloMarcado": [
       [
        "Fachin",
@@ -656,165 +237,6 @@
       ],
       [
        "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "analisará",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pedido",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gonet",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reassumir",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "STF",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'serenidade,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "responsabilidade",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "rigor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jurídico'",
-       false
-      ]
-     ],
-     "trecho": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou nesta sexta-feira (25) que analisará o pedido do procurador-geral da República, Paulo Gonet, para que reassuma relatoria e a supervisão de…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
-     "publicadoEm": "2026-12-25T15:29:44.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "uol",
-     "titulo": "Caso Master: Fachin analisa pedido da PGR para tirar relatoria de Mendonça",
-     "tituloMarcado": [
-      [
-       "Caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fachin",
        false
       ],
       [
@@ -863,22 +285,6 @@
       ],
       [
        "tirar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "relatoria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
        false
       ],
       [
@@ -888,11 +294,59 @@
       [
        "Mendonça",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "caso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘rigor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "jurídico’",
+       false
       ]
      ],
-     "trecho": "O presidente do Supremo Tribunal Federal (STF), Edson Fachin, fez uma manifestação pública, nesta sexta-feira, 25, sobre o pedido da Procuradoria-Geral da República (PGR) para tirar o ministro André Mendonça da…",
-     "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/25/caso-master-fachin-analisa-pedido-da-pgr-para-tirar-relatoria-de-mendonca.htm",
-     "publicadoEm": "2026-12-25T16:15:00.000Z",
+     "trecho": "BRASÍLIA – O presidente do Supremo Tribunal Federal (STF), Edson Fachin, fez uma manifestação pública, nesta sexta-feira, 25, sobre o pedido da Procuradoria-Geral da República (PGR) para tirar o ministro André Mendonça…",
+     "link": "https://www.estadao.com.br/politica/fachin-diz-que-analisa-pedido-da-pgr-para-tirar-mendonca-do-caso-master-com-rigor-juridico/",
+     "publicadoEm": "2026-12-25T15:56:08.000Z",
      "tipo": "noticia",
      "numero": null
     },
@@ -990,30 +444,13 @@
      "publicadoEm": "2026-12-25T16:20:34.000Z",
      "tipo": "noticia",
      "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://c-level.folha.uol.com.br/ia/2026/12/trump-diz-que-sancionara-novas-restricoes-a-exportacao-de-chips.shtml",
-   "veiculos": 4,
-   "primeiro": "2026-12-24T20:00:00.000Z",
-   "ultimo": "2026-12-25T16:16:49.000Z",
-   "comuns": [
-    "restrições",
-    "chips",
-    "China",
-    "Trump",
-    "sancionar",
-    "exportação"
-   ],
-   "politica": null,
-   "materias": [
+    },
     {
-     "veiculo": "folha",
-     "titulo": "Trump diz que vai sancionar restrições à exportação de chips para a China",
+     "veiculo": "cnn",
+     "titulo": "Fachin diz que pedido da PGR para reassumir relatoria do Master será analisado com “rigor jurídico”",
      "tituloMarcado": [
       [
-       "Trump",
+       "Fachin",
        false
       ],
       [
@@ -1037,222 +474,7 @@
        ""
       ],
       [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sancionar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "restrições",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "exportação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chips",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "China",
-       false
-      ]
-     ],
-     "trecho": "O presidente dos Estados Unidos, Donald Trump, afirmou nesta quinta-feira (24) que sancionará uma ampla reformulação dos controles de exportação americanos para restringir o acesso da China a tecnologias sensíveis do…",
-     "link": "https://c-level.folha.uol.com.br/ia/2026/12/trump-diz-que-sancionara-novas-restricoes-a-exportacao-de-chips.shtml",
-     "publicadoEm": "2026-12-24T20:00:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Trump diz que vai sancionar lei que restringe exportação de chips, apesar de reservas e de reação da China",
-     "tituloMarcado": [
-      [
-       "Trump",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sancionar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "restringe",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "exportação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chips,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apesar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reservas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reação",
+       "pedido",
        false
       ],
       [
@@ -1268,135 +490,8 @@
        ""
       ],
       [
-       "China",
+       "PGR",
        false
-      ]
-     ],
-     "trecho": "Em entrevista à NBC News, presidente americano afirmou que não vetará o texto aprovado por unanimidade no Congresso; Pequim ameaça adotar \"contramedidas\"",
-     "link": "https://www.gazetadopovo.com.br/mundo/trump-diz-que-vai-sancionar-lei-que-restringe-exportacao-de-chips-apesar-de-reservas-e-de-reacao-da-china/",
-     "publicadoEm": "2026-12-24T20:15:07.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Trump vai sancionar lei que restringe acesso da China a chips de IA; Pequim alerta para reação",
-     "tituloMarcado": [
-      [
-       "Trump",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sancionar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "restringe",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acesso",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "China",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chips",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "IA;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Pequim",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       true
       ],
       [
        " ",
@@ -1411,22 +506,7 @@
        ""
       ],
       [
-       "reação",
-       false
-      ]
-     ],
-     "trecho": "Projeto foi aprovado por unanimidade nas duas casas do Congresso, depois que parlamentares de ambos os partidos criticaram a forma como o governo Trump lidou com as vendas de chips da Nvidia para a China",
-     "link": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/trump-vai-sancionar-lei-que-restringe-acesso-da-china-a-chips-de-ia-pequim-alerta-para-reacao/",
-     "publicadoEm": "2026-12-25T13:05:06.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "uol",
-     "titulo": "China promete retaliar restrições americanas às exportações de chips",
-     "tituloMarcado": [
-      [
-       "China",
+       "reassumir",
        false
       ],
       [
@@ -1434,7 +514,31 @@
        ""
       ],
       [
-       "promete",
+       "relatoria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "será",
        true
       ],
       [
@@ -1442,601 +546,7 @@
        ""
       ],
       [
-       "retaliar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "restrições",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "americanas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "às",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "exportações",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chips",
-       false
-      ]
-     ],
-     "trecho": "A China prometeu nesta sexta-feira (25) responder às novas restrições dos Estados Unidos às exportações de chips que o presidente Donald Trump pretende sancionar, ao mesmo tempo em que afirmou que a aplicação provocaria…",
-     "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/25/china-promete-retaliar-restricoes-americanas-as-exportacoes-de-chips.htm",
-     "publicadoEm": "2026-12-25T16:16:49.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/pop/streaming/nova-serie-de-harry-potter-inspira-produtos-que-vao-de-cafes-a-acessorios-saga-estreia-nesta-quinta-25/",
-   "veiculos": 4,
-   "primeiro": "2026-12-25T06:33:23.000Z",
-   "ultimo": "2026-12-25T15:54:02.000Z",
-   "comuns": [
-    "série",
-    "Harry",
-    "Potter"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Nova série de “Harry Potter” inspira produtos que vão de cafés a acessórios; saga estreia nesta sexta (25)",
-     "tituloMarcado": [
-      [
-       "Nova",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "série",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“Harry",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Potter”",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "inspira",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "produtos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cafés",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acessórios;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "saga",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estreia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nesta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sexta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "(25)",
-       true
-      ]
-     ],
-     "trecho": "Primeira temporada da saga é focada em adaptar o livro \"Harry Potter e a Pedra Filosofal\"; série inspirada nos livros de J.K. Rowling chegará à HBO Max neste Natal",
-     "link": "https://www.cnnbrasil.com.br/pop/streaming/nova-serie-de-harry-potter-inspira-produtos-que-vao-de-cafes-a-acessorios-saga-estreia-nesta-quinta-25/",
-     "publicadoEm": "2026-12-25T06:33:23.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "bbc",
-     "titulo": "Por que a série de 'Harry Potter' pode superar os filmes e até os livros — mas ainda frustrar alguns fãs",
-     "tituloMarcado": [
-      [
-       "Por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "série",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'Harry",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Potter'",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pode",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "superar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "filmes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "até",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "livros",
-       false
-      ],
-      [
-       " — ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ainda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "frustrar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alguns",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fãs",
-       false
-      ]
-     ],
-     "trecho": "Enquanto J. K. Rowling teve pouco mais de 250 páginas para contar a história, os diretores da produção da HBO dispõem de cerca de oito horas.",
-     "link": "https://www.bbc.com/portuguese/articles/cmx22lxpyg77o?at_medium=RSS&at_campaign=rss",
-     "publicadoEm": "2026-12-25T11:01:03.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Por que a série de 'Harry Potter' pode superar os filmes e até os livros, mas ainda frustrar alguns fãs",
-     "tituloMarcado": [
-      [
-       "Por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "série",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'Harry",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Potter'",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pode",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "superar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "filmes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "até",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "livros,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ainda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "frustrar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alguns",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fãs",
-       false
-      ]
-     ],
-     "trecho": "A série que leva os livros de \" Harry Potter \" mais uma vez às telas estreia na manhã desta sexta-feira (25), na plataforma de streaming HBO Max, cercada de críticas -embora o público ainda não tenha assistido à…",
-     "link": "https://f5.folha.uol.com.br/cinema-e-series/2026/12/por-que-a-serie-de-harry-potter-pode-superar-os-filmes-e-ate-os-livros-mas-ainda-frustrar-alguns-fas.shtml",
-     "publicadoEm": "2026-12-25T12:35:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "‘Harry Potter’ estreia em série com dois episódios e elenco novo na HBO Max",
-     "tituloMarcado": [
-      [
-       "‘Harry",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Potter’",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estreia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "série",
+       "analisado",
        false
       ],
       [
@@ -2052,7 +562,38 @@
        ""
       ],
       [
-       "dois",
+       "“rigor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "jurídico”",
+       false
+      ]
+     ],
+     "trecho": "Paulo Gonet enviou manifestação na qual solicita a retirada do caso das mãos do ministro André Mendonça",
+     "link": "https://www.cnnbrasil.com.br/politica/fachin-diz-que-pedido-da-pgr-para-reassumir-relatoria-do-master-sera-analisado-com-rigor-juridico/",
+     "publicadoEm": "2026-12-25T16:26:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "PGR sugere que Fachin exclua Mendonça, Moraes, Kassio e Toffoli de novo sorteio do caso Master",
+     "tituloMarcado": [
+      [
+       "PGR",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sugere",
        true
       ],
       [
@@ -2060,7 +601,47 @@
        ""
       ],
       [
-       "episódios",
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "exclua",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mendonça,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Moraes,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Kassio",
        true
       ],
       [
@@ -2076,8 +657,16 @@
        ""
       ],
       [
-       "elenco",
+       "Toffoli",
        true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
       ],
       [
        " ",
@@ -2092,7 +681,15 @@
        ""
       ],
       [
-       "na",
+       "sorteio",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
        false
       ],
       [
@@ -2100,7 +697,38 @@
        ""
       ],
       [
-       "HBO",
+       "caso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
+      ]
+     ],
+     "trecho": "A PGR (Procuradoria-Geral da República) sugeriu ao presidente do STF (Supremo Tribunal Federal), Edson Fachin, que exclua quatro ministros da corte em um eventual novo sorteio para a relatoria do caso do Banco Master…",
+     "link": "https://www1.folha.uol.com.br/poder/2026/12/pgr-sugere-que-fachin-exclua-mendonca-moraes-kassio-e-toffoli-de-novo-sorteio-do-caso-master.shtml",
+     "publicadoEm": "2026-12-25T16:27:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Fachin promete ‘rigor jurídico’ ao analisar pedido da PGR para tirar Mendonça do caso Master",
+     "tituloMarcado": [
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promete",
        true
       ],
       [
@@ -2108,13 +736,220 @@
        ""
       ],
       [
-       "Max",
-       true
+       "‘rigor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "jurídico’",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "analisar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pedido",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PGR",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tirar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mendonça",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "caso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
       ]
      ],
-     "trecho": "Adaptação de 'A Pedra Filosofal' traz Dominic McLaughlin, Arabella Stanton e Alastair Stout; são oito episódios, com um por semana",
-     "link": "https://www.cartacapital.com.br/cartalab/harry-potter-estreia-em-serie-com-dois-episodios-e-elenco-novo-na-hbo-max/",
-     "publicadoEm": "2026-12-25T15:54:02.000Z",
+     "trecho": "Na véspera, o procurador-geral Paulo Gonet alertou para o risco de anulação das investigações e pediu que o presidente do STF reassumisse o caso ou sorteasse novo relator",
+     "link": "https://www.cartacapital.com.br/justica/fachin-promete-rigor-juridico-ao-analisar-pedido-da-pgr-para-tirar-mendonca-do-caso-master/",
+     "publicadoEm": "2026-12-25T16:31:45.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Fachin diz que analisará ‘com serenidade’ pedido da PGR sobre relatoria do Master",
+     "tituloMarcado": [
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "analisará",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "serenidade’",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pedido",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PGR",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relatoria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
+      ]
+     ],
+     "trecho": "Paulo Gonet pediu que presidente do STF reassuma processos relacionados ao banco",
+     "link": "https://veja.abril.com.br/politica/fachin-diz-que-analisara-com-serenidade-pedido-da-pgr-sobre-relatoria-do-master/",
+     "publicadoEm": "2026-12-25T17:13:54.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -2122,13 +957,14 @@
   },
   {
    "id": "https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-congresso-sobe-de-26-para-32.shtml",
-   "veiculos": 4,
+   "veiculos": 6,
    "primeiro": "2026-12-25T15:00:00.000Z",
-   "ultimo": "2026-12-25T15:52:32.000Z",
+   "ultimo": "2026-12-25T16:57:07.000Z",
    "comuns": [
     "Datafolha",
     "Congresso",
-    "Avaliação"
+    "Avaliação",
+    "32%"
    ],
    "politica": null,
    "materias": [
@@ -2194,7 +1030,7 @@
       ],
       [
        "26%",
-       true
+       false
       ],
       [
        " ",
@@ -2518,6 +1354,196 @@
      "link": "https://www.cnnbrasil.com.br/politica/datafolha-avaliacao-negativa-do-congresso-e-de-32-positiva-20/",
      "publicadoEm": "2026-12-25T15:52:32.000Z",
      "tipo": "coluna",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
+     "tituloMarcado": [
+      [
+       "Datafolha:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "32%",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "consideram",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trabalho",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Congresso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ruim",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ou",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "péssimo",
+       true
+      ]
+     ],
+     "trecho": "Fachada do Congresso Nacional, em Brasília Pedro França/Agência Senado Quase um terço dos brasileiros (32%) consideram o trabalho do Congresso Nacional ruim ou péssimo, mostra pesquisa Datafolha divulgada nesta…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml",
+     "publicadoEm": "2026-12-25T16:51:47.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Avaliação negativa do Congresso piora e vai de 26% para 32%, diz Datafolha",
+     "tituloMarcado": [
+      [
+       "Avaliação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "negativa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Congresso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "piora",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "26%",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "32%,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Datafolha",
+       false
+      ]
+     ],
+     "trecho": "BRASÍLIA – Uma pesquisa do Datafolha divulgada nesta sexta-feira, 25, mostra que 32% dos brasileiros têm uma avaliação negativa sobre a atuação do Congresso Nacional. O índice é pior do que os 26% de dezembro de 2022…",
+     "link": "https://www.estadao.com.br/politica/avaliacao-negativa-do-congresso-piora-e-vai-de-26-para-32-diz-datafolha/",
+     "publicadoEm": "2026-12-25T16:57:07.000Z",
+     "tipo": "noticia",
      "numero": null
     }
    ]
@@ -3428,26 +2454,26 @@
    ]
   },
   {
-   "id": "https://www.estadao.com.br/politica/lula-celebra-fim-das-bets-e-da-escala-6x1-e-promete-comida-mais-barata-em-pronunciamento-de-natal/",
-   "veiculos": 4,
-   "primeiro": "2026-12-24T23:19:28.000Z",
-   "ultimo": "2026-12-25T00:25:00.000Z",
+   "id": "https://www.cartacapital.com.br/cartalab/harry-potter-estreia-em-serie-com-dois-episodios-e-elenco-novo-na-hbo-max/",
+   "veiculos": 3,
+   "primeiro": "2026-12-25T15:54:02.000Z",
+   "ultimo": "2026-12-25T19:06:29.000Z",
    "comuns": [
-    "Lula",
-    "bets",
-    "admite",
-    "custo",
-    "vida",
-    "promete"
+    "Harry",
+    "Potter",
+    "série",
+    "elenco",
+    "HBO",
+    "Max"
    ],
-   "politica": "Lula",
+   "politica": null,
    "materias": [
     {
-     "veiculo": "estadao",
-     "titulo": "Lula celebra fim das bets e da escala 6x1, admite alta no custo de vida e promete comida mais barata",
+     "veiculo": "cartacapital",
+     "titulo": "‘Harry Potter’ estreia em série com dois episódios e elenco novo na HBO Max",
      "tituloMarcado": [
       [
-       "Lula",
+       "‘Harry",
        false
       ],
       [
@@ -3455,7 +2481,7 @@
        ""
       ],
       [
-       "celebra",
+       "Potter’",
        false
       ],
       [
@@ -3463,7 +2489,15 @@
        ""
       ],
       [
-       "fim",
+       "estreia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
        false
       ],
       [
@@ -3471,7 +2505,7 @@
        ""
       ],
       [
-       "das",
+       "série",
        false
       ],
       [
@@ -3479,8 +2513,24 @@
        ""
       ],
       [
-       "bets",
+       "com",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dois",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "episódios",
+       true
       ],
       [
        " ",
@@ -3488,6 +2538,117 @@
       ],
       [
        "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "elenco",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "HBO",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Max",
+       false
+      ]
+     ],
+     "trecho": "Adaptação de 'A Pedra Filosofal' traz Dominic McLaughlin, Arabella Stanton e Alastair Stout; são oito episódios, com um por semana",
+     "link": "https://www.cartacapital.com.br/cartalab/harry-potter-estreia-em-serie-com-dois-episodios-e-elenco-novo-na-hbo-max/",
+     "publicadoEm": "2026-12-25T15:54:02.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Harry Potter: showrunner e atores revelam os bastidores da nova série da HBO Max",
+     "tituloMarcado": [
+      [
+       "Harry",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Potter:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "showrunner",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atores",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "revelam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bastidores",
        false
       ],
       [
@@ -3503,7 +2664,15 @@
        ""
       ],
       [
-       "escala",
+       "nova",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "série",
        false
       ],
       [
@@ -3511,7 +2680,7 @@
        ""
       ],
       [
-       "6x1,",
+       "da",
        false
       ],
       [
@@ -3519,7 +2688,7 @@
        ""
       ],
       [
-       "admite",
+       "HBO",
        false
       ],
       [
@@ -3527,23 +2696,54 @@
        ""
       ],
       [
-       "alta",
+       "Max",
        false
+      ]
+     ],
+     "trecho": "Francesca Gardiner, Daniel Rigby e Nick Frost falaram com VEJA sobre a nova adaptação dos livros de J.K. Rowling",
+     "link": "https://veja.abril.com.br/cultura/harry-potter-showrunner-e-atores-revelam-os-bastidores-da-nova-serie-da-hbo-max/",
+     "publicadoEm": "2026-12-25T19:00:36.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "“McGonagall beberia uísque puro”: elenco de “Harry Potter” revela bastidores da série",
+     "tituloMarcado": [
+      [
+       "“McGonagall",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "no",
-       false
+       "beberia",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "custo",
+       "uísque",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "puro”:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "elenco",
        false
       ],
       [
@@ -3559,7 +2759,7 @@
        ""
       ],
       [
-       "vida",
+       "“Harry",
        false
       ],
       [
@@ -3567,7 +2767,7 @@
        ""
       ],
       [
-       "e",
+       "Potter”",
        false
       ],
       [
@@ -3575,7 +2775,7 @@
        ""
       ],
       [
-       "promete",
+       "revela",
        false
       ],
       [
@@ -3583,15 +2783,7 @@
        ""
       ],
       [
-       "comida",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
+       "bastidores",
        false
       ],
       [
@@ -3599,22 +2791,142 @@
        ""
       ],
       [
-       "barata",
-       true
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "série",
+       false
       ]
      ],
-     "trecho": "BRASÍLIA – O presidente Luiz Inácio Lula da Silva aproveitou o pronunciamento de Natal nesta quinta-feira, 24, para celebrar a proibição das Bets pelo seu governo e o fim da escala 6x1, temas que já tinha explorado na…",
-     "link": "https://www.estadao.com.br/politica/lula-celebra-fim-das-bets-e-da-escala-6x1-e-promete-comida-mais-barata-em-pronunciamento-de-natal/",
-     "publicadoEm": "2026-12-24T23:19:28.000Z",
+     "trecho": "Paapa Essiedu, Janet McTeer e Luke Thallon viveram Severus Snape, Minerva McGonagall e Quirino Quirrell na nova produção da HBO Max",
+     "link": "https://www.cnnbrasil.com.br/pop/streaming/mcgonagall-beberia-uisque-puro-elenco-de-harry-potter-revela-bastidores-da-serie/",
+     "publicadoEm": "2026-12-25T19:06:29.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/politica/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti/",
+   "veiculos": 3,
+   "primeiro": "2026-12-25T00:28:13.000Z",
+   "ultimo": "2026-12-25T19:04:07.000Z",
+   "comuns": [
+    "apresenta",
+    "melhora",
+    "Sarney",
+    "consciente",
+    "segue",
+    "UTI"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI",
+     "tituloMarcado": [
+      [
+       "Ex-presidente",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "José",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Sarney",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "apresenta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "melhora,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "está",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "consciente,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "segue",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "UTI",
+       false
+      ]
+     ],
+     "trecho": "O ex-presidente José Sarney, de 96 anos, apresentou melhora no quadro de saúde nesta quinta-feira, 24, e está consciente e lúcido, segundo apurou o Estadão. Ele segue internado na Unidade de Terapia Intensiva (UTI) do…",
+     "link": "https://www.estadao.com.br/politica/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti/",
+     "publicadoEm": "2026-12-25T00:28:13.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "folha",
-     "titulo": "Lula promete tarifa zero em 2027, diz que não deixará bets voltarem e admite alta do custo de vida",
+     "veiculo": "cnn",
+     "titulo": "Sarney apresenta melhora, está consciente, mas segue na UTI em SP",
      "tituloMarcado": [
       [
-       "Lula",
+       "Sarney",
        false
       ],
       [
@@ -3622,7 +2934,7 @@
        ""
       ],
       [
-       "promete",
+       "apresenta",
        false
       ],
       [
@@ -3630,7 +2942,7 @@
        ""
       ],
       [
-       "tarifa",
+       "melhora,",
        false
       ],
       [
@@ -3638,7 +2950,47 @@
        ""
       ],
       [
-       "zero",
+       "está",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "consciente,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "segue",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "UTI",
        false
       ],
       [
@@ -3654,7 +3006,102 @@
        ""
       ],
       [
-       "2027,",
+       "SP",
+       true
+      ]
+     ],
+     "trecho": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
+     "link": "https://www.cnnbrasil.com.br/politica/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti/",
+     "publicadoEm": "2026-12-25T17:07:09.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Adolescente ferida em acidente com bicicleta elétrica em Adamantina apresenta melhora, diz pai",
+     "tituloMarcado": [
+      [
+       "Adolescente",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ferida",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acidente",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bicicleta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "elétrica",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Adamantina",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "apresenta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "melhora,",
        false
       ],
       [
@@ -3670,538 +3117,37 @@
        ""
       ],
       [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixará",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bets",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "voltarem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "admite",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "custo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vida",
-       false
-      ]
-     ],
-     "trecho": "O presidente Luiz Inácio Lula da Silva (PT) destacou, em pronunciamento de Natal veiculado nesta quinta-feira (24), o fim da escala 6x1 e a proibição das bets, mas reconheceu que o brasileiro é afetado pela alta do…",
-     "link": "https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
-     "publicadoEm": "2026-12-24T23:37:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Lula promete tarifa zero em 2027 e admite peso do custo de vida em pronunciamento de Natal",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promete",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tarifa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "zero",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2027",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "admite",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "peso",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "custo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vida",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pronunciamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
+       "pai",
        true
       ]
      ],
-     "trecho": "O presidente também exaltou a criação do Ministério da Segurança Pública e a integração com estados e municípios para enfrentar o crime organizado",
-     "link": "https://www.cartacapital.com.br/politica/lula-promete-tarifa-zero-em-2027-e-admite-peso-do-custo-de-vida-em-pronunciamento-de-natal/",
-     "publicadoEm": "2026-12-25T00:16:26.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-     "tituloMarcado": [
-      [
-       "Em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pronunciamento,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "celebra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escala",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "6x1",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "das",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bets",
-       false
-      ]
-     ],
-     "trecho": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos…",
-     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
-     "publicadoEm": "2026-12-25T00:25:00.000Z",
+     "trecho": "Adolescente de 16 anos segue internada em Marília (SP) e apresenta melhora no quadro de saúde Reprodução/Redes Sociais Adolescente de 16 anos segue internada em Marília (SP) e apresenta melhora no quadro de saúde…",
+     "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/25/adolescente-ferida-em-acidente-com-bicicleta-eletrica-em-adamantina-apresenta-melhora-diz-pai.ghtml",
+     "publicadoEm": "2026-12-25T19:04:07.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://www.estadao.com.br/brasil/sensacao-termica-no-rio-pode-chegar-a-44c-no-natal-e-sp-deve-registrar-novo-recorde-de-calor-npr/",
+   "id": "https://www.gazetadopovo.com.br/brasil/onda-de-calor-extremo-eleva-temperatura-em-todo-o-pais-neste-natal/",
    "veiculos": 3,
-   "primeiro": "2026-12-24T15:40:29.000Z",
-   "ultimo": "2026-12-25T15:52:48.000Z",
+   "primeiro": "2026-12-25T17:30:16.000Z",
+   "ultimo": "2026-12-25T18:58:29.000Z",
    "comuns": [
-    "deve",
     "calor",
-    "Rio",
-    "novo",
+    "temperatura",
     "Onda",
-    "até"
+    "extremo",
+    "Natal",
+    "40ºC"
    ],
    "politica": null,
    "materias": [
     {
-     "veiculo": "estadao",
-     "titulo": "Sensação térmica no Rio pode chegar a 44°C no Natal e SP deve registrar novo recorde de calor",
+     "veiculo": "gazetadopovo",
+     "titulo": "Onda de calor extremo eleva temperatura em todo o país neste Natal",
      "tituloMarcado": [
-      [
-       "Sensação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "térmica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pode",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chegar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "44°C",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deve",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "registrar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recorde",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "calor",
-       false
-      ]
-     ],
-     "trecho": "O Rio de Janeiro atingiu o Calor 5 às 17h35 de quarta-feira, 23, pela primeira vez na história. O alerta segue em vigor e foi emitido após a cidade registrar índices de calor extremos (acima de 44°C) por pelo menos duas…",
-     "link": "https://www.estadao.com.br/brasil/sensacao-termica-no-rio-pode-chegar-a-44c-no-natal-e-sp-deve-registrar-novo-recorde-de-calor-npr/",
-     "publicadoEm": "2026-12-24T15:40:29.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Previsão do tempo: Onda de calor deve se estender até pelo menos 1° de janeiro; meteorologista explica",
-     "tituloMarcado": [
-      [
-       "Previsão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tempo:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
       [
        "Onda",
        false
@@ -4227,7 +3173,7 @@
        ""
       ],
       [
-       "deve",
+       "extremo",
        false
       ],
       [
@@ -4235,15 +3181,7 @@
        ""
       ],
       [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estender",
+       "eleva",
        true
       ],
       [
@@ -4251,7 +3189,7 @@
        ""
       ],
       [
-       "até",
+       "temperatura",
        false
       ],
       [
@@ -4259,7 +3197,7 @@
        ""
       ],
       [
-       "pelo",
+       "em",
        false
       ],
       [
@@ -4267,31 +3205,7 @@
        ""
       ],
       [
-       "menos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "1°",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "janeiro;",
+       "todo",
        true
       ],
       [
@@ -4299,71 +3213,16 @@
        ""
       ],
       [
-       "meteorologista",
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "país",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "explica",
-       true
-      ]
-     ],
-     "trecho": "Carine Gama, meteorologista da Climatempo, comenta ao Live CNN até quando calorão deve persistir com recordes de temperatura pelo país",
-     "link": "https://www.cnnbrasil.com.br/nacional/previsao-do-tempo-onda-de-calor-deve-se-estender-ate-pelo-menos-1-de-janeiro-meteorologista-explica/",
-     "publicadoEm": "2026-12-25T15:05:34.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Rio deve ter máxima de 41°C neste sábado; onda de calor deve durar até o Ano Novo",
-     "tituloMarcado": [
-      [
-       "Rio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deve",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ter",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "máxima",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "41°C",
-       false
       ],
       [
        " ",
@@ -4378,15 +3237,22 @@
        ""
       ],
       [
-       "sábado;",
-       true
-      ],
+       "Natal",
+       false
+      ]
+     ],
+     "trecho": "Sensação térmica pode chegar próxima de 45ºC durante onda de calor extremo neste Natal no litoral brasileiro.",
+     "link": "https://www.gazetadopovo.com.br/brasil/onda-de-calor-extremo-eleva-temperatura-em-todo-o-pais-neste-natal/",
+     "publicadoEm": "2026-12-25T17:30:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Natal segue com calor extremo em cinco capitais; temperatura máxima deve chegar a 40ºC",
+     "tituloMarcado": [
       [
-       " ",
-       ""
-      ],
-      [
-       "onda",
+       "Natal",
        false
       ],
       [
@@ -4394,7 +3260,15 @@
        ""
       ],
       [
-       "de",
+       "segue",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
        false
       ],
       [
@@ -4410,7 +3284,7 @@
        ""
       ],
       [
-       "deve",
+       "extremo",
        false
       ],
       [
@@ -4418,7 +3292,15 @@
        ""
       ],
       [
-       "durar",
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cinco",
        true
       ],
       [
@@ -4426,8 +3308,385 @@
        ""
       ],
       [
-       "até",
+       "capitais;",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "temperatura",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "máxima",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deve",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chegar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "40ºC",
+       false
+      ]
+     ],
+     "trecho": "Onda de calor intenso deve se estender até 1º de janeiro de 2026; ao longo dos próximos dias, as temperaturas diárias podem ficar até 7°C acima da média",
+     "link": "https://www.cnnbrasil.com.br/nacional/brasil/natal-segue-com-calor-extremo-em-cinco-capitais-temperatura-maxima-deve-chegar-a-40oc/",
+     "publicadoEm": "2026-12-25T18:43:37.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Onda de calor: estados podem registrar temperatura de mais de 40ºC neste sábado",
+     "tituloMarcado": [
+      [
+       "Onda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "calor:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estados",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "podem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "registrar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "temperatura",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "40ºC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sábado",
+       true
+      ]
+     ],
+     "trecho": "Inmet emitiu alerta vermelho para partes das regiões Sudeste, Centro-Oeste e Nordeste até segunda-feira, 28",
+     "link": "https://veja.abril.com.br/brasil/onda-de-calor-estados-podem-registrar-temperatura-de-mais-de-40oc-neste-sabado/",
+     "publicadoEm": "2026-12-25T18:58:29.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.gazetadopovo.com.br/mundo/hamas-acusa-milei-de-decadencia-moral-por-chamar-palestinos-de-neonazistas/",
+   "veiculos": 3,
+   "primeiro": "2026-12-24T15:05:54.000Z",
+   "ultimo": "2026-12-25T18:58:17.000Z",
+   "comuns": [
+    "Milei",
+    "Argentina"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Hamas acusa Milei de “decadência moral” por chamar palestinos de “neonazistas”",
+     "tituloMarcado": [
+      [
+       "Hamas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acusa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Milei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“decadência",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "moral”",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chamar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "palestinos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“neonazistas”",
+       true
+      ]
+     ],
+     "trecho": "Presidente argentino disse em entrevista que \"tudo o que Israel faz é legítima defesa\". No mesmo dia, a Argentina chega ao Natal com vendas em queda e consumo retraído.",
+     "link": "https://www.gazetadopovo.com.br/mundo/hamas-acusa-milei-de-decadencia-moral-por-chamar-palestinos-de-neonazistas/",
+     "publicadoEm": "2026-12-24T15:05:54.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Milei admite queda do PIB, mas descarta recessão da Argentina",
+     "tituloMarcado": [
+      [
+       "Milei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "admite",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "queda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PIB,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "descarta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "recessão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Argentina",
+       false
+      ]
+     ],
+     "trecho": "O presidente da Argentina, Javier Milei, descartou que o país esteja em recessão, em entrevista ao jornalista Pedro Rosemblat, do canal de streaming argentino ‘Gelatina’. Segundo ele, a economia passou por um período de…",
+     "link": "https://www.estadao.com.br/economia/milei-admite-queda-pib-descarta-recessao-argentina/",
+     "publicadoEm": "2026-12-24T16:00:05.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "uol",
+     "titulo": "Milei prevê o \"fim inevitável\" da inflação na Argentina",
+     "tituloMarcado": [
+      [
+       "Milei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "prevê",
+       true
       ],
       [
        " ",
@@ -4442,7 +3701,7 @@
        ""
       ],
       [
-       "Ano",
+       "\"fim",
        true
       ],
       [
@@ -4450,13 +3709,379 @@
        ""
       ],
       [
-       "Novo",
+       "inevitável\"",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "inflação",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Argentina",
        false
       ]
      ],
-     "trecho": "Veja previsão do tempo para os próximos dias O Rio de Janeiro deve registrar temperatura máxima de 41°C neste sábado (26), sem previsão de chuva, de acordo com a previsão da Climatempo. A onda de calor que atinge o…",
-     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/25/rio-previsao-do-tempo.ghtml",
-     "publicadoEm": "2026-12-25T15:52:48.000Z",
+     "trecho": "O presidente Javier Milei previu o \"fim inevitável\" da inflação na Argentina em uma mensagem de Natal a dez meses das eleições de outubro, nas quais tentará a reeleição.",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/25/milei-preve-o-fim-inevitavel-da-inflacao-na-argentina.htm",
+     "publicadoEm": "2026-12-25T18:58:17.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.cnnbrasil.com.br/internacional/rei-charles-diz-em/",
+   "veiculos": 3,
+   "primeiro": "2026-12-25T15:59:46.000Z",
+   "ultimo": "2026-12-25T17:39:16.000Z",
+   "comuns": [
+    "Rei",
+    "Charles",
+    "IA",
+    "Natal",
+    "não",
+    "humanidade"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "cnn",
+     "titulo": "Rei Charles diz em mensagem de Natal que IA não deve ofuscar humanidade",
+     "tituloMarcado": [
+      [
+       "Rei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Charles",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mensagem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "IA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deve",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ofuscar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "humanidade",
+       false
+      ]
+     ],
+     "trecho": "Monarca liderou a família real em tradicional missa em Sandringham, sem a presença da rainha Camilla, que está se recuperando de uma ⁠gripe",
+     "link": "https://www.cnnbrasil.com.br/internacional/rei-charles-diz-em/",
+     "publicadoEm": "2026-12-25T15:59:46.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
+     "tituloMarcado": [
+      [
+       "Rei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Charles",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "III",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "faz",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "apelo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "IA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'ofusque'",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "qualidades",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "humanas",
+       false
+      ]
+     ],
+     "trecho": "Papa Leão XIV faz alerta sobre IA e guerras globais O rei Charles III fez um apelo nesta sexta-feira (25) para que os avanços tecnológicos não \"ofusquem\" a humanidade das pessoas em sua tradicional mensagem de Natal, na…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml",
+     "publicadoEm": "2026-12-25T17:15:24.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Rei Charles 3º fala em riscos da IA em discurso de Natal",
+     "tituloMarcado": [
+      [
+       "Rei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Charles",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "3º",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fala",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "riscos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "IA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "discurso",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ]
+     ],
+     "trecho": "Monarca britânico defendeu que avanço tecnológico não se sobreponha à \"humanidade, compaixão e altruísmo\"",
+     "link": "https://www.poder360.com.br/poder-internacional/rei-charles-3o-fala-em-riscos-da-ia-em-discurso-de-natal/",
+     "publicadoEm": "2026-12-25T17:39:16.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -4466,14 +4091,14 @@
    "id": "https://www1.folha.uol.com.br/cotidiano/2026/12/justica-manda-prender-ex-vereador-apos-desabamento-com-tres-mortos-em-franco-da-rocha-sp.shtml",
    "veiculos": 3,
    "primeiro": "2026-12-25T13:59:00.000Z",
-   "ultimo": "2026-12-25T15:33:40.000Z",
+   "ultimo": "2026-12-25T17:30:39.000Z",
    "comuns": [
-    "ex-vereador",
-    "desabamento",
     "Justiça",
     "manda",
     "prender",
-    "após"
+    "ex-vereador",
+    "após",
+    "desabamento"
    ],
    "politica": null,
    "materias": [
@@ -4563,7 +4188,7 @@
       ],
       [
        "Franco",
-       false
+       true
       ],
       [
        " ",
@@ -4579,7 +4204,7 @@
       ],
       [
        "Rocha",
-       false
+       true
       ],
       [
        " ",
@@ -4658,7 +4283,7 @@
       ],
       [
        "matou",
-       true
+       false
       ],
       [
        " ",
@@ -4724,11 +4349,11 @@
      "numero": null
     },
     {
-     "veiculo": "metropoles",
-     "titulo": "Desabamento em Franco da Rocha: polícia considera ex-vereador foragido",
+     "veiculo": "poder360",
+     "titulo": "Justiça manda prender ex-vereador após desabamento que matou 3 em SP",
      "tituloMarcado": [
       [
-       "Desabamento",
+       "Justiça",
        false
       ],
       [
@@ -4736,7 +4361,7 @@
        ""
       ],
       [
-       "em",
+       "manda",
        false
       ],
       [
@@ -4744,40 +4369,8 @@
        ""
       ],
       [
-       "Franco",
+       "prender",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rocha:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "polícia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "considera",
-       true
       ],
       [
        " ",
@@ -4792,39 +4385,7 @@
        ""
       ],
       [
-       "foragido",
-       true
-      ]
-     ],
-     "trecho": "Ex-vereador Toninho Lopes não foi localizado pela polícia; ele é responsável por obra irregular ao lado de casa que desabou e matou 3",
-     "link": "https://www.metropoles.com/sao-paulo/desabamento-em-franco-da-rocha-policia-considera-ex-vereador-foragido",
-     "publicadoEm": "2026-12-25T15:33:40.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://f5.folha.uol.com.br/cinema-e-series/2026/12/bridgerton-tera-5a-temporada-em-maio-veja-teaser-e-imagens-de-romance-entre-francesca-e-michaela.shtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-25T13:00:00.000Z",
-   "ultimo": "2026-12-25T15:25:41.000Z",
-   "comuns": [
-    "Bridgerton",
-    "temporada",
-    "teaser",
-    "imagens",
-    "romance",
-    "Francesca"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "'Bridgerton' terá 5ª temporada em maio; veja teaser e imagens de romance entre Francesca e Michaela",
-     "tituloMarcado": [
-      [
-       "'Bridgerton'",
+       "após",
        false
       ],
       [
@@ -4832,23 +4393,31 @@
        ""
       ],
       [
-       "terá",
-       true
+       "desabamento",
+       false
       ],
       [
        " ",
        ""
       ],
       [
-       "5ª",
-       true
+       "que",
+       false
       ],
       [
        " ",
        ""
       ],
       [
-       "temporada",
+       "matou",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "3",
        false
       ],
       [
@@ -4864,275 +4433,13 @@
        ""
       ],
       [
-       "maio;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "veja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "teaser",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "imagens",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "romance",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Francesca",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Michaela",
+       "SP",
        false
       ]
      ],
-     "trecho": "A espera dos fãs de \" Bridgerton \" já tem data para terminar. A Netflix anunciou que a quinta temporada da série estreia em 13 de maio de 2027, com os oito episódios disponibilizados simultaneamente.",
-     "link": "https://f5.folha.uol.com.br/cinema-e-series/2026/12/bridgerton-tera-5a-temporada-em-maio-veja-teaser-e-imagens-de-romance-entre-francesca-e-michaela.shtml",
-     "publicadoEm": "2026-12-25T13:00:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "“Bridgerton”: quinta temporada ganha data de estreia e primeiras imagens; veja",
-     "tituloMarcado": [
-      [
-       "“Bridgerton”:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quinta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "temporada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ganha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "data",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estreia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "primeiras",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "imagens;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "veja",
-       false
-      ]
-     ],
-     "trecho": "Continuação que adapta os livros homônimos de Julia Quinn terá Hannah Dodd, que vive Francesca Bridgerton, e Masali Baduza, intérprete de Michaela Stirling, como protagonistas",
-     "link": "https://www.cnnbrasil.com.br/pop/streaming/bridgerton-quinta-temporada-ganha-data-de-estreia-e-primeiras-imagens-veja/",
-     "publicadoEm": "2026-12-25T13:05:43.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Bridgerton: teaser traz detalhes do romance entre Francesca e Michaela",
-     "tituloMarcado": [
-      [
-       "Bridgerton:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "teaser",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "traz",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "detalhes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "romance",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Francesca",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Michaela",
-       false
-      ]
-     ],
-     "trecho": "A Netflix divulgou, nesta sexta-feira (25/12), a data de estreia e um teaser inédito da quinta temporada de Bridgerton",
-     "link": "https://www.metropoles.com/entretenimento/bridgerton-teaser-traz-detalhes-do-romance-entre-francesca-e-michaela",
-     "publicadoEm": "2026-12-25T15:25:41.000Z",
+     "trecho": "Antônio Lopes é investigado por obra irregular em terreno vizinho a sobrado onde estavam as pessoas que morreram",
+     "link": "https://www.poder360.com.br/poder-brasil/justica-manda-prender-ex-vereador-apos-desabamento-que-matou-3-em-sp/",
+     "publicadoEm": "2026-12-25T17:30:39.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -5491,412 +4798,6 @@
      "trecho": "Pontífice discursou na varanda da Basílica de São Pedro, no Vaticano, para cerca de 25 mil pessoas",
      "link": "https://veja.abril.com.br/mundo/em-mensagem-de-natal-papa-leao-14-alerta-para-perigos-da-inteligencia-artificial-e-guerras/",
      "publicadoEm": "2026-12-25T14:59:04.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c",
-   "veiculos": 3,
-   "primeiro": "2026-12-24T20:57:00.000Z",
-   "ultimo": "2026-12-25T14:57:05.000Z",
-   "comuns": [
-    "Cidade",
-    "registra",
-    "maior",
-    "temperatura",
-    "véspera",
-    "Natal"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Cidade de São Paulo registra a maior temperatura do ano: 36,9ᵒC",
-     "tituloMarcado": [
-      [
-       "Cidade",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "São",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Paulo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "registra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "maior",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "temperatura",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ano:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "36,9ᵒC",
-       true
-      ]
-     ],
-     "trecho": "A cidade de São Paulo registrou nesta quinta-feira (24) a temperatura mais alta do ano: 36,9ᵒC. A informação foi divulgada pela Defesa Civil estadual. O registro foi feito pela estação meteorológica de Interlagos. Em…",
-     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-registra-maior-temperatura-do-ano-369c",
-     "publicadoEm": "2026-12-24T20:57:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Termômetros chegam a 40,5°C, e ao menos 21 cidades de SP registram recorde de calor na véspera de Natal",
-     "tituloMarcado": [
-      [
-       "Termômetros",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chegam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "40,5°C,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "menos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "21",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cidades",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "registram",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recorde",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "calor",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "véspera",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ]
-     ],
-     "trecho": "Ao menos 21 cidades do estado de São Paulo registraram o dia mais quente do ano nesta quinta-feira (24), véspera de Natal. A maior temperatura ocorreu em Iguape, no litoral paulista, onde os termômetros marcaram máxima…",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/ate-405c-ao-menos-21-cidades-de-sp-registram-recorde-de-calor-na-vespera-de-natal.shtml",
-     "publicadoEm": "2026-12-25T14:29:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Cidade da Bahia registra 41,7°C e tem segunda maior temperatura do Brasil na véspera de Natal",
-     "tituloMarcado": [
-      [
-       "Cidade",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bahia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "registra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "41,7°C",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "segunda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "maior",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "temperatura",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Brasil",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "véspera",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ]
-     ],
-     "trecho": "Previsão do tempo: feriado será de muito calor pelo Brasil A cidade de Correntina, no oeste da Bahia, registrou 41,7°C na quinta-feira (24), véspera de Natal, e teve a segunda maior temperatura do Brasil na data…",
-     "link": "https://g1.globo.com/ba/bahia/noticia/2026/12/25/cidade-da-bahia-tem-segunda-maior-temperatura-do-brasil.ghtml",
-     "publicadoEm": "2026-12-25T14:57:05.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -6301,26 +5202,26 @@
    ]
   },
   {
-   "id": "https://www.gazetadopovo.com.br/mundo/trump-diz-que-decidira-nas-proximas-semanas-se-havera-intervencao-militar-em-cuba/",
+   "id": "https://www.estadao.com.br/politica/lula-celebra-fim-das-bets-e-da-escala-6x1-e-promete-comida-mais-barata-em-pronunciamento-de-natal/",
    "veiculos": 3,
-   "primeiro": "2026-12-24T19:25:46.000Z",
-   "ultimo": "2026-12-25T12:47:03.000Z",
+   "primeiro": "2026-12-24T23:19:28.000Z",
+   "ultimo": "2026-12-25T00:25:00.000Z",
    "comuns": [
-    "Trump",
-    "decidirá",
-    "próximas",
-    "semanas",
-    "militar",
-    "Cuba"
+    "Lula",
+    "bets",
+    "celebra",
+    "fim",
+    "escala",
+    "6x1"
    ],
-   "politica": null,
+   "politica": "Lula",
    "materias": [
     {
-     "veiculo": "gazetadopovo",
-     "titulo": "Trump diz que decidirá “nas próximas semanas” se haverá intervenção militar em Cuba",
+     "veiculo": "estadao",
+     "titulo": "Lula celebra fim das bets e da escala 6x1, admite alta no custo de vida e promete comida mais barata",
      "tituloMarcado": [
       [
-       "Trump",
+       "Lula",
        false
       ],
       [
@@ -6328,7 +5229,7 @@
        ""
       ],
       [
-       "diz",
+       "celebra",
        false
       ],
       [
@@ -6336,7 +5237,7 @@
        ""
       ],
       [
-       "que",
+       "fim",
        false
       ],
       [
@@ -6344,7 +5245,7 @@
        ""
       ],
       [
-       "decidirá",
+       "das",
        false
       ],
       [
@@ -6352,7 +5253,7 @@
        ""
       ],
       [
-       "“nas",
+       "bets",
        false
       ],
       [
@@ -6360,7 +5261,7 @@
        ""
       ],
       [
-       "próximas",
+       "e",
        false
       ],
       [
@@ -6368,7 +5269,7 @@
        ""
       ],
       [
-       "semanas”",
+       "da",
        false
       ],
       [
@@ -6376,7 +5277,7 @@
        ""
       ],
       [
-       "se",
+       "escala",
        false
       ],
       [
@@ -6384,7 +5285,79 @@
        ""
       ],
       [
-       "haverá",
+       "6x1,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "admite",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "custo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vida",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promete",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comida",
        true
       ],
       [
@@ -6392,47 +5365,71 @@
        ""
       ],
       [
-       "intervenção",
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "barata",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "militar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Cuba",
-       false
       ]
      ],
-     "trecho": "Em ligação à NBC News, presidente americano disse não saber se o governo cubano fabrica armas. Na véspera, ao Wall Street Journal, afirmou que a ilha \"não tem petróleo\".",
-     "link": "https://www.gazetadopovo.com.br/mundo/trump-diz-que-decidira-nas-proximas-semanas-se-havera-intervencao-militar-em-cuba/",
-     "publicadoEm": "2026-12-24T19:25:46.000Z",
+     "trecho": "BRASÍLIA – O presidente Luiz Inácio Lula da Silva aproveitou o pronunciamento de Natal nesta quinta-feira, 24, para celebrar a proibição das Bets pelo seu governo e o fim da escala 6x1, temas que já tinha explorado na…",
+     "link": "https://www.estadao.com.br/politica/lula-celebra-fim-das-bets-e-da-escala-6x1-e-promete-comida-mais-barata-em-pronunciamento-de-natal/",
+     "publicadoEm": "2026-12-24T23:19:28.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "folha",
-     "titulo": "Trump diz que decidirá nas próximas semanas sobre possível ação militar em Cuba",
+     "titulo": "Lula promete tarifa zero em 2027, diz que não deixará bets voltarem e admite alta do custo de vida",
      "tituloMarcado": [
       [
-       "Trump",
+       "Lula",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promete",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tarifa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "zero",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "2027,",
+       true
       ],
       [
        " ",
@@ -6455,47 +5452,7 @@
        ""
       ],
       [
-       "decidirá",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "próximas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "semanas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "possível",
+       "não",
        true
       ],
       [
@@ -6503,7 +5460,15 @@
        ""
       ],
       [
-       "ação",
+       "deixará",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bets",
        false
       ],
       [
@@ -6511,7 +5476,15 @@
        ""
       ],
       [
-       "militar",
+       "voltarem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
        false
       ],
       [
@@ -6519,7 +5492,7 @@
        ""
       ],
       [
-       "em",
+       "admite",
        false
       ],
       [
@@ -6527,22 +5500,54 @@
        ""
       ],
       [
-       "Cuba",
+       "alta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "custo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vida",
        false
       ]
      ],
-     "trecho": "O presidente dos Estados Unidos, Donald Trump, disse, nesta quinta-feira (24), que decidirá \"nas próximas semanas\" se lançará alguma operação militar contra Cuba, em meio a discussões cada vez mais frequentes em…",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/trump-diz-que-decidira-nas-proximas-semanas-sobre-possivel-acao-militar-em-cuba.shtml",
-     "publicadoEm": "2026-12-24T20:18:00.000Z",
+     "trecho": "O presidente Luiz Inácio Lula da Silva (PT) destacou, em pronunciamento de Natal veiculado nesta quinta-feira (24), o fim da escala 6x1 e a proibição das bets, mas reconheceu que o brasileiro é afetado pela alta do…",
+     "link": "https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
+     "publicadoEm": "2026-12-24T23:37:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "cartacapital",
-     "titulo": "Trump diz que decidirá nas “próximas duas semanas” sobre ação militar em Cuba",
+     "veiculo": "agenciabrasil",
+     "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
      "tituloMarcado": [
       [
-       "Trump",
+       "Em",
        false
       ],
       [
@@ -6550,47 +5555,7 @@
        ""
       ],
       [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "decidirá",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“próximas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "duas",
+       "pronunciamento,",
        true
       ],
       [
@@ -6598,7 +5563,7 @@
        ""
       ],
       [
-       "semanas”",
+       "Lula",
        false
       ],
       [
@@ -6606,7 +5571,7 @@
        ""
       ],
       [
-       "sobre",
+       "celebra",
        false
       ],
       [
@@ -6614,7 +5579,7 @@
        ""
       ],
       [
-       "ação",
+       "fim",
        false
       ],
       [
@@ -6622,7 +5587,7 @@
        ""
       ],
       [
-       "militar",
+       "da",
        false
       ],
       [
@@ -6630,7 +5595,7 @@
        ""
       ],
       [
-       "em",
+       "escala",
        false
       ],
       [
@@ -6638,13 +5603,37 @@
        ""
       ],
       [
-       "Cuba",
+       "6x1",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "das",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bets",
        false
       ]
      ],
-     "trecho": "Nas últimas semanas, o presidente americano intensificou sua retórica contra o governo da ilha, sob embargo dos EUA desde 1962",
-     "link": "https://www.cartacapital.com.br/mundo/trump-diz-que-decidira-nas-proximas-duas-semanas-sobre-acao-militar-em-cuba/",
-     "publicadoEm": "2026-12-25T12:47:03.000Z",
+     "trecho": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos…",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+     "publicadoEm": "2026-12-25T00:25:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -6947,1521 +5936,6 @@
      "trecho": "Aneel mantém bandeira verde pelo quarto mês seguido, apesar da onda de calor e da previsão de temperaturas próximas de 40°C no país.",
      "link": "https://www.gazetadopovo.com.br/economia/conta-luz-sem-cobranca-extra-janeiro-mesmo-com-calorao/",
      "publicadoEm": "2026-12-24T21:38:41.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/vozes/anne-dias/marina-ruy-barbosa-a-ruiva-que-fez-seu-tetravo-se-revirar-no-tumulo/",
-   "veiculos": 3,
-   "primeiro": "2026-12-24T12:00:00.000Z",
-   "ultimo": "2026-12-24T21:23:00.000Z",
-   "comuns": [
-    "Marina",
-    "Ruy",
-    "Barbosa"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Marina Ruy Barbosa: a ruiva que fez seu tetravô se revirar no túmulo",
-     "tituloMarcado": [
-      [
-       "Marina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ruy",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Barbosa:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ruiva",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fez",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "seu",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tetravô",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "revirar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "túmulo",
-       true
-      ]
-     ],
-     "trecho": "O meio artístico pressiona, todos sabemos. Só não diga que está do lado certo carregando o nome de um gigante.",
-     "link": "https://www.gazetadopovo.com.br/vozes/anne-dias/marina-ruy-barbosa-a-ruiva-que-fez-seu-tetravo-se-revirar-no-tumulo/",
-     "publicadoEm": "2026-12-24T12:00:00.000Z",
-     "tipo": "coluna",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Justiça obriga Estadão a despublicar reportagem sobre Marina Ruy Barbosa e ex-noivo",
-     "tituloMarcado": [
-      [
-       "Justiça",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "obriga",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Estadão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "despublicar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reportagem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Marina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ruy",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Barbosa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ex-noivo",
-       true
-      ]
-     ],
-     "trecho": "A Justiça de São Paulo determinou a retirada do ar de 1.338 endereços eletrônicos relacionados à atriz Marina Ruy Barbosa, a seu ex-noivo, o empresário Abdul Hadi Fares, e a um primo dele, Abdul Fares (os dois têm o…",
-     "link": "https://www.estadao.com.br/brasil/justica-obriga-estadao-a-despublicar-reportagem-sobre-marina-ruy-barbosa-e-ex-noivo/",
-     "publicadoEm": "2026-12-24T14:22:47.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Chris Couto volta à Globo após dez anos e fará novela estrelada por Marina Ruy Barbosa",
-     "tituloMarcado": [
-      [
-       "Chris",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Couto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "volta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Globo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dez",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fará",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novela",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estrelada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Marina",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ruy",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Barbosa",
-       false
-      ]
-     ],
-     "trecho": "Conhecida por ter sido VJ da MTV Brasil (1990-2013) nos anos 1990 e por trabalhos como atriz em novelas, Chris Couto está de volta à Globo após dez anos. Ela estará no elenco de \"Romance em São Paulo\", trama das dez que…",
-     "link": "https://f5.folha.uol.com.br/colunistas/outro-canal/2026/12/chris-couto-volta-a-globo-apos-dez-anos-e-fara-novela-estrelada-por-marina-ruy-barbosa.shtml",
-     "publicadoEm": "2026-12-24T21:23:00.000Z",
-     "tipo": "coluna",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/mundo/tempestade-causa-mais-de-3-mil-atrasos-de-voos-nos-eua-eva-air-compra-16-boeing/",
-   "veiculos": 3,
-   "primeiro": "2026-12-24T18:00:29.000Z",
-   "ultimo": "2026-12-24T21:05:00.000Z",
-   "comuns": [
-    "voos",
-    "causa",
-    "atrasos",
-    "cancelamentos",
-    "Guarulhos"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Tempestade causa mais de 3 mil atrasos de voos nos EUA; EVA Air compra 16 Boeing",
-     "tituloMarcado": [
-      [
-       "Tempestade",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "causa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "3",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mil",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atrasos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "voos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EVA",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Air",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "compra",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "16",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Boeing",
-       true
-      ]
-     ],
-     "trecho": "Aeroportos de Nova York e Boston são os mais afetados na véspera de Natal. Em Taiwan, companhia aérea anuncia pedido de até US$ 6,757 bilhões ao fabricante americano.",
-     "link": "https://www.gazetadopovo.com.br/mundo/tempestade-causa-mais-de-3-mil-atrasos-de-voos-nos-eua-eva-air-compra-16-boeing/",
-     "publicadoEm": "2026-12-24T18:00:29.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Atrasos e cancelamentos de voos provocam tumulto em Guarulhos na véspera de Natal",
-     "tituloMarcado": [
-      [
-       "Atrasos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cancelamentos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "voos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "provocam",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tumulto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Guarulhos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "véspera",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       true
-      ]
-     ],
-     "trecho": "Atrasos e cancelamentos de voos provocaram tumulto no Aeroporto Internacional de São Paulo, em Guarulhos, nesta quinta-feira (24), véspera de Natal, em meio ao aumento da movimentação de passageiros para as festas de…",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/atrasos-e-cancelamentos-de-voos-provocam-tumulto-em-guarulhos-na-vespera-de-natal.shtml",
-     "publicadoEm": "2026-12-24T19:59:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
-     "tituloMarcado": [
-      [
-       "Voos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cancelados",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "causam",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "impacto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Aeroporto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Internacional",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Guarulhos",
-       false
-      ]
-     ],
-     "trecho": "O cancelamento de voos na noite dessa quarta-feira (23) causou impactos no Aeroporto Internacional de Guarulhos, em São Paulo. Vídeos publicados nas redes sociais mostram filas e reclamações de passageiros no terminal…",
-     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/voos-cancelados-causam-impacto-no-aeroporto-internacional-de-guarulhos",
-     "publicadoEm": "2026-12-24T21:05:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.bbc.com/portuguese/articles/c63rrx17jy43o?at_medium=RSS&at_campaign=rss",
-   "veiculos": 3,
-   "primeiro": "2026-12-24T17:05:54.000Z",
-   "ultimo": "2026-12-24T21:00:00.000Z",
-   "comuns": [
-    "Divórcio",
-    "século",
-    "Coreia",
-    "Sul",
-    "chega",
-    "fim"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "bbc",
-     "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-     "tituloMarcado": [
-      [
-       "'Divórcio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "século'",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Coreia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sul",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chega",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "US$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "700",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "milhões",
-       false
-      ]
-     ],
-     "trecho": "A decisão judicial põe fim à batalha legal de nove anos entre o presidente do Grupo SK e sua ex-mulher.",
-     "link": "https://www.bbc.com/portuguese/articles/c63rrx17jy43o?at_medium=RSS&at_campaign=rss",
-     "publicadoEm": "2026-12-24T17:05:54.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-     "tituloMarcado": [
-      [
-       "'Divórcio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "século'",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Coreia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sul",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chega",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "US$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "700",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "milhões",
-       false
-      ]
-     ],
-     "trecho": "Chey Tae-won e sua ex-esposa Roh Soh-yeong. Getty Images via BBC Uma amarga batalha judicial de divórcio envolvendo o presidente de uma das maiores empresas da Coreia do Sul chegou ao fim depois que a Suprema Corte do…",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/24/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.ghtml",
-     "publicadoEm": "2026-12-24T18:12:14.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "'Divórcio do século' na Coreia do Sul chega ao fim com acordo de US$ 700 milhões",
-     "tituloMarcado": [
-      [
-       "'Divórcio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "século'",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Coreia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sul",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chega",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acordo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "US$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "700",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "milhões",
-       false
-      ]
-     ],
-     "trecho": "Uma amarga batalha judicial de divórcio envolvendo o presidente de uma das maiores empresas da Coreia do Sul chegou ao fim depois que a Suprema Corte do país rejeitou seu recurso contra o acordo com sua ex-mulher.",
-     "link": "https://c-level.folha.uol.com.br/negocios/2026/12/divorcio-do-seculo-na-coreia-do-sul-chega-ao-fim-com-acordo-de-us-700-milhoes.shtml",
-     "publicadoEm": "2026-12-24T21:00:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-24T14:05:11.000Z",
-   "ultimo": "2026-12-24T18:48:48.000Z",
-   "comuns": [
-    "BRB",
-    "balanço",
-    "janeiro",
-    "governadora",
-    "DF"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "BRB: balanço pendente deve ser publicado em janeiro, diz presidente do banco",
-     "tituloMarcado": [
-      [
-       "BRB:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "balanço",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pendente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deve",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ser",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "publicado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "janeiro,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "presidente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "banco",
-       true
-      ]
-     ],
-     "trecho": "Celina Leão faz pronunciamento em 24 de dezembro, junto ao presidente do BRB, Nelson Souza TV Globo O presidente do Banco de Brasília (BRB), Nelson Souza, disse na manhã desta quinta-feira (24) que a previsão é que o…",
-     "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/24/problema-do-brb-esta-resolvido-diz-governadora-do-df.ghtml",
-     "publicadoEm": "2026-12-24T14:05:11.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "BRB promete divulgação do balanço em janeiro; governadora do DF diz que liquidação custaria R$ 30 bi",
-     "tituloMarcado": [
-      [
-       "BRB",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promete",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "divulgação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "balanço",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "janeiro;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governadora",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "DF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "liquidação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "custaria",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "30",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bi",
-       true
-      ]
-     ],
-     "trecho": "BRASÍLIA - O presidente do Banco de Brasília (BRB), Nelson de Souza, afirmou nesta quinta-feira, 24, que o balanço atrasado da instituição será divulgado no mês de janeiro. Ele deu a declaração um dia depois de a Câmara…",
-     "link": "https://www.estadao.com.br/economia/brb-promete-divulgacao-do-balanco-em-janeiro-governadora-do-df-diz-que-operacao-nao-tem-custo/",
-     "publicadoEm": "2026-12-24T14:44:47.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Governadora do DF diz que BRB foi vítima de crime do Master e descarta privatização",
-     "tituloMarcado": [
-      [
-       "Governadora",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "DF",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "BRB",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "foi",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vítima",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "crime",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "descarta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "privatização",
-       true
-      ]
-     ],
-     "trecho": "Celina Leão afirma que banco público foi vítima de fraude, confirma prejuízo de R$ 2,5 bilhões e rejeita venda da instituição.",
-     "link": "https://www.gazetadopovo.com.br/republica/governadora-df-brb-vitima-crime-master-descarta-privatizacao/",
-     "publicadoEm": "2026-12-24T18:48:48.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -8787,299 +6261,6 @@
      "trecho": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23). O aumento, em…",
      "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
      "publicadoEm": "2026-12-24T15:06:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-laura-carvalho-economista-anunciada-para-a-equipe-de-trabuco-na-fazenda.ghtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-23T16:24:39.000Z",
-   "ultimo": "2026-12-23T21:40:42.000Z",
-   "comuns": [
-    "economista",
-    "Trabuco",
-    "Fazenda",
-    "anunciada",
-    "equipe"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "Quem é Laura Carvalho, economista anunciada para a equipe de Trabuco na Fazenda",
-     "tituloMarcado": [
-      [
-       "Quem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Laura",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Carvalho,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "economista",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anunciada",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "equipe",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Trabuco",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fazenda",
-       false
-      ]
-     ],
-     "trecho": "Laura Carvalho Divulgação EBC A economista Laura Carvalho foi anunciada nesta quarta-feira (23) para integrar a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco. Ela assumirá o comando da Secretaria de Reformas…",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-laura-carvalho-economista-anunciada-para-a-equipe-de-trabuco-na-fazenda.ghtml",
-     "publicadoEm": "2026-12-23T16:24:39.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Trabuco anuncia equipe econômica do Ministério da Fazenda",
-     "tituloMarcado": [
-      [
-       "Trabuco",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anuncia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "equipe",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "econômica",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ministério",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fazenda",
-       false
-      ]
-     ],
-     "trecho": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) os nomes que vão integrar a equipe econômica do quarto mandato do presidente Luiz Inácio Lula da Silva. A composição reúne…",
-     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/trabuco-anuncia-equipe-economica-do-ministerio-da-fazenda",
-     "publicadoEm": "2026-12-23T18:22:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Trabuco terá na Fazenda economista ligada à fundação de George Soros",
-     "tituloMarcado": [
-      [
-       "Trabuco",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "terá",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fazenda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "economista",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ligada",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fundação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "George",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Soros",
-       true
-      ]
-     ],
-     "trecho": "Laura Carvalho, diretora da fundação de George Soros, vai comandar a Secretaria de Reformas Econômicas no Ministério da Fazenda.",
-     "link": "https://www.gazetadopovo.com.br/republica/trabuco-tera-na-fazenda-economista-ligada-a-fundacao-de-george-soros/",
-     "publicadoEm": "2026-12-23T21:40:42.000Z",
      "tipo": "noticia",
      "numero": null
     }

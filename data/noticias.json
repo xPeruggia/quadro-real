@@ -1,19 +1,19 @@
 {
- "geradoEm": "2026-12-25T16:24:24.511Z",
+ "geradoEm": "2026-12-25T19:12:16.424Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-25T16:24:24.511Z",
+   "ultimoSucesso": "2026-12-25T19:12:16.424Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-25T16:24:24.511Z",
+   "ultimoSucesso": "2026-12-25T19:12:16.424Z",
    "url": null
   }
  ],
