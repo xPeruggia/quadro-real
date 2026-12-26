@@ -1,18 +1,18 @@
 {
- "geradoEm": "2026-12-26T01:55:24.440Z",
+ "geradoEm": "2026-12-26T15:36:43.468Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-26T01:55:24.440Z",
+   "ultimoSucesso": "2026-12-26T15:36:43.468Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
-   "ok": true,
-   "itens": 100,
+   "ok": false,
+   "erro": "resposta não é JSON: <?xml version=\"1.0\" encoding=\"pt-br\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html ",
    "ultimoSucesso": "2026-12-26T01:55:24.440Z",
    "url": null
   }
