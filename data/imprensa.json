@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-25T19:12:16.424Z",
+ "geradoEm": "2026-12-26T01:55:24.440Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -8,7 +8,7 @@
    "nome": "g1",
    "idioma": "pt",
    "ok": true,
-   "materias": 117
+   "materias": 114
   },
   {
    "id": "folha",
@@ -22,7 +22,7 @@
    "nome": "Estadão",
    "idioma": "pt",
    "ok": true,
-   "materias": 54
+   "materias": 53
   },
   {
    "id": "cnn",
@@ -36,21 +36,21 @@
    "nome": "BBC News Brasil",
    "idioma": "pt",
    "ok": true,
-   "materias": 12
+   "materias": 10
   },
   {
    "id": "elpais",
    "nome": "El País",
    "idioma": "es",
    "ok": true,
-   "materias": 0
+   "materias": 1
   },
   {
    "id": "agenciabrasil",
    "nome": "Agência Brasil",
    "idioma": "pt",
    "ok": true,
-   "materias": 17
+   "materias": 15
   },
   {
    "id": "poder360",
@@ -71,7 +71,7 @@
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 195
+   "materias": 156
   },
   {
    "id": "cartacapital",
@@ -95,126 +95,22 @@
    "materias": 20
   }
  ],
- "totalMaterias": 636,
+ "totalMaterias": 590,
  "comparacoes": [
   {
-   "id": "https://www.gazetadopovo.com.br/republica/gonet-fachin-retire-novamente-mendonca-relatoria-caso-master/",
+   "id": "https://www.estadao.com.br/politica/fachin-diz-que-analisa-pedido-da-pgr-para-tirar-mendonca-do-caso-master-com-rigor-juridico/",
    "veiculos": 7,
-   "primeiro": "2026-12-24T18:08:10.000Z",
-   "ultimo": "2026-12-25T17:13:54.000Z",
+   "primeiro": "2026-12-25T15:56:08.000Z",
+   "ultimo": "2026-12-25T22:41:52.000Z",
    "comuns": [
-    "Fachin",
     "Master",
+    "Fachin",
     "PGR",
-    "caso",
     "analisa",
     "pedido"
    ],
    "politica": null,
    "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Gonet pede que Fachin retire novamente Mendonça da relatoria do caso Master",
-     "tituloMarcado": [
-      [
-       "Gonet",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "retire",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novamente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mendonça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "relatoria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ]
-     ],
-     "trecho": "PGR quer decisão imediata para evitar riscos à investigação e pede novo sorteio caso Fachin não reassuma os processos.",
-     "link": "https://www.gazetadopovo.com.br/republica/gonet-fachin-retire-novamente-mendonca-relatoria-caso-master/",
-     "publicadoEm": "2026-12-24T18:08:10.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
     {
      "veiculo": "estadao",
      "titulo": "Fachin diz que analisa pedido da PGR para tirar Mendonça do caso Master com ‘rigor jurídico’",
@@ -351,101 +247,6 @@
      "numero": null
     },
     {
-     "veiculo": "poder360",
-     "titulo": "Fachin diz que analisará pedido da PGR para reassumir caso Master",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "analisará",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pedido",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PGR",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reassumir",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ]
-     ],
-     "trecho": "Gonet pede a retirada imediata de André Mendonça da relatoria para evitar eventuais nulidades nas investigações e defende que o presidente do STF assuma o caso em definitivo",
-     "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-analisara-pedido-da-pgr-para-reassumir-caso-master/",
-     "publicadoEm": "2026-12-25T16:20:34.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
      "veiculo": "cnn",
      "titulo": "Fachin diz que pedido da PGR para reassumir relatoria do Master será analisado com “rigor jurídico”",
      "tituloMarcado": [
@@ -507,7 +308,7 @@
       ],
       [
        "reassumir",
-       false
+       true
       ],
       [
        " ",
@@ -618,7 +419,7 @@
       ],
       [
        "exclua",
-       true
+       false
       ],
       [
        " ",
@@ -682,7 +483,7 @@
       ],
       [
        "sorteio",
-       true
+       false
       ],
       [
        " ",
@@ -952,6 +753,204 @@
      "publicadoEm": "2026-12-25T17:13:54.000Z",
      "tipo": "noticia",
      "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "PGR propõe excluir 4 ministros de sorteio para relatoria do Master",
+     "tituloMarcado": [
+      [
+       "PGR",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "propõe",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "excluir",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "4",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ministros",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sorteio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relatoria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
+      ]
+     ],
+     "trecho": "Procuradoria quer evitar anulações em processo sobre fraudes bilionárias envolvendo Daniel Vorcaro e propõe exclusão como plano secundário se a relatoria do caso não voltar a Fachin",
+     "link": "https://www.poder360.com.br/poder-justica/pgr-propoe-excluir-4-ministros-de-sorteio-para-relatoria-do-master/",
+     "publicadoEm": "2026-12-25T21:52:52.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Fachin analisa pedido de Paulo Gonet para assumir relatoria do caso Master",
+     "tituloMarcado": [
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "analisa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pedido",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paulo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Gonet",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "assumir",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relatoria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "caso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
+      ]
+     ],
+     "trecho": "Presidente do STF, Edson Fachin analisa pedido de Paulo Gonet para assumir relatoria do caso Master no lugar de André Mendonça. Entenda o impacto no tribunal.",
+     "link": "https://www.gazetadopovo.com.br/republica/fachin-analisa-pedido-de-paulo-gonet-para-assumir-relatoria-do-caso-master/",
+     "publicadoEm": "2026-12-25T22:41:52.000Z",
+     "tipo": "noticia",
+     "numero": null
     }
    ]
   },
@@ -959,12 +958,13 @@
    "id": "https://www1.folha.uol.com.br/poder/2026/12/datafolha-avaliacao-negativa-do-congresso-sobe-de-26-para-32.shtml",
    "veiculos": 6,
    "primeiro": "2026-12-25T15:00:00.000Z",
-   "ultimo": "2026-12-25T16:57:07.000Z",
+   "ultimo": "2026-12-25T21:11:24.000Z",
    "comuns": [
-    "Datafolha",
     "Congresso",
+    "Datafolha",
+    "32%",
     "Avaliação",
-    "32%"
+    "negativa"
    ],
    "politica": null,
    "materias": [
@@ -1085,7 +1085,7 @@
       ],
       [
        "reprovação",
-       true
+       false
       ],
       [
        " ",
@@ -1147,125 +1147,6 @@
      "trecho": "32% dos brasileiros avaliam instituição negativamente",
      "link": "https://veja.abril.com.br/politica/atual-congresso-tem-reprovacao-maior-que-o-anterior-mostra-datafolha/",
      "publicadoEm": "2026-12-25T15:29:07.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Congresso chega ao fim da legislatura mais mal avaliado que em 2022, diz Datafolha",
-     "tituloMarcado": [
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chega",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "legislatura",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mal",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "avaliado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2022,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Datafolha",
-       false
-      ]
-     ],
-     "trecho": "Segundo a pesquisa, reprovação ao trabalho de deputados e senadores passou de 26% para 32% em quatro anos. Aprovação se manteve em 20%",
-     "link": "https://www.cartacapital.com.br/politica/congresso-nacional-chega-ao-fim-da-legislatura-mais-mal-avaliado-que-em-2022-diz-datafolha/",
-     "publicadoEm": "2026-12-25T15:41:16.000Z",
      "tipo": "noticia",
      "numero": null
     },
@@ -1354,85 +1235,6 @@
      "link": "https://www.cnnbrasil.com.br/politica/datafolha-avaliacao-negativa-do-congresso-e-de-32-positiva-20/",
      "publicadoEm": "2026-12-25T15:52:32.000Z",
      "tipo": "coluna",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Datafolha: 32% consideram trabalho do Congresso ruim ou péssimo",
-     "tituloMarcado": [
-      [
-       "Datafolha:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "32%",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "consideram",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "trabalho",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Congresso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ruim",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ou",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "péssimo",
-       true
-      ]
-     ],
-     "trecho": "Fachada do Congresso Nacional, em Brasília Pedro França/Agência Senado Quase um terço dos brasileiros (32%) consideram o trabalho do Congresso Nacional ruim ou péssimo, mostra pesquisa Datafolha divulgada nesta…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/25/datafolha-congresso-avaliacao.ghtml",
-     "publicadoEm": "2026-12-25T16:51:47.000Z",
-     "tipo": "noticia",
      "numero": null
     },
     {
@@ -1545,6 +1347,2574 @@
      "publicadoEm": "2026-12-25T16:57:07.000Z",
      "tipo": "noticia",
      "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Reprovação ao Congresso chega a 32% após quatro anos de legislatura",
+     "tituloMarcado": [
+      [
+       "Reprovação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Congresso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chega",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "32%",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quatro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "legislatura",
+       true
+      ]
+     ],
+     "trecho": "Reprovação ao Congresso sobe de 26% para 32%, aponta Datafolha. Nova legislatura começa com expectativa positiva e PL fortalecido.",
+     "link": "https://www.gazetadopovo.com.br/republica/reprovacao-ao-congresso-chega-a-32-apos-quatro-anos-de-legislatura/",
+     "publicadoEm": "2026-12-25T19:55:56.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "32% avaliam negativamente o Congresso, diz Datafolha",
+     "tituloMarcado": [
+      [
+       "32%",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "avaliam",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "negativamente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Congresso,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Datafolha",
+       false
+      ]
+     ],
+     "trecho": "Esta visão caiu 6 p.p. ante os 26% registrados em dezembro de 2022, quando estava para terminar a legislatura anterior",
+     "link": "https://www.poder360.com.br/poder-pesquisas/32-avaliam-negativamente-o-congresso-diz-datafolha/",
+     "publicadoEm": "2026-12-25T21:11:24.000Z",
+     "tipo": "coluna",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-registra-366c-e-bate-novo-recorde-de-calor-nesta-sexta-25-de-natal.shtml",
+   "veiculos": 5,
+   "primeiro": "2026-12-25T19:30:00.000Z",
+   "ultimo": "2026-12-25T23:35:27.000Z",
+   "comuns": [
+    "São",
+    "Paulo",
+    "Natal",
+    "registra",
+    "quente",
+    "36,6"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "São Paulo registra 36,6°C e tem Natal mais quente desde 1943",
+     "tituloMarcado": [
+      [
+       "São",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paulo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "registra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "36,6°C",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desde",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "1943",
+       true
+      ]
+     ],
+     "trecho": "A cidade de São Paulo registrou nesta sexta (25) a maior temperatura para um dia de Natal desde o início das medições da estação Mirante de Santana, na zona norte da capital, há 83 anos.",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/sao-paulo-registra-366c-e-bate-novo-recorde-de-calor-nesta-sexta-25-de-natal.shtml",
+     "publicadoEm": "2026-12-25T19:30:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "São Paulo tem Natal mais quente da história; temperatura chega a 36,6°C",
+     "tituloMarcado": [
+      [
+       "São",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paulo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "história;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "temperatura",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chega",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "36,6°C",
+       false
+      ]
+     ],
+     "trecho": "Capital paulista tem maior temperatura em um dia de Natal desde início das medições meteorológicas na estação do Mirante de Santana, na zona Norte",
+     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/sao-paulo-tem-natal-mais-quente-da-historia-temperatura-chega-a-366c/",
+     "publicadoEm": "2026-12-25T19:33:39.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Cidade de São Paulo registra Natal mais quente da história",
+     "tituloMarcado": [
+      [
+       "Cidade",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "São",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paulo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "registra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "história",
+       false
+      ]
+     ],
+     "trecho": "Termômetros chegaram a 36,6ºC, maior temperatura para a data desde o início das medições, em 1943",
+     "link": "https://veja.abril.com.br/brasil/cidade-de-sao-paulo-registra-natal-mais-quente-da-historia/",
+     "publicadoEm": "2026-12-25T20:20:39.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "São Paulo registra 36,6°C e bate recorde de calor para o Natal",
+     "tituloMarcado": [
+      [
+       "São",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paulo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "registra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "36,6°C",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bate",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "recorde",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "calor",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ]
+     ],
+     "trecho": "Temperatura foi registrada na estação do Mirante de Santana, na zona norte; máxima pode chegar a 37 °C no sábado (26.dez)",
+     "link": "https://www.poder360.com.br/poder-brasil/sao-paulo-registra-366c-e-bate-recorde-de-calor-para-o-natal/",
+     "publicadoEm": "2026-12-25T20:36:15.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "uol",
+     "titulo": "São Paulo chega a 36,6ºC e tem o Natal mais quente já registrado; Belo Horizonte também bate recorde",
+     "tituloMarcado": [
+      [
+       "São",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paulo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chega",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "36,6ºC",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "já",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "registrado;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Belo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Horizonte",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "também",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bate",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "recorde",
+       false
+      ]
+     ],
+     "trecho": "cidade de São Paulo registrou 36,6°C na estação de medição do Inmet (Instituto Nacional de Meteorologia) Mirante de Santana por volta das 15h desta sexta-feira (25). É a maior temperatura já registr...",
+     "link": "https://mais.uol.com.br/v/17435336",
+     "publicadoEm": "2026-12-25T23:35:27.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.cnnbrasil.com.br/nacional/sul/sc/incendio-em-casa-de-repouso-deixa-13-mortos-em-porto-belo-santa-catarina/",
+   "veiculos": 4,
+   "primeiro": "2026-12-26T00:43:09.000Z",
+   "ultimo": "2026-12-26T01:47:24.000Z",
+   "comuns": [
+    "Incêndio",
+    "casa",
+    "deixa",
+    "13",
+    "mortos",
+    "repouso"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "cnn",
+     "titulo": "Incêndio em casa de repouso deixa 13 mortos em Porto Belo, Santa Catarina",
+     "tituloMarcado": [
+      [
+       "Incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "casa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "repouso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "13",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Porto",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Belo,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Santa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Catarina",
+       false
+      ]
+     ],
+     "trecho": "Sete pessoas foram resgatadas com vida e encaminhadas a hospitais; bombeiros controlaram as chamas e continuam as buscas no imóvel",
+     "link": "https://www.cnnbrasil.com.br/nacional/sul/sc/incendio-em-casa-de-repouso-deixa-13-mortos-em-porto-belo-santa-catarina/",
+     "publicadoEm": "2026-12-26T00:43:09.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Incêndio deixa 13 mortos em casa de repouso no litoral norte de SC",
+     "tituloMarcado": [
+      [
+       "Incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "13",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "casa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "repouso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "litoral",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "norte",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SC",
+       false
+      ]
+     ],
+     "trecho": "Um incêndio matou 13 pessoas em uma casa de repouso em Porto Belo, litoral norte de Santa Catarina, segundo o Corpo de Bombeiros Militar. A ocorrência foi registrada às 19h24 desta sexta-feira (25).",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/incendio-deixa-13-mortos-em-casa-de-repouso-no-litoral-norte-de-sc.shtml",
+     "publicadoEm": "2026-12-26T01:26:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Incêndio em casa de idosos deixa 13 mortos em Santa Catarina",
+     "tituloMarcado": [
+      [
+       "Incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "casa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "idosos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "13",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Santa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Catarina",
+       false
+      ]
+     ],
+     "trecho": "Bombeiros controlaram as chamas e resgataram 8 pessoas com vida em Porto Belo, no litoral norte do Estado; causas ainda são apuradas",
+     "link": "https://www.poder360.com.br/poder-brasil/incendio-em-casa-de-idosos-deixa-13-mortos-em-santa-catarina/",
+     "publicadoEm": "2026-12-26T01:34:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "uol",
+     "titulo": "Incêndio em casa de repouso deixa ao menos 13 mortos em SC",
+     "tituloMarcado": [
+      [
+       "Incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "casa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "repouso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "13",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SC",
+       false
+      ]
+     ],
+     "trecho": "Pelo menos 13 pessoas morreram após um incêndio ocorrido na noite de hoje em uma casa de repouso em Porto Belo (SC).? O fogo já foi controlado, segundo informou o Corpo de Bombeiros ao UOL.Incêndio deixou mais de 10…",
+     "link": "https://mais.uol.com.br/v/17435339",
+     "publicadoEm": "2026-12-26T01:47:24.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/25/incendio-lar-de-idosos-mortos-feridos-litoral-norte-sc.ghtml",
+   "veiculos": 4,
+   "primeiro": "2026-12-26T00:23:34.000Z",
+   "ultimo": "2026-12-26T01:34:22.000Z",
+   "comuns": [
+    "Incêndio",
+    "lar",
+    "idosos",
+    "13",
+    "SC",
+    "deixa"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "Incêndio em lar de idosos deixa 13 mortos no Litoral Norte de SC",
+     "tituloMarcado": [
+      [
+       "Incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "idosos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "13",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Litoral",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Norte",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SC",
+       false
+      ]
+     ],
+     "trecho": "Incêndio em lar de idosos deixa mortos e feridos em SC Um incêndio em um lar de idosos deixou pelo menos 13 mortos e pessoas feridas na noite desta sexta-feira (25), em Porto Belo, no Litoral Norte de Santa Catarina…",
+     "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/25/incendio-lar-de-idosos-mortos-feridos-litoral-norte-sc.ghtml",
+     "publicadoEm": "2026-12-26T00:23:34.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Incêndio em lar de idosos deixa ao menos 13 mortos em SC, segundo os bombeiros",
+     "tituloMarcado": [
+      [
+       "Incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "idosos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "13",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SC,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "segundo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bombeiros",
+       true
+      ]
+     ],
+     "trecho": "Um incêndio atingiu um lar de idosos em Porto Belo, no litoral norte de Santa Catarina, na noite desta sexta-feira, 25, segundo o Corpo de Bombeiros Militar (CBM). Informações preliminares apontam 13 mortos. Outras…",
+     "link": "https://www.estadao.com.br/brasil/incendio-lar-idosos-mortos-santa-catarina-npr/",
+     "publicadoEm": "2026-12-26T01:08:24.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Incêndio em lar de idosos deixa 13 mortos em Porto Belo, litoral de SC",
+     "tituloMarcado": [
+      [
+       "Incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "idosos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "13",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Porto",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Belo,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "litoral",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SC",
+       false
+      ]
+     ],
+     "trecho": "Sete pessoas foram resgatadas com vida e encaminhadas ao hospital. Polícias Civil e Científica investigam a ocorrência",
+     "link": "https://www.metropoles.com/brasil/incendio-em-lar-de-idosos-deixa-13-mortos-em-porto-belo-litoral-de-sc",
+     "publicadoEm": "2026-12-26T01:25:32.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "uol",
+     "titulo": "Incêndio atinge lar de idosos e faz 13 vítimas em SC",
+     "tituloMarcado": [
+      [
+       "Incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atinge",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "idosos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "faz",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "13",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vítimas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SC",
+       false
+      ]
+     ],
+     "trecho": "m incêndio atingiu a Casa de Repouso Lírio do Campo, em Porto Belo, no Litoral Norte de Santa Catarina, deixando 13 mortos e feridos. O fogo começou por volta das 19h30, segundo nota da prefeitura da...",
+     "link": "https://mais.uol.com.br/v/17435337",
+     "publicadoEm": "2026-12-26T01:34:22.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.gazetadopovo.com.br/economia/china-ameaca-com-contramedidas-se-eua-avancarem-com-lei-de-chips-de-ia-taiwan-ve-impacto-limitado/",
+   "veiculos": 4,
+   "primeiro": "2026-12-24T09:30:43.000Z",
+   "ultimo": "2026-12-26T01:29:31.000Z",
+   "comuns": [
+    "China",
+    "chips"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "China ameaça com “contramedidas” se EUA avançarem com lei de chips de IA; Taiwan vê impacto limitado",
+     "tituloMarcado": [
+      [
+       "China",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ameaça",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“contramedidas”",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "avançarem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lei",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chips",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "IA;",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Taiwan",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vê",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "impacto",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "limitado",
+       true
+      ]
+     ],
+     "trecho": "Pequim confirmou a prorrogação da trégua comercial até 10 de julho de 2027, mas diz que o projeto aprovado pelo Congresso americano prejudica as relações bilaterais",
+     "link": "https://www.gazetadopovo.com.br/economia/china-ameaca-com-contramedidas-se-eua-avancarem-com-lei-de-chips-de-ia-taiwan-ve-impacto-limitado/",
+     "publicadoEm": "2026-12-24T09:30:43.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "China promete retaliar restrições americanas às exportações de chips",
+     "tituloMarcado": [
+      [
+       "China",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promete",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "retaliar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "restrições",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "americanas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "às",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "exportações",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chips",
+       false
+      ]
+     ],
+     "trecho": "Texto aprovado pelo Congresso limita ainda mais o acesso chinês a componentes dos EUA e também a algumas tecnologias procedentes de outros países",
+     "link": "https://veja.abril.com.br/mundo/china-promete-retaliar-restricoes-americanas-as-exportacoes-de-chips/",
+     "publicadoEm": "2026-12-25T17:09:15.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "China ameaça retaliar EUA após Trump anunciar apoio à restrição de chips de IA",
+     "tituloMarcado": [
+      [
+       "China",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ameaça",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "retaliar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trump",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anunciar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "apoio",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "restrição",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chips",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "IA",
+       false
+      ]
+     ],
+     "trecho": "Projeto aprovado por unanimidade no Congresso americano prevê limitar exportação de chips avançados a adversários como China e Rússia",
+     "link": "https://www.cnnbrasil.com.br/internacional/china-ameaca-retaliar-eua-apos-trump-anunciar-apoio-a-restricao-de-chips-de-ia/",
+     "publicadoEm": "2026-12-26T00:02:36.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Estados Unidos e China travam nova batalha sobre comércio de chips de computador",
+     "tituloMarcado": [
+      [
+       "Estados",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Unidos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "China",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "travam",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nova",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "batalha",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comércio",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chips",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "computador",
+       true
+      ]
+     ],
+     "trecho": "China ameaça retaliação se Trump proibir venda de chips O governo chinês ameaçou uma retaliação comercial contra os Estados Unidos se o presidente Donald Trump sancionar uma lei para impedir a venda de chips avançados…",
+     "link": "https://g1.globo.com/jornal-nacional/noticia/2026/12/25/estados-unidos-e-china-travam-nova-batalha-sobre-comercio-de-chips-de-computador.ghtml",
+     "publicadoEm": "2026-12-26T01:29:31.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/mundo/2026/12/primeira-das-tres-treguas-de-fim-de-ano-da-guerra-da-ucrania-termina-sem-grandes-ataques.shtml",
+   "veiculos": 4,
+   "primeiro": "2026-12-25T21:23:00.000Z",
+   "ultimo": "2026-12-26T01:05:22.000Z",
+   "comuns": [
+    "fim",
+    "trégua",
+    "Natal",
+    "Rússia"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Rússia ataca Kiev com mísseis balísticos horas após fim da trégua de Natal",
+     "tituloMarcado": [
+      [
+       "Rússia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ataca",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Kiev",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mísseis",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "balísticos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "horas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fim",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trégua",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ]
+     ],
+     "trecho": "A Rússia atacou Kiev, a capital da Ucrânia, com mísseis balísticos horas após o fim da trégua de Natal entre os dois países, mediada pelos Estados Unidos e que vigorou na quinta (24) e sexta-feira (25). O breve…",
+     "link": "https://www1.folha.uol.com.br/mundo/2026/12/primeira-das-tres-treguas-de-fim-de-ano-da-guerra-da-ucrania-termina-sem-grandes-ataques.shtml",
+     "publicadoEm": "2026-12-25T21:23:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Chega ao fim a trégua de Natal entre Ucrânia e Rússia",
+     "tituloMarcado": [
+      [
+       "Chega",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fim",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trégua",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Ucrânia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rússia",
+       false
+      ]
+     ],
+     "trecho": "Homem prepara drone StarGate, usado para resgate de feridos, para erguer uma Estrela de Belém na Praça Sofiyska, em Kiev, na Ucrânia, na véspera de Natal. AP/Efrem Lukatsky A trégua de Natal de 48 horas entre Ucrânia e…",
+     "link": "https://g1.globo.com/mundo/noticia/2026/12/25/chega-ao-fim-a-tregua-de-natal-entre-ucrania-e-russia.ghtml",
+     "publicadoEm": "2026-12-25T22:35:56.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Rússia retoma ataques com mísseis contra Ucrânia horas após o fim da trégua de Natal",
+     "tituloMarcado": [
+      [
+       "Rússia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "retoma",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ataques",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mísseis",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Ucrânia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "horas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fim",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trégua",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ]
+     ],
+     "trecho": "Prefeito de Kiev relatou explosões e alertou que a capital ucraniana estava sob ataque balístico; trégua foi a primeira de três acordadas para as celebrações de fim de ano",
+     "link": "https://www.cnnbrasil.com.br/internacional/russia-retoma-ataques-com-misseis-contra-ucrania-horas-apos-o-fim-da-tregua-de-natal/",
+     "publicadoEm": "2026-12-25T23:29:40.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Kiev volta a ouvir explosões pouco depois de a primeira trégua de Natal chegar ao fim",
+     "tituloMarcado": [
+      [
+       "Kiev",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "volta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ouvir",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "explosões",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pouco",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "depois",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "primeira",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trégua",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chegar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fim",
+       false
+      ]
+     ],
+     "trecho": "Prefeito Vitali Klitschko relatou explosões e danos à infraestrutura da capital ucraniana. Rússia e Ucrânia pactuaram, com mediação de Trump, três pausas de 48 horas.",
+     "link": "https://www.gazetadopovo.com.br/mundo/kiev-volta-a-ouvir-explosoes-pouco-depois-de-a-primeira-tregua-de-natal-chegar-ao-fim/",
+     "publicadoEm": "2026-12-26T01:05:22.000Z",
+     "tipo": "noticia",
+     "numero": null
     }
    ]
   },
@@ -1552,13 +3922,14 @@
    "id": "https://www.estadao.com.br/brasil/nova-variante-da-covid-se-espalha-no-brasil-segundo-fiocruz-numero-de-casos-cresce-no-pais/",
    "veiculos": 4,
    "primeiro": "2026-12-24T16:36:12.000Z",
-   "ultimo": "2026-12-25T15:34:35.000Z",
+   "ultimo": "2026-12-25T23:34:52.000Z",
    "comuns": [
     "Nova",
     "variante",
     "covid",
     "espalha",
-    "Brasil"
+    "Brasil",
+    "todas"
    ],
    "politica": null,
    "materias": [
@@ -1640,7 +4011,7 @@
       ],
       [
        "Fiocruz;",
-       false
+       true
       ],
       [
        " ",
@@ -1694,125 +4065,6 @@
      "trecho": "A linhagem PJ.2.1 do vírus Sars-CoV-2, que causa a covid-19, já é predominante no Brasil. A informação é de um levantamento feito pela Fiocruz, divulgado nesta quarta-feira, 23. Análises de sequenciamento genético…",
      "link": "https://www.estadao.com.br/brasil/nova-variante-da-covid-se-espalha-no-brasil-segundo-fiocruz-numero-de-casos-cresce-no-pais/",
      "publicadoEm": "2026-12-24T16:36:12.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Fiocruz identifica avanço de nova variante da Covid em 16 estados e no DF",
-     "tituloMarcado": [
-      [
-       "Fiocruz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "identifica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "avanço",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "variante",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Covid",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "16",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estados",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "DF",
-       true
-      ]
-     ],
-     "trecho": "Linhagem PJ.2.1 já responde por 66% das amostras sequenciadas no país, segundo levantamento. Pesquisadores investigam se vírus é mais transmissível",
-     "link": "https://www.cartacapital.com.br/saude/fiocruz-identifica-avanco-de-nova-variante-da-covid-em-16-estados-e-no-df/",
-     "publicadoEm": "2026-12-25T13:06:26.000Z",
      "tipo": "noticia",
      "numero": null
     },
@@ -2019,6 +4271,489 @@
      "trecho": "Virologista ressalta que não há vidências de maior gravidade da doença",
      "link": "https://veja.abril.com.br/saude/covid-19-nova-variante-ja-se-espalhou-para-todas-as-regioes-do-brasil/",
      "publicadoEm": "2026-12-25T15:34:35.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Nova variante da covid-19 se espalha por todas as regiões do Brasil",
+     "tituloMarcado": [
+      [
+       "Nova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "variante",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "covid-19",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "espalha",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "todas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "as",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "regiões",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Brasil",
+       false
+      ]
+     ],
+     "trecho": "Linhagem PJ.2.1 já está presente em 17 estados e se tornou a mais frequente no país segundo levantamento feito pela Fiocruz",
+     "link": "https://www.cnnbrasil.com.br/saude/nova-variante-da-covid-19-se-espalha-por-todas-as-regioes-do-brasil/",
+     "publicadoEm": "2026-12-25T23:34:52.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.gazetadopovo.com.br/economia/camara-do-df-aprova-criacao-de-estatal-temporaria-para-absorver-rombo-no-brb/",
+   "veiculos": 4,
+   "primeiro": "2026-12-24T02:13:38.000Z",
+   "ultimo": "2026-12-25T20:17:20.000Z",
+   "comuns": [
+    "estatal",
+    "BRB",
+    "cria",
+    "administrar",
+    "reestruturação"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Câmara do DF aprova criação de estatal temporária para absorver rombo no BRB",
+     "tituloMarcado": [
+      [
+       "Câmara",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "DF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aprova",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "criação",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estatal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "temporária",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "absorver",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rombo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "BRB",
+       false
+      ]
+     ],
+     "trecho": "Deputados distritais inseriram emenda para obrigar nova empresa pública a prestar contas.",
+     "link": "https://www.gazetadopovo.com.br/economia/camara-do-df-aprova-criacao-de-estatal-temporaria-para-absorver-rombo-no-brb/",
+     "publicadoEm": "2026-12-24T02:13:38.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "GDF cria estatal para administrar reestruturação do BRB",
+     "tituloMarcado": [
+      [
+       "GDF",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estatal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "administrar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reestruturação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "BRB",
+       false
+      ]
+     ],
+     "trecho": "A governadora do Distrito Federal, Celina Leão, sancionou lei que cria empresa responsável por reestruturar o Banco de Brasília (BRB). O banco estatal vive uma grave crise causada por operações fraudulentas do Banco…",
+     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/gdf-cria-estatal-para-administrar-reestruturacao-do-brb",
+     "publicadoEm": "2026-12-25T15:01:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Governo do Distrito Federal cria estatal para administrar reestruturação do BRB",
+     "tituloMarcado": [
+      [
+       "Governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Distrito",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Federal",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estatal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "administrar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reestruturação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "BRB",
+       false
+      ]
+     ],
+     "trecho": "Empresa vai absorver passivo decorrente da relação com o Banco Master",
+     "link": "https://veja.abril.com.br/economia/governo-do-distrito-federal-cria-estatal-para-administrar-reestruturacao-do-brb/",
+     "publicadoEm": "2026-12-25T15:17:05.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Governo do DF cria estatal para administrar reestruturação do BRB",
+     "tituloMarcado": [
+      [
+       "Governo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "DF",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estatal",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "administrar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reestruturação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "BRB",
+       false
+      ]
+     ],
+     "trecho": "Empresa vai absorver passivo decorrente da relação com o Banco Master",
+     "link": "https://www.cartacapital.com.br/economia/governo-do-df-cria-estatal-para-administrar-reestruturacao-do-brb/",
+     "publicadoEm": "2026-12-25T20:17:20.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -2454,654 +5189,168 @@
    ]
   },
   {
-   "id": "https://www.cartacapital.com.br/cartalab/harry-potter-estreia-em-serie-com-dois-episodios-e-elenco-novo-na-hbo-max/",
+   "id": "https://www.gazetadopovo.com.br/mundo/objeto-que-cruzou-a-fronteira-em-linha-reta-foi-abatido-pela-finlandia-e-era-provavel-missil-russo/",
    "veiculos": 3,
-   "primeiro": "2026-12-25T15:54:02.000Z",
-   "ultimo": "2026-12-25T19:06:29.000Z",
+   "primeiro": "2026-12-25T13:00:48.000Z",
+   "ultimo": "2026-12-26T00:38:13.000Z",
    "comuns": [
-    "Harry",
-    "Potter",
-    "série",
-    "elenco",
-    "HBO",
-    "Max"
+    "Objeto",
+    "Finlândia",
+    "provável",
+    "míssil",
+    "russo"
    ],
    "politica": null,
    "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Objeto que cruzou a fronteira em linha reta foi abatido pela Finlândia e era provável míssil russo",
+     "tituloMarcado": [
+      [
+       "Objeto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cruzou",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fronteira",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "linha",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "foi",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "abatido",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pela",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Finlândia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "era",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "provável",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "míssil",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "russo",
+       false
+      ]
+     ],
+     "trecho": "Governo finlandês disse que o objeto abatido na quarta-feira era \"muito provavelmente\" um míssil de cruzeiro Kh-101 com ogiva explosiva. Von der Leyen fala em ação \"completamente inaceitável\".",
+     "link": "https://www.gazetadopovo.com.br/mundo/objeto-que-cruzou-a-fronteira-em-linha-reta-foi-abatido-pela-finlandia-e-era-provavel-missil-russo/",
+     "publicadoEm": "2026-12-25T13:00:48.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
     {
      "veiculo": "cartacapital",
-     "titulo": "‘Harry Potter’ estreia em série com dois episódios e elenco novo na HBO Max",
+     "titulo": "Finlândia diz que objeto derrubado no centro do país provavelmente é míssil russo",
      "tituloMarcado": [
       [
-       "‘Harry",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Potter’",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "estreia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "série",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dois",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "episódios",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "elenco",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "HBO",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Max",
-       false
-      ]
-     ],
-     "trecho": "Adaptação de 'A Pedra Filosofal' traz Dominic McLaughlin, Arabella Stanton e Alastair Stout; são oito episódios, com um por semana",
-     "link": "https://www.cartacapital.com.br/cartalab/harry-potter-estreia-em-serie-com-dois-episodios-e-elenco-novo-na-hbo-max/",
-     "publicadoEm": "2026-12-25T15:54:02.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Harry Potter: showrunner e atores revelam os bastidores da nova série da HBO Max",
-     "tituloMarcado": [
-      [
-       "Harry",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Potter:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "showrunner",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atores",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "revelam",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "os",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bastidores",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nova",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "série",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "HBO",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Max",
-       false
-      ]
-     ],
-     "trecho": "Francesca Gardiner, Daniel Rigby e Nick Frost falaram com VEJA sobre a nova adaptação dos livros de J.K. Rowling",
-     "link": "https://veja.abril.com.br/cultura/harry-potter-showrunner-e-atores-revelam-os-bastidores-da-nova-serie-da-hbo-max/",
-     "publicadoEm": "2026-12-25T19:00:36.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "“McGonagall beberia uísque puro”: elenco de “Harry Potter” revela bastidores da série",
-     "tituloMarcado": [
-      [
-       "“McGonagall",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "beberia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "uísque",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "puro”:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "elenco",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“Harry",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Potter”",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "revela",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bastidores",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "série",
-       false
-      ]
-     ],
-     "trecho": "Paapa Essiedu, Janet McTeer e Luke Thallon viveram Severus Snape, Minerva McGonagall e Quirino Quirrell na nova produção da HBO Max",
-     "link": "https://www.cnnbrasil.com.br/pop/streaming/mcgonagall-beberia-uisque-puro-elenco-de-harry-potter-revela-bastidores-da-serie/",
-     "publicadoEm": "2026-12-25T19:06:29.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/politica/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti/",
-   "veiculos": 3,
-   "primeiro": "2026-12-25T00:28:13.000Z",
-   "ultimo": "2026-12-25T19:04:07.000Z",
-   "comuns": [
-    "apresenta",
-    "melhora",
-    "Sarney",
-    "consciente",
-    "segue",
-    "UTI"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI",
-     "tituloMarcado": [
-      [
-       "Ex-presidente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "José",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sarney",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apresenta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "melhora,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "está",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "consciente,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "segue",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "UTI",
-       false
-      ]
-     ],
-     "trecho": "O ex-presidente José Sarney, de 96 anos, apresentou melhora no quadro de saúde nesta quinta-feira, 24, e está consciente e lúcido, segundo apurou o Estadão. Ele segue internado na Unidade de Terapia Intensiva (UTI) do…",
-     "link": "https://www.estadao.com.br/politica/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti/",
-     "publicadoEm": "2026-12-25T00:28:13.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Sarney apresenta melhora, está consciente, mas segue na UTI em SP",
-     "tituloMarcado": [
-      [
-       "Sarney",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apresenta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "melhora,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "está",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "consciente,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "segue",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "UTI",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP",
-       true
-      ]
-     ],
-     "trecho": "Ex-presidente de 96 anos foi trazido ao Hospital Sírio-Libanês, em São Paulo, para tratar uma broncopneumonia e infecção urinária",
-     "link": "https://www.cnnbrasil.com.br/politica/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti/",
-     "publicadoEm": "2026-12-25T17:07:09.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Adolescente ferida em acidente com bicicleta elétrica em Adamantina apresenta melhora, diz pai",
-     "tituloMarcado": [
-      [
-       "Adolescente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ferida",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acidente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bicicleta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "elétrica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Adamantina",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apresenta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "melhora,",
+       "Finlândia",
        false
       ],
       [
@@ -3117,13 +5366,2102 @@
        ""
       ],
       [
-       "pai",
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "objeto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "derrubado",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "centro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "país",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "provavelmente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "míssil",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "russo",
+       false
+      ]
+     ],
+     "trecho": "O incidente não deixou vítimas. A Guarda de Fronteira do país abriu uma investigação por suposta violação do território",
+     "link": "https://www.cartacapital.com.br/mundo/finlandia-diz-que-objeto-derrubado-no-centro-do-pais-provavelmente-e-missil-russo/",
+     "publicadoEm": "2026-12-25T20:24:32.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Otan diz que reforçará defesas após Finlândia abater objeto aéreo",
+     "tituloMarcado": [
+      [
+       "Otan",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reforçará",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "defesas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Finlândia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "abater",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "objeto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aéreo",
        true
       ]
      ],
-     "trecho": "Adolescente de 16 anos segue internada em Marília (SP) e apresenta melhora no quadro de saúde Reprodução/Redes Sociais Adolescente de 16 anos segue internada em Marília (SP) e apresenta melhora no quadro de saúde…",
-     "link": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/25/adolescente-ferida-em-acidente-com-bicicleta-eletrica-em-adamantina-apresenta-melhora-diz-pai.ghtml",
-     "publicadoEm": "2026-12-25T19:04:07.000Z",
+     "trecho": "Presidente finlandês diz ser altamente provável que o artefato derrubado seja um míssil de cruzeiro russo com explosivos",
+     "link": "https://www.poder360.com.br/poder-internacional/otan-diz-que-reforcara-defesas-apos-finlandia-abater-objeto-aereo/",
+     "publicadoEm": "2026-12-26T00:38:13.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/brasil/desequilibrio-entre-os-extremos-diferenca-de-temperatura-entre-o-rio-de-janeiro-e-cidade-da-russia/",
+   "veiculos": 3,
+   "primeiro": "2026-12-24T20:03:12.000Z",
+   "ultimo": "2026-12-25T23:22:52.000Z",
+   "comuns": [
+    "extremos",
+    "cidade",
+    "calor"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Diferença entre extremos: temperatura entre o Rio de Janeiro e cidade da Rússia é de quase 100°C",
+     "tituloMarcado": [
+      [
+       "Diferença",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "extremos:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "temperatura",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Janeiro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cidade",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rússia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quase",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "100°C",
+       false
+      ]
+     ],
+     "trecho": "Enquanto as cidades do Rio de Janeiro e de São Paulo batem recordes de calor, regiões do outro lado do hemisfério vivem o oposto: um frio extremo. O país que mais se destaca é a Rússia, com nove regiões entre as 10 mais…",
+     "link": "https://www.estadao.com.br/brasil/desequilibrio-entre-os-extremos-diferenca-de-temperatura-entre-o-rio-de-janeiro-e-cidade-da-russia/",
+     "publicadoEm": "2026-12-24T20:03:12.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Arborização ajuda a reduzir calor extremo nas cidades em até 8°C",
+     "tituloMarcado": [
+      [
+       "Arborização",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ajuda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reduzir",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "calor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "extremo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cidades",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "8°C",
+       false
+      ]
+     ],
+     "trecho": "Nesta quarta-feira (24), o Rio de Janeiro entrou, pela primeira vez na história, no nível 5 de calor, o estágio mais elevado do protocolo da prefeitura da capital. Mas o impacto não é igual para todo mundo. Uma análise…",
+     "link": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/arborizacao-ajuda-reduzir-calor-extremo-nas-cidades-em-ate-8degc",
+     "publicadoEm": "2026-12-25T19:31:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Calorão: Brasil tem 30 cidades sob risco de calor extremo. Confira a lista",
+     "tituloMarcado": [
+      [
+       "Calorão:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Brasil",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "30",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cidades",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sob",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "risco",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "calor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "extremo.",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Confira",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lista",
+       true
+      ]
+     ],
+     "trecho": "Municípios estão distribuídos entre Santa Catarina, São Paulo, Paraíba e Rio de Janeiro. Outras 664 cidades estão sob risco severo de calor",
+     "link": "https://www.metropoles.com/brasil/calorao-brasil-tem-30-cidades-sob-risco-de-calor-extremo-confira-a-lista",
+     "publicadoEm": "2026-12-25T23:22:52.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.bbc.com/portuguese/articles/cmvggpl1yd73o?at_medium=RSS&at_campaign=rss",
+   "veiculos": 3,
+   "primeiro": "2026-12-25T12:15:53.000Z",
+   "ultimo": "2026-12-25T19:51:38.000Z",
+   "comuns": [
+    "árvore",
+    "Natal",
+    "estrelas",
+    "feita",
+    "fica",
+    "2.500"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "bbc",
+     "titulo": "A 'árvore de Natal' feita de estrelas que fica a 2.500 anos-luz da Terra",
+     "tituloMarcado": [
+      [
+       "A",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'árvore",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal'",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "feita",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estrelas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fica",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "2.500",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos-luz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Terra",
+       false
+      ]
+     ],
+     "trecho": "As estrelas, que lembram enfeites coloridos e cintilantes, foram detectadas brilhando através de uma nuvem de gás e poeira pelo Observatório Chandra. Imagem foi divulgada pela Nasa para celebrar o Natal.",
+     "link": "https://www.bbc.com/portuguese/articles/cmvggpl1yd73o?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-25T12:15:53.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "A 'árvore de Natal' feita de estrelas que fica a 2.500 anos-luz da Terra",
+     "tituloMarcado": [
+      [
+       "A",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'árvore",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal'",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "feita",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estrelas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fica",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "2.500",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos-luz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Terra",
+       false
+      ]
+     ],
+     "trecho": "A Nasa entrou no clima natalino e divulgou uma imagem de um aglomerado de estrelas jovens que lembra uma árvore de Natal iluminada, localizado a cerca de 2.500 anos-luz da Terra.",
+     "link": "https://www1.folha.uol.com.br/ciencia/2026/12/a-arvore-de-natal-feita-de-estrelas-que-fica-a-2500-anos-luz-da-terra.shtml",
+     "publicadoEm": "2026-12-25T14:41:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Parece decoração de Natal, mas é uma árvore de estrelas registrada pela Nasa no espaço; veja em detalhes",
+     "tituloMarcado": [
+      [
+       "Parece",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "decoração",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "uma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "árvore",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estrelas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "registrada",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pela",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Nasa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "espaço;",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "veja",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "detalhes",
+       true
+      ]
+     ],
+     "trecho": "Imagem divulgada pela agência espacial norte-americana na véspera de Natal mostra a região NGC 2264, a cerca de 2.500 anos-luz da Terra, onde estrelas jovens estão distribuídas em uma estrutura que lembra uma árvore…",
+     "link": "https://www.cnnbrasil.com.br/ciencia/parece-decoracao-de-natal-mas-e-uma-arvore-de-estrelas-registrada-pela-nasa-no-espaco-veja-em-detalhes/",
+     "publicadoEm": "2026-12-25T19:51:38.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/mercado/2026/12/ex-ministra-sera-chefe-da-comunicacao-da-fazenda-sob-trabuco.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-25T13:59:00.000Z",
+   "ultimo": "2026-12-25T19:49:37.000Z",
+   "comuns": [
+    "Ex-ministra",
+    "comunicação",
+    "Fazenda",
+    "Trabuco",
+    "será",
+    "chefe"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Ex-ministra será chefe da comunicação da Fazenda sob Trabuco",
+     "tituloMarcado": [
+      [
+       "Ex-ministra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "será",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chefe",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comunicação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fazenda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sob",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trabuco",
+       false
+      ]
+     ],
+     "trecho": "O Ministério da Fazenda anunciou nesta quinta-feira (24) a jornalista Helena Chagas como chefe da assessoria de comunicação da pasta durante a gestão de Luiz Carlos Trabuco.",
+     "link": "https://www1.folha.uol.com.br/mercado/2026/12/ex-ministra-sera-chefe-da-comunicacao-da-fazenda-sob-trabuco.shtml",
+     "publicadoEm": "2026-12-25T13:59:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Ex-ministra de Dilma será chefe da comunicação de Trabuco na Fazenda",
+     "tituloMarcado": [
+      [
+       "Ex-ministra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dilma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "será",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chefe",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comunicação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trabuco",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fazenda",
+       false
+      ]
+     ],
+     "trecho": "BRASÍLIA – A jornalista Helena Chagas vai chefiar a Assessoria Especial de Comunicação Social do Ministério da Fazenda na gestão de Luiz Carlos Trabuco, a partir de janeiro, no governo Lula 4. Com graduação em…",
+     "link": "https://www.estadao.com.br/economia/ex-ministra-de-dilma-sera-chefe-da-comunicacao-de-trabuco-na-fazenda/",
+     "publicadoEm": "2026-12-25T16:04:22.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Ex-ministra de Dilma vai chefiar comunicação da Fazenda na gestão Trabuco",
+     "tituloMarcado": [
+      [
+       "Ex-ministra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dilma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chefiar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "comunicação",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fazenda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "gestão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Trabuco",
+       false
+      ]
+     ],
+     "trecho": "Helena Chagas comandou a Secretaria de Comunicação Social da Presidência entre 2011 e 2014 e atualmente integra a equipe da ApexBrasil",
+     "link": "https://www.cnnbrasil.com.br/economia/ex-ministra-de-dilma-vai-chefiar-comunicacao-da-fazenda-na-gestao-trabuco/",
+     "publicadoEm": "2026-12-25T19:49:37.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.bbc.com/portuguese/articles/cmx22lxpyg77o?at_medium=RSS&at_campaign=rss",
+   "veiculos": 3,
+   "primeiro": "2026-12-25T11:01:03.000Z",
+   "ultimo": "2026-12-25T19:32:14.000Z",
+   "comuns": [
+    "série",
+    "Harry",
+    "Potter",
+    "superar",
+    "filmes",
+    "pode"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "bbc",
+     "titulo": "Por que a série de 'Harry Potter' pode superar os filmes e até os livros — mas ainda frustrar alguns fãs",
+     "tituloMarcado": [
+      [
+       "Por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "série",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Harry",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Potter'",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "superar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "filmes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "livros",
+       false
+      ],
+      [
+       " — ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ainda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "frustrar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alguns",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fãs",
+       false
+      ]
+     ],
+     "trecho": "Enquanto J. K. Rowling teve pouco mais de 250 páginas para contar a história, os diretores da produção da HBO dispõem de cerca de oito horas.",
+     "link": "https://www.bbc.com/portuguese/articles/cmx22lxpyg77o?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-25T11:01:03.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Por que a série de 'Harry Potter' pode superar os filmes e até os livros, mas ainda frustrar alguns fãs",
+     "tituloMarcado": [
+      [
+       "Por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "série",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Harry",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Potter'",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "superar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "filmes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "livros,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ainda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "frustrar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alguns",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fãs",
+       false
+      ]
+     ],
+     "trecho": "A série que leva os livros de \" Harry Potter \" mais uma vez às telas estreia na manhã desta sexta-feira (25), na plataforma de streaming HBO Max, cercada de críticas -embora o público ainda não tenha assistido à…",
+     "link": "https://f5.folha.uol.com.br/cinema-e-series/2026/12/por-que-a-serie-de-harry-potter-pode-superar-os-filmes-e-ate-os-livros-mas-ainda-frustrar-alguns-fas.shtml",
+     "publicadoEm": "2026-12-25T12:35:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Série de Harry Potter estreia com aprovação superior à do primeiro filme no Rotten Tomatoes",
+     "tituloMarcado": [
+      [
+       "Série",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Harry",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Potter",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estreia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aprovação",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "superior",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "primeiro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "filme",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rotten",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Tomatoes",
+       true
+      ]
+     ],
+     "trecho": "Produção da HBO alcançou 86% de aprovação da crítica e terá episódios lançados semanalmente até fevereiro",
+     "link": "https://veja.abril.com.br/cultura/serie-de-harry-potter-estreia-com-aprovacao-superior-a-do-primeiro-filme-no-rotten-tomatoes/",
+     "publicadoEm": "2026-12-25T19:32:14.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pedido-de-gonet-para-mendonca-deixar-caso-master-e-inedito-entenda-os-proximos-passos/",
+   "veiculos": 3,
+   "primeiro": "2026-12-24T20:13:37.000Z",
+   "ultimo": "2026-12-25T19:29:53.000Z",
+   "comuns": [
+    "Pedido",
+    "caso",
+    "Master",
+    "Gonet",
+    "Fachin"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Pedido de Gonet para Mendonça deixar caso Master é inédito; entenda os próximos passos",
+     "tituloMarcado": [
+      [
+       "Pedido",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Gonet",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mendonça",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deixar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "caso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "inédito;",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entenda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "próximos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "passos",
+       true
+      ]
+     ],
+     "trecho": "O pedido da Procuradoria-Geral da República (PGR) para retirar imediatamente o ministro André Mendonça da relatoria do caso Banco Master é inédito no Supremo Tribunal Federal (STF). Pela primeira vez, o chefe do…",
+     "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pedido-de-gonet-para-mendonca-deixar-caso-master-e-inedito-entenda-os-proximos-passos/",
+     "publicadoEm": "2026-12-24T20:13:37.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Fachin volta a falar em “serenidade” ao abordar pedido de Gonet para assumir o caso Master",
+     "tituloMarcado": [
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "volta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "falar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“serenidade”",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "abordar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pedido",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Gonet",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "assumir",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "caso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
+      ]
+     ],
+     "trecho": "Em nota, presidente do STF disse que \"não reivindica competências\" e que se pronunciará nos autos.",
+     "link": "https://www.gazetadopovo.com.br/republica/fachin-volta-a-falar-em-serenidade-ao-analisar-pedido-de-gonet-para-assumir-o-caso-master/",
+     "publicadoEm": "2026-12-25T18:40:56.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Pedido da PGR para Fachin reassumir relatoria do caso Master surpreende ala do STF",
+     "tituloMarcado": [
+      [
+       "Pedido",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PGR",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reassumir",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "relatoria",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "caso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "surpreende",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ala",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "STF",
+       true
+      ]
+     ],
+     "trecho": "Pedido da Procuradoria-Geral da República para mudança na relatoria do caso Banco Master é considerado inédito e gera repercussão no Supremo; a apuração é de Larissa Rodrigues para o CNN 360º",
+     "link": "https://www.cnnbrasil.com.br/politica/pedido-da-pgr-para-fachin-reassumir-relatoria-do-caso-master-surpreende-ala-do-stf/",
+     "publicadoEm": "2026-12-25T19:29:53.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -3474,2793 +7812,6 @@
      "trecho": "Inmet emitiu alerta vermelho para partes das regiões Sudeste, Centro-Oeste e Nordeste até segunda-feira, 28",
      "link": "https://veja.abril.com.br/brasil/onda-de-calor-estados-podem-registrar-temperatura-de-mais-de-40oc-neste-sabado/",
      "publicadoEm": "2026-12-25T18:58:29.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/mundo/hamas-acusa-milei-de-decadencia-moral-por-chamar-palestinos-de-neonazistas/",
-   "veiculos": 3,
-   "primeiro": "2026-12-24T15:05:54.000Z",
-   "ultimo": "2026-12-25T18:58:17.000Z",
-   "comuns": [
-    "Milei",
-    "Argentina"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Hamas acusa Milei de “decadência moral” por chamar palestinos de “neonazistas”",
-     "tituloMarcado": [
-      [
-       "Hamas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acusa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Milei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“decadência",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "moral”",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chamar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "palestinos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“neonazistas”",
-       true
-      ]
-     ],
-     "trecho": "Presidente argentino disse em entrevista que \"tudo o que Israel faz é legítima defesa\". No mesmo dia, a Argentina chega ao Natal com vendas em queda e consumo retraído.",
-     "link": "https://www.gazetadopovo.com.br/mundo/hamas-acusa-milei-de-decadencia-moral-por-chamar-palestinos-de-neonazistas/",
-     "publicadoEm": "2026-12-24T15:05:54.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Milei admite queda do PIB, mas descarta recessão da Argentina",
-     "tituloMarcado": [
-      [
-       "Milei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "admite",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "queda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PIB,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "descarta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recessão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Argentina",
-       false
-      ]
-     ],
-     "trecho": "O presidente da Argentina, Javier Milei, descartou que o país esteja em recessão, em entrevista ao jornalista Pedro Rosemblat, do canal de streaming argentino ‘Gelatina’. Segundo ele, a economia passou por um período de…",
-     "link": "https://www.estadao.com.br/economia/milei-admite-queda-pib-descarta-recessao-argentina/",
-     "publicadoEm": "2026-12-24T16:00:05.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "uol",
-     "titulo": "Milei prevê o \"fim inevitável\" da inflação na Argentina",
-     "tituloMarcado": [
-      [
-       "Milei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prevê",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "\"fim",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "inevitável\"",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "inflação",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Argentina",
-       false
-      ]
-     ],
-     "trecho": "O presidente Javier Milei previu o \"fim inevitável\" da inflação na Argentina em uma mensagem de Natal a dez meses das eleições de outubro, nas quais tentará a reeleição.",
-     "link": "https://noticias.uol.com.br/ultimas-noticias/afp/2026/12/25/milei-preve-o-fim-inevitavel-da-inflacao-na-argentina.htm",
-     "publicadoEm": "2026-12-25T18:58:17.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/internacional/rei-charles-diz-em/",
-   "veiculos": 3,
-   "primeiro": "2026-12-25T15:59:46.000Z",
-   "ultimo": "2026-12-25T17:39:16.000Z",
-   "comuns": [
-    "Rei",
-    "Charles",
-    "IA",
-    "Natal",
-    "não",
-    "humanidade"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Rei Charles diz em mensagem de Natal que IA não deve ofuscar humanidade",
-     "tituloMarcado": [
-      [
-       "Rei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Charles",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mensagem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "IA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deve",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ofuscar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "humanidade",
-       false
-      ]
-     ],
-     "trecho": "Monarca liderou a família real em tradicional missa em Sandringham, sem a presença da rainha Camilla, que está se recuperando de uma ⁠gripe",
-     "link": "https://www.cnnbrasil.com.br/internacional/rei-charles-diz-em/",
-     "publicadoEm": "2026-12-25T15:59:46.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Rei Charles III faz apelo para que IA não 'ofusque' qualidades humanas",
-     "tituloMarcado": [
-      [
-       "Rei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Charles",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "III",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "faz",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "apelo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "IA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'ofusque'",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "qualidades",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "humanas",
-       false
-      ]
-     ],
-     "trecho": "Papa Leão XIV faz alerta sobre IA e guerras globais O rei Charles III fez um apelo nesta sexta-feira (25) para que os avanços tecnológicos não \"ofusquem\" a humanidade das pessoas em sua tradicional mensagem de Natal, na…",
-     "link": "https://g1.globo.com/mundo/noticia/2026/12/25/charles-ia.ghtml",
-     "publicadoEm": "2026-12-25T17:15:24.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Rei Charles 3º fala em riscos da IA em discurso de Natal",
-     "tituloMarcado": [
-      [
-       "Rei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Charles",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "3º",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fala",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "riscos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "IA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "discurso",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ]
-     ],
-     "trecho": "Monarca britânico defendeu que avanço tecnológico não se sobreponha à \"humanidade, compaixão e altruísmo\"",
-     "link": "https://www.poder360.com.br/poder-internacional/rei-charles-3o-fala-em-riscos-da-ia-em-discurso-de-natal/",
-     "publicadoEm": "2026-12-25T17:39:16.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/cotidiano/2026/12/justica-manda-prender-ex-vereador-apos-desabamento-com-tres-mortos-em-franco-da-rocha-sp.shtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-25T13:59:00.000Z",
-   "ultimo": "2026-12-25T17:30:39.000Z",
-   "comuns": [
-    "Justiça",
-    "manda",
-    "prender",
-    "ex-vereador",
-    "após",
-    "desabamento"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "Justiça manda prender ex-vereador após desabamento com três mortos em Franco da Rocha (SP)",
-     "tituloMarcado": [
-      [
-       "Justiça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "manda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prender",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ex-vereador",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desabamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "três",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mortos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Franco",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rocha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "(SP)",
-       false
-      ]
-     ],
-     "trecho": "A Justiça de São Paulo decretou na quinta-feira (24) a prisão preventiva (sem prazo) de Antônio Lopes da Silva, 66, apontado como responsável por uma obra no terreno ao lado da casa que desabou em Franco da Rocha, na…",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/justica-manda-prender-ex-vereador-apos-desabamento-com-tres-mortos-em-franco-da-rocha-sp.shtml",
-     "publicadoEm": "2026-12-25T13:59:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Justiça manda prender ex-vereador após desabamento que matou três da mesma família na Grande SP",
-     "tituloMarcado": [
-      [
-       "Justiça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "manda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prender",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ex-vereador",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desabamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "matou",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "três",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mesma",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "família",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Grande",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP",
-       false
-      ]
-     ],
-     "trecho": "Toninho Lopes é investigado por obra sem alvará ao lado do sobrado que desabou em Franco da Rocha na antevéspera do Natal. Defesa diz que ele é inocente",
-     "link": "https://www.cartacapital.com.br/justica/justica-manda-prender-ex-vereador-apos-desabamento-que-matou-tres-da-mesma-familia-na-grande-sp/",
-     "publicadoEm": "2026-12-25T14:58:02.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Justiça manda prender ex-vereador após desabamento que matou 3 em SP",
-     "tituloMarcado": [
-      [
-       "Justiça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "manda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prender",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ex-vereador",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desabamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "matou",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "3",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP",
-       false
-      ]
-     ],
-     "trecho": "Antônio Lopes é investigado por obra irregular em terreno vizinho a sobrado onde estavam as pessoas que morreram",
-     "link": "https://www.poder360.com.br/poder-brasil/justica-manda-prender-ex-vereador-apos-desabamento-que-matou-3-em-sp/",
-     "publicadoEm": "2026-12-25T17:30:39.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/internacional/papa-leao-xiv-faz-alerta-sobre-inteligencia-artificial-no-sermao-de-natal/",
-   "veiculos": 3,
-   "primeiro": "2026-12-25T10:55:12.000Z",
-   "ultimo": "2026-12-25T14:59:04.000Z",
-   "comuns": [
-    "Papa",
-    "Leão",
-    "XIV",
-    "alerta",
-    "inteligência",
-    "artificial"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Papa Leão XIV faz alerta sobre inteligência artificial no sermão de Natal",
-     "tituloMarcado": [
-      [
-       "Papa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Leão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "XIV",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "faz",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "inteligência",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "artificial",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sermão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ]
-     ],
-     "trecho": "Pontífice afirmou que a história de Jesus demonstra que Deus não valoriza o sucesso ou a eficiência de mercado, mas sim a própria humanidade",
-     "link": "https://www.cnnbrasil.com.br/internacional/papa-leao-xiv-faz-alerta-sobre-inteligencia-artificial-no-sermao-de-natal/",
-     "publicadoEm": "2026-12-25T10:55:12.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Papa Leão XIV alerta sobre inteligência artificial e guerras na missa de Natal",
-     "tituloMarcado": [
-      [
-       "Papa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Leão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "XIV",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "inteligência",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "artificial",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "guerras",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "missa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ]
-     ],
-     "trecho": "Papa Leão XIV celebrou missa de Natal alertando sobre os desafios da inteligência artificial, guerras e violência contra os pobres, enfatizando a dignidade humana.",
-     "link": "https://www.gazetadopovo.com.br/mundo/papa-leao-xiv-alerta-sobre-inteligencia-artificial-e-guerras-na-missa-de-natal/",
-     "publicadoEm": "2026-12-25T11:07:15.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Em mensagem de Natal, papa Leão XIV alerta para perigos da inteligência artificial e guerras",
-     "tituloMarcado": [
-      [
-       "Em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mensagem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "papa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Leão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "XIV",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "perigos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "inteligência",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "artificial",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "guerras",
-       false
-      ]
-     ],
-     "trecho": "Pontífice discursou na varanda da Basílica de São Pedro, no Vaticano, para cerca de 25 mil pessoas",
-     "link": "https://veja.abril.com.br/mundo/em-mensagem-de-natal-papa-leao-14-alerta-para-perigos-da-inteligencia-artificial-e-guerras/",
-     "publicadoEm": "2026-12-25T14:59:04.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/mundo/papa-leao-xiv-denuncia-violacoes-graves-do-direito-humanitario-em-guerras/",
-   "veiculos": 3,
-   "primeiro": "2026-12-25T12:37:00.000Z",
-   "ultimo": "2026-12-25T13:27:48.000Z",
-   "comuns": [
-    "Papa",
-    "Leão",
-    "Natal",
-    "Gaza",
-    "Ucrânia",
-    "Sudão"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Papa Leão XIV denuncia violações graves do direito humanitário em guerras",
-     "tituloMarcado": [
-      [
-       "Papa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Leão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "XIV",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "denuncia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "violações",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "graves",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "direito",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "humanitário",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "guerras",
-       true
-      ]
-     ],
-     "trecho": "Papa Leão XIV condenou no Natal as graves violações do direito humanitário internacional em conflitos armados, destacando o sofrimento de crianças na Ucrânia, Gaza e Sudão.",
-     "link": "https://www.gazetadopovo.com.br/mundo/papa-leao-xiv-denuncia-violacoes-graves-do-direito-humanitario-em-guerras/",
-     "publicadoEm": "2026-12-25T12:37:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Em mensagem de Natal, Leão 14 alerta para riscos da IA e sofrimento em Gaza, na Ucrânia e no Sudão",
-     "tituloMarcado": [
-      [
-       "Em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mensagem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Leão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "14",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alerta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "riscos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "IA",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sofrimento",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gaza,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ucrânia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sudão",
-       false
-      ]
-     ],
-     "trecho": "O papa Leão 14 instou o mundo, em uma fervorosa mensagem de Natal nesta sexta-feira (25), a \"despertar\" para os riscos da inteligência artificial e para o sofrimento humano na Ucrânia e na Faixa de Gaza.",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/em-mensagem-de-natal-leao-14-alerta-para-riscos-da-ia-e-sofrimento-em-gaza-na-ucrania-e-no-sudao.shtml",
-     "publicadoEm": "2026-12-25T13:07:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cartacapital",
-     "titulo": "Papa pede paz em Gaza, na Ucrânia e no Sudão durante bênção de Natal",
-     "tituloMarcado": [
-      [
-       "Papa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "paz",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gaza,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ucrânia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Sudão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "durante",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bênção",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ]
-     ],
-     "trecho": "Em mensagem natalina, pontífice lembra o sofrimento das populações atingidas por guerras e faz apelo pelo fim dos conflitos",
-     "link": "https://www.cartacapital.com.br/mundo/papa-pede-paz-em-gaza-na-ucrania-e-no-sudao-durante-bencao-de-natal/",
-     "publicadoEm": "2026-12-25T13:27:48.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/politica/lula-celebra-fim-das-bets-e-da-escala-6x1-e-promete-comida-mais-barata-em-pronunciamento-de-natal/",
-   "veiculos": 3,
-   "primeiro": "2026-12-24T23:19:28.000Z",
-   "ultimo": "2026-12-25T00:25:00.000Z",
-   "comuns": [
-    "Lula",
-    "bets",
-    "celebra",
-    "fim",
-    "escala",
-    "6x1"
-   ],
-   "politica": "Lula",
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Lula celebra fim das bets e da escala 6x1, admite alta no custo de vida e promete comida mais barata",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "celebra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "das",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bets",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escala",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "6x1,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "admite",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "custo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vida",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promete",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "comida",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "barata",
-       true
-      ]
-     ],
-     "trecho": "BRASÍLIA – O presidente Luiz Inácio Lula da Silva aproveitou o pronunciamento de Natal nesta quinta-feira, 24, para celebrar a proibição das Bets pelo seu governo e o fim da escala 6x1, temas que já tinha explorado na…",
-     "link": "https://www.estadao.com.br/politica/lula-celebra-fim-das-bets-e-da-escala-6x1-e-promete-comida-mais-barata-em-pronunciamento-de-natal/",
-     "publicadoEm": "2026-12-24T23:19:28.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Lula promete tarifa zero em 2027, diz que não deixará bets voltarem e admite alta do custo de vida",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "promete",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tarifa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "zero",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2027,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixará",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bets",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "voltarem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "admite",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "alta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "custo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vida",
-       false
-      ]
-     ],
-     "trecho": "O presidente Luiz Inácio Lula da Silva (PT) destacou, em pronunciamento de Natal veiculado nesta quinta-feira (24), o fim da escala 6x1 e a proibição das bets, mas reconheceu que o brasileiro é afetado pela alta do…",
-     "link": "https://www1.folha.uol.com.br/mercado/2026/12/lula-promete-tarifa-zero-em-2027-diz-que-nao-deixara-bets-voltarem-e-admite-alta-do-custo-de-vida.shtml",
-     "publicadoEm": "2026-12-24T23:37:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-     "tituloMarcado": [
-      [
-       "Em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pronunciamento,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "celebra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escala",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "6x1",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "das",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bets",
-       false
-      ]
-     ],
-     "trecho": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos…",
-     "link": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
-     "publicadoEm": "2026-12-25T00:25:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/economia/noticia/2026/12/23/conta-de-luz-aneel-mantem-bandeira-tarifaria-verde-em-janeiro.ghtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-23T23:21:20.000Z",
-   "ultimo": "2026-12-24T21:38:41.000Z",
-   "comuns": [
-    "janeiro",
-    "Conta",
-    "luz",
-    "bandeira",
-    "tarifária",
-    "verde"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "g1",
-     "titulo": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
-     "tituloMarcado": [
-      [
-       "Conta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "luz:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Aneel",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mantém",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bandeira",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tarifária",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "verde",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "janeiro",
-       false
-      ]
-     ],
-     "trecho": "A Agência Nacional de Energia Elétrica (Aneel) anunciou nesta quarta-feira (23) que a bandeira tarifaria para janeiro de 2027 será verde. Isso quer dizer que a conta de luz não terá valor adicional. \"O volume atual de…",
-     "link": "https://g1.globo.com/economia/noticia/2026/12/23/conta-de-luz-aneel-mantem-bandeira-tarifaria-verde-em-janeiro.ghtml",
-     "publicadoEm": "2026-12-23T23:21:20.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
-     "tituloMarcado": [
-      [
-       "Com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "bandeira",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tarifária",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "verde,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "energia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "terá",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "custo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "extra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "janeiro",
-       false
-      ]
-     ],
-     "trecho": "O mês de janeiro continuará sem cobrança de taxa extra nas contas de energia elétrica dos brasileiros. A Agência Nacional de Energia Elétrica (Aneel) manteve a bandeira tarifária verde pelo quarto mês seguido. Segundo a…",
-     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/com-bandeira-tarifaria-verde-energia-nao-tera-custo-extra-em-janeiro",
-     "publicadoEm": "2026-12-24T00:56:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Conta de luz seguirá sem cobrança extra em janeiro mesmo com calorão",
-     "tituloMarcado": [
-      [
-       "Conta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "luz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "seguirá",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cobrança",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "extra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "janeiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mesmo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "calorão",
-       true
-      ]
-     ],
-     "trecho": "Aneel mantém bandeira verde pelo quarto mês seguido, apesar da onda de calor e da previsão de temperaturas próximas de 40°C no país.",
-     "link": "https://www.gazetadopovo.com.br/economia/conta-luz-sem-cobranca-extra-janeiro-mesmo-com-calorao/",
-     "publicadoEm": "2026-12-24T21:38:41.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/economia/salario-minimo-vai-subir-para-r-1743-a-partir-de-1-de-janeiro-de-2027/",
-   "veiculos": 3,
-   "primeiro": "2026-12-24T13:26:29.000Z",
-   "ultimo": "2026-12-24T15:06:00.000Z",
-   "comuns": [
-    "Salário",
-    "mínimo",
-    "1.743",
-    "Decreto",
-    "fixa"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Salário mínimo vai subir para R$ 1.743 a partir de 1º de janeiro de 2027",
-     "tituloMarcado": [
-      [
-       "Salário",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mínimo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "subir",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "1.743",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "partir",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "1º",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "janeiro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2027",
-       true
-      ]
-     ],
-     "trecho": "A partir de 1º de janeiro de 2027, o salário mínimo do brasileiro subirá dos atuais R$ 1.621 para R$ 1.743. O reajuste de R$ 122 representa uma alta de 7,52%. O valor consta no Decreto nº 13.219, de 23 de dezembro de…",
-     "link": "https://www.estadao.com.br/economia/salario-minimo-vai-subir-para-r-1743-a-partir-de-1-de-janeiro-de-2027/",
-     "publicadoEm": "2026-12-24T13:26:29.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Decreto fixa novo salário mínimo e incorpora mudanças da escala 6×1",
-     "tituloMarcado": [
-      [
-       "Decreto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fixa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "salário",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mínimo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "incorpora",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mudanças",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "escala",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "6×1",
-       false
-      ]
-     ],
-     "trecho": "Decreto de Lula fixa salário mínimo de R$ 1.743 em 2027 e prevê mudança no valor da hora trabalhada com a redução da jornada",
-     "link": "https://www.gazetadopovo.com.br/economia/decreto-fixa-novo-salario-minimo-e-incorpora-mudancas-da-escala-6x1/",
-     "publicadoEm": "2026-12-24T14:46:29.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-     "tituloMarcado": [
-      [
-       "Decreto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fixa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "salário",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mínimo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "R$",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "1.743",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "publicado",
-       true
-      ]
-     ],
-     "trecho": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23). O aumento, em…",
-     "link": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-     "publicadoEm": "2026-12-24T15:06:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
