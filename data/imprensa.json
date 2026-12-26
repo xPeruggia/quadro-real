@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-26T15:36:43.468Z",
+ "geradoEm": "2026-12-26T17:55:40.778Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -8,7 +8,7 @@
    "nome": "g1",
    "idioma": "pt",
    "ok": true,
-   "materias": 110
+   "materias": 108
   },
   {
    "id": "folha",
@@ -22,7 +22,7 @@
    "nome": "Estadão",
    "idioma": "pt",
    "ok": true,
-   "materias": 51
+   "materias": 50
   },
   {
    "id": "cnn",
@@ -50,7 +50,7 @@
    "nome": "Agência Brasil",
    "idioma": "pt",
    "ok": true,
-   "materias": 14
+   "materias": 13
   },
   {
    "id": "poder360",
@@ -64,14 +64,14 @@
    "nome": "UOL",
    "idioma": "pt",
    "ok": true,
-   "materias": 15
+   "materias": 14
   },
   {
    "id": "gazetadopovo",
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 137
+   "materias": 132
   },
   {
    "id": "cartacapital",
@@ -95,20 +95,20 @@
    "materias": 20
   }
  ],
- "totalMaterias": 566,
+ "totalMaterias": 554,
  "comparacoes": [
   {
    "id": "https://www.estadao.com.br/brasil/incendio-lar-idosos-mortos-santa-catarina-npr/",
-   "veiculos": 9,
+   "veiculos": 10,
    "primeiro": "2026-12-26T01:08:24.000Z",
-   "ultimo": "2026-12-26T15:23:48.000Z",
+   "ultimo": "2026-12-26T17:48:25.000Z",
    "comuns": [
     "Incêndio",
+    "lar",
     "idosos",
     "14",
     "mortos",
-    "SC",
-    "lar"
+    "SC"
    ],
    "politica": null,
    "materias": [
@@ -508,7 +508,7 @@
       ],
       [
        "tragédia",
-       false
+       true
       ],
       [
        " ",
@@ -923,258 +923,12 @@
      "numero": null
     },
     {
-     "veiculo": "metropoles",
-     "titulo": "Lula lamenta tragédia em lar de idosos em SC e oferece ajuda do governo",
-     "tituloMarcado": [
-      [
-       "Lula",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lamenta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tragédia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "idosos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "oferece",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ajuda",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "governo",
-       true
-      ]
-     ],
-     "trecho": "Incêndio em casa de idosos na cidade de Porto Belo começou por volta das 19h30 na noite de Natal e deixou 14 mortos",
-     "link": "https://www.metropoles.com/brasil/lula-lamenta-tragedia-em-lar-de-idosos-em-sc-e-oferece-ajuda-do-governo",
-     "publicadoEm": "2026-12-26T14:34:54.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Sete idosos recebem atendimento após incêndio em casa de repouso em SC; dois seguem internados",
-     "tituloMarcado": [
-      [
-       "Sete",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "idosos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "recebem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atendimento",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "incêndio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "repouso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SC;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dois",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "seguem",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "internados",
-       true
-      ]
-     ],
-     "trecho": "Sete idosos precisaram de atendimento médico após o incêndio registrado na noite desta sexta-feira (25) na casa de repouso Lírio do Campo, em Porto Belo, no litoral norte de Santa Catarina. A tragédia deixou 14 mortos.",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/sete-idosos-recebem-atendimento-apos-incendio-em-casa-de-repouso-em-sc-dois-seguem-internados.shtml",
-     "publicadoEm": "2026-12-26T15:08:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
      "veiculo": "g1",
-     "titulo": "Quem eram as vítimas de incêndio com 14 mortos em lar de idosos em Porto Belo (SC)",
+     "titulo": "Quem eram as vítimas de incêndio em lar de idosos em Porto Belo, SC",
      "tituloMarcado": [
       [
        "Quem",
-       true
+       false
       ],
       [
        " ",
@@ -1198,7 +952,7 @@
       ],
       [
        "vítimas",
-       true
+       false
       ],
       [
        " ",
@@ -1214,30 +968,6 @@
       ],
       [
        "incêndio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "14",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mortos",
        false
       ],
       [
@@ -1293,7 +1023,7 @@
        ""
       ],
       [
-       "Belo",
+       "Belo,",
        false
       ],
       [
@@ -1301,7 +1031,7 @@
        ""
       ],
       [
-       "(SC)",
+       "SC",
        false
       ]
      ],
@@ -1310,86 +1040,14 @@
      "publicadoEm": "2026-12-26T15:23:48.000Z",
      "tipo": "noticia",
      "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://g1.globo.com/politica/noticia/2026/12/26/lula-diz-que-governo-esta-a-disposicao-e-promete-vistorias-em-lares-de-idosos-apos-incendio-em-sc.ghtml",
-   "veiculos": 6,
-   "primeiro": "2026-12-26T14:27:49.000Z",
-   "ultimo": "2026-12-26T15:40:22.000Z",
-   "comuns": [
-    "Lula",
-    "após",
-    "SC",
-    "casas",
-    "repouso"
-   ],
-   "politica": "Lula",
-   "materias": [
+    },
     {
-     "veiculo": "g1",
-     "titulo": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC",
+     "veiculo": "metropoles",
+     "titulo": "Vítimas de incêndio em lar de idosos de SC são identificadas",
      "tituloMarcado": [
       [
-       "Lula",
+       "Vítimas",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reforçar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscalização",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lares",
-       true
       ],
       [
        " ",
@@ -1397,22 +1055,6 @@
       ],
       [
        "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "idosos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
        false
       ],
       [
@@ -1436,54 +1078,7 @@
        ""
       ],
       [
-       "SC",
-       false
-      ]
-     ],
-     "trecho": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC O presidente Luiz Inácio Lula da Silva (PT) lamentou neste sábado (26) o incêndio em um lar de idosos que deixou pelo menos 14 mortos e…",
-     "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-diz-que-governo-esta-a-disposicao-e-promete-vistorias-em-lares-de-idosos-apos-incendio-em-sc.ghtml",
-     "publicadoEm": "2026-12-26T14:27:49.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Lula cobra vistoria em casas de repouso após morte de idosos em Santa Catarina",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cobra",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vistoria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casas",
+       "lar",
        false
       ],
       [
@@ -1499,7 +1094,7 @@
        ""
       ],
       [
-       "repouso",
+       "idosos",
        false
       ],
       [
@@ -1507,7 +1102,7 @@
        ""
       ],
       [
-       "após",
+       "de",
        false
       ],
       [
@@ -1515,8 +1110,103 @@
        ""
       ],
       [
-       "morte",
-       true
+       "SC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "são",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "identificadas",
+       false
+      ]
+     ],
+     "trecho": "Tragédia deixou 14 mortos e 10 sobreviventes em Porto Belo. Corpos carbonizados dificultam o reconhecimento de seis vítimas",
+     "link": "https://www.metropoles.com/brasil/vitimas-de-incendio-em-lar-de-idosos-de-sc-comecam-a-ser-identificadas",
+     "publicadoEm": "2026-12-26T17:10:49.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Veja quem são as vítimas do incêndio em lar de idosos em Santa Catarina",
+     "tituloMarcado": [
+      [
+       "Veja",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "são",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "as",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vítimas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lar",
+       false
       ],
       [
        " ",
@@ -1548,7 +1238,7 @@
       ],
       [
        "Santa",
-       true
+       false
       ],
       [
        " ",
@@ -1556,117 +1246,21 @@
       ],
       [
        "Catarina",
-       true
+       false
       ]
      ],
-     "trecho": "Presidente lamentou episódio e disse que governo federal está à disposição para prestar assistência",
-     "link": "https://www.cnnbrasil.com.br/politica/lula-cobra-vistoria-em-casas-de-repouso-apos-morte-de-idosos-em-santa-catarina/",
-     "publicadoEm": "2026-12-26T14:33:38.000Z",
+     "trecho": "A Prefeitura de Porto Belo divulgou os nomes de sete vítimas do incêndio que atingiu a Casa de Repouso Lírio do Campo, em Santa Catarina, na noite desta sexta-feira (25). Ao todo, morreram 14 pessoas.",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/veja-quem-sao-as-vitimas-do-incendio-em-lar-de-idosos-em-santa-catarina.shtml",
+     "publicadoEm": "2026-12-26T17:36:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "estadao",
-     "titulo": "Após tragédia em SC, Lula diz que Ministério do Idoso irá fiscalizar casas de repouso do País",
+     "veiculo": "uol",
+     "titulo": "Mais de metade das vítimas de incêndio em lar de idosos foi identificada",
      "tituloMarcado": [
       [
-       "Após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tragédia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SC,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ministério",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Idoso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "irá",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscalizar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casas",
+       "Mais",
        false
       ],
       [
@@ -1682,46 +1276,7 @@
        ""
       ],
       [
-       "repouso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "País",
-       false
-      ]
-     ],
-     "trecho": "Em live na manhã deste sábado, 26, o presidente Lula defendeu que o Ministério do Idoso, que será criado no próximo governo, fiscalize todas as casas de idosos do País. A pasta será comandada pela deputada federal…",
-     "link": "https://www.estadao.com.br/brasil/apos-tragedia-em-sc-lula-diz-que-ministerio-do-idoso-ira-fiscalizar-todas-as-casas-de-repouso-do-pais-npr/",
-     "publicadoEm": "2026-12-26T14:40:59.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Lula manifesta solidariedade e envia equipe do SUS após incêndio em SC",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "manifesta",
+       "metade",
        true
       ],
       [
@@ -1729,15 +1284,7 @@
        ""
       ],
       [
-       "solidariedade",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
+       "das",
        false
       ],
       [
@@ -1745,23 +1292,7 @@
        ""
       ],
       [
-       "envia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "equipe",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
+       "vítimas",
        false
       ],
       [
@@ -1769,15 +1300,7 @@
        ""
       ],
       [
-       "SUS",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
+       "de",
        false
       ],
       [
@@ -1801,19 +1324,227 @@
        ""
       ],
       [
-       "SC",
+       "lar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "idosos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "foi",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "identificada",
        false
       ]
      ],
-     "trecho": "Presidente lamenta mortes em casa de repouso e diz que governo vai fiscalizar instituições de acolhimento de idosos",
-     "link": "https://www.poder360.com.br/poder-governo/lula-manifesta-solidariedade-e-envia-equipe-do-sus-apos-incendio-em-sc/",
-     "publicadoEm": "2026-12-26T14:46:00.000Z",
+     "trecho": "A Polícia Científica de Santa Catarina já identificou oito das vítimas do incêndio que matou 14 pessoas em um lar de idosos em Porto Belo (SC).",
+     "link": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/26/mais-de-metade-das-vitimas-de-incendio-em-lar-de-idosos-foi-identificada.ghtm",
+     "publicadoEm": "2026-12-26T17:48:25.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.cnnbrasil.com.br/politica/lula-diz-ter-quase-todos-os-ministros-escolhidos-mas-guardara-parte-dos-anuncios-para-o-ano-novo/",
+   "veiculos": 8,
+   "primeiro": "2026-12-26T14:59:22.000Z",
+   "ultimo": "2026-12-26T17:29:06.000Z",
+   "comuns": [
+    "Lula",
+    "Kassab",
+    "confirma",
+    "ministérios",
+    "Fátima",
+    "Bezerra"
+   ],
+   "politica": "Lula",
+   "materias": [
+    {
+     "veiculo": "cnn",
+     "titulo": "Lula confirma ministérios para Kassab e Fátima Bezerra e diz que outros nomes serão anunciados às vésperas da posse",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confirma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ministérios",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Kassab",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fátima",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bezerra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "outros",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nomes",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "serão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anunciados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "às",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vésperas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "posse",
+       true
+      ]
+     ],
+     "trecho": "Presidente reforçou fidelidade no Congresso como condição para nomes do centrão; ao menos 20 pastas aguardam definição",
+     "link": "https://www.cnnbrasil.com.br/politica/lula-diz-ter-quase-todos-os-ministros-escolhidos-mas-guardara-parte-dos-anuncios-para-o-ano-novo/",
+     "publicadoEm": "2026-12-26T14:59:22.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
      "veiculo": "folha",
-     "titulo": "Lula promete fiscalização de casas de repouso após incêndio que matou 14 em SC",
+     "titulo": "Lula adia anúncio de equipe ministerial completa, mas confirma Kassab e Fátima Bezerra",
      "tituloMarcado": [
       [
        "Lula",
@@ -1824,1015 +1555,7 @@
        ""
       ],
       [
-       "promete",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fiscalização",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "repouso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "incêndio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "matou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "14",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SC",
-       false
-      ]
-     ],
-     "trecho": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que o governo federal vai reforçar a fiscalização das casas de repouso de idosos no país após o incêndio que deixou ao menos 14 mortos em Porto Belo…",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/lula-promete-fiscalizacao-de-casas-de-repouso-apos-incendio-que-matou-14-em-sc.shtml",
-     "publicadoEm": "2026-12-26T15:02:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "uol",
-     "titulo": "'Temos que vistoriar casas de repouso do país', diz Lula após tragédia em SC",
-     "tituloMarcado": [
-      [
-       "'Temos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vistoriar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "repouso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "país',",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tragédia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SC",
-       false
-      ]
-     ],
-     "trecho": "O presidente Lula (PT) prometeu reforçar a fiscalização em casas de repouso de todo o país após um incêndio matar 14 pessoas em Porto Belo (SC) na noite desta sexta-feira (25)? local abrigava 23 pessoas no momento da…",
-     "link": "https://mais.uol.com.br/v/17435362",
-     "publicadoEm": "2026-12-26T15:40:22.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.gazetadopovo.com.br/republica/gonet-fachin-retire-novamente-mendonca-relatoria-caso-master/",
-   "veiculos": 6,
-   "primeiro": "2026-12-24T18:08:10.000Z",
-   "ultimo": "2026-12-26T15:23:00.000Z",
-   "comuns": [
-    "Fachin",
-    "Mendonça",
-    "caso",
-    "Master",
-    "decidir",
-    "prazo"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Gonet pede que Fachin retire novamente Mendonça da relatoria do caso Master",
-     "tituloMarcado": [
-      [
-       "Gonet",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pede",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "retire",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "novamente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mendonça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "relatoria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ]
-     ],
-     "trecho": "PGR quer decisão imediata para evitar riscos à investigação e pede novo sorteio caso Fachin não reassuma os processos.",
-     "link": "https://www.gazetadopovo.com.br/republica/gonet-fachin-retire-novamente-mendonca-relatoria-caso-master/",
-     "publicadoEm": "2026-12-24T18:08:10.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Fachin deve se reunir com Mendonça antes de decidir sobre relatoria do caso Master",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deve",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "reunir",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mendonça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "antes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "decidir",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "relatoria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ]
-     ],
-     "trecho": "Presidente do STF avalia, neste momento, que o ministro tem condições éticas e técnicas para conduzir investigações; Paulo Gonet vê risco de nulidades no processo",
-     "link": "https://www.cnnbrasil.com.br/politica/fachin-deve-se-reunir-com-mendonca-antes-de-decidir-sobre-relatoria-do-caso-master/",
-     "publicadoEm": "2026-12-26T06:30:03.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dá",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prazo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mendonça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "manifestar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pedido",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PGR",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tirá-lo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ]
-     ],
-     "trecho": "Presidente do Supremo Tribunal Fedreal (STF), ministro Edson Fachin Antonio Augusto/STF O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu ouvir o ministro André Mendonça, atual relator do…",
-     "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
-     "publicadoEm": "2026-12-26T14:06:27.000Z",
-     "tipo": "coluna",
-     "numero": null
-    },
-    {
-     "veiculo": "estadao",
-     "titulo": "Fachin não decide sobre afastamento de Mendonça do caso Master e dá prazo para ele se manifestar",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "decide",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "afastamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mendonça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dá",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prazo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ele",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "manifestar",
-       false
-      ]
-     ],
-     "trecho": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu neste sábado, 26, ouvir o ministro André Mendonça antes de analisar o pedido da Procuradoria-Geral da República (PGR) para retirá-lo da…",
-     "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-nao-decide-sobre-afastamento-de-mendonca-do-caso-master-e-da-prazo-para-ministro-ser-ouvido/",
-     "publicadoEm": "2026-12-26T14:37:06.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Fachin dá prazo a Mendonça antes de decidir sobre o caso Master",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dá",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prazo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mendonça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "antes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "decidir",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ]
-     ],
-     "trecho": "Gonet quer que presidente do STF reassuma relatoria do caso Master; como alternativa, procurador-geral pede novo sorteio, com exclusão de 4 ministros",
-     "link": "https://www.poder360.com.br/poder-justica/fachin-da-prazo-a-mendonca-antes-de-decidir-sobre-o-caso-master/",
-     "publicadoEm": "2026-12-26T15:11:51.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "uol",
-     "titulo": "Caso Master: Fachin não decide sobre afastamento de Mendonça e dá prazo para ele se manifestar",
-     "tituloMarcado": [
-      [
-       "Caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "não",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "decide",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "afastamento",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mendonça",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dá",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "prazo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ele",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "manifestar",
-       false
-      ]
-     ],
-     "trecho": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu neste sábado, 26, ouvir o ministro André Mendonça antes de analisar o pedido da Procuradoria-Geral da República (PGR) para retirá-lo da…",
-     "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/26/caso-master-fachin-nao-decide-sobre-afastamento-de-mendonca-e-da-prazo-para-ele-se-manifestar.htm",
-     "publicadoEm": "2026-12-26T15:23:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.metropoles.com/brasil/lula-deixa-anuncio-de-novos-ministros-para-2027-noticia-de-ano-novo",
-   "veiculos": 5,
-   "primeiro": "2026-12-26T14:56:07.000Z",
-   "ultimo": "2026-12-26T15:25:00.000Z",
-   "comuns": [
-    "Lula",
-    "anúncio",
-    "ministros",
-    "ano-novo"
-   ],
-   "politica": "Lula",
-   "materias": [
-    {
-     "veiculo": "metropoles",
-     "titulo": "Lula deixa anúncio de novos ministros para 2027: \"Notícia de ano-novo\"",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixa",
+       "adia",
        false
       ],
       [
@@ -2856,31 +1579,7 @@
        ""
       ],
       [
-       "novos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ministros",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2027:",
+       "equipe",
        true
       ],
       [
@@ -2888,15 +1587,7 @@
        ""
       ],
       [
-       "\"Notícia",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
+       "ministerial",
        false
       ],
       [
@@ -2904,19 +1595,67 @@
        ""
       ],
       [
-       "ano-novo\"",
+       "completa,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confirma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Kassab",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fátima",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bezerra",
        false
       ]
      ],
-     "trecho": "Presidente já confirmou 18 integrantes da equipe ministerial para o governo que começa em 5 de janeiro de 2027",
-     "link": "https://www.metropoles.com/brasil/lula-deixa-anuncio-de-novos-ministros-para-2027-noticia-de-ano-novo",
-     "publicadoEm": "2026-12-26T14:56:07.000Z",
+     "trecho": "O presidente Lula (PT) afirmou neste sábado (26) que já escolheu quase todos os ministros para seu próximo mandato, mas adiou o anúncio da equipe completa para o fim do ano. Ele confirmou, no entanto, que Gilberto…",
+     "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml",
+     "publicadoEm": "2026-12-26T15:25:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "poder360",
-     "titulo": "Lula guarda nomes de ministros para anunciar no Ano Novo",
+     "veiculo": "g1",
+     "titulo": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
      "tituloMarcado": [
       [
        "Lula",
@@ -2927,7 +1666,7 @@
        ""
       ],
       [
-       "guarda",
+       "confirma",
        false
       ],
       [
@@ -2935,15 +1674,7 @@
        ""
       ],
       [
-       "nomes",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
+       "Gilberto",
        false
       ],
       [
@@ -2951,7 +1682,7 @@
        ""
       ],
       [
-       "ministros",
+       "Kassab",
        false
       ],
       [
@@ -2959,7 +1690,7 @@
        ""
       ],
       [
-       "para",
+       "como",
        false
       ],
       [
@@ -2967,7 +1698,23 @@
        ""
       ],
       [
-       "anunciar",
+       "ministro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "das",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Cidades",
        false
       ],
       [
@@ -2983,27 +1730,27 @@
        ""
       ],
       [
-       "Ano",
-       false
+       "próximo",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "Novo",
+       "mandato",
        false
       ]
      ],
-     "trecho": "Presidente diz que já escolheu integrantes da equipe, mas quer reservar anúncios para o réveillon e começar 2027 com novidades",
-     "link": "https://www.poder360.com.br/poder-governo/lula-guarda-nomes-de-ministros-para-anunciar-no-ano-novo/",
-     "publicadoEm": "2026-12-26T14:56:59.000Z",
+     "trecho": "O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste sábado (26), que Gilberto Kassab será o ministro das Cidades no próximo mandato, a partir de janeiro. No início de dezembro, a colunista do g1, Natuza Nery…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-confirma-gilberto-kassab-como-ministro-das-cidades-no-proximo-mandato.ghtml",
+     "publicadoEm": "2026-12-26T15:50:31.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "cnn",
-     "titulo": "Lula diz ter quase todos os ministros escolhidos, mas guardará parte dos anúncios para o Ano Novo",
+     "veiculo": "estadao",
+     "titulo": "Lula confirma Kassab em Cidades, anuncia Fátima Bezerra para Mulheres e adia lista final para 31/12",
      "tituloMarcado": [
       [
        "Lula",
@@ -3014,7 +1761,7 @@
        ""
       ],
       [
-       "diz",
+       "confirma",
        false
       ],
       [
@@ -3022,7 +1769,7 @@
        ""
       ],
       [
-       "ter",
+       "Kassab",
        false
       ],
       [
@@ -3030,15 +1777,7 @@
        ""
       ],
       [
-       "quase",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "todos",
+       "em",
        false
       ],
       [
@@ -3046,7 +1785,7 @@
        ""
       ],
       [
-       "os",
+       "Cidades,",
        false
       ],
       [
@@ -3054,7 +1793,7 @@
        ""
       ],
       [
-       "ministros",
+       "anuncia",
        false
       ],
       [
@@ -3062,15 +1801,7 @@
        ""
       ],
       [
-       "escolhidos,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mas",
+       "Fátima",
        false
       ],
       [
@@ -3078,31 +1809,7 @@
        ""
       ],
       [
-       "guardará",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "parte",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anúncios",
+       "Bezerra",
        false
       ],
       [
@@ -3118,78 +1825,7 @@
        ""
       ],
       [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ano",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Novo",
-       false
-      ]
-     ],
-     "trecho": "Presidente já confirmou 18 nomes da nova Esplanada dos Ministérios em seu próximo mandato",
-     "link": "https://www.cnnbrasil.com.br/politica/lula-diz-ter-quase-todos-os-ministros-escolhidos-mas-guardara-parte-dos-anuncios-para-o-ano-novo/",
-     "publicadoEm": "2026-12-26T14:59:22.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "uol",
-     "titulo": "Lula diz ter todos ministros definidos, mas adia anúncios para o Ano-Novo",
-     "tituloMarcado": [
-      [
-       "Lula",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ter",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "todos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ministros",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "definidos,",
+       "Mulheres",
        true
       ],
       [
@@ -3197,7 +1833,7 @@
        ""
       ],
       [
-       "mas",
+       "e",
        false
       ],
       [
@@ -3206,6 +1842,14 @@
       ],
       [
        "adia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lista",
        true
       ],
       [
@@ -3213,8 +1857,8 @@
        ""
       ],
       [
-       "anúncios",
-       false
+       "final",
+       true
       ],
       [
        " ",
@@ -3229,27 +1873,19 @@
        ""
       ],
       [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ano-Novo",
+       "31/12",
        false
       ]
      ],
-     "trecho": "O presidente Lula (PT) afirmou neste sábado (26) que já tem quase todos os ministros escolhidos para o novo governo, mas não revelou novos nomes.",
-     "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/ministros-lula-4-anuncio.ghtm",
-     "publicadoEm": "2026-12-26T15:15:15.000Z",
+     "trecho": "BRASÍLIA - O presidente Luiz Inácio Lula da Silva anunciou que a governadora do Rio Grande do Norte, Fátima Bezerra (PT), será a nova Ministra das Mulheres em seu quarto mandato. Lula também sugeriu que Gilberto Kassab…",
+     "link": "https://www.estadao.com.br/politica/lula-cita-kassab-em-cidades-anuncia-fatima-bezerra-para-mulheres-e-adia-lista-final-quem-sabe-31/",
+     "publicadoEm": "2026-12-26T16:11:30.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "folha",
-     "titulo": "Lula diz que deixará anúncio de novos ministros para o Ano-Novo",
+     "veiculo": "cartacapital",
+     "titulo": "Lula confirma Kassab e Fátima Bezerra como ministros",
      "tituloMarcado": [
       [
        "Lula",
@@ -3260,7 +1896,7 @@
        ""
       ],
       [
-       "diz",
+       "confirma",
        false
       ],
       [
@@ -3268,7 +1904,7 @@
        ""
       ],
       [
-       "que",
+       "Kassab",
        false
       ],
       [
@@ -3276,7 +1912,7 @@
        ""
       ],
       [
-       "deixará",
+       "e",
        false
       ],
       [
@@ -3284,7 +1920,7 @@
        ""
       ],
       [
-       "anúncio",
+       "Fátima",
        false
       ],
       [
@@ -3292,7 +1928,7 @@
        ""
       ],
       [
-       "de",
+       "Bezerra",
        false
       ],
       [
@@ -3300,7 +1936,7 @@
        ""
       ],
       [
-       "novos",
+       "como",
        false
       ],
       [
@@ -3310,61 +1946,20 @@
       [
        "ministros",
        false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ano-Novo",
-       false
       ]
      ],
-     "trecho": "O presidente Lula (PT) afirmou neste sábado (26) que já escolheu quase todos os integrantes de sua equipe ministerial para o próximo mandato, mas disse que pretende adiar parte dos anúncios para o fim do ano.",
-     "link": "https://www1.folha.uol.com.br/poder/2026/12/lula-diz-que-deixara-anuncio-de-novos-ministros-para-o-ano-novo.shtml",
-     "publicadoEm": "2026-12-26T15:25:00.000Z",
+     "trecho": "O líder do PSD chefiará a pasta das Cidades e a ex-governadora o Ministério das Mulheres",
+     "link": "https://www.cartacapital.com.br/politica/lula-confirma-kassab-e-fatima-bezerra-como-ministros/",
+     "publicadoEm": "2026-12-26T16:17:50.000Z",
      "tipo": "noticia",
      "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/politica/fachin-diz-que-analisa-pedido-da-pgr-para-tirar-mendonca-do-caso-master-com-rigor-juridico/",
-   "veiculos": 5,
-   "primeiro": "2026-12-25T15:56:08.000Z",
-   "ultimo": "2026-12-26T15:19:15.000Z",
-   "comuns": [
-    "Fachin",
-    "pedido",
-    "Master",
-    "Mendonça",
-    "caso",
-    "relatoria"
-   ],
-   "politica": null,
-   "materias": [
+    },
     {
-     "veiculo": "estadao",
-     "titulo": "Fachin diz que analisa pedido da PGR para tirar Mendonça do caso Master com ‘rigor jurídico’",
+     "veiculo": "metropoles",
+     "titulo": "Saiba quem é Gilberto Kassab, que será ministro das Cidades de Lula",
      "tituloMarcado": [
       [
-       "Fachin",
+       "Saiba",
        false
       ],
       [
@@ -3372,7 +1967,31 @@
        ""
       ],
       [
-       "diz",
+       "quem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Gilberto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Kassab,",
        false
       ],
       [
@@ -3388,31 +2007,7 @@
        ""
       ],
       [
-       "analisa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pedido",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "PGR",
+       "será",
        true
       ],
       [
@@ -3420,7 +2015,7 @@
        ""
       ],
       [
-       "para",
+       "ministro",
        false
       ],
       [
@@ -3428,15 +2023,7 @@
        ""
       ],
       [
-       "tirar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Mendonça",
+       "das",
        false
       ],
       [
@@ -3444,78 +2031,7 @@
        ""
       ],
       [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "‘rigor",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "jurídico’",
-       true
-      ]
-     ],
-     "trecho": "BRASÍLIA – O presidente do Supremo Tribunal Federal (STF), Edson Fachin, fez uma manifestação pública, nesta sexta-feira, 25, sobre o pedido da Procuradoria-Geral da República (PGR) para tirar o ministro André Mendonça…",
-     "link": "https://www.estadao.com.br/politica/fachin-diz-que-analisa-pedido-da-pgr-para-tirar-mendonca-do-caso-master-com-rigor-juridico/",
-     "publicadoEm": "2026-12-25T15:56:08.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Fachin analisa pedido de Paulo Gonet para assumir relatoria do caso Master",
-     "tituloMarcado": [
-      [
-       "Fachin",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "analisa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pedido",
+       "Cidades",
        false
       ],
       [
@@ -3531,72 +2047,207 @@
        ""
       ],
       [
-       "Paulo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Gonet",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "assumir",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "relatoria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "caso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
+       "Lula",
        false
       ]
      ],
-     "trecho": "Presidente do STF, Edson Fachin analisa pedido de Paulo Gonet para assumir relatoria do caso Master no lugar de André Mendonça. Entenda o impacto no tribunal.",
-     "link": "https://www.gazetadopovo.com.br/republica/fachin-analisa-pedido-de-paulo-gonet-para-assumir-relatoria-do-caso-master/",
-     "publicadoEm": "2026-12-25T22:41:52.000Z",
+     "trecho": "Durante Live, o presidente Luiz Inácio Lula da Silva (PT) anunciou Gilberto Kassab como ministro das Cidades",
+     "link": "https://www.metropoles.com/brasil/saiba-quem-e-gilberto-kassab-que-sera-ministro-das-cidades-de-lula",
+     "publicadoEm": "2026-12-26T16:44:28.000Z",
      "tipo": "noticia",
      "numero": null
     },
+    {
+     "veiculo": "poder360",
+     "titulo": "Lula anuncia Kassab e Fátima Bezerra no 4º mandato",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Kassab",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fátima",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bezerra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "4º",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mandato",
+       false
+      ]
+     ],
+     "trecho": "Presidente confirmou os nomes para os ministérios das Cidades e das Mulheres; também mencionou deputado do PSD do Ceará, mas não oficializou sua indicação",
+     "link": "https://www.poder360.com.br/poder-governo/lula-anuncia-kassab-e-fatima-bezerra-no-4o-mandato/",
+     "publicadoEm": "2026-12-26T17:04:49.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Gilberto Kassab é confirmado como ministro das Cidades no governo Lula",
+     "tituloMarcado": [
+      [
+       "Gilberto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Kassab",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confirmado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "como",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ministro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "das",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Cidades",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ]
+     ],
+     "trecho": "Lula confirma Gilberto Kassab nas Cidades e Fátima Bezerra nas Mulheres, mas adia outros anúncios para o Ano Novo.",
+     "link": "https://www.gazetadopovo.com.br/republica/gilberto-kassab-e-confirmado-como-ministro-das-cidades-no-governo-lula/",
+     "publicadoEm": "2026-12-26T17:29:06.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.cnnbrasil.com.br/politica/fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-na-relatoria-do-master/",
+   "veiculos": 6,
+   "primeiro": "2026-12-26T14:01:14.000Z",
+   "ultimo": "2026-12-26T17:20:39.000Z",
+   "comuns": [
+    "Fachin",
+    "Mendonça",
+    "manifestar",
+    "Master",
+    "caso",
+    "pedido"
+   ],
+   "politica": null,
+   "materias": [
     {
      "veiculo": "cnn",
      "titulo": "Fachin dá cinco dias para Mendonça se manifestar sobre pedido de mudança na relatoria do Master",
@@ -3729,6 +2380,284 @@
      "trecho": "Prazo começa a contar em 7 de janeiro de 2027; presidente do STF ressalta que ainda não analisou a admissibilidade, a urgência ou o mérito do pedido da PGR",
      "link": "https://www.cnnbrasil.com.br/politica/fachin-da-cinco-dias-para-mendonca-se-manifestar-sobre-pedido-de-mudanca-na-relatoria-do-master/",
      "publicadoEm": "2026-12-26T14:01:14.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Fachin dá prazo para Mendonça se manifestar sobre pedido da PGR para tirá-lo do caso Master",
+     "tituloMarcado": [
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "prazo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mendonça",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "manifestar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pedido",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PGR",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tirá-lo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "caso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
+      ]
+     ],
+     "trecho": "Presidente do Supremo Tribunal Fedreal (STF), ministro Edson Fachin Antonio Augusto/STF O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu ouvir o ministro André Mendonça, atual relator do…",
+     "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/26/fachin-vai-ouvir-mendonca-antes-de-decidir-sobre-pedido-da-pgr-para-tira-lo-do-caso-master.ghtml",
+     "publicadoEm": "2026-12-26T14:06:27.000Z",
+     "tipo": "coluna",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Fachin não decide sobre afastamento de Mendonça do caso Master e dá prazo para ele se manifestar",
+     "tituloMarcado": [
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "não",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "decide",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "afastamento",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mendonça",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "caso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dá",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "prazo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ele",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "manifestar",
+       false
+      ]
+     ],
+     "trecho": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, decidiu neste sábado, 26, ouvir o ministro André Mendonça antes de analisar o pedido da Procuradoria-Geral da República (PGR) para retirá-lo da…",
+     "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-nao-decide-sobre-afastamento-de-mendonca-do-caso-master-e-da-prazo-para-ministro-ser-ouvido/",
+     "publicadoEm": "2026-12-26T14:37:06.000Z",
      "tipo": "noticia",
      "numero": null
     },
@@ -3876,8 +2805,8 @@
      "numero": null
     },
     {
-     "veiculo": "uol",
-     "titulo": "Fachin dá 5 dias para Mendonça se defender de pedido que o tira do Master",
+     "veiculo": "folha",
+     "titulo": "Fachin dá prazo para Mendonça se manifestar sobre troca de relator do caso Master",
      "tituloMarcado": [
       [
        "Fachin",
@@ -3896,15 +2825,7 @@
        ""
       ],
       [
-       "5",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dias",
+       "prazo",
        false
       ],
       [
@@ -3936,7 +2857,23 @@
        ""
       ],
       [
-       "defender",
+       "manifestar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "troca",
        true
       ],
       [
@@ -3952,8 +2889,55 @@
        ""
       ],
       [
-       "pedido",
+       "relator",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "caso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
+       false
+      ]
+     ],
+     "trecho": "O ministro Edson Fachin, presidente do STF (Supremo Tribunal Federal), determinou neste sábado (26) que o ministro André Mendonça, colega de corte, seja notificado sobre pedido da PGR (Procuradoria-Geral da República)…",
+     "link": "https://www1.folha.uol.com.br/poder/2026/12/fachin-da-prazo-para-mendonca-se-manifestar-sobre-troca-de-relator-do-caso-master.shtml",
+     "publicadoEm": "2026-12-26T16:54:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Fachin pede que Mendonça se manifeste sobre pedido da PGR para afastá-lo do caso Master",
+     "tituloMarcado": [
+      [
+       "Fachin",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pede",
+       true
       ],
       [
        " ",
@@ -3968,1173 +2952,7 @@
        ""
       ],
       [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tira",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Master",
-       false
-      ]
-     ],
-     "trecho": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, deu cinco dias para o ministro André Mendonça se manifestar sobre o pedido de afastamento da relatoria do caso Master. A decisão foi assinada neste…",
-     "link": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/26/edson-fachin-andre-mendonca-stf-caso-master.ghtm",
-     "publicadoEm": "2026-12-26T15:19:15.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.estadao.com.br/brasil/calor-persiste-em-sp-no-rio-e-em-outras-capitais-e-temperatura-pode-chegar-aos-40c-no-natal-veja-npr/",
-   "veiculos": 5,
-   "primeiro": "2026-12-25T12:09:49.000Z",
-   "ultimo": "2026-12-26T15:11:30.000Z",
-   "comuns": [
-    "Calor",
-    "temperatura",
-    "Natal",
-    "Onda"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "Calor persiste em SP, no Rio e em outras capitais, e temperatura pode chegar aos 40°C no Natal; veja",
-     "tituloMarcado": [
-      [
-       "Calor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "persiste",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SP,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Rio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "outras",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "capitais,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "temperatura",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pode",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chegar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "40°C",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "veja",
-       false
-      ]
-     ],
-     "trecho": "O forte calor registrado nos últimos dias deverá persistir e prevalecer neste dia de Natal na maior parte do País. Com máximas que podem superar os 40°C, a previsão do tempo para esta sexta-feira, 25, é de altas…",
-     "link": "https://www.estadao.com.br/brasil/calor-persiste-em-sp-no-rio-e-em-outras-capitais-e-temperatura-pode-chegar-aos-40c-no-natal-veja-npr/",
-     "publicadoEm": "2026-12-25T12:09:49.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Onda de calor extremo eleva temperatura em todo o país neste Natal",
-     "tituloMarcado": [
-      [
-       "Onda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "calor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "extremo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "eleva",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "temperatura",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "todo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "país",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "neste",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ]
-     ],
-     "trecho": "Sensação térmica pode chegar próxima de 45ºC durante onda de calor extremo neste Natal no litoral brasileiro.",
-     "link": "https://www.gazetadopovo.com.br/brasil/onda-de-calor-extremo-eleva-temperatura-em-todo-o-pais-neste-natal/",
-     "publicadoEm": "2026-12-25T17:30:16.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "São Paulo terá calor de 35°C no último sábado do ano; veja a previsão do tempo",
-     "tituloMarcado": [
-      [
-       "São",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Paulo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "terá",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "calor",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "35°C",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "último",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sábado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ano;",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "veja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "previsão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tempo",
-       false
-      ]
-     ],
-     "trecho": "Onda de calor mantém as temperaturas elevadas pelo país",
-     "link": "https://veja.abril.com.br/agenda-verde/sao-paulo-tera-calor-de-35c-no-ultimo-sabado-do-ano-veja-a-previsao-do-tempo/",
-     "publicadoEm": "2026-12-25T23:00:16.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Tempestade e onda de calor: veja a previsão do tempo no TO para este fim de semana",
-     "tituloMarcado": [
-      [
-       "Tempestade",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "onda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "calor:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "veja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "previsão",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tempo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "TO",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "este",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "semana",
-       true
-      ]
-     ],
-     "trecho": "Previsão de chuva e altas temperaturas marcam fim de semana no Tocantins Reprodução/Lia Mara/Prefeitura de Palmas O Tocantins está com alertas climáticos para tempestade e onda de calor neste fim de semana. Na região…",
-     "link": "https://g1.globo.com/to/tocantins/noticia/2026/12/26/tempestade-e-onda-de-calor-veja-a-previsao-do-tempo-no-to-para-este-fim-de-semana.ghtml",
-     "publicadoEm": "2026-12-26T14:46:39.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Onda de calor: veja as 10 cidades com maiores temperaturas no Natal de 2026",
-     "tituloMarcado": [
-      [
-       "Onda",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "calor:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "veja",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "as",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "10",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cidades",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "maiores",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "temperaturas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "2026",
-       true
-      ]
-     ],
-     "trecho": "Seis municípios registraram temperatura máxima acima dos 40°C no dia do Natal. Inmet alerta para onda de calor em 17 Unidades da Federação",
-     "link": "https://www.metropoles.com/brasil/onda-de-calor-veja-as-10-cidades-com-maiores-temperaturas-no-natal-de-2026",
-     "publicadoEm": "2026-12-26T15:11:30.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://f5.folha.uol.com.br/musica/2026/12/roupa-nova-anuncia-aposentadoria-dos-palcos-apos-quase-50-anos-hora-de-descansar.shtml",
-   "veiculos": 5,
-   "primeiro": "2026-12-26T12:08:00.000Z",
-   "ultimo": "2026-12-26T15:08:29.000Z",
-   "comuns": [
-    "Roupa",
-    "Nova",
-    "anuncia",
-    "após",
-    "anos"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "Roupa Nova anuncia aposentadoria dos palcos após quase 50 anos: 'Hora de descansar'",
-     "tituloMarcado": [
-      [
-       "Roupa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Nova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anuncia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aposentadoria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "palcos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "quase",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "50",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'Hora",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "descansar'",
-       false
-      ]
-     ],
-     "trecho": "O Roupa Nova anunciou neste sábado (26) que vai encerrar sua trajetória nos palcos. Após quase 50 anos de carreira, os integrantes decidiram se aposentar das apresentações ao vivo.",
-     "link": "https://f5.folha.uol.com.br/musica/2026/12/roupa-nova-anuncia-aposentadoria-dos-palcos-apos-quase-50-anos-hora-de-descansar.shtml",
-     "publicadoEm": "2026-12-26T12:08:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "cnn",
-     "titulo": "Roupa Nova anuncia aposentadoria após 46 anos de carreira: “Hora de descansar”",
-     "tituloMarcado": [
-      [
-       "Roupa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Nova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anuncia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aposentadoria",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "46",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "carreira:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "“Hora",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "descansar”",
-       false
-      ]
-     ],
-     "trecho": "Fundada em 1980, no Rio de Janeiro, banda é responsável por grandes sucessos e temas de novela",
-     "link": "https://www.cnnbrasil.com.br/pop/musica/roupa-nova-anuncia-aposentadoria-apos-46-anos-de-carreira-hora-de-descansar/",
-     "publicadoEm": "2026-12-26T12:37:09.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Roupa Nova anuncia fim da banda: grupo gravou especial de Natal da Globo ao lado de Fábio Jr.",
-     "tituloMarcado": [
-      [
-       "Roupa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Nova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "anuncia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "banda:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "grupo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "gravou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "especial",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Globo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Fábio",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Jr.",
-       true
-      ]
-     ],
-     "trecho": "Fábio Jr. e Roupa Nova juntam sucessos de novela num show de Natal inédito em Gramado, e o Fantástico acompanhou os bastidores O grupo Roupa Nova anunciou o fim da banda após 46 anos de carreira. O anúncio vem depois…",
-     "link": "https://g1.globo.com/fantastico/noticia/2026/12/26/roupa-nova-anuncia-fim-da-banda-grupo-gravou-especial-de-natal-da-globo-ao-lado-de-fabio-jr.ghtml",
-     "publicadoEm": "2026-12-26T13:21:23.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Roupa Nova vai fazer turnê de despedida? Equipe do grupo se manifesta",
-     "tituloMarcado": [
-      [
-       "Roupa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Nova",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vai",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fazer",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "turnê",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "despedida?",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Equipe",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "grupo",
+       "Mendonça",
        false
       ],
       [
@@ -5150,22 +2968,7 @@
        ""
       ],
       [
-       "manifesta",
-       true
-      ]
-     ],
-     "trecho": "O Roupa Nova, dono de diversos sucessos, oficializou neste sábado (26/12) o fim do grupo após 46 anos de carreira",
-     "link": "https://www.metropoles.com/colunas/deixa-baixo/roupa-nova-vai-fazer-turne-de-despedida-equipe-do-grupo-se-manifesta",
-     "publicadoEm": "2026-12-26T14:41:07.000Z",
-     "tipo": "coluna",
-     "numero": null
-    },
-    {
-     "veiculo": "poder360",
-     "titulo": "Roupa Nova anuncia o fim da banda após 46 anos",
-     "tituloMarcado": [
-      [
-       "Roupa",
+       "manifeste",
        false
       ],
       [
@@ -5173,7 +2976,7 @@
        ""
       ],
       [
-       "Nova",
+       "sobre",
        false
       ],
       [
@@ -5181,23 +2984,7 @@
        ""
       ],
       [
-       "anuncia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
+       "pedido",
        false
       ],
       [
@@ -5213,7 +3000,7 @@
        ""
       ],
       [
-       "banda",
+       "PGR",
        false
       ],
       [
@@ -5221,7 +3008,7 @@
        ""
       ],
       [
-       "após",
+       "para",
        false
       ],
       [
@@ -5229,7 +3016,7 @@
        ""
       ],
       [
-       "46",
+       "afastá-lo",
        false
       ],
       [
@@ -5237,36 +3024,55 @@
        ""
       ],
       [
-       "anos",
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "caso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Master",
        false
       ]
      ],
-     "trecho": "\"O tempo impõe seu ritmo e chegou a hora de descansar\", declarou o grupo nas redes sociais",
-     "link": "https://www.poder360.com.br/poder-cultura/roupa-nova-anuncia-o-fim-da-banda-apos-46-anos/",
-     "publicadoEm": "2026-12-26T15:08:29.000Z",
+     "trecho": "PGR pede afastamento de André Mendonça do caso Master, mas Fachin decide ouvir o ministro antes de analisar a solicitação de Paulo Gonet.",
+     "link": "https://www.gazetadopovo.com.br/republica/fachin-pede-mendonca-manifeste-pedido-pgr-afasta-master/",
+     "publicadoEm": "2026-12-26T17:20:39.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://www.estadao.com.br/brasil/vizinho-de-casa-de-repouso-atingida-por-incendio-em-sc-salva-tres-pessoas-verdadeiro-heroi-npr/",
-   "veiculos": 4,
-   "primeiro": "2026-12-26T11:54:34.000Z",
-   "ultimo": "2026-12-26T15:30:33.000Z",
+   "id": "https://veja.abril.com.br/brasil/lula-lamenta-incendio-que-vitimou-14-idosos-em-santa-catarina-muito-triste/",
+   "veiculos": 6,
+   "primeiro": "2026-12-26T14:38:51.000Z",
+   "ultimo": "2026-12-26T16:31:33.000Z",
    "comuns": [
-    "Vizinho",
+    "Lula",
+    "idosos",
+    "SC",
+    "lamenta",
     "incêndio",
-    "SC"
+    "fiscalizar"
    ],
-   "politica": null,
+   "politica": "Lula",
    "materias": [
     {
-     "veiculo": "estadao",
-     "titulo": "Vizinho de casa de repouso atingida por incêndio em SC salva três pessoas: ‘Verdadeiro herói’",
+     "veiculo": "veja",
+     "titulo": "Lula lamenta incêndio que vitimou 14 idosos em Santa Catarina: “Muito triste”",
      "tituloMarcado": [
       [
-       "Vizinho",
+       "Lula",
        false
       ],
       [
@@ -5274,47 +3080,7 @@
        ""
       ],
       [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "repouso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atingida",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
+       "lamenta",
        false
       ],
       [
@@ -5323,331 +3089,6 @@
       ],
       [
        "incêndio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SC",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "salva",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "três",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pessoas:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "‘Verdadeiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "herói’",
-       false
-      ]
-     ],
-     "trecho": "Um homem de 62 anos, identificado como Paulo Tadeu Feldhaus, salvou três idosas do incêndio que destruiu uma casa de repouso para idosos em Porto Belo, cidade do litoral norte de Santa Catarina, na noite da última…",
-     "link": "https://www.estadao.com.br/brasil/vizinho-de-casa-de-repouso-atingida-por-incendio-em-sc-salva-tres-pessoas-verdadeiro-heroi-npr/",
-     "publicadoEm": "2026-12-26T11:54:34.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "agenciabrasil",
-     "titulo": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
-     "tituloMarcado": [
-      [
-       "Vizinho",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "repouso",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "salvou",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cinco",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "idosos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Porto",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Belo",
-       true
-      ]
-     ],
-     "trecho": "Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva…",
-     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
-     "publicadoEm": "2026-12-26T14:24:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "'Ele é um verdadeiro herói', diz familiar de idosa salva de incêndio por vizinho em SC",
-     "tituloMarcado": [
-      [
-       "'Ele",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "um",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "verdadeiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "herói',",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "familiar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "idosa",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "salva",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "incêndio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vizinho",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SC",
-       false
-      ]
-     ],
-     "trecho": "Um vizinho, que mora em frente à casa de repouso que pegou fogo em Porto Belo, em Santa Catarina, na sexta-feira (25), entrou no imóvel em chamas cerca de cinco vezes para ajudar a salvar alguns dos idosos acolhidos no…",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/ele-e-um-verdadeiro-heroi-diz-familiar-de-idosa-salva-de-incendio-por-vizinho-em-sc.shtml",
-     "publicadoEm": "2026-12-26T15:27:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Incêndio em SC: vizinho que salvou três idosos tem 26% do corpo queimado",
-     "tituloMarcado": [
-      [
-       "Incêndio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SC:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vizinho",
        false
       ],
       [
@@ -5663,15 +3104,15 @@
        ""
       ],
       [
-       "salvou",
-       false
+       "vitimou",
+       true
       ],
       [
        " ",
        ""
       ],
       [
-       "três",
+       "14",
        false
       ],
       [
@@ -5687,7 +3128,7 @@
        ""
       ],
       [
-       "tem",
+       "em",
        false
       ],
       [
@@ -5695,7 +3136,102 @@
        ""
       ],
       [
-       "26%",
+       "Santa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Catarina:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“Muito",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "triste”",
+       false
+      ]
+     ],
+     "trecho": "Presidente começou sua tradicional live fazendo pronunciamento sobre tragédia em Porto Belo, no litoral catarinense",
+     "link": "https://veja.abril.com.br/brasil/lula-lamenta-incendio-que-vitimou-14-idosos-em-santa-catarina-muito-triste/",
+     "publicadoEm": "2026-12-26T14:38:51.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Após tragédia em SC, Lula diz que Ministério do Idoso irá fiscalizar casas de repouso do País",
+     "tituloMarcado": [
+      [
+       "Após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tragédia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SC,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Ministério",
        true
       ],
       [
@@ -5711,7 +3247,15 @@
        ""
       ],
       [
-       "corpo",
+       "Idoso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "irá",
        true
       ],
       [
@@ -5719,45 +3263,7 @@
        ""
       ],
       [
-       "queimado",
-       true
-      ]
-     ],
-     "trecho": "Paulo Tadeu Feldhaus, de 62 anos, está internado. Ela judou a retirar vítimas de casa de repouso em Porto Belo, onde 14 pessoas morreram",
-     "link": "https://www.metropoles.com/brasil/incendio-em-sc-vizinho-que-salvou-tres-idosos-tem-26-do-corpo-queimado",
-     "publicadoEm": "2026-12-26T15:30:33.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/cotidiano/2026/12/incendio-deixa-13-mortos-em-casa-de-repouso-no-litoral-norte-de-sc.shtml",
-   "veiculos": 4,
-   "primeiro": "2026-12-26T01:26:00.000Z",
-   "ultimo": "2026-12-26T15:26:23.000Z",
-   "comuns": [
-    "incêndio",
-    "casa",
-    "repouso",
-    "SC"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "Sobe para 14 o número de mortos em incêndio em casa de repouso no litoral norte de SC",
-     "tituloMarcado": [
-      [
-       "Sobe",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
+       "fiscalizar",
        false
       ],
       [
@@ -5765,71 +3271,7 @@
        ""
       ],
       [
-       "14",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "número",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mortos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "incêndio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casa",
+       "casas",
        false
       ],
       [
@@ -5853,7 +3295,7 @@
        ""
       ],
       [
-       "no",
+       "do",
        false
       ],
       [
@@ -5861,62 +3303,38 @@
        ""
       ],
       [
-       "litoral",
+       "País",
        true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "norte",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SC",
-       false
       ]
      ],
-     "trecho": "Subiu para 14 o número de mortos confirmados em um incêndio que destruiu uma casa de repouso em Porto Belo, litoral norte de Santa Catarina, segundo o Corpo de Bombeiros Militar. A ocorrência foi registrada às 19h24…",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/incendio-deixa-13-mortos-em-casa-de-repouso-no-litoral-norte-de-sc.shtml",
-     "publicadoEm": "2026-12-26T01:26:00.000Z",
+     "trecho": "Em live na manhã deste sábado, 26, o presidente Lula defendeu que o Ministério do Idoso, que será criado no próximo governo, fiscalize todas as casas de idosos do País. A pasta será comandada pela deputada federal…",
+     "link": "https://www.estadao.com.br/brasil/apos-tragedia-em-sc-lula-diz-que-ministerio-do-idoso-ira-fiscalizar-todas-as-casas-de-repouso-do-pais-npr/",
+     "publicadoEm": "2026-12-26T14:40:59.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "cnn",
-     "titulo": "Após seis horas de operação, bombeiros encerram trabalhos em incêndio que matou 14 pessoas em SC",
+     "veiculo": "folha",
+     "titulo": "Lula promete fiscalização de casas de repouso após incêndio que matou 14 em SC",
      "tituloMarcado": [
       [
-       "Após",
-       true
+       "Lula",
+       false
       ],
       [
        " ",
        ""
       ],
       [
-       "seis",
-       true
+       "promete",
+       false
       ],
       [
        " ",
        ""
       ],
       [
-       "horas",
+       "fiscalização",
        false
       ],
       [
@@ -5932,7 +3350,7 @@
        ""
       ],
       [
-       "operação,",
+       "casas",
        false
       ],
       [
@@ -5940,7 +3358,7 @@
        ""
       ],
       [
-       "bombeiros",
+       "de",
        false
       ],
       [
@@ -5948,23 +3366,15 @@
        ""
       ],
       [
-       "encerram",
-       true
+       "repouso",
+       false
       ],
       [
        " ",
        ""
       ],
       [
-       "trabalhos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
+       "após",
        false
       ],
       [
@@ -6004,14 +3414,6 @@
        ""
       ],
       [
-       "pessoas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
        "em",
        false
       ],
@@ -6024,18 +3426,34 @@
        false
       ]
      ],
-     "trecho": "Casa de repouso em Porto Belo foi atingida durante a noite de Natal; sete pessoas foram resgatadas e levadas a hospitais na região",
-     "link": "https://www.cnnbrasil.com.br/nacional/sul/sc/apos-seis-horas-de-operacao-bombeiros-encerram-trabalhos-em-incendio-que-matou-14-pessoas-em-sc/",
-     "publicadoEm": "2026-12-26T06:47:10.000Z",
+     "trecho": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado (26) que o governo federal vai reforçar a fiscalização das casas de repouso de idosos no país após o incêndio que deixou ao menos 14 mortos em Porto Belo…",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/lula-promete-fiscalizacao-de-casas-de-repouso-apos-incendio-que-matou-14-em-sc.shtml",
+     "publicadoEm": "2026-12-26T15:02:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "estadao",
-     "titulo": "Incêndio em casa de repouso em SC: combate às chamas durou mais de 6h",
+     "veiculo": "agenciabrasil",
+     "titulo": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
      "tituloMarcado": [
       [
-       "Incêndio",
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lamenta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "incêndio",
        false
       ],
       [
@@ -6051,7 +3469,7 @@
        ""
       ],
       [
-       "casa",
+       "lar",
        false
       ],
       [
@@ -6067,7 +3485,213 @@
        ""
       ],
       [
-       "repouso",
+       "idosos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promete",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscalização",
+       false
+      ]
+     ],
+     "trecho": "O presidente Luiz Inácio Lula da Silva se manifestou nesse sábado (26) sobre o trágico incêndio em um lar de idosos no município de Porto Belo (SC), que deixou 14 mortos e outros sete feridos. A tragédia ocorreu na…",
+     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
+     "publicadoEm": "2026-12-26T15:44:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cartacapital",
+     "titulo": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lamenta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "idosos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SC",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "promete",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fiscalização",
+       false
+      ]
+     ],
+     "trecho": "Uma equipe da Força Nacional do Sistema Único de Saúde será deslocada ao local",
+     "link": "https://www.cartacapital.com.br/politica/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao/",
+     "publicadoEm": "2026-12-26T15:52:49.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Motta lamenta mortes em lar de idosos em SC: \"Tristeza e consternação\"",
+     "tituloMarcado": [
+      [
+       "Motta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lamenta",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mortes",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "lar",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "idosos",
        false
       ],
       [
@@ -6091,182 +3715,7 @@
        ""
       ],
       [
-       "combate",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "às",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chamas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "durou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mais",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "6h",
-       true
-      ]
-     ],
-     "trecho": "A operação de combate ao incêndio que atingiu a Casa de Repouso Lírio do Campo, em Porto Belo, no litoral norte de Santa Catarina, durou cerca de seis horas e foi encerrada na madrugada deste sábado, 26. Segundo a…",
-     "link": "https://www.estadao.com.br/brasil/incendio-em-casa-de-repouso-em-sc-combate-as-chamas-durou-mais-de-6h-npr/",
-     "publicadoEm": "2026-12-26T14:02:12.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "uol",
-     "titulo": "Incêndio em casa de repouso: Bombeiro detalha operação de 6 horas no combate às chamas e resgate",
-     "tituloMarcado": [
-      [
-       "Incêndio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "casa",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "repouso:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bombeiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "detalha",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "operação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "6",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "horas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "combate",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "às",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chamas",
+       "\"Tristeza",
        false
       ],
       [
@@ -6282,216 +3731,33 @@
        ""
       ],
       [
-       "resgate",
+       "consternação\"",
        true
       ]
      ],
-     "trecho": "omandante do Corpo de Bombeiros de Santa Catarina relata a operação de 6 horas no combate às chamas e resgate das vítimas no incêndio que matou 14 pessoas em uma casa de repouso de Porto Belo, em San...",
-     "link": "https://mais.uol.com.br/v/17435360",
-     "publicadoEm": "2026-12-26T15:26:23.000Z",
+     "trecho": "Segundo o Corpo de Bombeiros Militar de Santa Catarina (CBMSC), o incêndio teve início por volta das 19h30 dessa sexta-feira (25/12)",
+     "link": "https://www.metropoles.com/brasil/motta-lamenta-mortes-em-lar-de-idosos-em-sc-tristeza-e-consternacao",
+     "publicadoEm": "2026-12-26T16:31:33.000Z",
      "tipo": "noticia",
      "numero": null
     }
    ]
   },
   {
-   "id": "https://www.cnnbrasil.com.br/internacional/navio-de-guerra-dos-eua-e-avistado-perto-de-cuba-em-meio-a-temores-de-possivel-acao-militar-contra-a-ilha/",
-   "veiculos": 4,
-   "primeiro": "2026-12-26T01:40:47.000Z",
-   "ultimo": "2026-12-26T14:18:00.000Z",
+   "id": "https://www.gazetadopovo.com.br/mundo/passageiros-de-cruzeiro-avistam-navio-de-guerra-dos-eua-perto-da-costa-de-cuba/",
+   "veiculos": 5,
+   "primeiro": "2026-12-26T10:15:39.000Z",
+   "ultimo": "2026-12-26T17:41:42.000Z",
    "comuns": [
-    "Navio",
+    "navio",
     "guerra",
     "EUA",
     "Cuba",
-    "avistado",
+    "avistam",
     "perto"
    ],
    "politica": null,
    "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Vídeo: Navio de guerra dos EUA é avistado perto de Cuba em meio a temores de possível ação militar contra a ilha",
-     "tituloMarcado": [
-      [
-       "Vídeo:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Navio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "guerra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "dos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "EUA",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "avistado",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "perto",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Cuba",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "meio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "temores",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "possível",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ação",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "militar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "contra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "a",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ilha",
-       true
-      ]
-     ],
-     "trecho": "Embarcação foi avistada por passageiros de um navio de cruzeiro e aparece em um vídeo gravado durante o Natal e compartilhado nas redes sociais",
-     "link": "https://www.cnnbrasil.com.br/internacional/navio-de-guerra-dos-eua-e-avistado-perto-de-cuba-em-meio-a-temores-de-possivel-acao-militar-contra-a-ilha/",
-     "publicadoEm": "2026-12-26T01:40:47.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
     {
      "veiculo": "gazetadopovo",
      "titulo": "Passageiros de cruzeiro avistam navio de guerra dos EUA perto da costa de Cuba",
@@ -6608,6 +3874,149 @@
      "trecho": "Comando Sul diz que embarcação participa de exercícios de treinamento; Trump afirmou que decidirá \"nas próximas semanas\" se autoriza uma operação militar na ilha.",
      "link": "https://www.gazetadopovo.com.br/mundo/passageiros-de-cruzeiro-avistam-navio-de-guerra-dos-eua-perto-da-costa-de-cuba/",
      "publicadoEm": "2026-12-26T10:15:39.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Saiba como é o USS Hershel “Woody” Williams, navio de guerra dos EUA avistado perto de Cuba",
+     "tituloMarcado": [
+      [
+       "Saiba",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "como",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "USS",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Hershel",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“Woody”",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Williams,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "navio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "guerra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "avistado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "perto",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Cuba",
+       false
+      ]
+     ],
+     "trecho": "Vídeo gravado em 24 de dezembro mostra a embarcação a 12 quilômetros de Playa Covarrubias, a cerca de dez horas de carro de Havana",
+     "link": "https://www.cnnbrasil.com.br/internacional/saiba-como-e-o-uss-hershel-woody-williams-navio-de-guerra-dos-eua-avistado-perto-de-cuba/",
+     "publicadoEm": "2026-12-26T11:00:11.000Z",
      "tipo": "noticia",
      "numero": null
     },
@@ -6840,7 +4249,7 @@
       ],
       [
        "temor",
-       false
+       true
       ],
       [
        " ",
@@ -6856,7 +4265,7 @@
       ],
       [
        "ação",
-       false
+       true
       ],
       [
        " ",
@@ -6864,7 +4273,7 @@
       ],
       [
        "militar",
-       false
+       true
       ]
      ],
      "trecho": "O navio de guerra da Marinha dos Estados Unidos Hershel \"Woody\" Williams foi avistado na véspera de Natal na costa de Cuba por passageiros de um navio de cruzeiro, em meio ao temor de um possível ataque militar…",
@@ -6872,30 +4281,13 @@
      "publicadoEm": "2026-12-26T14:18:00.000Z",
      "tipo": "noticia",
      "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/nacional/sul/sc/video-mostra-como-ficou-casa-de-repouso-apos-incendio-tragico-que-deixou-14-mortos-em-sc/",
-   "veiculos": 4,
-   "primeiro": "2026-12-26T02:48:53.000Z",
-   "ultimo": "2026-12-26T14:11:28.000Z",
-   "comuns": [
-    "incêndio",
-    "14",
-    "SC",
-    "mostra",
-    "ficou",
-    "mortos"
-   ],
-   "politica": null,
-   "materias": [
+    },
     {
-     "veiculo": "cnn",
-     "titulo": "Vídeo mostra como ficou casa de repouso após incêndio trágico que deixou 14 mortos em SC",
+     "veiculo": "veja",
+     "titulo": "Navio de guerra dos EUA é avistado na costa de Cuba, que teme ataques",
      "tituloMarcado": [
       [
-       "Vídeo",
+       "Navio",
        false
       ],
       [
@@ -6903,7 +4295,191 @@
        ""
       ],
       [
-       "mostra",
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "guerra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "EUA",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "avistado",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "costa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Cuba,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "teme",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ataques",
+       true
+      ]
+     ],
+     "trecho": "Embarcação da Marinha foi filmada por passageiros de cruzeiro; Havana prepara reação a uma eventual ação militar",
+     "link": "https://veja.abril.com.br/mundo/navio-de-guerra-dos-eua-e-avistado-na-costa-de-cuba-que-teme-ataques/",
+     "publicadoEm": "2026-12-26T17:41:42.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml",
+   "veiculos": 5,
+   "primeiro": "2026-12-26T16:11:07.000Z",
+   "ultimo": "2026-12-26T16:56:58.000Z",
+   "comuns": [
+    "Fátima",
+    "Bezerra",
+    "ministra",
+    "Mulheres",
+    "Lula",
+    "anuncia"
+   ],
+   "politica": "Lula",
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "Lula anuncia a governadora do RN, Fátima Bezerra, como ministra das Mulheres",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governadora",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "RN,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fátima",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bezerra,",
        false
       ],
       [
@@ -6919,7 +4495,483 @@
        ""
       ],
       [
-       "ficou",
+       "ministra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "das",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mulheres",
+       false
+      ]
+     ],
+     "trecho": "Lula ao lado da governadora Fátima Bezerra durante evento no Rio Grande do Norte. Ricardo Stuckert/PR O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (26) a governadora Fátima Bezerra (PT) para o…",
+     "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml",
+     "publicadoEm": "2026-12-26T16:11:07.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Lula anuncia Fátima Bezerra, governadora do RN, como ministra da Mulheres no próximo mandato",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fátima",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bezerra,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governadora",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "RN,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "como",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ministra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mulheres",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "próximo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mandato",
+       true
+      ]
+     ],
+     "trecho": "Futura ministra é atual governadora do Rio Grande do Norte",
+     "link": "https://www.cnnbrasil.com.br/politica/lula-confirma-fatima-bezerra-no-ministerio-da-mulheres/",
+     "publicadoEm": "2026-12-26T16:11:36.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Lula confirma Fátima Bezerra no Ministério das Mulheres",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "confirma",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fátima",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bezerra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Ministério",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "das",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mulheres",
+       false
+      ]
+     ],
+     "trecho": "Governadora do Rio Grande do Norte substituirá Márcia Lopes; ministério foi recriado em 2023 e sempre ficou com o PT",
+     "link": "https://www.poder360.com.br/poder-governo/lula-confirma-fatima-bezerra-no-ministerio-das-mulheres/",
+     "publicadoEm": "2026-12-26T16:15:35.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Lula anuncia Fátima Bezerra, governadora do RN, como ministra das Mulheres",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fátima",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bezerra,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "governadora",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "RN,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "como",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ministra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "das",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mulheres",
+       false
+      ]
+     ],
+     "trecho": "Presidente confirmou indicação neste sábado, 26 de dezembro; Kassab assume Ministério das Cidades",
+     "link": "https://veja.abril.com.br/brasil/lula-anuncia-fatima-bezerra-governadora-do-rn-como-ministra-das-mulheres/",
+     "publicadoEm": "2026-12-26T16:33:07.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Conheça a trajetória de Fátima Bezerra, que será ministra das Mulheres",
+     "tituloMarcado": [
+      [
+       "Conheça",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trajetória",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fátima",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bezerra,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "será",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ministra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "das",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mulheres",
+       false
+      ]
+     ],
+     "trecho": "Governadora do RN, Fátima Bezerra foi anunciada ministra das Mulheres neste sábado. Ela assume o cargo a partir de janeiro",
+     "link": "https://www.metropoles.com/brasil/conheca-a-trajetoria-de-fatima-bezerra-que-sera-ministra-das-mulheres",
+     "publicadoEm": "2026-12-26T16:56:58.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/cotidiano/2026/12/policia-diz-que-uma-funcionaria-estava-na-casa-de-repouso-de-sc-no-momento-do-incendio.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-26T13:42:00.000Z",
+   "ultimo": "2026-12-26T17:50:43.000Z",
+   "comuns": [
+    "estava",
+    "casa",
+    "repouso",
+    "SC",
+    "incêndio",
+    "alvará"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Polícia diz que uma funcionária estava na casa de repouso de SC no momento do incêndio",
+     "tituloMarcado": [
+      [
+       "Polícia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "uma",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "funcionária",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estava",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
        false
       ],
       [
@@ -6951,63 +5003,7 @@
        ""
       ],
       [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "incêndio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "trágico",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixou",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "14",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mortos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
+       "de",
        false
       ],
       [
@@ -7017,52 +5013,52 @@
       [
        "SC",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "momento",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "incêndio",
+       false
       ]
      ],
-     "trecho": "Imagens obtidas pela CNN Brasil mostram, de cima, a destruição no imóvel em Porto Belo após o controle das chamas; bombeiros encerraram trabalhos durante a madrugada",
-     "link": "https://www.cnnbrasil.com.br/nacional/sul/sc/video-mostra-como-ficou-casa-de-repouso-apos-incendio-tragico-que-deixou-14-mortos-em-sc/",
-     "publicadoEm": "2026-12-26T02:48:53.000Z",
+     "trecho": "A polícia identificou a presença de apenas uma funcionária na Casa de Repouso Lírio do Campo em Porto Belo, em Santa Catarina, no momento em que o local foi tomado pelas chamas, na noite de sexta-feira (25). Ao todo, 14…",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/policia-diz-que-uma-funcionaria-estava-na-casa-de-repouso-de-sc-no-momento-do-incendio.shtml",
+     "publicadoEm": "2026-12-26T13:42:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "estadao",
-     "titulo": "Vídeo mostra como ficou lar de idosos em SC após incêndio que deixou ao menos 14 mortos; assista",
+     "veiculo": "agenciabrasil",
+     "titulo": "Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
      "tituloMarcado": [
       [
-       "Vídeo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mostra",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "como",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ficou",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lar",
+       "Casa",
        false
       ],
       [
@@ -7079,6 +5075,109 @@
       ],
       [
        "idosos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Porto",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Belo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estava",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alvará",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "regular,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "prefeitura",
+       true
+      ]
+     ],
+     "trecho": "A Prefeitura de Porto Belo (SC) e o Corpo de Bombeiros afirmaram, em coletiva de imprensa neste sábado (26), que a Casa de Repouso Lírio do Campo estava com todos os alvarás regulares. O local funcionava há 13 anos e…",
+     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
+     "publicadoEm": "2026-12-26T14:31:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Casa de repouso em SC estava com alvarás regulares antes de incêndio",
+     "tituloMarcado": [
+      [
+       "Casa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "repouso",
        false
       ],
       [
@@ -7102,7 +5201,47 @@
        ""
       ],
       [
-       "após",
+       "estava",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alvarás",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "regulares",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "antes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
       ],
       [
@@ -7111,6 +5250,36 @@
       ],
       [
        "incêndio",
+       false
+      ]
+     ],
+     "trecho": "Local tinha capacidade para 30 pessoas; prefeito diz que não havia denúncias e que vistoria foi realizada em setembro",
+     "link": "https://www.poder360.com.br/poder-brasil/casa-de-repouso-em-sc-estava-com-alvaras-regulares-antes-de-incendio/",
+     "publicadoEm": "2026-12-26T17:50:43.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.bbc.com/portuguese/articles/cmx22lxpyg77o?at_medium=RSS&at_campaign=rss",
+   "veiculos": 3,
+   "primeiro": "2026-12-25T11:01:03.000Z",
+   "ultimo": "2026-12-26T17:47:31.000Z",
+   "comuns": [
+    "série",
+    "Harry",
+    "Potter",
+    "fãs"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "bbc",
+     "titulo": "Por que a série de 'Harry Potter' pode superar os filmes e até os livros — mas ainda frustrar alguns fãs",
+     "tituloMarcado": [
+      [
+       "Por",
        false
       ],
       [
@@ -7126,8 +5295,334 @@
        ""
       ],
       [
-       "deixou",
+       "a",
        false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "série",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Harry",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Potter'",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "superar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "filmes",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "livros",
+       true
+      ],
+      [
+       " — ",
+       ""
+      ],
+      [
+       "mas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ainda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "frustrar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alguns",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fãs",
+       false
+      ]
+     ],
+     "trecho": "Enquanto J. K. Rowling teve pouco mais de 250 páginas para contar a história, os diretores da produção da HBO dispõem de cerca de oito horas.",
+     "link": "https://www.bbc.com/portuguese/articles/cmx22lxpyg77o?at_medium=RSS&at_campaign=rss",
+     "publicadoEm": "2026-12-25T11:01:03.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "'Mais sombrio e engraçado': O que dizem fãs e críticos de 'Harry Potter' sobre nova série",
+     "tituloMarcado": [
+      [
+       "'Mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sombrio",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "engraçado':",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "O",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dizem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fãs",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "críticos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Harry",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Potter'",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nova",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "série",
+       false
+      ]
+     ],
+     "trecho": "Os episódios da aguardada série de TV de Harry Potter foram ao ar pela primeira vez, e fãs da história dizem que eles são uma \"adaptação maravilhosa\" e \"mais sombrios e engraçados\" do que o livro.",
+     "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/mais-sombrio-e-engracado-o-que-dizem-fas-e-criticos-de-harry-potter-sobre-nova-serie.shtml",
+     "publicadoEm": "2026-12-26T17:43:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Série de Harry Potter retira menção ao Brasil e revolta fãs. Entenda",
+     "tituloMarcado": [
+      [
+       "Série",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Harry",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Potter",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "retira",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "menção",
+       true
       ],
       [
        " ",
@@ -7142,7 +5637,15 @@
        ""
       ],
       [
-       "menos",
+       "Brasil",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
        false
       ],
       [
@@ -7150,7 +5653,15 @@
        ""
       ],
       [
-       "14",
+       "revolta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fãs.",
        false
       ],
       [
@@ -7158,7 +5669,39 @@
        ""
       ],
       [
-       "mortos;",
+       "Entenda",
+       false
+      ]
+     ],
+     "trecho": "Uma cena de Harry Potter na série de Harry Potter foi alterada do filme e do livro. Fãs cobraram a HBO sobre a mudança",
+     "link": "https://www.metropoles.com/entretenimento/serie-de-harry-potter-retira-mencao-ao-brasil-e-revolta-fas-entenda",
+     "publicadoEm": "2026-12-26T17:47:31.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/mercado/2026/12/lula-diz-que-vai-voltar-a-davos-apos-ausencia-no-terceiro-mandato.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-26T15:31:00.000Z",
+   "ultimo": "2026-12-26T17:22:16.000Z",
+   "comuns": [
+    "Lula",
+    "Davos",
+    "após",
+    "Fórum",
+    "Econômico",
+    "20"
+   ],
+   "politica": "Lula",
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Lula diz que vai voltar a Davos após ausência no terceiro mandato",
+     "tituloMarcado": [
+      [
+       "Lula",
        false
       ],
       [
@@ -7166,22 +5709,427 @@
        ""
       ],
       [
-       "assista",
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vai",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "voltar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Davos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ausência",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terceiro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mandato",
        true
       ]
      ],
-     "trecho": "Um vídeo gravado pelo Corpo de Bombeiros de Santa Catarina mostra que o interior da casa de repouso Lírios do Campo, em Porto Belo, no litoral norte do Estado, ficou completamente destruído após o incêndio da noite de…",
-     "link": "https://www.estadao.com.br/brasil/coo-ficou-lar-de-idosos-incendio-porto-belo-sc-npr/",
-     "publicadoEm": "2026-12-26T07:45:23.000Z",
+     "trecho": "O presidente Luiz Inácio Lula da Silva (PT) afirmou que vai voltar a participar do Fórum Econômico Mundial, em Davos, na Suíça, para apresentar sua visão sobre o cenário internacional e a situação econômica brasileira.",
+     "link": "https://www1.folha.uol.com.br/mercado/2026/12/lula-diz-que-vai-voltar-a-davos-apos-ausencia-no-terceiro-mandato.shtml",
+     "publicadoEm": "2026-12-26T15:31:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
     {
-     "veiculo": "folha",
-     "titulo": "Imagens mostram como ficou casa de repouso atingida por incêndio em SC; 14 morreram",
+     "veiculo": "estadao",
+     "titulo": "Lula participará do Fórum Econômico Mundial, em Davos, após 20 anos",
      "tituloMarcado": [
       [
-       "Imagens",
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "participará",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fórum",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Econômico",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Mundial,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Davos,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "20",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ]
+     ],
+     "trecho": "O presidente Luiz Inácio Lula da Silva afirmou neste sábado, 26, que participará do Fórum Econômico Mundial em Davos, na Suíça, após uma ausência de 20 anos. “Estou voltando a Davos, ao Fórum Econômico Mundial, o fórum…",
+     "link": "https://www.estadao.com.br/politica/lula-participara-do-forum-economico-mundial-em-davos-apos-20-anos/",
+     "publicadoEm": "2026-12-26T17:16:19.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Lula anuncia retorno ao Fórum Econômico de Davos após 20 anos",
+     "tituloMarcado": [
+      [
+       "Lula",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "retorno",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ao",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Fórum",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Econômico",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Davos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "20",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ]
+     ],
+     "trecho": "Evento sediado na Suíça será realizado entre os dias 18 e 22 de janeiro — cerca de duas semanas após a posse do petista",
+     "link": "https://www.metropoles.com/brasil/lula-anuncia-retorno-ao-forum-economico-de-davos-apos-20-anos",
+     "publicadoEm": "2026-12-26T17:22:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.gazetadopovo.com.br/brasil/onda-de-calor-extremo-eleva-temperatura-em-todo-o-pais-neste-natal/",
+   "veiculos": 3,
+   "primeiro": "2026-12-25T17:30:16.000Z",
+   "ultimo": "2026-12-26T16:56:53.000Z",
+   "comuns": [
+    "calor",
+    "extremo",
+    "Onda",
+    "temperatura",
+    "país"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Onda de calor extremo eleva temperatura em todo o país neste Natal",
+     "tituloMarcado": [
+      [
+       "Onda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "calor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "extremo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "eleva",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "temperatura",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "todo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "país",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal",
+       true
+      ]
+     ],
+     "trecho": "Sensação térmica pode chegar próxima de 45ºC durante onda de calor extremo neste Natal no litoral brasileiro.",
+     "link": "https://www.gazetadopovo.com.br/brasil/onda-de-calor-extremo-eleva-temperatura-em-todo-o-pais-neste-natal/",
+     "publicadoEm": "2026-12-25T17:30:16.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "estadao",
+     "titulo": "Buscas no Google mostram ansiedade por fim do calor extremo no País",
+     "tituloMarcado": [
+      [
+       "Buscas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Google",
        true
       ],
       [
@@ -7190,6 +6138,22 @@
       ],
       [
        "mostram",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ansiedade",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
        false
       ],
       [
@@ -7197,7 +6161,15 @@
        ""
       ],
       [
-       "como",
+       "fim",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
        false
       ],
       [
@@ -7205,7 +6177,1444 @@
        ""
       ],
       [
-       "ficou",
+       "calor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "extremo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "País",
+       false
+      ]
+     ],
+     "trecho": "Oito das dez buscas mais feitas por brasileiros no Google sobre a onda de calor que atravessa o País tentam descobrir quando vai acabar o fenômeno climático extremo. Cerca de 106 milhões de pessoas estão em cidades que…",
+     "link": "https://www.estadao.com.br/politica/coluna-do-estadao/buscas-no-google-mostram-ansiedade-por-fim-do-calor-extremo-no-pais/",
+     "publicadoEm": "2026-12-26T12:48:24.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "BH tem alerta de onda de calor extremo até terça-feira, com temperaturas de 35 °C ou mais",
+     "tituloMarcado": [
+      [
+       "BH",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "alerta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "onda",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "calor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "extremo",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "terça-feira,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "temperaturas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "35",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "°C",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ou",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ]
+     ],
+     "trecho": "BH tem alerta de onda de calor extremo até terça-feira, com temperaturas de 35 °C ou mais Reprodução/TV Globo A Defesa Civil de Belo Horizonte emitiu neste sábado (26) um alerta de onda de calor extremo, com risco muito…",
+     "link": "https://g1.globo.com/mg/minas-gerais/noticia/2026/12/26/bh-tem-alerta-de-onda-de-calor-extremo-ate-terca-feira-com-temperaturas-de-35-c-ou-mais.ghtml",
+     "publicadoEm": "2026-12-26T16:56:53.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/brasil/calor-persiste-em-sp-no-rio-e-em-outras-capitais-e-temperatura-pode-chegar-aos-40c-no-natal-veja-npr/",
+   "veiculos": 3,
+   "primeiro": "2026-12-25T12:09:49.000Z",
+   "ultimo": "2026-12-26T16:22:56.000Z",
+   "comuns": [
+    "Calor",
+    "Rio"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Calor persiste em SP, no Rio e em outras capitais, e temperatura pode chegar aos 40°C no Natal; veja",
+     "tituloMarcado": [
+      [
+       "Calor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "persiste",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SP,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "outras",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "capitais,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "temperatura",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pode",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chegar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "40°C",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Natal;",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "veja",
+       false
+      ]
+     ],
+     "trecho": "O forte calor registrado nos últimos dias deverá persistir e prevalecer neste dia de Natal na maior parte do País. Com máximas que podem superar os 40°C, a previsão do tempo para esta sexta-feira, 25, é de altas…",
+     "link": "https://www.estadao.com.br/brasil/calor-persiste-em-sp-no-rio-e-em-outras-capitais-e-temperatura-pode-chegar-aos-40c-no-natal-veja-npr/",
+     "publicadoEm": "2026-12-25T12:09:49.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "São Paulo e Rio podem bater recorde de calor neste sábado",
+     "tituloMarcado": [
+      [
+       "São",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Paulo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "podem",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bater",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "recorde",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "calor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sábado",
+       true
+      ]
+     ],
+     "trecho": "Máximas previstas nas duas cidades superam marcas de 2026; Rio pode chegar a 41ºC",
+     "link": "https://veja.abril.com.br/brasil/sao-paulo-e-rio-podem-bater-recorde-de-calor-neste-sabado/",
+     "publicadoEm": "2026-12-26T14:04:56.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Rio tem previsão de 41ºC e chuva neste domingo em onda de calor que deve durar até o Ano Novo",
+     "tituloMarcado": [
+      [
+       "Rio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "tem",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "previsão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "41ºC",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chuva",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "neste",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "domingo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "onda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "calor",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "deve",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "durar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Ano",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Novo",
+       true
+      ]
+     ],
+     "trecho": "Veja previsão do tempo para os próximos dias no Rio O Rio de Janeiro deve ter mais um fim de semana de calor intenso, com temperaturas máximas de 41°C neste sábado (26) e no domingo (27). A previsão é que a onda de…",
+     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/26/rio-previsao-do-tempo.ghtml",
+     "publicadoEm": "2026-12-26T16:22:56.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/sao-paulo/motorista-atira-apos-colisao-na-imigrantes-dispara-contra-policiais-e-depois-foge-em-area-de-mata-npr/",
+   "veiculos": 3,
+   "primeiro": "2026-12-26T15:18:00.000Z",
+   "ultimo": "2026-12-26T16:15:00.000Z",
+   "comuns": [
+    "Motorista",
+    "atira",
+    "após",
+    "Imigrantes",
+    "foge",
+    "mata"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Motorista atira após colisão na Imigrantes, dispara contra policiais e depois foge em área de mata",
+     "tituloMarcado": [
+      [
+       "Motorista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atira",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "colisão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Imigrantes,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dispara",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "policiais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "depois",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "foge",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "área",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mata",
+       false
+      ]
+     ],
+     "trecho": "Um motorista efetuou vários disparos de arma de fogo após se envolver em um acidente de trânsito na Rodovia dos Imigrantes, na zona sul de São Paulo, na manhã deste sábado, 26. Segundo a Polícia Militar (PM), a colisão…",
+     "link": "https://www.estadao.com.br/sao-paulo/motorista-atira-apos-colisao-na-imigrantes-dispara-contra-policiais-e-depois-foge-em-area-de-mata-npr/",
+     "publicadoEm": "2026-12-26T15:18:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Motorista saca pistola depois de acidente na Rodovia dos Imigrantes, atira após discussão, foge para a mata e ataca policiais",
+     "tituloMarcado": [
+      [
+       "Motorista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "saca",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pistola",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "depois",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acidente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Rodovia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Imigrantes,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atira",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "discussão,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "foge",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mata",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ataca",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "policiais",
+       false
+      ]
+     ],
+     "trecho": "Homem sacou arma após colisão envolvendo dois carros e uma carreta na manhã deste sábado (26); suspeito tem passagem pela polícia e buscas por ele seguem na mata",
+     "link": "https://www.cnnbrasil.com.br/nacional/sudeste/sp/motorista-saca-pistola-depois-de-acidente-na-rodovia-dos-imigrantes-atira-apos-discussao-foge-para-a-mata-e-ataca-policiais/",
+     "publicadoEm": "2026-12-26T15:33:47.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Motorista atira contra PMs após acidente na rodovia dos Imigrantes e foge para mata",
+     "tituloMarcado": [
+      [
+       "Motorista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "atira",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "contra",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "PMs",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acidente",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rodovia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Imigrantes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "foge",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mata",
+       false
+      ]
+     ],
+     "trecho": "Um motorista atirou contra policiais militares rodoviários após se envolver em um acidente de trânsito na rodovia dos Imigrantes, na região da Saúde, zona sul de São Paulo, na manhã deste sábado (26). Ele fugiu para uma…",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/motorista-atira-contra-pms-apos-acidente-na-rodovia-dos-imigrantes-e-foge-para-mata.shtml",
+     "publicadoEm": "2026-12-26T16:15:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://f5.folha.uol.com.br/musica/2026/12/roupa-nova-anuncia-aposentadoria-dos-palcos-apos-quase-50-anos-hora-de-descansar.shtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-26T12:08:00.000Z",
+   "ultimo": "2026-12-26T15:55:33.000Z",
+   "comuns": [
+    "Roupa",
+    "Nova",
+    "anuncia",
+    "após",
+    "anos",
+    "Hora"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Roupa Nova anuncia aposentadoria dos palcos após quase 50 anos: 'Hora de descansar'",
+     "tituloMarcado": [
+      [
+       "Roupa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Nova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aposentadoria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "palcos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quase",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "50",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Hora",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "descansar'",
+       false
+      ]
+     ],
+     "trecho": "O Roupa Nova anunciou neste sábado (26) que vai encerrar sua trajetória nos palcos. Após quase 50 anos de carreira, os integrantes decidiram se aposentar das apresentações ao vivo.",
+     "link": "https://f5.folha.uol.com.br/musica/2026/12/roupa-nova-anuncia-aposentadoria-dos-palcos-apos-quase-50-anos-hora-de-descansar.shtml",
+     "publicadoEm": "2026-12-26T12:08:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Roupa Nova anuncia aposentadoria após 46 anos de carreira: “Hora de descansar”",
+     "tituloMarcado": [
+      [
+       "Roupa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Nova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aposentadoria",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "46",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "carreira:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“Hora",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "descansar”",
+       false
+      ]
+     ],
+     "trecho": "Fundada em 1980, no Rio de Janeiro, banda é responsável por grandes sucessos e temas de novela",
+     "link": "https://www.cnnbrasil.com.br/pop/musica/roupa-nova-anuncia-aposentadoria-apos-46-anos-de-carreira-hora-de-descansar/",
+     "publicadoEm": "2026-12-26T12:37:09.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "veja",
+     "titulo": "Roupa Nova anuncia fim da banda após quase 50 anos: “Chegou a hora de descansar”",
+     "tituloMarcado": [
+      [
+       "Roupa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Nova",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anuncia",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "fim",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "banda",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "quase",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "50",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "anos:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“Chegou",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "hora",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "descansar”",
+       false
+      ]
+     ],
+     "trecho": "Banda explicou decisão, mas sem dizer se fará turnê de despedida",
+     "link": "https://veja.abril.com.br/cultura/roupa-nova-anuncia-fim-da-banda-apos-quase-50-anos-chegou-a-hora-de-descansar/",
+     "publicadoEm": "2026-12-26T15:55:33.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www.estadao.com.br/brasil/vizinho-de-casa-de-repouso-atingida-por-incendio-em-sc-salva-tres-pessoas-verdadeiro-heroi-npr/",
+   "veiculos": 3,
+   "primeiro": "2026-12-26T11:54:34.000Z",
+   "ultimo": "2026-12-26T15:27:00.000Z",
+   "comuns": [
+    "Vizinho",
+    "casa",
+    "repouso",
+    "incêndio",
+    "SC",
+    "salva"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "Vizinho de casa de repouso atingida por incêndio em SC salva três pessoas: ‘Verdadeiro herói’",
+     "tituloMarcado": [
+      [
+       "Vizinho",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
        false
       ],
       [
@@ -7238,7 +7647,7 @@
       ],
       [
        "atingida",
-       false
+       true
       ],
       [
        " ",
@@ -7254,133 +7663,6 @@
       ],
       [
        "incêndio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "SC;",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "14",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "morreram",
-       true
-      ]
-     ],
-     "trecho": "Imagens divulgadas pelo Corpo de Bombeiros mostram como ficou a casa de repouso atingida por incêndio na noite de sexta-feira (25), em Porto Belo, em Santa Catarina. Quatorze pessoas morreram no local.",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/imagens-mostram-como-ficou-casa-de-repouso-atingida-por-incendio-em-sc-14-morreram.shtml",
-     "publicadoEm": "2026-12-26T12:37:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "'Todos tinham uma limitação': lar atingido por incêndio com 14 mortos em SC abrigava idosos acamados",
-     "tituloMarcado": [
-      [
-       "'Todos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "tinham",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "uma",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "limitação':",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "lar",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "atingido",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "incêndio",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "14",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mortos",
        false
       ],
       [
@@ -7404,7 +7686,102 @@
        ""
       ],
       [
-       "abrigava",
+       "salva",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "três",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pessoas:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "‘Verdadeiro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "herói’",
+       false
+      ]
+     ],
+     "trecho": "Um homem de 62 anos, identificado como Paulo Tadeu Feldhaus, salvou três idosas do incêndio que destruiu uma casa de repouso para idosos em Porto Belo, cidade do litoral norte de Santa Catarina, na noite da última…",
+     "link": "https://www.estadao.com.br/brasil/vizinho-de-casa-de-repouso-atingida-por-incendio-em-sc-salva-tres-pessoas-verdadeiro-heroi-npr/",
+     "publicadoEm": "2026-12-26T11:54:34.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "agenciabrasil",
+     "titulo": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
+     "tituloMarcado": [
+      [
+       "Vizinho",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "casa",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "repouso",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "salvou",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "cinco",
        true
       ],
       [
@@ -7413,6 +7790,14 @@
       ],
       [
        "idosos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
        false
       ],
       [
@@ -7420,13 +7805,156 @@
        ""
       ],
       [
-       "acamados",
+       "Porto",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Belo",
        true
       ]
      ],
-     "trecho": "Cilindros de oxigênio podem ter agravado incêndio que matou 14 em lar de idosos em SC A maioria dos idosos que viviam na casa de repouso atingida por um incêndio que deixou 14 mortos em Porto Belo(SC) era acamada…",
-     "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/26/lar-atingido-incendio-14-mortos-sc-abrigava-idosos-acamados.ghtml",
-     "publicadoEm": "2026-12-26T14:11:28.000Z",
+     "trecho": "Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva…",
+     "link": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
+     "publicadoEm": "2026-12-26T14:24:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "'Ele é um verdadeiro herói', diz familiar de idosa salva de incêndio por vizinho em SC",
+     "tituloMarcado": [
+      [
+       "'Ele",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "um",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "verdadeiro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "herói',",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "familiar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "idosa",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "salva",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "incêndio",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "vizinho",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "SC",
+       false
+      ]
+     ],
+     "trecho": "Um vizinho, que mora em frente à casa de repouso que pegou fogo em Porto Belo, em Santa Catarina, na sexta-feira (25), entrou no imóvel em chamas cerca de cinco vezes para ajudar a salvar alguns dos idosos acolhidos no…",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/ele-e-um-verdadeiro-heroi-diz-familiar-de-idosa-salva-de-incendio-por-vizinho-em-sc.shtml",
+     "publicadoEm": "2026-12-26T15:27:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -8125,420 +8653,6 @@
      "trecho": "Mais de dois meses depois de o governo federal proibir as casas de apostas e os jogos online no Brasil, muitas pessoas que desenvolveram dependência em bets não interromperam o comportamento. Apesar da retirada das…",
      "link": "https://www1.folha.uol.com.br/mercado/2026/12/como-o-fim-das-bets-no-brasil-impactou-a-vida-de-apostadores.shtml",
      "publicadoEm": "2026-12-26T14:16:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www1.folha.uol.com.br/mundo/2026/12/primeira-das-tres-treguas-de-fim-de-ano-da-guerra-da-ucrania-termina-sem-grandes-ataques.shtml",
-   "veiculos": 3,
-   "primeiro": "2026-12-25T21:23:00.000Z",
-   "ultimo": "2026-12-26T13:35:35.000Z",
-   "comuns": [
-    "trégua",
-    "Natal",
-    "Rússia",
-    "ataca",
-    "Kiev",
-    "mísseis"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "folha",
-     "titulo": "Rússia ataca Kiev com mísseis balísticos horas após fim da trégua de Natal",
-     "tituloMarcado": [
-      [
-       "Rússia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ataca",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Kiev",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mísseis",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "balísticos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "horas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "fim",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "trégua",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ]
-     ],
-     "trecho": "A Rússia atacou Kiev, a capital da Ucrânia, com mísseis balísticos horas após o fim da trégua de Natal entre os dois países, mediada pelos Estados Unidos e que vigorou na quinta (24) e sexta-feira (25). O breve…",
-     "link": "https://www1.folha.uol.com.br/mundo/2026/12/primeira-das-tres-treguas-de-fim-de-ano-da-guerra-da-ucrania-termina-sem-grandes-ataques.shtml",
-     "publicadoEm": "2026-12-25T21:23:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "veja",
-     "titulo": "Rússia ataca Kiev após trégua de Natal deixando moradores sem água e energia",
-     "tituloMarcado": [
-      [
-       "Rússia",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ataca",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Kiev",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "trégua",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixando",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "moradores",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "água",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "energia",
-       true
-      ]
-     ],
-     "trecho": "Ucrânia diz que uma pessoa morreu; bombas atingiram a infraestrutura da cidade",
-     "link": "https://veja.abril.com.br/mundo/russia-ataca-kiev-apos-tregua-de-natal-deixando-moradores-sem-agua-e-energia/",
-     "publicadoEm": "2026-12-26T12:58:29.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "gazetadopovo",
-     "titulo": "Trégua de Natal acaba, e ataques russos com drones e mísseis deixam 4 mortos e cerca de 20 feridos na Ucrânia",
-     "tituloMarcado": [
-      [
-       "Trégua",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Natal",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acaba,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ataques",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "russos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "drones",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mísseis",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "deixam",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "4",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "mortos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "cerca",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "20",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "feridos",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Ucrânia",
-       true
-      ]
-     ],
-     "trecho": "Presidente ucraniano diz que Rússia usou 11 mísseis balísticos e dezenas de drones; ao menos 3 mil prédios de Kiev estão sem calefação. Moscou confirma que retomou os ataques.",
-     "link": "https://www.gazetadopovo.com.br/mundo/tregua-de-natal-acaba-e-ataques-russos-com-drones-e-misseis-deixam-4-mortos-e-cerca-de-20-feridos-na-ucrania/",
-     "publicadoEm": "2026-12-26T13:35:35.000Z",
      "tipo": "noticia",
      "numero": null
     }
