@@ -1,7 +1,7 @@
 {
- "inicio": "2026-12-27T01:06:33.276Z",
- "fim": "2026-12-27T01:11:53.131Z",
- "segundos": 320,
+ "inicio": "2026-12-27T15:58:59.207Z",
+ "fim": "2026-12-27T16:07:42.139Z",
+ "segundos": 523,
  "partes": [
   "series",
   "orcamento",
@@ -12,164 +12,184 @@
   "tributos",
   "seguranca"
  ],
- "chamadas": 256,
- "falhas": 0,
+ "chamadas": 198,
+ "falhas": 4,
  "repeticoes": 0,
  "status": {
   "confere": 6,
   "fonte-unica": 6
  },
- "avisos": [],
+ "avisos": [
+  {
+   "parte": "programas",
+   "mensagem": "Lista MPV 2015: fetch failed. Mantidos os itens anteriores desse ano."
+  },
+  {
+   "parte": "tributos",
+   "mensagem": "Propostas na Câmara: fetch failed. Mantida a lista anterior."
+  }
+ ],
  "fontes": [
   {
    "host": "apisidra.ibge.gov.br",
    "chamadas": 8,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 45786
+   "ms": 5946
   },
   {
    "host": "api.bcb.gov.br",
-   "chamadas": 33,
-   "falhas": 0,
+   "chamadas": 47,
+   "falhas": 6,
    "repeticoes": 0,
-   "ms": 18449
+   "ms": 24318
   },
   {
    "host": "olinda.bcb.gov.br",
    "chamadas": 11,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 6764
+   "ms": 5986
   },
   {
    "host": "apidatalake.tesouro.gov.br",
    "chamadas": 33,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 4526
+   "ms": 37815
   },
   {
    "host": "dadosabertos.camara.leg.br",
-   "chamadas": 149,
-   "falhas": 0,
+   "chamadas": 77,
+   "falhas": 10,
    "repeticoes": 0,
-   "ms": 84286
+   "ms": 158510
   },
   {
    "host": "servicodados.ibge.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 245
+   "ms": 355
   },
   {
    "host": "www.bcb.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1248
+   "ms": 747
   },
   {
    "host": "g1.globo.com",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 2357
+   "ms": 3530
   },
   {
    "host": "feeds.folha.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1203
+   "ms": 982
   },
   {
    "host": "www.estadao.com.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 473
+   "ms": 425
   },
   {
    "host": "www.cnnbrasil.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 192
+   "ms": 539
   },
   {
    "host": "feeds.bbci.co.uk",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 451
+   "ms": 273
   },
   {
    "host": "feeds.elpais.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 238
+   "ms": 221
   },
   {
    "host": "agenciabrasil.ebc.com.br",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 536
+   "ms": 691
   },
   {
    "host": "www.poder360.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 72
+   "ms": 214
   },
   {
    "host": "rss.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 67
+   "ms": 1043
   },
   {
    "host": "www.gazetadopovo.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 66
+   "ms": 248
   },
   {
    "host": "www.cartacapital.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 63
+   "ms": 275
   },
   {
    "host": "veja.abril.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 110
+   "ms": 229
   },
   {
    "host": "www.metropoles.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 287
+   "ms": 537
   },
   {
    "host": "www.gov.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 90045
+   "ms": 69245
   }
  ],
  "historico": [
+  {
+   "inicio": "2026-12-27T15:58:59.207Z",
+   "segundos": 523,
+   "chamadas": 198,
+   "falhas": 4,
+   "status": {
+    "confere": 6,
+    "fonte-unica": 6
+   },
+   "avisos": 2
+  },
   {
    "inicio": "2026-12-27T01:06:33.276Z",
    "segundos": 320,
@@ -829,17 +849,6 @@
   {
    "inicio": "2026-12-08T02:47:38.739Z",
    "segundos": 313,
-   "chamadas": 255,
-   "falhas": 0,
-   "status": {
-    "confere": 6,
-    "fonte-unica": 6
-   },
-   "avisos": 0
-  },
-  {
-   "inicio": "2026-12-07T22:41:34.974Z",
-   "segundos": 229,
    "chamadas": 255,
    "falhas": 0,
    "status": {
