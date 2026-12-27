@@ -1,7 +1,7 @@
 {
- "inicio": "2026-12-26T17:55:40.778Z",
- "fim": "2026-12-26T18:00:05.872Z",
- "segundos": 265,
+ "inicio": "2026-12-27T01:06:33.276Z",
+ "fim": "2026-12-27T01:11:53.131Z",
+ "segundos": 320,
  "partes": [
   "series",
   "orcamento",
@@ -26,150 +26,161 @@
    "chamadas": 8,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 10708
+   "ms": 45786
   },
   {
    "host": "api.bcb.gov.br",
    "chamadas": 33,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 15387
+   "ms": 18449
   },
   {
    "host": "olinda.bcb.gov.br",
    "chamadas": 11,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 4450
+   "ms": 6764
   },
   {
    "host": "apidatalake.tesouro.gov.br",
    "chamadas": 33,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 30681
+   "ms": 4526
   },
   {
    "host": "dadosabertos.camara.leg.br",
    "chamadas": 149,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 73207
+   "ms": 84286
   },
   {
    "host": "servicodados.ibge.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 177
+   "ms": 245
   },
   {
    "host": "www.bcb.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 669
+   "ms": 1248
   },
   {
    "host": "g1.globo.com",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1424
+   "ms": 2357
   },
   {
    "host": "feeds.folha.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 863
+   "ms": 1203
   },
   {
    "host": "www.estadao.com.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 412
+   "ms": 473
   },
   {
    "host": "www.cnnbrasil.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 256
+   "ms": 192
   },
   {
    "host": "feeds.bbci.co.uk",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 284
+   "ms": 451
   },
   {
    "host": "feeds.elpais.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 58
+   "ms": 238
   },
   {
    "host": "agenciabrasil.ebc.com.br",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 764
+   "ms": 536
   },
   {
    "host": "www.poder360.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 163
+   "ms": 72
   },
   {
    "host": "rss.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 182
+   "ms": 67
   },
   {
    "host": "www.gazetadopovo.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 174
+   "ms": 66
   },
   {
    "host": "www.cartacapital.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 215
+   "ms": 63
   },
   {
    "host": "veja.abril.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 181
+   "ms": 110
   },
   {
    "host": "www.metropoles.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 241
+   "ms": 287
   },
   {
    "host": "www.gov.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 55276
+   "ms": 90045
   }
  ],
  "historico": [
+  {
+   "inicio": "2026-12-27T01:06:33.276Z",
+   "segundos": 320,
+   "chamadas": 256,
+   "falhas": 0,
+   "status": {
+    "confere": 6,
+    "fonte-unica": 6
+   },
+   "avisos": 0
+  },
   {
    "inicio": "2026-12-26T17:55:40.778Z",
    "segundos": 265,
@@ -829,17 +840,6 @@
   {
    "inicio": "2026-12-07T22:41:34.974Z",
    "segundos": 229,
-   "chamadas": 255,
-   "falhas": 0,
-   "status": {
-    "confere": 6,
-    "fonte-unica": 6
-   },
-   "avisos": 0
-  },
-  {
-   "inicio": "2026-12-07T02:56:40.749Z",
-   "segundos": 266,
    "chamadas": 255,
    "falhas": 0,
    "status": {
