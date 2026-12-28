@@ -1,7 +1,7 @@
 {
- "inicio": "2026-12-28T01:49:49.086Z",
- "fim": "2026-12-28T02:00:39.739Z",
- "segundos": 651,
+ "inicio": "2026-12-28T19:55:21.327Z",
+ "fim": "2026-12-28T20:00:13.040Z",
+ "segundos": 292,
  "partes": [
   "series",
   "orcamento",
@@ -12,265 +12,175 @@
   "tributos",
   "seguranca"
  ],
- "chamadas": 140,
- "falhas": 25,
- "repeticoes": 0,
+ "chamadas": 257,
+ "falhas": 0,
+ "repeticoes": 1,
  "status": {
   "confere": 6,
   "fonte-unica": 6
  },
- "avisos": [
-  {
-   "parte": "programas",
-   "mensagem": "Lista MPV 2015: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista PL 2015: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista MPV 2016: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista PL 2016: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista MPV 2017: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista PL 2017: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista MPV 2018: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista PL 2018: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista MPV 2019: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista PL 2019: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista MPV 2020: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista PL 2020: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista MPV 2021: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista PL 2021: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista MPV 2022: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista PL 2022: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista MPV 2023: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista PL 2023: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista MPV 2024: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista PL 2024: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista MPV 2025: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista PL 2025: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista MPV 2026: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "programas",
-   "mensagem": "Lista PL 2026: fetch failed. Mantidos os itens anteriores desse ano."
-  },
-  {
-   "parte": "tributos",
-   "mensagem": "Propostas na Câmara: fetch failed. Mantida a lista anterior."
-  }
- ],
+ "avisos": [],
  "fontes": [
   {
    "host": "apisidra.ibge.gov.br",
    "chamadas": 8,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 7320
+   "ms": 4223
   },
   {
    "host": "api.bcb.gov.br",
    "chamadas": 33,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 16743
+   "ms": 27110
   },
   {
    "host": "olinda.bcb.gov.br",
    "chamadas": 11,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 5000
+   "ms": 4582
   },
   {
    "host": "apidatalake.tesouro.gov.br",
    "chamadas": 33,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 26725
+   "ms": 23449
   },
   {
    "host": "dadosabertos.camara.leg.br",
-   "chamadas": 33,
-   "falhas": 33,
-   "repeticoes": 0,
-   "ms": 346170
+   "chamadas": 150,
+   "falhas": 0,
+   "repeticoes": 1,
+   "ms": 98822
   },
   {
    "host": "servicodados.ibge.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 286
+   "ms": 472
   },
   {
    "host": "www.bcb.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 606
+   "ms": 582
   },
   {
    "host": "g1.globo.com",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 2175
+   "ms": 2419
   },
   {
    "host": "feeds.folha.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 751
+   "ms": 1255
   },
   {
    "host": "www.estadao.com.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 883
+   "ms": 395
   },
   {
    "host": "www.cnnbrasil.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 294
+   "ms": 288
   },
   {
    "host": "feeds.bbci.co.uk",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 218
+   "ms": 353
   },
   {
    "host": "feeds.elpais.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 107
+   "ms": 131
   },
   {
    "host": "agenciabrasil.ebc.com.br",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 521
+   "ms": 446
   },
   {
    "host": "www.poder360.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 179
+   "ms": 218
   },
   {
    "host": "rss.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 186
+   "ms": 220
   },
   {
    "host": "www.gazetadopovo.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 224
+   "ms": 203
   },
   {
    "host": "www.cartacapital.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 210
+   "ms": 219
   },
   {
    "host": "veja.abril.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 139
+   "ms": 2126
   },
   {
    "host": "www.metropoles.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 301
+   "ms": 352
   },
   {
    "host": "www.gov.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 56728
+   "ms": 56902
   }
  ],
  "historico": [
+  {
+   "inicio": "2026-12-28T19:55:21.327Z",
+   "segundos": 292,
+   "chamadas": 257,
+   "falhas": 0,
+   "status": {
+    "confere": 6,
+    "fonte-unica": 6
+   },
+   "avisos": 0
+  },
   {
    "inicio": "2026-12-28T01:49:49.086Z",
    "segundos": 651,
@@ -931,17 +841,6 @@
    "inicio": "2026-12-08T23:55:13.018Z",
    "segundos": 300,
    "chamadas": 255,
-   "falhas": 0,
-   "status": {
-    "confere": 6,
-    "fonte-unica": 6
-   },
-   "avisos": 0
-  },
-  {
-   "inicio": "2026-12-08T21:16:42.084Z",
-   "segundos": 304,
-   "chamadas": 257,
    "falhas": 0,
    "status": {
     "confere": 6,

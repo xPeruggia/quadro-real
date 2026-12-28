@@ -1,23 +1,72 @@
 {
- "geradoEm": "2026-12-28T01:49:49.086Z",
+ "geradoEm": "2026-12-28T19:55:21.327Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-28T01:49:49.086Z",
+   "ultimoSucesso": "2026-12-28T19:55:21.327Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-28T01:49:49.086Z",
+   "ultimoSucesso": "2026-12-28T19:55:21.327Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21377",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC estabelece novas regras para ampliar a transparência e a proteção dos usuários do Pix",
+   "resumo": "",
+   "publicadoEm": "2026-12-28T17:57:57Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21377/nota",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21376",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC divulga Estatísticas Monetárias e de Crédito à imprensa",
+   "resumo": "",
+   "publicadoEm": "2026-12-28T11:34:20Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21376/nota",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49186",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE disponibiliza Agenda semanal com programações para os dias 28/12 a 3 de janeiro",
+   "resumo": "IBGE disponibiliza semanalmente sua agenda. - Foto: Agência IBGE O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou hoje (28) a Agenda IBGE para a semana de 28 de dezembro de 2026 a 3 de janeiro de 2027. A publicação reúne os principais...",
+   "publicadoEm": "2026-12-28T09:00:25-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49186-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-28-12-a-3-de-janeiro.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
@@ -727,56 +776,6 @@
    "resumo": "",
    "publicadoEm": "2026-12-10T21:01:54Z",
    "link": "https://www.bcb.gov.br/detalhenoticia/21355/nota",
-   "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21353",
-   "tipo": "Nota à imprensa",
-   "titulo": "Gabriel Galípolo e Paulo Picchetti participam da coletiva de imprensa do Relatório de Política Monetária no dia 17/12",
-   "resumo": "",
-   "publicadoEm": "2026-12-10T14:00:52Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21353/nota",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48977",
-   "tipo": "Notícia institucional",
-   "titulo": "Moradores de um em cada cinco domicílios do Brasil viajaram em 2025",
-   "resumo": "Apesar da queda, destinos de sol e praia permaneceram como principal tipo de lazer - Foto: Licia Rubinstein/Agência IBGE Notícias Em 2025, foram registradas 21,5 milhões de viagens realizadas por moradores de domicílios brasileiros, ante 20,6 milhões em...",
-   "publicadoEm": "2026-12-10T10:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48977-moradores-de-um-em-cada-cinco-domicilios-do-brasil-viajaram-em-2025.html",
-   "editorias": "sociais",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-48374",
-   "tipo": "Notícia institucional",
-   "titulo": "Espírito Santo realiza seminário \"Meu Parceiro, Meu Brasil, Nosso IBGE\" ",
-   "resumo": "O estado do Espírito Santo recebe, no dia 14 de dezembro, o Seminário \"Meu Espírito Santo, Meu Brasil, Nosso IBGE\". O evento faz parte da programação comemorativa em homenagem aos 90 anos da instituição e ocorre das 13h às 17h no auditório do Prédio do...",
-   "publicadoEm": "2026-12-10T04:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48374-espirito-santo-realiza-seminario-meu-parceiro-meu-brasil-nosso-ibge.html",
-   "editorias": "ibge",
    "categoria": "institucional",
    "verificacoes": {
     "fonteOficial": true,
