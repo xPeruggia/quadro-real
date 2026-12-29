@@ -1,23 +1,73 @@
 {
- "geradoEm": "2026-12-29T04:04:15.647Z",
+ "geradoEm": "2026-12-29T17:03:05.766Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-29T04:04:15.647Z",
+   "ultimoSucesso": "2026-12-29T17:03:05.766Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-29T04:04:15.647Z",
+   "ultimoSucesso": "2026-12-29T17:03:05.766Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49191",
+   "tipo": "Divulgação de dado oficial",
+   "titulo": "Taxa de desocupação é de 5,0% e taxa de subutilização é de 12,7% no trimestre encerrado em novembro",
+   "resumo": "A taxa de desocupação (5,0%) no trimestre encerrado em novembro caiu 0,3 p.p. (ponto percentual) frente ao trimestre terminado em agosto (5,3%) e ficou estável ante o trimestre de setembro a novembro de 2025 (5,2%). É a menor taxa da série histórica,...",
+   "publicadoEm": "2026-12-29T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49191-taxa-de-desocupacao-e-de-5-0-e-taxa-de-subutilizacao-e-de-12-7-no-trimestre-encerrado-em-novembro.html",
+   "editorias": "sociais",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": {
+     "ok": false,
+     "descricao": "taxa de desocupação de set–nov/2025",
+     "valorNoticia": 5,
+     "candidatos": [
+      {
+       "serie": "desemprego",
+       "periodo": "2025-11",
+       "valor": 5.2
+      }
+     ],
+     "nota": "O número citado não foi encontrado na série oficial (taxa de desocupação de set–nov/2025). Pode se referir a outro recorte; recomendamos ler a fonte."
+    }
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49192",
+   "tipo": "Notícia institucional",
+   "titulo": "Desocupação cai para 5,0% no trimestre encerrado em novembro, a menor taxa da série histórica",
+   "resumo": "População ocupada chegou a 103,8 milhões, a maior da série histórica - Foto: Bruno Peres/Agência Brasil A taxa de desocupação caiu para 5,0% no trimestre encerrado em novembro, a menor da série histórica, iniciada em 2012. O recuo foi de 0,3 ponto...",
+   "publicadoEm": "2026-12-29T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49192-desocupacao-cai-para-5-0-no-trimestre-encerrado-em-novembro-a-menor-taxa-da-serie-historica.html",
+   "editorias": "sociais",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": {
+     "ok": null,
+     "descricao": "taxa de desocupação de set–nov/2012",
+     "nota": "O dado oficial correspondente (taxa de desocupação de set–nov/2012) ainda não está na base do site."
+    }
+   }
+  },
   {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
@@ -703,31 +753,6 @@
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-49020",
-   "tipo": "Notícia institucional",
-   "titulo": "Com alta em Alimentação e bebidas, inflação acelera para 0,36% em novembro",
-   "resumo": "Tomate (43,36%) registra maior impacto individual no IPCA de novembro (0,16 p.p.) e acumula alta de 172,04% em 2026 - Foto: Winfredor/Wikimedia commons O Índice de Preços ao Consumido Amplo (IPCA) acelerou de 0,14% em outubro para 0,36% em novembro, um...",
-   "publicadoEm": "2026-12-11T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": {
-     "ok": true,
-     "descricao": "IPCA de nov/2026",
-     "serie": "ipcaMes",
-     "periodo": "2026-11",
-     "valorNoticia": 0.36,
-     "valorSerie": 0.36,
-     "nota": "0,36% confere com a série oficial (IPCA de nov/2026)."
-    }
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
    "id": "ibge-49019",
    "tipo": "Divulgação de dado oficial",
    "titulo": "IPCA fica em 0,36% em novembro",
@@ -761,22 +786,6 @@
    "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49010-custos-da-construcao-variam-0-23-em-novembro-e-registram-menor-taxa-do-ano.html",
    "editorias": "economicas",
    "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21355",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC publica metodologia do indicador de Liquidez de Curto Prazo Simplificado (LCRS) para instituições dos segmentos S3 e S4",
-   "resumo": "",
-   "publicadoEm": "2026-12-10T21:01:54Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21355/nota",
-   "categoria": "institucional",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,

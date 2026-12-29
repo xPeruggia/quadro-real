@@ -1,6 +1,39 @@
 {
- "atualizadoEm": "2026-12-29T04:04:15.647Z",
+ "atualizadoEm": "2026-12-29T17:03:05.766Z",
  "entradas": [
+  {
+   "em": "2026-12-29",
+   "tipo": "revisao",
+   "serie": "dolar",
+   "periodo": "2026-12",
+   "valor": 5.6908,
+   "anterior": {
+    "periodo": "2026-12",
+    "valor": 5.6914
+   }
+  },
+  {
+   "em": "2026-12-29",
+   "tipo": "novo",
+   "serie": "desemprego",
+   "periodo": "2026-11",
+   "valor": 5,
+   "anterior": {
+    "periodo": "2026-10",
+    "valor": 5.1
+   }
+  },
+  {
+   "em": "2026-12-29",
+   "tipo": "novo",
+   "serie": "rendimento",
+   "periodo": "2026-11",
+   "valor": 3843,
+   "anterior": {
+    "periodo": "2026-10",
+    "valor": 3812
+   }
+  },
   {
    "em": "2026-12-28",
    "tipo": "revisao",
