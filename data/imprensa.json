@@ -1,5 +1,5 @@
 {
- "geradoEm": "2026-12-30T20:06:03.152Z",
+ "geradoEm": "2026-12-30T20:10:57.113Z",
  "janelaHoras": 48,
  "nota": "Matérias publicadas pelos próprios veículos em seus feeds públicos (RSS). O site agrupa as que tratam do mesmo fato, mostra o título e um trecho curto de cada uma, com o link para o texto completo, e não classifica nenhum veículo. Palavras destacadas são as que só aquele veículo usou no título. \"Coluna ou opinião\" e \"Análise\" seguem a seção em que o próprio veículo publicou o texto.",
  "veiculos": [
@@ -71,7 +71,7 @@
    "nome": "Gazeta do Povo",
    "idioma": "pt",
    "ok": true,
-   "materias": 288
+   "materias": 287
   },
   {
    "id": "cartacapital",
@@ -95,20 +95,19 @@
    "materias": 20
   }
  ],
- "totalMaterias": 748,
+ "totalMaterias": 747,
  "comparacoes": [
   {
    "id": "https://g1.globo.com/politica/noticia/2026/12/30/dosimetria-moraes-nega-pedido-de-bolsonaro-e-mantem-pena-de-27-anos-e-3-meses-por-trama-golpista.ghtml",
-   "veiculos": 10,
+   "veiculos": 9,
    "primeiro": "2026-12-30T17:57:55.000Z",
-   "ultimo": "2026-12-30T19:55:06.000Z",
+   "ultimo": "2026-12-30T19:55:00.000Z",
    "comuns": [
     "Moraes",
     "Bolsonaro",
-    "Dosimetria",
     "pena",
-    "lei",
-    "nega"
+    "Dosimetria",
+    "lei"
    ],
    "politica": "Bolsonaro",
    "materias": [
@@ -246,7 +245,7 @@
       ],
       [
        "trama",
-       false
+       true
       ],
       [
        " ",
@@ -254,7 +253,7 @@
       ],
       [
        "golpista",
-       false
+       true
       ]
      ],
      "trecho": "Moraes mantém pena de Bolsonaro por trama golpista O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), manteve a pena do ex-presidente Jair Bolsonaro pela condenação na chamada trama golpista. Moraes…",
@@ -277,7 +276,7 @@
       ],
       [
        "descarta",
-       false
+       true
       ],
       [
        " ",
@@ -427,157 +426,6 @@
      "trecho": "Ministro argumentou que que ex-presidente não preenche os requisitos legais para receber nenhum dos benefícios previstos na norma; defesa afirma que irá recorrer",
      "link": "https://www.cnnbrasil.com.br/politica/moraes-descarta-aplicacao-de-lei-da-dosimetria-e-mantem-pena-de-bolsonaro-em-27-anos-e-3-meses-de-prisao/",
      "publicadoEm": "2026-12-30T18:04:14.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Moraes descarta redução de penas para Bolsonaro e aliados por trama golpista com base na Lei da Dosimetria",
-     "tituloMarcado": [
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "descarta",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "redução",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "penas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "para",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "e",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "aliados",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "por",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "trama",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "golpista",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "base",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Dosimetria",
-       false
-      ]
-     ],
-     "trecho": "O ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes, relator da trama golpista, decidiu nesta quarta-feira (30) manter a pena do ex-presidente Jair Bolsonaro, condenado a 27 anos e três meses de prisão por…",
-     "link": "https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-pena-de-27-anos-e-3-meses-de-bolsonaro-na-trama-golpista.shtml",
-     "publicadoEm": "2026-12-30T18:06:00.000Z",
      "tipo": "noticia",
      "numero": null
     },
@@ -947,117 +795,6 @@
      "numero": null
     },
     {
-     "veiculo": "uol",
-     "titulo": "Moraes nega redução da pena de Bolsonaro com base na Lei da Dosimetria",
-     "tituloMarcado": [
-      [
-       "Moraes",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "nega",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "redução",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pena",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Bolsonaro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "base",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "na",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Lei",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "da",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Dosimetria",
-       false
-      ]
-     ],
-     "trecho": "ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), negou nesta quarta-feira, 30, um pedido da defesa do ex-presidente Jair Bolsonaro (PL) para reduzir sua pena com base na Lei da Dosim...",
-     "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/moraes-nega-reducao-da-pena-de-bolsonaro-com-base-na-lei-da-dosimetria.htm",
-     "publicadoEm": "2026-12-30T18:55:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
      "veiculo": "gazetadopovo",
      "titulo": "Moraes nega redução de pena a Bolsonaro com base na Lei da Dosimetria",
      "tituloMarcado": [
@@ -1166,6 +903,125 @@
      "link": "https://www.gazetadopovo.com.br/republica/moraes-nega-reducao-de-pena-a-bolsonaro-com-base-na-lei-da-dosimetria/",
      "publicadoEm": "2026-12-30T18:59:30.000Z",
      "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "'Revoltante', diz irmão de Michelle sobre decisão de Moraes que mantém pena de Bolsonaro",
+     "tituloMarcado": [
+      [
+       "'Revoltante',",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "irmão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Michelle",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "decisão",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mantém",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pena",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ]
+     ],
+     "trecho": "Irmão de Michelle Bolsonaro (PL -DF), Eduardo Torres diz que a decisão de Alexandre de Moraes de manter intacta a pena do ex-presidente Jair Bolsonaro (PL) revolta, mas não surpreende porque, do ministro, \"não vem nada…",
+     "link": "https://www1.folha.uol.com.br/colunas/painel/2026/12/revoltante-diz-irmao-de-michelle-sobre-decisao-de-moraes-que-mantem-pena-de-bolsonaro.shtml",
+     "publicadoEm": "2026-12-30T19:27:00.000Z",
+     "tipo": "coluna",
      "numero": null
     },
     {
@@ -1280,8 +1136,8 @@
      "numero": null
     },
     {
-     "veiculo": "poder360",
-     "titulo": "Moraes nega redução de penas a condenados pela trama golpista",
+     "veiculo": "uol",
+     "titulo": "Moraes nega redução da pena de Bolsonaro com base na Lei da Dosimetria",
      "tituloMarcado": [
       [
        "Moraes",
@@ -1308,6 +1164,22 @@
        ""
       ],
       [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pena",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
        "de",
        false
       ],
@@ -1316,7 +1188,7 @@
        ""
       ],
       [
-       "penas",
+       "Bolsonaro",
        false
       ],
       [
@@ -1324,7 +1196,7 @@
        ""
       ],
       [
-       "a",
+       "com",
        false
       ],
       [
@@ -1332,15 +1204,7 @@
        ""
       ],
       [
-       "condenados",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pela",
+       "base",
        false
       ],
       [
@@ -1348,7 +1212,7 @@
        ""
       ],
       [
-       "trama",
+       "na",
        false
       ],
       [
@@ -1356,13 +1220,29 @@
        ""
       ],
       [
-       "golpista",
+       "Lei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dosimetria",
        false
       ]
      ],
-     "trecho": "Ministro do STF rejeitou a aplicação de trecho da Lei da Dosimetria e manteve a soma das penas de Bolsonaro e aliados",
-     "link": "https://www.poder360.com.br/poder-justica/moraes-nega-reducao-de-penas-a-condenados-pela-trama-golpista/",
-     "publicadoEm": "2026-12-30T19:55:06.000Z",
+     "trecho": "ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), negou nesta quarta-feira, 30, um pedido da defesa do ex-presidente Jair Bolsonaro (PL) para reduzir sua pena com base na Lei da Dosim...",
+     "link": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2026/12/30/moraes-nega-reducao-da-pena-de-bolsonaro-com-base-na-lei-da-dosimetria.htm",
+     "publicadoEm": "2026-12-30T19:55:00.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -2483,6 +2363,735 @@
      "trecho": "O goleiro do Santos foi uma das quatro vítimas de um acidente fatal que ocorreu na última terça-feira (29/12)",
      "link": "https://www.metropoles.com/esportes/familiar-que-estava-em-uma-das-lanchas-em-buzios-se-despede-de-diogenes",
      "publicadoEm": "2026-12-30T19:43:12.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
+   "id": "https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-pena-de-27-anos-e-3-meses-de-bolsonaro-na-trama-golpista.shtml",
+   "veiculos": 6,
+   "primeiro": "2026-12-30T18:06:00.000Z",
+   "ultimo": "2026-12-30T20:01:42.000Z",
+   "comuns": [
+    "Moraes",
+    "Bolsonaro",
+    "redução",
+    "penas"
+   ],
+   "politica": "Bolsonaro",
+   "materias": [
+    {
+     "veiculo": "folha",
+     "titulo": "Moraes descarta redução de penas para Bolsonaro e aliados por trama golpista com base na Lei da Dosimetria",
+     "tituloMarcado": [
+      [
+       "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "descarta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "redução",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "penas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "para",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "e",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aliados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trama",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "golpista",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "base",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dosimetria",
+       false
+      ]
+     ],
+     "trecho": "O ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes, relator da trama golpista, decidiu nesta quarta-feira (30) manter a pena do ex-presidente Jair Bolsonaro, condenado a 27 anos e três meses de prisão por…",
+     "link": "https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-pena-de-27-anos-e-3-meses-de-bolsonaro-na-trama-golpista.shtml",
+     "publicadoEm": "2026-12-30T18:06:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "gazetadopovo",
+     "titulo": "Gazeta Agora: Moraes nega redução da pena de Bolsonaro mesmo após Lei da Dosimetria",
+     "tituloMarcado": [
+      [
+       "Gazeta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Agora:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nega",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "redução",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pena",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mesmo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "após",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dosimetria",
+       false
+      ]
+     ],
+     "trecho": "Gazeta Agora analisa a decisão de Alexandre de Moraes que nega a redução da pena de Bolsonaro com base na Lei da Dosimetria e a disputa pelo Senado.",
+     "link": "https://www.gazetadopovo.com.br/gazeta-agora/moraes-nega-dosimetria-mantem-pena-bolsonaro/",
+     "publicadoEm": "2026-12-30T19:01:38.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "cnn",
+     "titulo": "Além de Bolsonaro, Moraes nega reduzir penas de todos os condenados do “núcleo 1” com base na Lei da Dosimetria",
+     "tituloMarcado": [
+      [
+       "Além",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nega",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "reduzir",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "penas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "todos",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "os",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "condenados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "“núcleo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "1”",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "com",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "base",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "na",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Lei",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Dosimetria",
+       false
+      ]
+     ],
+     "trecho": "Ministro afirmou que nenhum dos condenados cumpriam os requisitos legais para receber os benefícios da norma; defesa de ex-presidente deve recorrer",
+     "link": "https://www.cnnbrasil.com.br/politica/alem-de-bolsonaro-moraes-nega-reduzir-penas-de-todos-os-condenados-do-nucleo-1-com-base-na-lei-da-dosimetria/",
+     "publicadoEm": "2026-12-30T19:19:46.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Líderes da oposição criticam Moraes por negar redução de pena a Bolsonaro",
+     "tituloMarcado": [
+      [
+       "Líderes",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "da",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "oposição",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "criticam",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "negar",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "redução",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pena",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ]
+     ],
+     "trecho": "Rogério Marinho defendeu anistia aos condenados pela trama golpista, e Sóstenes Cavalcante acusou Alexandre de Moraes de perseguição",
+     "link": "https://www.metropoles.com/brasil/lideres-da-oposicao-criticam-moraes-por-negar-reducao-de-pena-a-bolsonaro",
+     "publicadoEm": "2026-12-30T19:47:49.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "poder360",
+     "titulo": "Moraes nega redução de penas a condenados pela trama golpista",
+     "tituloMarcado": [
+      [
+       "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "nega",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "redução",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "penas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "condenados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pela",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trama",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "golpista",
+       false
+      ]
+     ],
+     "trecho": "Ministro do STF rejeitou a aplicação de trecho da Lei da Dosimetria e manteve a soma das penas de Bolsonaro e aliados",
+     "link": "https://www.poder360.com.br/poder-justica/moraes-nega-reducao-de-penas-a-condenados-pela-trama-golpista/",
+     "publicadoEm": "2026-12-30T19:55:06.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "uol",
+     "titulo": "Moraes mantém penas de aliados de Bolsonaro por trama golpista",
+     "tituloMarcado": [
+      [
+       "Moraes",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mantém",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "penas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aliados",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Bolsonaro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "por",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "trama",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "golpista",
+       false
+      ]
+     ],
+     "trecho": "ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), decidiu nesta quarta-feira (30) manter a condenação de aliados do ex-presidente Jair Bolsonaro que foram condenados no processo da tr...",
+     "link": "https://tnonline.uol.com.br/noticias/politica/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista-1186167",
+     "publicadoEm": "2026-12-30T20:01:42.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -4866,6 +5475,471 @@
    ]
   },
   {
+   "id": "https://www.estadao.com.br/esportes/futebol/o-que-se-sabe-sobre-o-acidente-em-buzios-que-deixou-3-mortos-e-o-goleiro-do-santos-desaparecido/",
+   "veiculos": 4,
+   "primeiro": "2026-12-30T01:31:10.000Z",
+   "ultimo": "2026-12-30T19:38:59.000Z",
+   "comuns": [
+    "Diógenes",
+    "Santos"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "estadao",
+     "titulo": "O que se sabe sobre o acidente em Búzios que levou à morte de Diógenes, goleiro do Santos",
+     "tituloMarcado": [
+      [
+       "O",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "se",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sabe",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acidente",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Búzios",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "levou",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "à",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "morte",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Diógenes,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "goleiro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Santos",
+       false
+      ]
+     ],
+     "trecho": "O corpo do goleiro Diógenes Vinicius da Silva, de 25 anos, que atuava pelo Santos, foi encontrado sem vida nesta quarta-feira, 30, em Armação de Búzios, no Rio de Janeiro. A informação foi dada pelo prefeito Alexandre…",
+     "link": "https://www.estadao.com.br/esportes/futebol/o-que-se-sabe-sobre-o-acidente-em-buzios-que-deixou-3-mortos-e-o-goleiro-do-santos-desaparecido/",
+     "publicadoEm": "2026-12-30T01:31:10.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Corpo de Diógenes, goleiro do Santos, é encontrado em Búzios",
+     "tituloMarcado": [
+      [
+       "Corpo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Diógenes,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "goleiro",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Santos,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "é",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "encontrado",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "em",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Búzios",
+       false
+      ]
+     ],
+     "trecho": "O corpo do goleiro Diógenes Vinicius da Silva, 25, do Santos, foi encontrado na manhã desta quarta-feira (30) em Armação dos Búzios, na Região dos Lagos do Rio. A identidade foi confirmada pelo delegado Lauro Coelho…",
+     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/corpo-de-diogenes-goleiro-do-santos-e-encontrado-em-buzios.shtml",
+     "publicadoEm": "2026-12-30T12:37:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "g1",
+     "titulo": "Santos FC resgata entrevistas de Diógenes, que desabafou sobre o futuro: 'Eu chorava muito'; VÍDEO",
+     "tituloMarcado": [
+      [
+       "Santos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "FC",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "resgata",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "entrevistas",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Diógenes,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "desabafou",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "futuro:",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "'Eu",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "chorava",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "muito';",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "VÍDEO",
+       false
+      ]
+     ],
+     "trecho": "Santos homenageia Diógenes com depoimentos do goleiro O Santos FC publicou um vídeo em homenagem ao goleiro Diógenes Vinicius da Silva, de 25 anos, morto após um acidente de lancha em Armação dos Búzios (RJ). As imagens…",
+     "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/30/santos-fc-resgata-entrevistas-de-diogenes-que-desabafou-sobre-o-futuro-eu-chorava-muito-video.ghtml",
+     "publicadoEm": "2026-12-30T19:16:21.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "“Muito querido pelas crianças”, diz torcedor do Santos sobre Diógenes",
+     "tituloMarcado": [
+      [
+       "“Muito",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "querido",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "pelas",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "crianças”,",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "diz",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "torcedor",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "do",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Santos",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "sobre",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Diógenes",
+       false
+      ]
+     ],
+     "trecho": "O goleiro do Santos, Diógenes Vinicius, de 25 anos, foi encontrado morto nesta quarta-feira (30/12) após um acidente de lancha, em Búzios",
+     "link": "https://www.metropoles.com/sao-paulo/muito-querido-pelas-criancas-diz-torcedor-do-santos-sobre-diogenes",
+     "publicadoEm": "2026-12-30T19:38:59.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
    "id": "https://www.gazetadopovo.com.br/republica/vorcaro-e-internado-em-brasilia-apos-passar-mal-na-prisao/",
    "veiculos": 4,
    "primeiro": "2026-12-29T21:37:37.000Z",
@@ -5334,16 +6408,415 @@
    ]
   },
   {
+   "id": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
+   "veiculos": 3,
+   "primeiro": "2026-12-30T12:11:14.000Z",
+   "ultimo": "2026-12-30T20:07:53.000Z",
+   "comuns": [
+    "Estatais",
+    "federais",
+    "recorde",
+    "11,8",
+    "até",
+    "novembro"
+   ],
+   "politica": null,
+   "materias": [
+    {
+     "veiculo": "g1",
+     "titulo": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
+     "tituloMarcado": [
+      [
+       "Estatais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "federais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "acumulam",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "déficit",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "recorde",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "R$",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "11,8",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bilhões",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novembro,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "mais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "que",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "o",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "dobro",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "todo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ano",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "passado",
+       true
+      ]
+     ],
+     "trecho": "Estatais acumulam rombo de R$ 11,8 bilhões O Banco Central informou nesta quarta-feira (30) que as empresas estatais federais registraram um déficit de R$ 11,8 bilhões de janeiro a novembro deste ano. 🔎O termo…",
+     "link": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
+     "publicadoEm": "2026-12-30T12:11:14.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "folha",
+     "titulo": "Estatais federais têm rombo recorde de R$ 11,8 bi no ano até novembro, aponta BC",
+     "tituloMarcado": [
+      [
+       "Estatais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "federais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "têm",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "rombo",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "recorde",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "R$",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "11,8",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bi",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "no",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "ano",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novembro,",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "aponta",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "BC",
+       true
+      ]
+     ],
+     "trecho": "As empresas estatais federais tiveram um déficit primário de R$ 11,8 bilhões no ano até novembro, segundo dados divulgados pelo Banco Central nesta quarta-feira (30). O resultado é o pior para o período em toda a série…",
+     "link": "https://www1.folha.uol.com.br/mercado/2026/12/estatais-federais-tem-rombo-recorde-de-r-118-bi-no-ano-ate-novembro-aponta-bc.shtml",
+     "publicadoEm": "2026-12-30T18:50:00.000Z",
+     "tipo": "noticia",
+     "numero": null
+    },
+    {
+     "veiculo": "metropoles",
+     "titulo": "Recorde: estatais federais têm déficit de R$ 11,8 bilhões até novembro",
+     "tituloMarcado": [
+      [
+       "Recorde:",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "estatais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "federais",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "têm",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "déficit",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "de",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "R$",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "11,8",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "bilhões",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "até",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "novembro",
+       false
+      ]
+     ],
+     "trecho": "Montante acumulado até mês passado ultrapassa todo o déficit verificado em 2025, que alcançou R$ 5,14 bilhões",
+     "link": "https://www.metropoles.com/brasil/recorde-estatais-federais-tem-deficit-de-r-118-bilhoes-ate-novembro",
+     "publicadoEm": "2026-12-30T20:07:53.000Z",
+     "tipo": "noticia",
+     "numero": null
+    }
+   ]
+  },
+  {
    "id": "https://www1.folha.uol.com.br/esporte/2026/12/clubes-e-cbf-lamentam-morte-do-goleiro-diogenes.shtml",
    "veiculos": 3,
    "primeiro": "2026-12-30T13:23:00.000Z",
-   "ultimo": "2026-12-30T20:01:15.000Z",
+   "ultimo": "2026-12-30T20:06:04.000Z",
    "comuns": [
     "lamentam",
     "morte",
+    "goleiro",
     "Diógenes",
     "Clubes",
-    "goleiro"
+    "Santos"
    ],
    "politica": null,
    "materias": [
@@ -5488,7 +6961,7 @@
       ],
       [
        "Santos",
-       true
+       false
       ]
      ],
      "trecho": "Jogador do Peixe faleceu, aos 25 anos, nesta quarta-feira (30) após acidente com lancha em Búzios, no Rio de Janeiro",
@@ -5499,10 +6972,10 @@
     },
     {
      "veiculo": "metropoles",
-     "titulo": "Secretário de Segurança lamenta morte de Diógenes: \"Vi menino virar homem\"",
+     "titulo": "Baterista do System of a Down lamenta morte de Diógenes, goleiro do Santos",
      "tituloMarcado": [
       [
-       "Secretário",
+       "Baterista",
        true
       ],
       [
@@ -5510,7 +6983,7 @@
        ""
       ],
       [
-       "de",
+       "do",
        false
       ],
       [
@@ -5518,7 +6991,31 @@
        ""
       ],
       [
-       "Segurança",
+       "System",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "of",
+       true
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "a",
+       false
+      ],
+      [
+       " ",
+       ""
+      ],
+      [
+       "Down",
        true
       ],
       [
@@ -5550,7 +7047,7 @@
        ""
       ],
       [
-       "Diógenes:",
+       "Diógenes,",
        false
       ],
       [
@@ -5558,37 +7055,29 @@
        ""
       ],
       [
-       "\"Vi",
-       true
+       "goleiro",
+       false
       ],
       [
        " ",
        ""
       ],
       [
-       "menino",
-       true
+       "do",
+       false
       ],
       [
        " ",
        ""
       ],
       [
-       "virar",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "homem\"",
-       true
+       "Santos",
+       false
       ]
      ],
-     "trecho": "Santista fanático, Osvaldo Nico Gonçalves, secretário da Segurança Pública, afirmou ver o goleiro Diógenes crescer e se tornar \"homem\"",
-     "link": "https://www.metropoles.com/sao-paulo/secretario-de-seguranca-lamenta-morte-de-diogenes-vi-menino-virar-homem",
-     "publicadoEm": "2026-12-30T20:01:15.000Z",
+     "trecho": "Jogador brasileiro era fã da banda, e a tragédia, que também vitimou a mãe, o filho e a babá da criança, chegou até o músico",
+     "link": "https://www.metropoles.com/celebridades/baterista-do-system-of-a-down-lamenta-morte-de-diogenes-goleiro-do-santos",
+     "publicadoEm": "2026-12-30T20:06:04.000Z",
      "tipo": "noticia",
      "numero": null
     }
@@ -6689,346 +8178,6 @@
    ]
   },
   {
-   "id": "https://www.estadao.com.br/esportes/futebol/o-que-se-sabe-sobre-o-acidente-em-buzios-que-deixou-3-mortos-e-o-goleiro-do-santos-desaparecido/",
-   "veiculos": 3,
-   "primeiro": "2026-12-30T01:31:10.000Z",
-   "ultimo": "2026-12-30T19:38:59.000Z",
-   "comuns": [
-    "Diógenes",
-    "Santos",
-    "Búzios",
-    "goleiro"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "estadao",
-     "titulo": "O que se sabe sobre o acidente em Búzios que levou à morte de Diógenes, goleiro do Santos",
-     "tituloMarcado": [
-      [
-       "O",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "se",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sabe",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "acidente",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Búzios",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "levou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "à",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "morte",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Diógenes,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "goleiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Santos",
-       false
-      ]
-     ],
-     "trecho": "O corpo do goleiro Diógenes Vinicius da Silva, de 25 anos, que atuava pelo Santos, foi encontrado sem vida nesta quarta-feira, 30, em Armação de Búzios, no Rio de Janeiro. A informação foi dada pelo prefeito Alexandre…",
-     "link": "https://www.estadao.com.br/esportes/futebol/o-que-se-sabe-sobre-o-acidente-em-buzios-que-deixou-3-mortos-e-o-goleiro-do-santos-desaparecido/",
-     "publicadoEm": "2026-12-30T01:31:10.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "folha",
-     "titulo": "Corpo de Diógenes, goleiro do Santos, é encontrado em Búzios",
-     "tituloMarcado": [
-      [
-       "Corpo",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Diógenes,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "goleiro",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Santos,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "é",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "encontrado",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "em",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Búzios",
-       false
-      ]
-     ],
-     "trecho": "O corpo do goleiro Diógenes Vinicius da Silva, 25, do Santos, foi encontrado na manhã desta quarta-feira (30) em Armação dos Búzios, na Região dos Lagos do Rio. A identidade foi confirmada pelo delegado Lauro Coelho…",
-     "link": "https://www1.folha.uol.com.br/cotidiano/2026/12/corpo-de-diogenes-goleiro-do-santos-e-encontrado-em-buzios.shtml",
-     "publicadoEm": "2026-12-30T12:37:00.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "“Muito querido pelas crianças”, diz torcedor do Santos sobre Diógenes",
-     "tituloMarcado": [
-      [
-       "“Muito",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "querido",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "pelas",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "crianças”,",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "diz",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "torcedor",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "do",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Santos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Diógenes",
-       false
-      ]
-     ],
-     "trecho": "O goleiro do Santos, Diógenes Vinicius, de 25 anos, foi encontrado morto nesta quarta-feira (30/12) após um acidente de lancha, em Búzios",
-     "link": "https://www.metropoles.com/sao-paulo/muito-querido-pelas-criancas-diz-torcedor-do-santos-sobre-diogenes",
-     "publicadoEm": "2026-12-30T19:38:59.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
    "id": "https://www1.folha.uol.com.br/mundo/2026/12/trump-envia-representante-especial-e-embaixador-para-a-posse-de-lula.shtml",
    "veiculos": 3,
    "primeiro": "2026-12-30T13:56:00.000Z",
@@ -7301,345 +8450,6 @@
      "trecho": "Secretário adjunto para o hemisfério Ocidental virá a Brasília; novo embaixador também deve participar da cerimônia",
      "link": "https://www.poder360.com.br/poder-internacional/trump-enviara-representante-especial-a-posse-de-lula/",
      "publicadoEm": "2026-12-30T19:38:47.000Z",
-     "tipo": "noticia",
-     "numero": null
-    }
-   ]
-  },
-  {
-   "id": "https://www.cnnbrasil.com.br/esportes/futebol/santos/gabriel-brazao-publica-homenagem-apos-morte-de-diogenes-companheiro-de-posicao-no-santos/",
-   "veiculos": 3,
-   "primeiro": "2026-12-30T15:40:56.000Z",
-   "ultimo": "2026-12-30T19:24:01.000Z",
-   "comuns": [
-    "Diógenes",
-    "Santos",
-    "homenagem"
-   ],
-   "politica": null,
-   "materias": [
-    {
-     "veiculo": "cnn",
-     "titulo": "Gabriel Brazão publica homenagem após morte de Diógenes, companheiro de posição no Santos",
-     "tituloMarcado": [
-      [
-       "Gabriel",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Brazão",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "publica",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "homenagem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "após",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "morte",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Diógenes,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "companheiro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "posição",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "no",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Santos",
-       false
-      ]
-     ],
-     "trecho": "Goleiro do Peixe faleceu aos 25 anos após acidente com lancha em Búzios, no Rio de Janeiro",
-     "link": "https://www.cnnbrasil.com.br/esportes/futebol/santos/gabriel-brazao-publica-homenagem-apos-morte-de-diogenes-companheiro-de-posicao-no-santos/",
-     "publicadoEm": "2026-12-30T15:40:56.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "g1",
-     "titulo": "Santos FC resgata entrevistas de Diógenes, que desabafou sobre o futuro: 'Eu chorava muito'; VÍDEO",
-     "tituloMarcado": [
-      [
-       "Santos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "FC",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "resgata",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "entrevistas",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "de",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Diógenes,",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "que",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "desabafou",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "sobre",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "o",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "futuro:",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "'Eu",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "chorava",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "muito';",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "VÍDEO",
-       false
-      ]
-     ],
-     "trecho": "Santos homenageia Diógenes com depoimentos do goleiro O Santos FC publicou um vídeo em homenagem ao goleiro Diógenes Vinicius da Silva, de 25 anos, morto após um acidente de lancha em Armação dos Búzios (RJ). As imagens…",
-     "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/30/santos-fc-resgata-entrevistas-de-diogenes-que-desabafou-sobre-o-futuro-eu-chorava-muito-video.ghtml",
-     "publicadoEm": "2026-12-30T19:16:21.000Z",
-     "tipo": "noticia",
-     "numero": null
-    },
-    {
-     "veiculo": "metropoles",
-     "titulo": "Santos posta vídeo com homenagem emocionante ao goleiro Diógenes: \"Dor\"",
-     "tituloMarcado": [
-      [
-       "Santos",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "posta",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "vídeo",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "com",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "homenagem",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "emocionante",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "ao",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "goleiro",
-       true
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "Diógenes:",
-       false
-      ],
-      [
-       " ",
-       ""
-      ],
-      [
-       "\"Dor\"",
-       true
-      ]
-     ],
-     "trecho": "Diógenes morreu após um acidente de lancha em Búzios (RJ), local em que passava férias com a família",
-     "link": "https://www.metropoles.com/esportes/santos-posta-video-com-homenagem-emocionante-ao-goleiro-diogenes-dor",
-     "publicadoEm": "2026-12-30T19:24:01.000Z",
      "tipo": "noticia",
      "numero": null
     }
