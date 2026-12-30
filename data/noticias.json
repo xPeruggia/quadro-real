@@ -1,23 +1,39 @@
 {
- "geradoEm": "2026-12-30T02:19:44.711Z",
+ "geradoEm": "2026-12-30T20:06:03.152Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-30T02:19:44.711Z",
+   "ultimoSucesso": "2026-12-30T20:06:03.152Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-30T02:19:44.711Z",
+   "ultimoSucesso": "2026-12-30T20:06:03.152Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "BCB",
+   "fonteNome": "Banco Central do Brasil",
+   "id": "bcb-21378",
+   "tipo": "Nota à imprensa",
+   "titulo": "BC divulga Estatísticas Fiscais à imprensa",
+   "resumo": "",
+   "publicadoEm": "2026-12-30T11:33:04Z",
+   "link": "https://www.bcb.gov.br/detalhenoticia/21378/nota",
+   "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "IBGE",
    "fonteNome": "Agência de Notícias do IBGE",
@@ -773,23 +789,6 @@
      "valorSerie": 0.36,
      "nota": "0,36% confere com a série oficial (IPCA de nov/2026)."
     }
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-49010",
-   "tipo": "Notícia institucional",
-   "titulo": "Custos da construção variam 0,23% em novembro e registram menor taxa do ano",
-   "resumo": "Em outubro, o índice havia registrado taxa de 0,29% - Foto: Bruno Cecim/Agência Pará O Índice Nacional da Construção Civil (Sinapi), divulgado pelo IBGE nesta sexta-feira (11), variou 0,23% em novembro de 2026, ficando 0,06 ponto percentual (p.p.) abaixo...",
-   "publicadoEm": "2026-12-11T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49010-custos-da-construcao-variam-0-23-em-novembro-e-registram-menor-taxa-do-ano.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
    }
   }
  ],

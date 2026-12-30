@@ -1,6 +1,61 @@
 {
- "atualizadoEm": "2026-12-30T02:19:44.711Z",
+ "atualizadoEm": "2026-12-30T20:06:03.152Z",
  "entradas": [
+  {
+   "em": "2026-12-30",
+   "tipo": "revisao",
+   "serie": "dolar",
+   "periodo": "2026-12",
+   "valor": 5.6902,
+   "anterior": {
+    "periodo": "2026-12",
+    "valor": 5.6908
+   }
+  },
+  {
+   "em": "2026-12-30",
+   "tipo": "novo",
+   "serie": "dbgg",
+   "periodo": "2026-11",
+   "valor": 83.61,
+   "anterior": {
+    "periodo": "2026-10",
+    "valor": 83.28
+   }
+  },
+  {
+   "em": "2026-12-30",
+   "tipo": "novo",
+   "serie": "dbggReais",
+   "periodo": "2026-11",
+   "valor": 11378704.16,
+   "anterior": {
+    "periodo": "2026-10",
+    "valor": 11268267.83
+   }
+  },
+  {
+   "em": "2026-12-30",
+   "tipo": "novo",
+   "serie": "dlsp",
+   "periodo": "2026-11",
+   "valor": 69.64,
+   "anterior": {
+    "periodo": "2026-10",
+    "valor": 69.34
+   }
+  },
+  {
+   "em": "2026-12-30",
+   "tipo": "novo",
+   "serie": "primario",
+   "periodo": "2026-11",
+   "valor": -0.38,
+   "anterior": {
+    "periodo": "2026-10",
+    "valor": -0.4
+   }
+  },
   {
    "em": "2026-12-29",
    "tipo": "revisao",
