@@ -1,23 +1,40 @@
 {
- "geradoEm": "2026-12-31T02:02:02.004Z",
+ "geradoEm": "2026-12-31T17:04:17.722Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-31T02:02:02.004Z",
+   "ultimoSucesso": "2026-12-31T17:04:17.722Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-31T02:02:02.004Z",
+   "ultimoSucesso": "2026-12-31T17:04:17.722Z",
    "url": null
   }
  ],
  "itens": [
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49201",
+   "tipo": "Notícia institucional",
+   "titulo": "Podcast \"Segundo o IBGE\" analisa como desigualdades sociais e de gênero afetam afetividade e maternidade",
+   "resumo": "Podcast tem como proposta aproximar a sociedade das informações produzidas pelo Instituto. - Arte: Licia Rubinstein O podcast \"Segundo o IBGE\" lança nesta quinta-feira (31/12) o último episódio da série especial baseada na 2ª edição do informativo...",
+   "publicadoEm": "2026-12-31T09:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49201-podcast-segundo-o-ibge-analisa-como-desigualdades-sociais-e-de-genero-afetam-a-vida-afetiva-e-a-experiencia-da-maternidade.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
   {
    "fonte": "BCB",
    "fonteNome": "Banco Central do Brasil",
@@ -761,22 +778,6 @@
    "publicadoEm": "2026-12-11T14:00:06Z",
    "link": "https://www.bcb.gov.br/detalhenoticia/21357/nota",
    "categoria": "institucional",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": null
-   }
-  },
-  {
-   "fonte": "BCB",
-   "fonteNome": "Banco Central do Brasil",
-   "id": "bcb-21354",
-   "tipo": "Nota à imprensa",
-   "titulo": "BC divulga o IBC-Br de outubro de 2026",
-   "resumo": "",
-   "publicadoEm": "2026-12-11T12:00:49Z",
-   "link": "https://www.bcb.gov.br/detalhenoticia/21354/nota",
-   "categoria": "dados",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,

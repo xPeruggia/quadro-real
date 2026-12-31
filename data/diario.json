@@ -1,6 +1,17 @@
 {
- "atualizadoEm": "2026-12-31T02:02:02.004Z",
+ "atualizadoEm": "2026-12-31T17:04:17.722Z",
  "entradas": [
+  {
+   "em": "2026-12-31",
+   "tipo": "revisao",
+   "serie": "dolar",
+   "periodo": "2026-12",
+   "valor": 5.6896,
+   "anterior": {
+    "periodo": "2026-12",
+    "valor": 5.6902
+   }
+  },
   {
    "em": "2026-12-30",
    "tipo": "revisao",
