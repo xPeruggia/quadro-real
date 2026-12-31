@@ -1,19 +1,19 @@
 {
- "geradoEm": "2026-12-30T20:10:57.113Z",
+ "geradoEm": "2026-12-31T02:02:02.004Z",
  "criterio": "Somente comunicados publicados diretamente pelo IBGE e pelo Banco Central. Itens com termos político-partidários são retirados e listados com o termo encontrado.",
  "fontes": [
   {
    "fonte": "IBGE",
    "ok": true,
    "itens": 30,
-   "ultimoSucesso": "2026-12-30T20:10:57.113Z",
+   "ultimoSucesso": "2026-12-31T02:02:02.004Z",
    "url": "https://servicodados.ibge.gov.br/api/v3/noticias/?qtd=40"
   },
   {
    "fonte": "BCB",
    "ok": true,
    "itens": 100,
-   "ultimoSucesso": "2026-12-30T20:10:57.113Z",
+   "ultimoSucesso": "2026-12-31T02:02:02.004Z",
    "url": null
   }
  ],
@@ -28,6 +28,23 @@
    "publicadoEm": "2026-12-30T11:33:04Z",
    "link": "https://www.bcb.gov.br/detalhenoticia/21378/nota",
    "categoria": "dados",
+   "verificacoes": {
+    "fonteOficial": true,
+    "semConteudoPolitico": true,
+    "numero": null
+   }
+  },
+  {
+   "fonte": "IBGE",
+   "fonteNome": "Agência de Notícias do IBGE",
+   "id": "ibge-49203",
+   "tipo": "Notícia institucional",
+   "titulo": "IBGE divulga calendário oficial de divulgações para 2027 ",
+   "resumo": "O Instituto Brasileiro de Geografia e Estatística (IBGE) divulgou, nesta quarta-feira (30), o calendário oficial de divulgações para 2027. O documento pode ser acessado aqui. De acordo com o presidente do IBGE, Marcio Pochmann, há 90 anos, o IBGE honra...",
+   "publicadoEm": "2026-12-30T05:00:00-03:00",
+   "link": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49203-ibge-divulga-calendario-oficial-de-divulgacoes-para-2027.html",
+   "editorias": "ibge",
+   "categoria": "institucional",
    "verificacoes": {
     "fonteOficial": true,
     "semConteudoPolitico": true,
@@ -764,31 +781,6 @@
     "fonteOficial": true,
     "semConteudoPolitico": true,
     "numero": null
-   }
-  },
-  {
-   "fonte": "IBGE",
-   "fonteNome": "Agência de Notícias do IBGE",
-   "id": "ibge-49019",
-   "tipo": "Divulgação de dado oficial",
-   "titulo": "IPCA fica em 0,36% em novembro",
-   "resumo": "Período  Taxa (%) Novembro de 2026 0,36 Outubro de 2026  0,14 Novembro de 2025  0,18 Acumulado no ano  4,47 Acumulado em 12 meses  4,82 O Índice Nacional de Preços ao Consumidor Amplo (IPCA) de novembro foi de 0,36%, 0,22 ponto percentual (p.p.) acima da...",
-   "publicadoEm": "2026-12-11T09:00:00-03:00",
-   "link": "https://agenciadenoticias.ibge.gov.br/agencia-sala-de-imprensa/2013-agencia-de-noticias/releases/49019-ipca-fica-em-0-36-em-novembro.html",
-   "editorias": "economicas",
-   "categoria": "dados",
-   "verificacoes": {
-    "fonteOficial": true,
-    "semConteudoPolitico": true,
-    "numero": {
-     "ok": true,
-     "descricao": "IPCA de nov/2026",
-     "serie": "ipcaMes",
-     "periodo": "2026-11",
-     "valorNoticia": 0.36,
-     "valorSerie": 0.36,
-     "nota": "0,36% confere com a série oficial (IPCA de nov/2026)."
-    }
    }
   }
  ],
