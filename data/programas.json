@@ -1,5 +1,5 @@
 {
- "geradoEm": "2027-01-01T02:19:14.964Z",
+ "geradoEm": "2027-01-01T17:14:15.656Z",
  "criterio": "O detector lê as ementas das medidas provisórias e dos projetos de lei enviados pelo Poder Executivo à Câmara dos Deputados. Uma proposição entra na lista quando a ementa começa com um dos verbos abaixo seguido diretamente da palavra 'programa' (ex.: 'Institui o Programa…', 'Cria o Programa…', 'Dispõe sobre o Programa…'). Benefícios, adicionais e estratégias dentro de programas já existentes não entram. A classificação como social é automática, por palavras-chave, e pode ser corrigida por um editor no campo 'revisoes'.",
  "verbos": [
   "institui",
@@ -188,6 +188,16 @@
    "ano": 2026,
    "tipo": "PL",
    "total": 13
+  },
+  {
+   "ano": 2027,
+   "tipo": "MPV",
+   "total": 0
+  },
+  {
+   "ano": 2027,
+   "tipo": "PL",
+   "total": 0
   }
  ],
  "itens": [

@@ -1,6 +1,17 @@
 {
- "atualizadoEm": "2027-01-01T02:19:14.964Z",
+ "atualizadoEm": "2027-01-01T17:14:15.656Z",
  "entradas": [
+  {
+   "em": "2027-01-01",
+   "tipo": "novo",
+   "serie": "selic",
+   "periodo": "2027-01",
+   "valor": 13.75,
+   "anterior": {
+    "periodo": "2026-12",
+    "valor": 13.75
+   }
+  },
   {
    "em": "2026-12-31",
    "tipo": "revisao",
