@@ -1,7 +1,7 @@
 {
- "inicio": "2027-01-01T17:14:15.656Z",
- "fim": "2027-01-01T17:20:04.773Z",
- "segundos": 349,
+ "inicio": "2027-01-01T20:40:50.119Z",
+ "fim": "2027-01-01T20:50:22.012Z",
+ "segundos": 572,
  "partes": [
   "series",
   "orcamento",
@@ -12,14 +12,22 @@
   "tributos",
   "seguranca"
  ],
- "chamadas": 274,
- "falhas": 2,
+ "chamadas": 280,
+ "falhas": 4,
  "repeticoes": 0,
  "status": {
   "confere": 6,
   "fonte-unica": 6
  },
  "avisos": [
+  {
+   "parte": "programas",
+   "mensagem": "Lista PL 2015: HTTP 504. Mantidos os itens anteriores desse ano."
+  },
+  {
+   "parte": "programas",
+   "mensagem": "Lista MPV 2016: HTTP 504. Mantidos os itens anteriores desse ano."
+  },
   {
    "parte": "imprensa",
    "mensagem": "CartaCapital: feed https://www.cartacapital.com.br/feed/ não respondeu (HTTP 403)."
@@ -31,150 +39,161 @@
    "chamadas": 8,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 5491
+   "ms": 6056
   },
   {
    "host": "api.bcb.gov.br",
    "chamadas": 33,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 19978
+   "ms": 13071
   },
   {
    "host": "olinda.bcb.gov.br",
    "chamadas": 11,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 6882
+   "ms": 4217
   },
   {
    "host": "apidatalake.tesouro.gov.br",
    "chamadas": 33,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 50109
+   "ms": 40212
   },
   {
    "host": "dadosabertos.camara.leg.br",
-   "chamadas": 163,
-   "falhas": 0,
+   "chamadas": 169,
+   "falhas": 10,
    "repeticoes": 0,
-   "ms": 120224
+   "ms": 245588
   },
   {
    "host": "servicodados.ibge.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 749
+   "ms": 974
   },
   {
    "host": "www.bcb.gov.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1465
+   "ms": 1221
   },
   {
    "host": "g1.globo.com",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1742
+   "ms": 2455
   },
   {
    "host": "feeds.folha.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1099
+   "ms": 1250
   },
   {
    "host": "www.estadao.com.br",
    "chamadas": 3,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 142
+   "ms": 478
   },
   {
    "host": "www.cnnbrasil.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 398
+   "ms": 559
   },
   {
    "host": "feeds.bbci.co.uk",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 313
+   "ms": 114
   },
   {
    "host": "feeds.elpais.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 1120
+   "ms": 270
   },
   {
    "host": "agenciabrasil.ebc.com.br",
    "chamadas": 2,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 450
+   "ms": 1092
   },
   {
    "host": "www.poder360.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 214
+   "ms": 251
   },
   {
    "host": "rss.uol.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 217
+   "ms": 304
   },
   {
    "host": "www.gazetadopovo.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 196
+   "ms": 210
   },
   {
    "host": "www.cartacapital.com.br",
    "chamadas": 2,
    "falhas": 2,
    "repeticoes": 0,
-   "ms": 235
+   "ms": 253
   },
   {
    "host": "veja.abril.com.br",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 62
+   "ms": 223
   },
   {
    "host": "www.metropoles.com",
    "chamadas": 1,
    "falhas": 0,
    "repeticoes": 0,
-   "ms": 486
+   "ms": 249
   },
   {
    "host": "www.gov.br",
    "chamadas": 6,
    "falhas": 4,
    "repeticoes": 0,
-   "ms": 43251
+   "ms": 41259
   }
  ],
  "historico": [
+  {
+   "inicio": "2027-01-01T20:40:50.119Z",
+   "segundos": 572,
+   "chamadas": 280,
+   "falhas": 4,
+   "status": {
+    "confere": 6,
+    "fonte-unica": 6
+   },
+   "avisos": 3
+  },
   {
    "inicio": "2027-01-01T17:14:15.656Z",
    "segundos": 349,
@@ -839,17 +858,6 @@
     "fonte-unica": 3
    },
    "avisos": 10
-  },
-  {
-   "inicio": "2026-12-13T05:04:30.146Z",
-   "segundos": 263,
-   "chamadas": 255,
-   "falhas": 0,
-   "status": {
-    "confere": 6,
-    "fonte-unica": 6
-   },
-   "avisos": 0
   }
  ]
 }
